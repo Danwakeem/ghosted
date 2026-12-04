@@ -8,7 +8,7 @@ spec:
   duration_s: 3
   aspect_ratio: "16:9"
   characters: []
-  environment: {asset: apartment, version: 1}
+  environment: {asset: apartment, version: 2}
   props: []
   actions:
     - order: 1

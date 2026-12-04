@@ -10,7 +10,7 @@ spec:
   characters:
     - {asset: kathy-date1-red, version: 1}
     - {asset: greg, version: 1}
-  environment: {asset: apartment, version: 1}
+  environment: {asset: apartment, version: 2}
   props: []
   actions:
     - order: 1

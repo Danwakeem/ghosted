@@ -340,10 +340,10 @@ assets:
     type: environment
     name: Kathy's studio apartment
     description: "Main set, dollhouse view. Left to right: bed and dresser, mustard couch and flicker lamp, front door with sticky notes, closet, kitchenette, bathroom door."
-    canonical: 1
+    canonical: 2
     versions:
       - version: 1
-        status: canonical
+        status: superseded
         created_at: 2026-12-04T21:31:00Z
         files:
           - path: assets/environments/apartment/v001/night.png
@@ -361,7 +361,7 @@ assets:
         notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
         approval: R-0021
       - version: 2
-        status: candidate
+        status: canonical
         created_at: 2026-12-04T22:56:38Z
         files:
           - path: assets/environments/apartment/v002/night.png
@@ -377,7 +377,7 @@ assets:
             sha256: e8920dcc7feb83c82c1d5359f60fe5ac603e86aa8e6b4242f5409740e904523e
             from_take: null
         notes: "v2: front door re-hinged on the right (D-0015); nothing else changed. Edits of v001 via codex-still apartment-v2-night/-morning/-scare (prompts/v2-*.md); morning and scare scaled 1670->1671 px wide to match v1."
-        approval: null
+        approval: R-0027
   bathroom:
     type: environment
     name: Bathroom insert

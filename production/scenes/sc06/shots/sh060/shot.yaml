@@ -9,7 +9,7 @@ spec:
   aspect_ratio: "16:9"
   characters:
     - {asset: the-match, version: 1}
-  environment: {asset: apartment, version: 1}
+  environment: {asset: apartment, version: 2}
   props: []
   actions:
     - order: 1

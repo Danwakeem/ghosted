@@ -11,7 +11,7 @@ spec:
     - {asset: kathy, version: 1}
     - {asset: the-match, version: 1}
     - {asset: demons-monster-form, version: 1}
-  environment: {asset: apartment, version: 1}
+  environment: {asset: apartment, version: 2}
   props: []
   actions:
     - order: 1
