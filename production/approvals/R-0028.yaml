@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0028
-state: pending
+state: withdrawn
 requested_by: agent
 requested_at: 2026-12-04T23:02:39Z
 reason: "First real Seedance test (D-0010, D-0013): anchor wide 1.1 on seedance-2.5 (hero), 5 s, 720p, silent, first+last frame. Frames and prompt shown below."
 amount_usd: 4
-decided_by: null
-decided_at: null
+decided_by: agent
+decided_at: 2026-12-04T23:09:49Z
 via: null
-note: null
+note: "Owner notes: close the door behind them in the 1.1 end frame"
 kind: spec
 summary: "Generate sc01-sh010 \"Anchor wide: they burst in and topple toward the couch\" (spec v1): up to 3 take(s), at most $4.00"
 subject:

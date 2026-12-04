@@ -9,8 +9,8 @@ Shots: 75 (planned 73, awaiting-approval 2)
 
 | Shot | Title | Status | Spec | Approved take | Takes (done/failed/in flight) | Committed | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| sc01-sh010 | Anchor wide: they burst in and topple toward the couch | awaiting-approval | v1 | - | 0/0/0 | $0.00 |  |
-| sc01-sh020 | They land on the couch, making out | awaiting-approval | v1 | - | 0/0/0 | $0.00 |  |
+| sc01-sh010 | Anchor wide: they burst in and topple toward the couch | awaiting-approval | v1 | - | 0/0/0 | $0.00 | Owner notes: close the door behind them in the 1.1 end frame |
+| sc01-sh020 | They land on the couch, making out | awaiting-approval | v1 | - | 0/0/0 | $0.00 | Owner notes: in the 1.2 end frame he lies on the couch with her (knee was bent the wrong way) |
 | sc01-sh030 | She pulls back: 'my apartment's haunted' | planned | v1 | - | 0/0/0 | $0.00 |  |
 | sc01-sh040 | Date 1 grins: 'Sure it is' | planned | v1 | - | 0/0/0 | $0.00 |  |
 | sc01-sh050 | She stands, a little flirty: 'Don't get scared' | planned | v1 | - | 0/0/0 | $0.00 |  |
@@ -87,8 +87,8 @@ Shots: 75 (planned 73, awaiting-approval 2)
 
 ## Pending owner approvals
 
-- R-0028 spec: Generate sc01-sh010 "Anchor wide: they burst in and topple toward the couch" (spec v1): up to 3 take(s), at most $4.00 (requested by agent)
-- R-0029 spec: Generate sc01-sh020 "They land on the couch, making out" (spec v1): up to 3 take(s), at most $2.00 (requested by agent)
+- R-0030 spec: Generate sc01-sh010 "Anchor wide: they burst in and topple toward the couch" (spec v1): up to 3 take(s), at most $5.00 (requested by agent)
+- R-0031 spec: Generate sc01-sh020 "They land on the couch, making out" (spec v1): up to 3 take(s), at most $2.00 (requested by agent)
 
 ## Jobs in flight or unresolved
 
@@ -100,4 +100,4 @@ none
 
 ## Next actions (from the records)
 
-- owner decisions pending: R-0028, R-0029 (`scripts/studio approve R-NNNN` in a terminal)
+- owner decisions pending: R-0030, R-0031 (`scripts/studio approve R-NNNN` in a terminal)

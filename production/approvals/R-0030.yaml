@@ -1,0 +1,100 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0030
+state: pending
+requested_by: agent
+requested_at: 2026-12-04T23:14:58Z
+reason: "First real Seedance test, revised per owner notes: door kicked shut behind them; 6 s on seedance-2.5 (hero), 720p, silent, first+last frame."
+amount_usd: 5
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh010 \"Anchor wide: they burst in and topple toward the couch\" (spec v1): up to 3 take(s), at most $5.00"
+subject:
+  shot: sc01-sh010
+  spec_version: 1
+  spec_sha256: 0bcc17a2cd69db9c59c9d97fbfd34c15123c39b358da53b26c1ffc38d606c2a9
+  max_attempts: 3
+  budget_usd: 5
+  capability: first-last-frame
+  model: seedance-2.5
+  estimate_per_take_usd: 1.44
+  spec:
+    title: "Anchor wide: they burst in and topple toward the couch"
+    purpose: Establish the apartment, its layout and its night mood in the anchor frame the film repeats, and launch the first date with energy. (script shot 1.1)
+    duration_s: 6
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-arrival
+        version: 1
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: null
+        action: "Night, empty apartment held still: the faucet drips; a neon-yellow 'Please stop' sticky note is on the wall beside the front door."
+        start_s: 0
+        end_s: 1.5
+      - order: 2
+        who: kathy, date-1
+        action: "The front door bursts open (swinging into the room toward the closet, D-0015) and Kathy and Date 1 stumble in, kissing; his heel kicks the door shut behind them (owner note)."
+        start_s: 1.5
+        end_s: 3.75
+      - order: 3
+        who: kathy, date-1
+        action: "They cross to the couch and topple over its front edge; the shot ends mid-fall, before they land (D-0010)."
+        start_s: 3.75
+        end_s: 6
+    camera:
+      framing: "WS, the anchor frame: the whole apartment through the open fourth wall, dollhouse view, exactly the canonical apartment v2 night design (first frame is that image, cropped to 16:9). Ceiling beam and floor slab edge frame top and bottom; bathroom door cut at far right."
+      angle: "eye level, straight-on, perpendicular to the back wall; camera height at about the puppets' shoulder height (horizon near the door's peephole)"
+      movement: locked off for the whole shot
+      lens_mm: 28
+      notes: "Wide-normal lens feel on a miniature, slight macro falloff only at the extreme foreground floor edge; everything in the room readable. Front door centered at about 0.44-0.54 of frame width; couch 0.21-0.39; floor lamp right of the couch at 0.39-0.42. Last frame: the couple is at the couch's front edge (x about 0.19-0.40), behind the coffee table, falling screen-left onto the seat; the front door is closed again, exactly as in the first frame (hinges on its right edge, D-0015)."
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A) from the floor lamp beside the couch (key, camera-left of the door), the dresser candle-lamp and the under-cabinet kitchen light; high fill, soft short shadows; window shows warm out-of-focus city dots. No blue or green anywhere."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh010/keyframes/first-frame-v1-2.png
+        sha256: c2e3c70f52ee7f854ca940bce6b43ee8f5ebce23f2d0099d1e9c69277b66bfb7
+      - role: last_frame
+        path: scenes/sc01/shots/sh010/keyframes/last-frame-v1-3.png
+        sha256: 7419f7e57bb7466d8dcf7ba57f79ab98cb69c26e263779060da188b76a712a30
+    references: []
+    continuity:
+      - "ANCHOR FRAME: this shot defines the anchor wide reused exactly in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010 and sc06-sh050; approve its set and lighting first and keep its empty-set first frame as the base for those shots."
+      - "Set layout, camera left to right: bed and dresser, mustard couch with the floor (flicker) lamp, front door centered with sticky notes beside it, closet, kitchenette, bathroom door at far right."
+      - "D-0010 matched action cut: this shot's last frame and sc01-sh020's first frame show the same moment of the fall from the two camera positions (cinematographer makes the pair)."
+      - "Matched-cut geometry: sc01-sh020's camera moves straight forward along this shot's axis toward the couch (no pan, no 180-degree crossing). At the cut the couple is right at the couch's front edge (owner note), travelling right to left: Kathy on the left tipped back about 60 degrees, shoulders and head a hand's width above the seat cushions, arms around Date 1's neck, heels near the floor; Date 1 on the right leaning down over her, one arm around her waist, other hand reaching for the seat, right foot planted on the floor just left of the lamp's base. Not yet landed."
+      - "Front door (D-0015, apartment v2): hinged on the right (knob and deadbolt on the left), swings into the room toward the closet, clear of the couple's path. It is closed in both the first and the last frame (they shut it behind them, owner note); it opens and closes only inside the shot. Every later shot keeps this swing."
+      - "First frame is the canonical apartment v2 night image, cropped to 16:9 and scaled to 1280x720; use this file as the base for the later anchor shots. Last frame keeps the set as in the first frame, door closed; residual drift: the couch reads about 2% of frame width narrower (its right arm ends just short of the lamp base), and the bed's quilt and the coffee table sit about 2-3% left of their first-frame positions."
+      - "Wardrobe at the cut: Kathy in kathy-date1-arrival (dark red ribbed V-neck, brown belt, charcoal wide-leg trousers, dark heels, gold hoops, hair down), no clutch; Date 1 in his canonical green button-up and khakis."
+      - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
+    acceptance:
+      - id: AC1
+        criterion: "Wide, straight-on dollhouse view with the layout left to right: bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right; camera does not move."
+      - id: AC2
+        criterion: A neon-yellow sticky note is on the wall beside the front door (its text 'Please stop' legible, or fixed in the keyframe or the edit).
+      - id: AC6
+        criterion: Kathy wears her arrival look (kathy-date1-arrival), not the red slip dress.
+      - id: AC3
+        criterion: Kathy and Date 1 enter through the front door, kissing.
+      - id: AC4
+        criterion: The last frame shows them mid-fall toward the couch, not yet landed.
+      - id: AC5
+        criterion: "Warm night lamp light only; no blue or green light anywhere."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5
+      notes: "Animator, 2026-12-04. seedance-2.5 (hero, D-0008): the anchor wide repeated in five later shots and the first real Seedance test, so set stability and the clay look matter most; 2.5 is the stronger model for holding a detailed wide set. first-last-frame: first frame is the empty anchor set, last frame the mid-fall moment matched to sc01-sh020 (D-0010); Seedance interpolates the entry, the door kicked shut and the crossing to the couch's front edge between them. 6 s (was 5 s): hold 1.5 s + burst in about 1.5 s + heel kicks the door shut about 0.75 s + cross and tip about 2 s; 5 s left about 1 s for the crossing, and Seedance tends to rush or merge crowded beats. Run with --resolution 720p: the registry price ($0.24/s) is the 720p price and the estimate ignores resolution, so an unset resolution could bill more. Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 6 s x $0.24 = $1.44; 3 attempts x $1.44 = $4.32, cap $5. Prompt: prompts/t001.md."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Drip, keys, giggling.
+      ON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it (here, the 'Please stop' sticky note).
+    limits:
+      max_attempts: 3
+      budget_usd: 5

@@ -37,21 +37,21 @@ spec:
     angle: straight-on, same axis as the sc01-sh010 anchor (perpendicular to the back wall), camera moved forward to the couch and lowered to about the couple's waist height
     movement: locked off
     lens_mm: 50
-    notes: "Couch fills the lower frame from the left edge to about 0.63 of width (right armrest not visible); dresser edge and plant behind its left arm; lower window with rust curtains and city lights above; floor lamp at about 0.71-0.87 with its round base on the floor; a sliver of the open front doorway at the right edge; the coffee table soft in the bottom-left foreground. Shallow macro depth of field, focus on the couple."
+    notes: "Couch fills the lower frame from the left edge to about 0.63 of width (right armrest not visible); dresser edge and plant behind its left arm; lower window with rust curtains and city lights above; floor lamp at about 0.71-0.87 with its round base on the floor; at the right edge, past the door trim, the left part of the closed dark red front door with its brass deadbolt; the coffee table soft in the bottom-left foreground. Shallow macro depth of field, focus on the couple."
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A); key from the floor lamp at frame right (same source and side as the anchor wide), warm wash on the wall around it; dresser candle-lamp glow at upper left; high fill, soft short shadows; window shows warm out-of-focus city dots. No blue or green."
   keyframes:
     - role: first_frame
-      path: scenes/sc01/shots/sh020/keyframes/first-frame-v1-2.png
-      sha256: ca162845ebed55558f3e0a216b6aad420b2318d11780bfd4748eb239b11062b0
+      path: scenes/sc01/shots/sh020/keyframes/first-frame-v1-3.png
+      sha256: 40ee98bdf4f18b8f7ba2250a3c3951dfcc382fd03081c6d0c12a1469fffeea37
     - role: last_frame
-      path: scenes/sc01/shots/sh020/keyframes/last-frame-v1-2.png
-      sha256: 9f51f6861ee8dd6c1952d1a1080b2c407fe69a12554ee607f9162b959d9145ee
+      path: scenes/sc01/shots/sh020/keyframes/last-frame-v1-3.png
+      sha256: a708e0c71ef37df848e3f63e048b5f8b078db24c4d2f249f9179712d01abf75b
   references: []
   continuity:
     - "D-0010 matched action cut: first frame shows the same moment of the fall as sc01-sh010's last frame (same poses, outfits, screen direction)."
-    - "Matched-cut geometry (D-0010): the camera moves straight forward along the anchor's axis (no pan, no line crossing): it frames the region of the anchor from the dresser's right edge to just past the open doorway's left jamb. The couple travels right to left in both shots, right at the couch's front edge (owner note: not out on the floor): Kathy on the left tipped back about 60 degrees, shoulders and head a hand's width above the middle of the seat, hair spilling toward the cushions, arms around Date 1's neck, heels near the floor at the couch's front edge; Date 1 on the right leaning down over her, one arm around her waist, other hand reaching for the seat, right foot planted on the floor (his left leg hidden behind her legs). Floor lamp stays camera-right of the couch, open doorway beyond it. sc01-sh010's last frame shows the same pose from the wide."
-    - "Front door (D-0015, apartment v2): hinged on its right side, swings into the room toward the closet. In this framing only the doorway's plain left jamb (no hinges) and the hallway show at the right edge; the door slab is out of frame."
-    - "End state (last frame): landed in the same direction, Kathy lying back with her head at the LEFT end (against the rust throw by the left armrest), knees bent, heels on the seat; Date 1 leaning over her from the right on his forearm, left knee on the seat's front edge, right foot flat on the floor at the couch's right end (both legs natural and attached, owner note); cream pillow at the right end of the seat. Both fully clothed, PG. sc01-sh030 (CU, her, pulling back mid-kiss) inherits this."
+    - "Matched-cut geometry (D-0010): the camera moves straight forward along the anchor's axis (no pan, no line crossing): it frames the region of the anchor from the dresser's right edge to just past the front door's left trim. The couple travels right to left in both shots, right at the couch's front edge (owner note: not out on the floor): Kathy on the left tipped back about 60 degrees, shoulders and head a hand's width above the middle of the seat, hair spilling toward the cushions, arms around Date 1's neck, heels near the floor at the couch's front edge; Date 1 on the right leaning down over her, one arm around her waist, other hand reaching for the seat, right foot planted on the floor (his left leg hidden behind her legs). Floor lamp stays camera-right of the couch, the closed front door beyond it. sc01-sh010's last frame shows the same pose from the wide."
+    - "Front door (D-0015, apartment v2): hinged on its right side, swings into the room toward the closet. The door is closed in both frames (they shut it behind them in sc01-sh010, owner note): at the right edge only its left part shows, with the brass deadbolt; no hinges, no hallway."
+    - "End state (last frame, owner note): both lying down along the couch, kissing. Kathy on her back with her head and hair on the rust throw at the LEFT end, knees raised, both heels on the seat; Date 1 lying on his side alongside her (between her and the couch back) and partly over her, head beside hers, propped on his forearm, both legs on the couch beside hers, knees gently bent the natural way, both shoes on the seat near the cream pillow at the right end, no foot on the floor. Every limb natural, no backward knees; couch right armrest not visible. Both fully clothed, PG. sc01-sh030 (CU, her, pulling back mid-kiss) inherits this."
     - This MS couch framing is the couch repeat setup, reused in sc05-sh020, sc05-sh060, sc05-sh080 and sc05-sh100.
     - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
@@ -76,7 +76,7 @@ state:
   spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: null
+  revision_note: "Owner notes: in the 1.2 end frame he lies on the couch with her (knee was bent the wrong way)"
   history:
     - at: 2026-12-04T22:51:12Z
       from: planned
@@ -88,3 +88,13 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0029
+    - at: 2026-12-04T23:09:50Z
+      from: awaiting-approval
+      to: revision
+      by: agent
+      note: R-0029 withdrawn
+    - at: 2026-12-04T23:14:58Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0031
