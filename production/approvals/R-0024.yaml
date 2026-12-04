@@ -1,0 +1,22 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0024
+state: pending
+requested_by: agent
+requested_at: 2026-12-04T22:23:57Z
+reason: "D-0009: Seedance always generates silent video (generate_audio false); sound is built in the edit."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: config
+summary: "Change providers.yaml: models.seedance-2.5.fixed: (absent) -> {\"generate_audio\":false}; models.seedance-2.5-flash.fixed: (absent) -> {\"generate_audio\":false}"
+subject:
+  file: providers.yaml
+  proposed: proposals/providers-seedance-silent.yaml
+  proposed_sha256: 0fa0db55bdcab6927ded88bb0f4edfa73fd273fe7f9462c87292c54994bac7e5
+  current_sha256: 6bc3d4b4eed3bc8dd823ac8c4ee7e59e543e6f447cf3bf44b32290aea8ed8db0
+  changes:
+    - "models.seedance-2.5.fixed: (absent) -> {\"generate_audio\":false}"
+    - "models.seedance-2.5-flash.fixed: (absent) -> {\"generate_audio\":false}"

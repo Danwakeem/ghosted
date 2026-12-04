@@ -17,7 +17,19 @@ Setup is done (D-0001 to D-0011). The owner reviews and approves on the review d
   survive a reboot yet.
 - No generation jobs. Mode dry-run; only `mock` is allowed.
 
-## Pending owner decisions
+## Update 2026-12-04 (later)
+
+- All 20 v1 designs are canonical. 66 shot records exist (sc01-sc06), and the owner answered the
+  14 script questions (D-0012) and the test budget question (D-0013).
+- Running: the storyboard artist is applying D-0012 to script.md and the shots; the art director
+  is designing `kathy-date1-arrival` (D-0012 item 1) with scripts/codex-still. Neither commits.
+- On the review desk: R-0024 (Seedance silent) and R-0025 (allow OpenRouter, live mode).
+  OPENROUTER_API_KEY is set.
+- Next: the owner reviews the arrival design; the cinematographer makes the 1.1/1.2 mid-fall
+  keyframes; mock rehearsal; spec requests for sc01-sh010 (Seedance 2.5) and sc01-sh020 (Flash)
+  within the $10.
+
+## Pending owner decisions (from earlier; R-0002 and R-0003 have since been approved)
 
 On the review desk:
 - R-0002 providers.yaml: Seedance 2.5 and 2.5 Flash on OpenRouter (owner said approve in chat).

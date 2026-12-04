@@ -17,3 +17,5 @@ and cuts are not decisions files: they are approval requests in production/appro
 | [D-0009](D-0009-audio-in-the-edit.md) | Silent video; sound built in the edit | 2026-12-04 |
 | [D-0010](D-0010-first-test-shots.md) | First test: 1.1 into 1.2, cut mid-fall | 2026-12-04 |
 | [D-0011](D-0011-review-desk-and-experimental-rules.md) | Review desk on the phone via opentunnel; process rules are experimental | 2026-12-04 |
+| [D-0012](D-0012-script-clarifications.md) | Script clarifications: arrival outfit, hoodie off-date, 3.3 split, re-pacing, staging, inserts, coverage | 2026-12-04 |
+| [D-0013](D-0013-first-test-budget.md) | The $10 pays for the first Seedance test; film budget after it | 2026-12-04 |

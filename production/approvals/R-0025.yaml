@@ -1,0 +1,22 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0025
+state: pending
+requested_by: agent
+requested_at: 2026-12-04T22:23:57Z
+reason: "D-0003/D-0013: allow OpenRouter (key detected) and switch to live mode. Nothing spends until you approve a shot spec with its own attempt and dollar cap."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: config
+summary: "Change production.yaml: generation.mode: \"dry-run\" -> \"live\"; generation.allowed_providers: [\"mock\"] -> [\"mock\",\"openrouter\"]"
+subject:
+  file: production.yaml
+  proposed: proposals/production-live-openrouter.yaml
+  proposed_sha256: d2c77b05046f7a8543e40329314ce275a2d7edc3ce114df76c3260994724551f
+  current_sha256: 33fb6a25556b37a4c68a8b3aaffae3ff6c76e2e7774a3b419b66da24df2df637
+  changes:
+    - "generation.mode: \"dry-run\" -> \"live\""
+    - "generation.allowed_providers: [\"mock\"] -> [\"mock\",\"openrouter\"]"

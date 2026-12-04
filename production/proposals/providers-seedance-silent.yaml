@@ -1,0 +1,88 @@
+# Capability registry: which models exist for this production, what each can do, and what it
+# costs. Model ids live here, never in agent definitions. Credentials do not: each provider
+# names the ENVIRONMENT VARIABLE that holds its key (set it in your shell or the git-ignored .env).
+# Examples of real entries, with the date they were checked: skill studio-providers,
+# references/registry-examples.yaml. Re-verify capabilities and prices before relying on them.
+schema: animation-studio/providers@1
+providers:
+  mock:
+    type: mock
+    notes: Offline and free. Produces test patterns; use it to rehearse the whole pipeline.
+  fal:
+    type: fal
+    credential_env: FAL_KEY
+    billing_credential_env: null
+    base_url: https://queue.fal.run
+  openrouter:
+    type: openrouter
+    credential_env: OPENROUTER_API_KEY
+    base_url: https://openrouter.ai/api/v1
+models:
+  mock-video:
+    provider: mock
+    endpoint: mock/video
+    kind: video
+    capabilities: [text-to-video, image-to-video, first-last-frame, multi-reference, reference-video, motion-transfer, video-to-video, lip-sync]
+    inputs:
+      first_frame: {}
+      last_frame: {}
+      reference_image: {max: 4}
+      reference_video: {}
+      motion_reference: {}
+      source_video: {}
+      audio: {}
+    params: {duration_s: duration, aspect_ratio: aspect_ratio, resolution: resolution, seed: seed}
+    limits: {min_duration_s: 1, max_duration_s: 10}
+    pricing: {per: second, usd: 0.05, source: "mock: pretend price"}
+    verified: mock
+  mock-image:
+    provider: mock
+    endpoint: mock/image
+    kind: image
+    capabilities: [text-to-image, image-edit, multi-reference]
+    inputs:
+      reference_image: {max: 4}
+      source_image: {}
+    params: {count: num_images, aspect_ratio: aspect_ratio, seed: seed}
+    pricing: {per: image, usd: 0.01, source: "mock: pretend price"}
+    verified: mock
+  mock-voice:
+    provider: mock
+    endpoint: mock/tts
+    kind: audio
+    capabilities: [text-to-speech, music, sound-effects]
+    params: {text: text, voice: voice, duration_s: duration}
+    pricing: {per: request, usd: 0.02, source: "mock: pretend price"}
+    verified: mock
+  # Seedance via OpenRouter (decision D-0003). Not usable until the owner adds `openrouter` to
+  # generation.allowed_providers and sets OPENROUTER_API_KEY. Checked 2026-12-04 against
+  # GET https://openrouter.ai/api/v1/videos/models. OpenRouter bills Seedance per video token;
+  # the per-second prices below are derived for 1280x720 at 24 fps assuming
+  # tokens = width x height x fps x seconds / 1024 (21,600 tokens per second), rounded up.
+  # The real charge (usage.cost) is recorded per job; correct these after the first live take.
+  seedance-2.5:
+    provider: openrouter
+    endpoint: bytedance/seedance-2.5
+    kind: video
+    capabilities: [text-to-video, image-to-video, first-last-frame]
+    inputs:
+      first_frame: {}
+      last_frame: {}
+    fixed: {generate_audio: false}
+    params: {duration_s: "duration:int", aspect_ratio: aspect_ratio, resolution: resolution, seed: "seed:int"}
+    limits: {min_duration_s: 4, max_duration_s: 30, resolutions: [480p, 720p, 1080p]}
+    pricing: {per: second, usd: 0.24, source: "derived: OpenRouter SKU video_tokens $0.0000107 x 21,600 tokens/s at 720p = $0.231/s; 1080p costs more"}
+    verified: "2026-12-04 OpenRouter /api/v1/videos/models (frame images first_frame, last_frame; durations 4-30; 480p/720p/1080p; generate_audio and seed supported)"
+  seedance-2.5-flash:
+    provider: openrouter
+    endpoint: bytedance/seedance-2.5-flash
+    kind: video
+    capabilities: [text-to-video, image-to-video, first-last-frame]
+    inputs:
+      first_frame: {}
+      last_frame: {}
+    fixed: {generate_audio: false}
+    params: {duration_s: "duration:int", aspect_ratio: aspect_ratio, resolution: resolution, seed: "seed:int"}
+    limits: {min_duration_s: 4, max_duration_s: 30, resolutions: [480p, 720p]}
+    pricing: {per: second, usd: 0.16, source: "derived: OpenRouter SKU video_tokens $0.000007 x 21,600 tokens/s at 720p = $0.151/s"}
+    verified: "2026-12-04 OpenRouter /api/v1/videos/models (frame images first_frame, last_frame; durations 4-30; 480p/720p; generate_audio and seed supported)"
