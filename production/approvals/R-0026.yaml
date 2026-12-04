@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0026
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T22:39:46Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T22:39:46Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (Date 1 arrival)' (kathy-date1-arrival) v1 canonical
+subject:
+  asset: kathy-date1-arrival
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy-date1-arrival/v001/design-sheet.png
+      sha256: df8a3ea9450e9d52361d24ae632726c141f419c137ac780175eb91f2ea552ae4
+    - path: assets/characters/kathy-date1-arrival/v001/hero.png
+      sha256: 230d138a61fbacb0057c5949db93aaca78752d6decfdecf4fa470cd394791c83

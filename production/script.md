@@ -114,8 +114,8 @@ A faster, montage-style version of the routine. Date 2 really tries to stay, get
 | 3.4 | MS, bathroom | Date 2 on the toilet, framed from the waist up, reading a magazine. The light flickers. | Buzz | 3 |
 | 3.5 | CU | Greg rises over the shower curtain. Date 2 looks up. The toilet paper unspools by itself. | Hum, paper spinning | 3 |
 | 3.6 | CU, Date 2 | A scream, cut short. Replacement face swap to possessed. | Scream, sting | 2 |
-| 3.7 | WS, locked off (same as 1.1) | She comes home with groceries and stops in the doorway. Date 2 stays hidden from view until 3.8. | Keys, bag rustle | 3 |
-| 3.8 | MS, slow push-in on her | Date 2 stands stiff in the middle of the room, head on backward. Hold on her face: will she finally be scared? | Hum, silence | 4 |
+| 3.7 | WS, locked off (same as 1.1) | She comes home with groceries and stops in the doorway. Date 2 stays hidden just inside the bathroom (door ajar, dark) until 3.8 (D-0014). | Keys, bag rustle | 3 |
+| 3.8 | MS, slow push-in on her | Date 2 stands stiff in the bathroom doorway, head on backward (D-0014). Hold on her face: will she finally be scared? | Hum, silence | 4 |
 | 3.9 | CU, her | Eye roll. "Ugh, Greg, you have *got* to be kidding. Not again. Not another one. Why? Every time." | Line | 5 |
 | 3.10 | ECU, phone screen (still) | Her favorites list. The top entry is "Reverend Miles." She taps it. | Tap, ring | 2 |
 | 3.11 | CU, her | Phone to her ear, flat: "Hey. Got another one." | Line | 2 |
