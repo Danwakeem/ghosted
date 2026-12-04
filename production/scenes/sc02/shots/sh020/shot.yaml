@@ -1,0 +1,51 @@
+schema: animation-studio/shot@1
+id: sc02-sh020
+scene: sc02
+spec_version: 1
+spec:
+  title: "The closet creaks; he spills his coffee"
+  purpose: "A tiny reminder of Greg makes him jump. (script shot 2.2)"
+  duration_s: 2
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-1"
+      action: "He flinches hard (at the off-screen closet creak) and coffee slops out of his mug."
+      start_s: 0
+      end_s: 2
+  camera:
+    framing: "CU, Date 1"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (morning): pale morning daylight through the window plus warm practicals, high fill, soft short shadows."
+  keyframes: []
+  references: []
+  continuity:
+    - "The closet creak is heard, not seen (off-screen)."
+    - "The coffee spill stays on the table for the rest of sc02."
+  acceptance:
+    - id: AC1
+      criterion: "Date 1 flinches."
+    - id: AC2
+      criterion: "Coffee spills out of the mug onto the table."
+    - id: AC3
+      criterion: "Morning light."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Creak, splash.\nCOVERAGE: UNDER 4 s (2 s): proposal: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

@@ -1,0 +1,71 @@
+schema: animation-studio/shot@1
+id: sc05-sh080
+scene: sc05
+spec_version: 1
+spec:
+  title: "Chaos behind the oblivious couple"
+  purpose: "The centerpiece gag: the demons wreck the room and the couple never notices. (script shot 5.8)"
+  duration_s: 12
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-match-burgundy, version: 1}
+    - {asset: the-match, version: 1}
+    - {asset: greg, version: 1}
+    - {asset: doug, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy, the-match"
+      action: "In the foreground the couple talks, shares popcorn and leans in, totally absorbed."
+      start_s: 0
+      end_s: 12
+    - order: 2
+      who: null
+      action: "Behind them the lamp strobes and drawers fly open."
+      start_s: 0
+      end_s: 4
+    - order: 3
+      who: null
+      action: "The TV snaps to static and books fly off the shelf."
+      start_s: 4
+      end_s: 8
+    - order: 4
+      who: "greg, doug"
+      action: "One demon hangs upside down from the ceiling."
+      start_s: 8
+      end_s: 12
+  camera:
+    framing: "MS, couch with the demons in the background (same couch setup as sc01-sh020)"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "LOVE BUBBLE: a small pool of warm lamp light holds on the couple while the room around them goes cold, strobing blue (Greg) and green (Doug)."
+  keyframes: []
+  references: []
+  continuity:
+    - "Room ends trashed (books on the floor, drawers open, TV static) and stays that way into sc06."
+    - "Popcorn bowl on the couch from here to sc05-sh090."
+  acceptance:
+    - id: AC1
+      criterion: "The couple stays in the foreground on the couch, sharing popcorn, and never looks behind them."
+    - id: AC2
+      criterion: "Behind them: the lamp strobes, drawers open, a TV shows static, books fly off a shelf."
+    - id: AC3
+      criterion: "At least one demon hangs upside down from the ceiling."
+    - id: AC4
+      criterion: "Warm light stays on the couple while the background is cold blue and green."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5
+    notes: "Hero shot: the longest shot and the centerpiece, with many simultaneous elements behind stable foreground characters. A motion-blocking reference may help; splitting into two 6 s generations with a matched cut is the fallback. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Romantic music over the chaos."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

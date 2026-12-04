@@ -1,0 +1,75 @@
+schema: animation-studio/shot@1
+id: sc03-sh030
+scene: sc03
+spec_version: 1
+spec:
+  title: "Montage: Date 2 tries to stick it out"
+  purpose: "Compress several days of Date 2 enduring the haunting, faster than Scene 1. (script shot 3.3)"
+  duration_s: 10
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+    - {asset: date-2, version: 1}
+    - {asset: greg, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-2"
+      action: "Night: drawers fly open; he flinches, then gives Kathy a shaky thumbs up."
+      start_s: 0
+      end_s: 2.5
+    - order: 2
+      who: "date-2"
+      action: "Day: he opens the fridge, Greg is inside; he closes it and smiles nervously."
+      start_s: 2.5
+      end_s: 5
+    - order: 3
+      who: "date-2"
+      action: "Night: the lamp strobes over the bed; he lies wide awake clutching his guitar."
+      start_s: 5
+      end_s: 7.5
+    - order: 4
+      who: "kathy"
+      action: "Day: Kathy heads out with a tote bag ('Back in an hour!'); Date 2 waves, sweating."
+      start_s: 7.5
+      end_s: 10
+  camera:
+    framing: "Montage: four separate setups of about 2 to 2.5 s each (drawers, fridge, bed, front door)"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+    notes: "Each beat is its own camera setup; the cinematographer frames each."
+  lighting: "Per beat: night beats SCARE with Greg's cold blue; day beats DEADPAN morning, Greg's own blue light inside the fridge only."
+  keyframes: []
+  references: []
+  continuity:
+    - "Kathy in her everyday look during the montage days (provisional; the script does not specify)."
+    - "Date 2's guitar appears in the bed beat; it stays in the apartment."
+    - "The fridge is the narrow fridge in the kitchenette."
+    - "Montage music (guess) is locked (D-0007)."
+  acceptance:
+    - id: AC1
+      criterion: "Beat 1: drawers open by themselves at night and Date 2 gives a thumbs up."
+    - id: AC2
+      criterion: "Beat 2: Greg is visible inside the open fridge; Date 2 closes it."
+    - id: AC3
+      criterion: "Beat 3: Date 2 lies awake in the bed holding his guitar while the lamp light strobes."
+    - id: AC4
+      criterion: "Beat 4: Kathy leaves by the front door with a tote bag; Date 2 waves."
+    - id: AC5
+      criterion: "Each beat lasts about 2 to 2.5 s."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Upbeat music with a nervous edge (guess, locked D-0007). KATHY: \"Back in an hour!\"\nCOVERAGE: Over 4 s in total, but each montage beat is about 2 to 2.5 s: proposal: four 4 s generations (one per beat), each trimmed to about 2.5 s in the edit.\nNOTE: One script row but four separate setups: a single generation cannot do this. Recommend splitting into sub-shots (e.g. sc03-sh030a to sh030d, each generated at 4 s and trimmed to about 2.5 s); director's call."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

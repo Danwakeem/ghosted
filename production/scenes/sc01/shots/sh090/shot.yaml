@@ -1,0 +1,49 @@
+schema: animation-studio/shot@1
+id: sc01-sh090
+scene: sc01
+spec_version: 1
+spec:
+  title: "A dresser drawer slides open by itself"
+  purpose: "Escalate the haunting with a classic practical effect. (script shot 1.9)"
+  duration_s: 3
+  aspect_ratio: "16:9"
+  characters: []
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: null
+      action: "A dresser drawer slides open slowly on its own."
+      start_s: 0
+      end_s: 3
+  camera:
+    framing: "CU, dresser"
+    angle: "slightly low"
+    movement: "locked off"
+  lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks."
+  keyframes: []
+  references: []
+  continuity:
+    - "The dresser is beside the bed at the left of the set; the drawer stays open for the rest of sc01."
+  acceptance:
+    - id: AC1
+      criterion: "A dresser drawer moves outward slowly."
+    - id: AC2
+      criterion: "No hands or people are visible."
+    - id: AC3
+      criterion: "Cold blue light, long hard shadows."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Wood scrape.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

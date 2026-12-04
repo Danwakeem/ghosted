@@ -1,0 +1,59 @@
+schema: animation-studio/shot@1
+id: sc03-sh080
+scene: sc03
+spec_version: 1
+spec:
+  title: "Date 2 stands with his head on backward"
+  purpose: "Hold on Kathy: will she finally be scared? (script shot 3.8)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+    - {asset: date-2, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-2"
+      action: "Date 2 stands stiff in the middle of the room, arms at his sides, head turned all the way backward."
+      start_s: 0
+      end_s: 4
+    - order: 2
+      who: "kathy"
+      action: "Hold on Kathy's still face as the camera pushes in."
+      start_s: 0
+      end_s: 4
+  camera:
+    framing: "MS"
+    angle: "slightly low"
+    movement: "slow push-in on Kathy"
+  lighting: "POSSESSED: DEADPAN warm light on the room; a thin cold blue rim light (#7FB8C9) on Date 2 only."
+  keyframes: []
+  references: []
+  continuity:
+    - "Kathy still holding the groceries from sc03-sh070."
+    - "Possessed look from sc03-sh060."
+  acceptance:
+    - id: AC1
+      criterion: "Date 2 stands upright and stiff with his head facing backward relative to his body."
+    - id: AC2
+      criterion: "He has the gray-green possessed face and a thin blue rim light."
+    - id: AC3
+      criterion: "Kathy's expression does not change."
+    - id: AC4
+      criterion: "The camera moves slowly in toward Kathy."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Hum, silence."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

@@ -1,0 +1,8 @@
+schema: animation-studio/scene@1
+id: sc05
+title: "The twist, a date with his own demon"
+summary: "The match brings his own demon, Doug, one he's made peace with. She lights up for the first time, they bond, and they never notice the two demons wrecking the room behind them. Target 57 s."
+environment: apartment
+characters: [kathy-match-burgundy, the-match, kathy, doug, greg]
+shots: [sh010, sh020, sh030, sh040, sh050, sh060, sh070, sh080, sh090, sh100, sh110, sh120, sh130]
+notes: "13 shots, 57 s (script rows 5.1 to 5.13). Shot numbers map N.M to scNN-shM0."

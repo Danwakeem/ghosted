@@ -1,0 +1,64 @@
+schema: animation-studio/shot@1
+id: sc03-sh120
+scene: sc03
+spec_version: 1
+spec:
+  title: "Time skip: Reverend Miles exorcises Date 2"
+  purpose: "The exorcism as routine: Greg slinks back to the closet while Kathy eats cereal. (script shot 3.12)"
+  duration_s: 5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: reverend-miles, version: 1}
+    - {asset: date-2, version: 1}
+    - {asset: greg, version: 1}
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "reverend-miles"
+      action: "Reverend Miles, bible in hand, holds a silver cross over Date 2."
+      start_s: 0
+      end_s: 5
+    - order: 2
+      who: "greg"
+      action: "Greg peels out of Date 2 and slinks back into the closet."
+      start_s: 1.5
+      end_s: 4
+    - order: 3
+      who: "kathy"
+      action: "Kathy leans on the counter eating cereal throughout."
+      start_s: 0
+      end_s: 5
+  camera:
+    framing: "WS, the room from Date 2 to the closet and kitchenette counter"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "POSSESSED: DEADPAN warm light on the room; a thin cold blue rim light (#7FB8C9) on Date 2 only. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+  keyframes: []
+  references: []
+  continuity:
+    - "Time skip from sc03-sh110."
+    - "Date 2 still possessed at the start; the closet door ends shut."
+  acceptance:
+    - id: AC1
+      criterion: "Reverend Miles (cardigan, collar, half-moon glasses) holds a small cross toward Date 2."
+    - id: AC2
+      criterion: "Greg moves out of Date 2's body and goes into the closet."
+    - id: AC3
+      criterion: "Kathy leans on the kitchenette counter eating cereal."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Chanting, whoosh.\nNOTE: Greg peeling out of a body is a hard visual; a mid-shot keyframe may help."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

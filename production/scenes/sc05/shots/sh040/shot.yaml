@@ -1,0 +1,54 @@
+schema: animation-studio/shot@1
+id: sc05-sh040
+scene: sc05
+spec_version: 1
+spec:
+  title: "Kathy smiles for the first time"
+  purpose: "The emotional turn: her face moves for the first time in the film. (script shot 5.4)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-match-burgundy, version: 1}
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "She says nothing; slowly she smiles, her only real smile in the film."
+      start_s: 0
+      end_s: 4
+  camera:
+    framing: "CU, Kathy, centered"
+    angle: "eye level, straight-on"
+    movement: "slow zoom in"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "The smile uses the replacement smile face (kathy expression-smile file); kathy-match-burgundy for the outfit."
+    - "Before this shot her face has never moved beyond eye rolls."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy's face is centered; she starts with the flat half-lidded look."
+    - id: AC2
+      criterion: "By the end she is smiling, matching her smile design."
+    - id: AC3
+      criterion: "She does not speak."
+    - id: AC4
+      criterion: "The camera slowly moves in."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5
+    notes: "Hero shot: her only smile in the film and the emotional turn; it needs the most faithful face. First and last frames from her flat and smile designs would suit first-last-frame. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Warm, romantic music begins."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

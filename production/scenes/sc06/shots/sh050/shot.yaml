@@ -1,0 +1,63 @@
+schema: animation-studio/shot@1
+id: sc06-sh050
+scene: sc06
+spec_version: 1
+spec:
+  title: "Anchor wide: battered demons on the couch"
+  purpose: "The theme in one image: they let the demons stay. (script shot 6.5)"
+  duration_s: 5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: greg, version: 1}
+    - {asset: doug, version: 1}
+    - {asset: kathy, version: 1}
+    - {asset: the-match, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "greg, doug"
+      action: "The demons, small and battered, slump side by side on the couch."
+      start_s: 0
+      end_s: 5
+    - order: 2
+      who: "kathy, the-match"
+      action: "The couple squeezes in next to them with cereal bowls."
+      start_s: 1.5
+      end_s: 5
+  camera:
+    framing: "WS, the anchor frame"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (morning): pale morning daylight through the window plus warm practicals, high fill, soft short shadows."
+  keyframes: []
+  references: []
+  continuity:
+    - "ANCHOR FRAME: identical framing, set layout and lighting to sc01-sh010 (the anchor wide, also used in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010, sc06-sh050); start from sc01-sh010's approved empty-set frame."
+    - "Demons in battered state: small, slumped, white clay bandage and black eye (locked D-0007)."
+    - "Room still a little wrecked from sc05-sh080."
+    - "Kathy's outfit for this morning shot is unresolved: the catalog lists kathy-match-burgundy for scenes 5-6, the style guide prompt kit uses KATHY (EVERYDAY) for 6.2-6.4; recorded provisionally as kathy (everyday)."
+  acceptance:
+    - id: AC1
+      criterion: "Framing matches sc01-sh010's anchor frame: same camera position, same layout left to right (bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right), camera does not move."
+    - id: AC2
+      criterion: "Greg and Doug sit small on the couch with a white bandage and a black eye visible."
+    - id: AC3
+      criterion: "Kathy and the match sit down beside them holding cereal bowls."
+    - id: AC4
+      criterion: "Warm light; the demons' cold light is faint."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Crunch, a demon whimpers."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

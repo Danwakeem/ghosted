@@ -1,0 +1,64 @@
+schema: animation-studio/shot@1
+id: sc05-sh120
+scene: sc05
+spec_version: 1
+spec:
+  title: "The demons trudge out the front door"
+  purpose: "The demons give up. (script shot 5.12)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: greg, version: 1}
+    - {asset: doug, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "greg, doug"
+      action: "They look at each other and drop their heads."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: "greg, doug"
+      action: "They trudge to the front door."
+      start_s: 1.5
+      end_s: 3
+    - order: 3
+      who: "greg, doug"
+      action: "One slaps a 'Please stop' note on the door on the way out; the door clicks shut."
+      start_s: 3
+      end_s: 4
+  camera:
+    framing: "MS, the demons and the front door"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Doug carries a faint sickly green rim light, the only green light in the film."
+  keyframes: []
+  references: []
+  continuity:
+    - "Both demons in their sulking state (shrunken, slouched, eyes dim)."
+    - "The door note is locked (D-0007)."
+  acceptance:
+    - id: AC1
+      criterion: "Greg and Doug are in sulking posture with drooped heads."
+    - id: AC2
+      criterion: "They go out through the front door."
+    - id: AC3
+      criterion: "A neon-yellow sticky note is on the front door at the end."
+    - id: AC4
+      criterion: "The door is shut in the last frame."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Two sad hums, door click.\nNOTE: Which demon slaps the note is unspecified."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

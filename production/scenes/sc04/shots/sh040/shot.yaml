@@ -1,0 +1,71 @@
+schema: animation-studio/shot@1
+id: sc04-sh040
+scene: sc04
+spec_version: 1
+spec:
+  title: "Cycle 3: Date 5 runs out in his socks"
+  purpose: "The suit guy flees; we hear her yell at Greg. (script shot 4.4)"
+  duration_s: 6
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date5-black, version: 1}
+    - {asset: date-5, version: 1}
+  environment: {asset: building-exterior, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy, date-5"
+      action: "Kathy (black dress) walks in with Date 5."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: null
+      action: "Night; her window goes black."
+      start_s: 1.5
+      end_s: 3
+    - order: 3
+      who: "date-5"
+      action: "He runs out in his socks."
+      start_s: 3
+      end_s: 4.5
+    - order: 4
+      who: null
+      action: "Sunrise."
+      start_s: 4.5
+      end_s: 6
+  camera:
+    framing: "WS exterior, same as sc04-sh010"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "Exterior time-lapse; her window goes fully black at night."
+  keyframes: []
+  references: []
+  continuity:
+    - "Same locked-off exterior framing for sc04-sh010 to sh050: building front straight-on from across the street, her second-floor window, street door and stoop, streetlamp."
+    - "Kathy's little black dress with cap sleeves and pearl earrings."
+  acceptance:
+    - id: AC1
+      criterion: "Same locked-off exterior framing as sc04-sh010 (her window, street door and stoop, streetlamp); camera does not move."
+    - id: AC2
+      criterion: "A figure in a black dress and a man in a navy suit enter the street door."
+    - id: AC3
+      criterion: "The window goes dark at night."
+    - id: AC4
+      criterion: "The suited man runs out without shoes."
+    - id: AC5
+      criterion: "The sky ends bright."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Cat yowl; KATHY (muffled): \"GREG!\"; running."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

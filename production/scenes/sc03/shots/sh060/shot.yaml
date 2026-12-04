@@ -1,0 +1,55 @@
+schema: animation-studio/shot@1
+id: sc03-sh060
+scene: sc03
+spec_version: 1
+spec:
+  title: "Scream cut short: possessed face"
+  purpose: "Date 2 is possessed. (script shot 3.6)"
+  duration_s: 2
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-2, version: 1}
+  environment: {asset: bathroom, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-2"
+      action: "He screams."
+      start_s: 0
+      end_s: 1
+    - order: 2
+      who: "date-2"
+      action: "Hard replacement-face swap to the possessed face: ash gray-green skin, pin-white eyes, flat mouth."
+      start_s: 1
+      end_s: 2
+  camera:
+    framing: "CU, Date 2"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "SCARE into POSSESSED: cold blue light; from the swap, a thin cold blue rim on Date 2."
+  keyframes: []
+  references: []
+  continuity:
+    - "Possessed look (date-2 possessed file) holds from here to sc03-sh120; clothes and beanie unchanged."
+  acceptance:
+    - id: AC1
+      criterion: "Date 2 screams with an open mouth in the first half."
+    - id: AC2
+      criterion: "In the second half his face is the possessed face (gray-green skin, white eyes, flat mouth)."
+    - id: AC3
+      criterion: "The change is an instant swap, not a gradual morph."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Scream, sting.\nCOVERAGE: UNDER 4 s (2 s): proposal: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.\nNOTE: The face swap can also be a hard cut in the edit between two 4 s clips (normal scream, possessed hold), which suits a stop-motion replacement face."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

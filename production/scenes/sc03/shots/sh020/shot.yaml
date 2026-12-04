@@ -1,0 +1,58 @@
+schema: animation-studio/shot@1
+id: sc03-sh020
+scene: sc03
+spec_version: 1
+spec:
+  title: "The 'MY APARTMENT IS HAUNTED' note"
+  purpose: "A faster version of the warning: she doesn't even stop kissing. (script shot 3.2)"
+  duration_s: 2
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date2-mustard, version: 1}
+    - {asset: date-2, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "Still kissing, she holds up a sticky note reading 'MY APARTMENT IS HAUNTED'."
+      start_s: 0
+      end_s: 1.2
+    - order: 2
+      who: "date-2"
+      action: "He laughs."
+      start_s: 1.2
+      end_s: 2
+  camera:
+    framing: "CU, Kathy (Date 2 in frame, kissing)"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "Same neon-yellow sticky-note pad as the 'Please stop' notes."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy and Date 2 are kissing in close-up."
+    - id: AC2
+      criterion: "Kathy holds up a neon-yellow sticky note."
+    - id: AC3
+      criterion: "The note reads 'MY APARTMENT IS HAUNTED' (legible, or fixed in a keyframe or the edit)."
+    - id: AC4
+      criterion: "Date 2 laughs."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Paper peel, laugh.\nCOVERAGE: UNDER 4 s (2 s): proposal: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.\nNOTE: On-screen text: put the note's text in the keyframe still or composite it in the edit; do not rely on the video model to letter it."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

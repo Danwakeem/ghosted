@@ -1,0 +1,61 @@
+schema: animation-studio/shot@1
+id: sc02-sh070
+scene: sc02
+spec_version: 1
+spec:
+  title: "A fresh 'Please stop' note on the closet"
+  purpose: "Kathy's answer to the breakup: back to routine with her pest. (script shot 2.7)"
+  duration_s: 5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "She takes another bite of cereal."
+      start_s: 0
+      end_s: 1
+    - order: 2
+      who: "kathy"
+      action: "She walks to the closet."
+      start_s: 1
+      end_s: 3
+    - order: 3
+      who: "kathy"
+      action: "She sticks a fresh neon-yellow 'Please stop' note on the closet door."
+      start_s: 3
+      end_s: 5
+  camera:
+    framing: "MS, closet"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (morning): pale morning daylight through the window plus warm practicals, high fill, soft short shadows."
+  keyframes: []
+  references: []
+  continuity:
+    - "The closet note is locked (D-0007) and stays on the closet door in later scenes."
+    - "Coffee spill from sc02-sh020 still on the table if visible."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy is eating cereal at the start."
+    - id: AC2
+      criterion: "She walks to the closet door."
+    - id: AC3
+      criterion: "A neon-yellow sticky note is on the closet door at the end (text 'Please stop' legible, or fixed in a keyframe or the edit)."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Marker squeak.\nNOTE: Props: bowl, spoon and note in two hands. The 'marker squeak' suggests she writes the note on the spot; the action says she sticks it on (director to clarify)."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

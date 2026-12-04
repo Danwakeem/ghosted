@@ -1,0 +1,71 @@
+schema: animation-studio/shot@1
+id: sc04-sh020
+scene: sc04
+spec_version: 1
+spec:
+  title: "Cycle 1: Date 3 runs out screaming"
+  purpose: "Tough guy, high scream: the first turn of the revolving door. (script shot 4.2)"
+  duration_s: 6
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date3-teal, version: 1}
+    - {asset: date-3, version: 1}
+  environment: {asset: building-exterior, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy, date-3"
+      action: "Kathy (teal) walks in the street door with Date 3."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: null
+      action: "Night falls fast; her window flickers blue."
+      start_s: 1.5
+      end_s: 3
+    - order: 3
+      who: "date-3"
+      action: "He bursts out the street door and sprints off."
+      start_s: 3
+      end_s: 4.5
+    - order: 4
+      who: null
+      action: "The sun comes up."
+      start_s: 4.5
+      end_s: 6
+  camera:
+    framing: "WS exterior, same as sc04-sh010"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "Exterior time-lapse; only her window changes color: flickering cold blue at night."
+  keyframes: []
+  references: []
+  continuity:
+    - "Same locked-off exterior framing for sc04-sh010 to sh050: building front straight-on from across the street, her second-floor window, street door and stoop, streetlamp."
+    - "Kathy's teal off-the-shoulder sweater dress, the one cold color allowed (seen only from across the street)."
+  acceptance:
+    - id: AC1
+      criterion: "Same locked-off exterior framing as sc04-sh010 (her window, street door and stoop, streetlamp); camera does not move."
+    - id: AC2
+      criterion: "Two small figures (teal dress; leather jacket and beard) enter the street door."
+    - id: AC3
+      criterion: "At night the window flickers blue."
+    - id: AC4
+      criterion: "The man in the leather jacket runs out of the door and off-frame."
+    - id: AC5
+      criterion: "The sky ends bright (sunrise)."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Muffled, surprisingly high scream; running feet.\nNOTE: Pacing call: the sky is time-lapse, but do the figures move at normal stop-motion speed or also sped up?"
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

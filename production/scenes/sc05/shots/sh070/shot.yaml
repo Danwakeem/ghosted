@@ -1,0 +1,61 @@
+schema: animation-studio/shot@1
+id: sc05-sh070
+scene: sc05
+spec_version: 1
+spec:
+  title: "Greg and Doug team up"
+  purpose: "The demons form an alliance. (script shot 5.7)"
+  duration_s: 3
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: greg, version: 1}
+    - {asset: doug, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "greg, doug"
+      action: "Greg and Doug rise side by side on the wall."
+      start_s: 0
+      end_s: 1
+    - order: 2
+      who: "greg, doug"
+      action: "They size each other up."
+      start_s: 1
+      end_s: 2
+    - order: 3
+      who: "greg, doug"
+      action: "They nod to each other."
+      start_s: 2
+      end_s: 3
+  camera:
+    framing: "MS, the wall behind the couch"
+    angle: "slightly low"
+    movement: "locked off"
+  lighting: "SCARE-style demon light: cold blue from Greg and green from Doug; the couple is out of frame. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Doug carries a faint sickly green rim light, the only green light in the film."
+  keyframes: []
+  references: []
+  continuity:
+    - "Greg comes from the closet side; Doug already at the wall from sc05-sh050."
+  acceptance:
+    - id: AC1
+      criterion: "Greg (black, red eyes) and Doug (green, yellow eyes) are side by side."
+    - id: AC2
+      criterion: "They turn toward each other."
+    - id: AC3
+      criterion: "Both nod."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Two hums lock into one chord.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

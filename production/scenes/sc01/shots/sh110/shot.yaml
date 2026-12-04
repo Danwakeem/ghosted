@@ -1,0 +1,65 @@
+schema: animation-studio/shot@1
+id: sc01-sh110
+scene: sc01
+spec_version: 1
+spec:
+  title: "Greg looms and grows over frozen Date 1"
+  purpose: "The scare peaks: Greg grows as Date 1's fear grows, showing the demon feeds on fear. (script shot 1.11)"
+  duration_s: 5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-1, version: 1}
+    - {asset: greg, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-1"
+      action: "Date 1 sits frozen on the couch, trembling, eyes darting."
+      start_s: 0
+      end_s: 2
+    - order: 2
+      who: "greg"
+      action: "Behind his shoulder two red eyes open and Greg leans in over him."
+      start_s: 2
+      end_s: 3.5
+    - order: 3
+      who: "greg"
+      action: "Greg grows taller and wider as Date 1 freezes completely."
+      start_s: 3.5
+      end_s: 5
+  camera:
+    framing: "MS, Date 1 on the couch"
+    angle: "slightly low"
+    movement: "slow push-in toward Date 1's face"
+    notes: "Style guide's revised test staging: camera close at couch-cushion height beside him, Greg peeking over his left shoulder."
+  lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+  keyframes: []
+  references: []
+  continuity:
+    - "Drawer from sc01-sh090 stays open."
+    - "Greg's shape-shift: a few frames of clay smearing into each new shape (extra arms, claws, wider head)."
+  acceptance:
+    - id: AC1
+      criterion: "Date 1 sits frozen on the couch and does not turn around."
+    - id: AC2
+      criterion: "Greg (black, red eyes, smeared edges) appears behind him and is visibly larger at the end than when he appears."
+    - id: AC3
+      criterion: "The camera moves slowly in toward Date 1."
+    - id: AC4
+      criterion: "Cold blue light; no warm lamp light."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5
+    notes: "Hero shot: the film's signature scare and the style guide's worked test shot; Greg must stay on model while shape-shifting. Start frame without Greg (he appears mid-shot). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Hum rises; shaky breathing."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

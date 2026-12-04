@@ -1,0 +1,72 @@
+schema: animation-studio/shot@1
+id: sc04-sh030
+scene: sc04
+spec_version: 1
+spec:
+  title: "Cycle 2: Date 4 runs out in a lampshade"
+  purpose: "The gym guy flees: comic escalation. (script shot 4.3)"
+  duration_s: 6
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date4-lavender, version: 1}
+    - {asset: date-4, version: 1}
+  environment: {asset: building-exterior, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy, date-4"
+      action: "Kathy (lavender) walks in with Date 4."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: null
+      action: "Night; her window strobes."
+      start_s: 1.5
+      end_s: 3
+    - order: 3
+      who: "date-4"
+      action: "He runs out wearing a lampshade on his head."
+      start_s: 3
+      end_s: 4.5
+    - order: 4
+      who: null
+      action: "Sunrise."
+      start_s: 4.5
+      end_s: 6
+  camera:
+    framing: "WS exterior, same as sc04-sh010"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "Exterior time-lapse; her window strobes at night."
+  keyframes: []
+  references: []
+  continuity:
+    - "Same locked-off exterior framing for sc04-sh010 to sh050: building front straight-on from across the street, her second-floor window, street door and stoop, streetlamp."
+    - "Kathy's lavender sundress with a square neckline."
+    - "The lampshade matches the apartment's fabric-shade lamp."
+  acceptance:
+    - id: AC1
+      criterion: "Same locked-off exterior framing as sc04-sh010 (her window, street door and stoop, streetlamp); camera does not move."
+    - id: AC2
+      criterion: "A lavender-dressed figure and a muscular man in a red tank enter the street door."
+    - id: AC3
+      criterion: "The window strobes at night."
+    - id: AC4
+      criterion: "The man runs out with a lampshade on his head."
+    - id: AC5
+      criterion: "The sky ends bright."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Crash, slide whistle, shriek."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

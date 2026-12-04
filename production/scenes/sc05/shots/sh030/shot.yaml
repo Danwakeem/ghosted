@@ -1,0 +1,48 @@
+schema: animation-studio/shot@1
+id: sc05-sh030
+scene: sc05
+spec_version: 1
+spec:
+  title: "The match: 'Mine kind of follows me around too'"
+  purpose: "The twist: he has a demon too and is fine with it. (script shot 5.3)"
+  duration_s: 3
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: the-match, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "the-match"
+      action: "Unbothered, relaxed half-smile, he says one line."
+      start_s: 0
+      end_s: 3
+  camera:
+    framing: "CU, the match"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "Mirrors sc01-sh040 (Date 1's CU) with the opposite reaction."
+  acceptance:
+    - id: AC1
+      criterion: "The match's face fills a close-up with a relaxed half-smile."
+    - id: AC2
+      criterion: "His mouth moves for one line."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): THE MATCH (unbothered): \"Yeah, I figured. Mine kind of follows me around too.\"\nCOVERAGE: UNDER 4 s (3 s): proposal: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

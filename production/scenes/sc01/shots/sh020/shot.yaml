@@ -1,0 +1,65 @@
+schema: animation-studio/shot@1
+id: sc01-sh020
+scene: sc01
+spec_version: 1
+spec:
+  title: "They land on the couch, making out"
+  purpose: "Finish the fall from 1.1 closer to the couch so the date is in full swing. (script shot 1.2)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date1-red, version: 1}
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy, date-1"
+      action: "Picks up the fall from sc01-sh010 at the same moment, closer to the couch."
+      start_s: 0
+      end_s: 1
+    - order: 2
+      who: "kathy, date-1"
+      action: "They land on the mustard couch together."
+      start_s: 1
+      end_s: 2
+    - order: 3
+      who: "kathy, date-1"
+      action: "They keep kissing on the couch."
+      start_s: 2
+      end_s: 4
+  camera:
+    framing: "MS, couch: Kathy and Date 1 on the mustard couch, floor lamp beside it"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "D-0010 matched action cut: first frame shows the same moment of the fall as sc01-sh010's last frame (same poses, outfits, screen direction)."
+    - "This MS couch framing is the couch repeat setup, reused in sc05-sh020, sc05-sh060, sc05-sh080 and sc05-sh100."
+    - "OPEN QUESTION: the script does not say what Kathy wears before she changes in 1.13; recorded provisionally as kathy-date1-red (her Date 1 look)."
+  acceptance:
+    - id: AC1
+      criterion: "First frame shows Kathy and Date 1 in the same mid-fall poses as the last frame of sc01-sh010."
+    - id: AC2
+      criterion: "They land on the mustard couch by about 2 s."
+    - id: AC3
+      criterion: "At the end both are on the couch, kissing."
+    - id: AC4
+      criterion: "The floor lamp beside the couch is lit warm."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Couch squeak."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

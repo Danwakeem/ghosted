@@ -1,0 +1,8 @@
+schema: animation-studio/scene@1
+id: sc03
+title: "Date #2 tries to stick it out"
+summary: "A faster, montage-style version of the routine. Date 2 really tries to stay, gets possessed anyway, and Reverend Miles is on speed dial. Bathroom insert set for 3.4 to 3.6. Target 51 s."
+environment: apartment
+characters: [kathy-date2-mustard, date-2, kathy, greg, reverend-miles]
+shots: [sh010, sh020, sh030, sh040, sh050, sh060, sh070, sh080, sh090, sh100, sh110, sh120, sh130, sh140]
+notes: "14 shots, 51 s (script rows 3.1 to 3.14). Shot numbers map N.M to scNN-shM0."

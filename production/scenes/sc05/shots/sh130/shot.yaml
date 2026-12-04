@@ -1,0 +1,65 @@
+schema: animation-studio/shot@1
+id: sc05-sh130
+scene: sc05
+spec_version: 1
+spec:
+  title: "Morning: the match calm at the table"
+  purpose: "Payoff of 2.1: this date stayed and slept fine. (script shot 5.13)"
+  duration_s: 6
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: the-match, version: 1}
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "the-match"
+      action: "Morning: the match sits calm and rested at the kitchenette table with two bowls of cereal."
+      start_s: 0
+      end_s: 3
+    - order: 2
+      who: "kathy"
+      action: "Kathy walks in refreshed."
+      start_s: 2
+      end_s: 4.5
+    - order: 3
+      who: "kathy, the-match"
+      action: "They smile at each other."
+      start_s: 4.5
+      end_s: 6
+  camera:
+    framing: "WS, kitchenette (same setup as sc02-sh010)"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (morning): pale morning daylight through the window plus warm practicals, high fill, soft short shadows."
+  keyframes: []
+  references: []
+  continuity:
+    - "Exact repeat of sc02-sh010's framing; the match sits where Date 1 sat."
+    - "Smash cut from night."
+    - "Kathy's outfit for this morning shot is unresolved: the catalog lists kathy-match-burgundy for scenes 5-6, the style guide prompt kit uses KATHY (EVERYDAY) for 6.2-6.4; recorded provisionally as kathy (everyday)."
+  acceptance:
+    - id: AC1
+      criterion: "Same kitchenette framing as sc02-sh010."
+    - id: AC2
+      criterion: "Two cereal bowls on the table."
+    - id: AC3
+      criterion: "The match sits relaxed with neat hair (no eye bags)."
+    - id: AC4
+      criterion: "Kathy enters and both are smiling by the end."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Crunch, drip."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

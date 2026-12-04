@@ -1,0 +1,61 @@
+schema: animation-studio/shot@1
+id: sc05-sh060
+scene: sc05
+spec_version: 1
+spec:
+  title: "Pet owners: Reverend Miles is his favorite too"
+  purpose: "They bond over their demons. (script shot 5.6)"
+  duration_s: 5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-match-burgundy, version: 1}
+    - {asset: the-match, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "Kathy points at the closet."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: "the-match"
+      action: "The match pulls out his phone and shows it: Reverend Miles at the top of his favorites."
+      start_s: 1.5
+      end_s: 3.5
+    - order: 3
+      who: "kathy, the-match"
+      action: "They both crack up laughing."
+      start_s: 3.5
+      end_s: 5
+  camera:
+    framing: "MS, couch (same setup as sc01-sh020)"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "The phone favorites screen matches sc03-sh100's design."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy points toward the closet."
+    - id: AC2
+      criterion: "The match holds up a phone toward Kathy."
+    - id: AC3
+      criterion: "Both laugh in the last part of the shot."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Laughing.\nNOTE: The phone payoff ('Reverend Miles' at the top) isn't readable in an MS; consider an ECU insert matching sc03-sh100 (director's call)."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

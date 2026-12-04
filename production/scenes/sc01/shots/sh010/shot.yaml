@@ -1,0 +1,68 @@
+schema: animation-studio/shot@1
+id: sc01-sh010
+scene: sc01
+spec_version: 1
+spec:
+  title: "Anchor wide: they burst in and topple toward the couch"
+  purpose: "Establish the apartment, its layout and its night mood in the anchor frame the film repeats, and launch the first date with energy. (script shot 1.1)"
+  duration_s: 5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date1-red, version: 1}
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: null
+      action: "Night, empty apartment held still: the faucet drips; a neon-yellow 'Please stop' sticky note is on the wall beside the front door."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: "kathy, date-1"
+      action: "The front door bursts open and Kathy and Date 1 stumble in, kissing."
+      start_s: 1.5
+      end_s: 3.5
+    - order: 3
+      who: "kathy, date-1"
+      action: "They topple toward the couch; the shot ends mid-fall, before they land (D-0010)."
+      start_s: 3.5
+      end_s: 5
+  camera:
+    framing: "WS, the anchor frame: the whole apartment through the open fourth wall, dollhouse view"
+    angle: "eye level, straight-on"
+    movement: "locked off for the whole shot"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "ANCHOR FRAME: this shot defines the anchor wide reused exactly in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010 and sc06-sh050; approve its set and lighting first and keep its empty-set first frame as the base for those shots."
+    - "Set layout, camera left to right: bed and dresser, mustard couch with the floor (flicker) lamp, front door centered with sticky notes beside it, closet, kitchenette, bathroom door at far right."
+    - "D-0010 matched action cut: this shot's last frame and sc01-sh020's first frame show the same moment of the fall from the two camera positions (cinematographer makes the pair)."
+    - "OPEN QUESTION: the script does not say what Kathy wears before she changes in 1.13; recorded provisionally as kathy-date1-red (her Date 1 look)."
+  acceptance:
+    - id: AC1
+      criterion: "Wide, straight-on dollhouse view with the layout left to right: bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right; camera does not move."
+    - id: AC2
+      criterion: "A neon-yellow sticky note is on the wall beside the front door (its text 'Please stop' legible, or fixed in the keyframe or the edit)."
+    - id: AC3
+      criterion: "Kathy and Date 1 enter through the front door, kissing."
+    - id: AC4
+      criterion: "The last frame shows them mid-fall toward the couch, not yet landed."
+    - id: AC5
+      criterion: "Warm night lamp light only; no blue or green light anywhere."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5
+    notes: "Hero shot (D-0008, D-0010): the anchor frame repeated exactly in five later shots and the first real Seedance test, so set and lighting must be right. First frame: empty anchor set; last frame: the mid-fall moment matched to sc01-sh020. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Drip, keys, giggling."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

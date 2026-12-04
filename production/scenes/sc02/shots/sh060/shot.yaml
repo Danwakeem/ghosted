@@ -1,0 +1,55 @@
+schema: animation-studio/shot@1
+id: sc02-sh060
+scene: sc02
+spec_version: 1
+spec:
+  title: "He bolts out the door, shoes in hand"
+  purpose: "Date 1 flees. (script shot 2.6)"
+  duration_s: 3
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-1"
+      action: "He grabs his shoes and runs out the front door without putting them on."
+      start_s: 0
+      end_s: 2.5
+    - order: 2
+      who: null
+      action: "The front door slams shut."
+      start_s: 2.5
+      end_s: 3
+  camera:
+    framing: "WS, the front door"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (morning): pale morning daylight through the window plus warm practicals, high fill, soft short shadows."
+  keyframes: []
+  references: []
+  continuity:
+    - "He leaves in socks; the shoes stay in his hands."
+  acceptance:
+    - id: AC1
+      criterion: "Date 1 carries his shoes in his hands, not on his feet."
+    - id: AC2
+      criterion: "He exits through the front door."
+    - id: AC3
+      criterion: "The door is shut in the last frame."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Running, slam.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

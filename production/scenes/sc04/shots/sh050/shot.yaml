@@ -1,0 +1,56 @@
+schema: animation-studio/shot@1
+id: sc04-sh050
+scene: sc04
+spec_version: 1
+spec:
+  title: "Cycle 4: Kathy alone with takeout"
+  purpose: "Her loneliness, setting up the twist. (script shot 4.5)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+  environment: {asset: building-exterior, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "Kathy walks in alone carrying takeout for one."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: null
+      action: "Night; her window glows warm and quiet."
+      start_s: 1.5
+      end_s: 4
+  camera:
+    framing: "WS exterior, same as sc04-sh010"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "Exterior time-lapse into night; her window glows steady warm."
+  keyframes: []
+  references: []
+  continuity:
+    - "Same locked-off exterior framing for sc04-sh010 to sh050: building front straight-on from across the street, her second-floor window, street door and stoop, streetlamp."
+    - "Kathy's outfit is unspecified; recorded provisionally as her everyday look."
+  acceptance:
+    - id: AC1
+      criterion: "Same locked-off exterior framing as sc04-sh010 (her window, street door and stoop, streetlamp); camera does not move."
+    - id: AC2
+      criterion: "One figure enters the street door alone, carrying a takeout bag."
+    - id: AC3
+      criterion: "Night; the window is steady warm with no flicker."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Quiet street."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

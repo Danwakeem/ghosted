@@ -1,0 +1,61 @@
+schema: animation-studio/shot@1
+id: sc03-sh140
+scene: sc03
+spec_version: 1
+spec:
+  title: "'Same time next week?' 'Wednesday works.'"
+  purpose: "Button the scene: exorcisms are her weekly routine. (script shot 3.14)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: reverend-miles, version: 1}
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "reverend-miles"
+      action: "Reverend Miles packs up his bible and cross and asks one line."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: "kathy"
+      action: "Kathy sighs, eyes on the abandoned guitar, and answers."
+      start_s: 1.5
+      end_s: 2.8
+    - order: 3
+      who: "kathy"
+      action: "A beat; she looks up at him and answers flatly."
+      start_s: 2.8
+      end_s: 4
+  camera:
+    framing: "CU, Reverend Miles"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN: warm, even practical lamp light (#FFC77A), high fill, soft short shadows, nothing hidden."
+  keyframes: []
+  references: []
+  continuity:
+    - "Date 2's guitar left behind from sc03-sh130."
+  acceptance:
+    - id: AC1
+      criterion: "Reverend Miles packs his bible and cross away."
+    - id: AC2
+      criterion: "His mouth moves for one line."
+    - id: AC3
+      criterion: "Kathy's replies are heard (and seen if she is in frame)."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): REVEREND MILES: \"Same time next week?\" KATHY (sigh, eyes on the guitar): \"God, I hope not.\" (beat, looks up) \"Wednesday works.\"\nNOTE: Framing says CU Reverend Miles, but the payoff is Kathy's two lines and look; three lines plus a beat in 4 s is tight (director to confirm framing and timing)."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

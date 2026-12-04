@@ -1,0 +1,63 @@
+schema: animation-studio/shot@1
+id: sc06-sh020
+scene: sc06
+spec_version: 1
+spec:
+  title: "The demons creep up in monster form"
+  purpose: "The demons' last, most monstrous try. (script shot 6.2)"
+  duration_s: 5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+    - {asset: the-match, version: 1}
+    - {asset: demons-monster-form, version: 1}
+    - {asset: greg, version: 1}
+    - {asset: doug, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy, the-match"
+      action: "The couple keeps washing dishes in the foreground."
+      start_s: 0
+      end_s: 5
+    - order: 2
+      who: "greg, doug"
+      action: "Behind them both demons creep closer in full monster form: oozing, dripping, limbs too long, jaws open."
+      start_s: 0
+      end_s: 5
+  camera:
+    framing: "WS, kitchenette with the couple in the foreground"
+    angle: "slightly low"
+    movement: "slow push-in"
+  lighting: "LOVE BUBBLE split: warm DEADPAN light on the couple; cold blue and green light only off the monsters."
+  keyframes: []
+  references: []
+  continuity:
+    - "Monster form: the only glossy clay on characters; Greg black with red eyes and mouth glow, Doug green with yellow eyes and horse legs."
+    - "Drips pool on the kitchen floor and stay for sc06-sh030 and sh040."
+    - "Kathy's outfit for this morning shot is unresolved: the catalog lists kathy-match-burgundy for scenes 5-6, the style guide prompt kit uses KATHY (EVERYDAY) for 6.2-6.4; recorded provisionally as kathy (everyday)."
+  acceptance:
+    - id: AC1
+      criterion: "The couple faces the sink and does not turn around."
+    - id: AC2
+      criterion: "Two oozing monsters (one black with red eyes, one green with yellow eyes) approach behind them."
+    - id: AC3
+      criterion: "The monsters' jaws are open with small uneven teeth."
+    - id: AC4
+      criterion: "The camera moves slowly in."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5
+    notes: "Hero shot: the film's one full-creature moment, glossy ooze and two complex designs in one frame. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Wet squelches, hums building."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

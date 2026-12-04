@@ -1,0 +1,8 @@
+schema: animation-studio/scene@1
+id: sc01
+title: "The first date"
+summary: "She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Target 67 s."
+environment: apartment
+characters: [kathy-date1-red, date-1, greg]
+shots: [sh010, sh020, sh030, sh040, sh050, sh060, sh070, sh080, sh090, sh100, sh110, sh120, sh130, sh140, sh150, sh160, sh170, sh180, sh190]
+notes: "19 shots, 67 s (script rows 1.1 to 1.19). Shot numbers map N.M to scNN-shM0."

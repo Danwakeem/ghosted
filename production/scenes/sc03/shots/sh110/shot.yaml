@@ -1,0 +1,48 @@
+schema: animation-studio/shot@1
+id: sc03-sh110
+scene: sc03
+spec_version: 1
+spec:
+  title: "'Hey. Got another one.'"
+  purpose: "She calls it in like a plumber. (script shot 3.11)"
+  duration_s: 2
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "Phone to her ear, flat, she says one short line."
+      start_s: 0
+      end_s: 2
+  camera:
+    framing: "CU, Kathy"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN: warm, even practical lamp light (#FFC77A), high fill, soft short shadows, nothing hidden."
+  keyframes: []
+  references: []
+  continuity:
+    - "Same phone as sc03-sh100."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy holds a phone to her ear."
+    - id: AC2
+      criterion: "Her mouth moves for one short line; her expression is flat."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): \"Hey. Got another one.\"\nCOVERAGE: UNDER 4 s (2 s): proposal: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

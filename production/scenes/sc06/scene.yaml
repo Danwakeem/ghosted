@@ -1,0 +1,8 @@
+schema: animation-studio/scene@1
+id: sc06
+title: "Final beat"
+summary: "The demons make one last try at their most monstrous, and the couple swats them away without looking. They let the demons stay. Target 27 s."
+environment: apartment
+characters: [kathy, the-match, demons-monster-form, greg, doug]
+shots: [sh010, sh020, sh030, sh040, sh050, sh060, sh070, sh080]
+notes: "8 shots, 27 s (script rows 6.1 to 6.8). Shot numbers map N.M to scNN-shM0."

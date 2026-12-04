@@ -1,0 +1,8 @@
+schema: animation-studio/scene@1
+id: sc02
+title: "The morning after"
+summary: "The roles flip: he dumps her, and she couldn't care less. The contrast between his sleepless wreck and her fresh morning is the joke. Target 25 s."
+environment: apartment
+characters: [date-1, kathy]
+shots: [sh010, sh020, sh030, sh040, sh050, sh060, sh070]
+notes: "7 shots, 25 s (script rows 2.1 to 2.7). Shot numbers map N.M to scNN-shM0."

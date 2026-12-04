@@ -1,0 +1,65 @@
+schema: animation-studio/shot@1
+id: sc05-sh050
+scene: sc05
+spec_version: 1
+spec:
+  title: "Doug clops in through the front door"
+  purpose: "Introduce the match's demon. (script shot 5.5)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-match-burgundy, version: 1}
+    - {asset: the-match, version: 1}
+    - {asset: doug, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: null
+      action: "The front door creaks open by itself."
+      start_s: 0
+      end_s: 1
+    - order: 2
+      who: "doug"
+      action: "Doug slips in, clopping on horse legs."
+      start_s: 1
+      end_s: 3
+    - order: 3
+      who: "doug"
+      action: "He settles against the wall behind the match."
+      start_s: 3
+      end_s: 4
+  camera:
+    framing: "WS, couch and front door"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Doug carries a faint sickly green rim light, the only green light in the film."
+  keyframes: []
+  references: []
+  continuity:
+    - "The couple on the couch from sc05-sh020; they don't react."
+    - "Doug stays behind the match for sc05-sh060."
+  acceptance:
+    - id: AC1
+      criterion: "The front door opens with nobody pushing it."
+    - id: AC2
+      criterion: "Doug (bottle green, yellow eyes, long fingers, backward horse legs with hooves) walks in."
+    - id: AC3
+      criterion: "He ends against the wall behind the match."
+    - id: AC4
+      criterion: "The couple stays on the couch."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Door creak, second hum, music continues."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

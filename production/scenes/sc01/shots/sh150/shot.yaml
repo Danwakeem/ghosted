@@ -1,0 +1,68 @@
+schema: animation-studio/shot@1
+id: sc01-sh150
+scene: sc01
+spec_version: 1
+spec:
+  title: "She drags Greg by the ear toward the closet"
+  purpose: "Kathy handles her demon like a pest, deflating the scare. (script shot 1.15)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date1-red, version: 1}
+    - {asset: greg, version: 1}
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "She marches across the room to Greg at the couch."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: "kathy"
+      action: "She grabs Greg by his one pointed ear."
+      start_s: 1.5
+      end_s: 2.5
+    - order: 3
+      who: "greg"
+      action: "She drags him toward the closet while he flails and shrinks to about her height."
+      start_s: 2.5
+      end_s: 4
+  camera:
+    framing: "WS, room from the couch to the closet"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+  keyframes: []
+  references: []
+  continuity:
+    - "Greg moves from scare shape to sulking state (roughly her height, slouched, eyes dim)."
+    - "Screen direction: from the couch (left-center) toward the closet beside the front door (center-right)."
+    - "Date 1 stays frozen on the couch."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy holds Greg by his single pointed ear with one hand."
+    - id: AC2
+      criterion: "Greg is dragged toward the closet and is about Kathy's height by the end."
+    - id: AC3
+      criterion: "Greg's limbs flail."
+    - id: AC4
+      criterion: "Room lit warm; Greg keeps his own blue light."
+    - id: AC5
+      criterion: "Date 1 remains on the couch."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Squeaky demon whine.\nNOTE: STAGING RISK: march, ear grab and drag are three beats in 4 s, and a hand gripping a small ear is high risk; suggest an intermediate keyframe at the grab."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

@@ -1,0 +1,53 @@
+schema: animation-studio/shot@1
+id: sc05-sh110
+scene: sc05
+spec_version: 1
+spec:
+  title: "The demons freeze and stare"
+  purpose: "The demons realize nobody cares. (script shot 5.11)"
+  duration_s: 3
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-match-burgundy, version: 1}
+    - {asset: the-match, version: 1}
+    - {asset: greg, version: 1}
+    - {asset: doug, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "greg, doug"
+      action: "Mid-scare, the demons freeze and stare at the kissing couple, disgusted and annoyed."
+      start_s: 0
+      end_s: 3
+  camera:
+    framing: "WS, the room"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "Chaos stops: the strobing stops, the couple stays in the warm pool, the demons keep their own cold light. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Doug carries a faint sickly green rim light, the only green light in the film."
+  keyframes: []
+  references: []
+  continuity:
+    - "Room trashed from sc05-sh080; the couple still kissing."
+  acceptance:
+    - id: AC1
+      criterion: "Both demons are motionless, looking toward the couple."
+    - id: AC2
+      criterion: "The couple is still kissing on the couch."
+    - id: AC3
+      criterion: "Books, open drawers and TV static from sc05-sh080 are visible."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Chaos stops; music keeps going.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

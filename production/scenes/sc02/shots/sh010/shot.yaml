@@ -1,0 +1,54 @@
+schema: animation-studio/shot@1
+id: sc02-sh010
+scene: sc02
+spec_version: 1
+spec:
+  title: "Morning: Date 1 wrecked at the table"
+  purpose: "Show the cost of the night: Date 1 is a sleepless wreck staring at the closet. (script shot 2.1)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-1"
+      action: "Date 1 sits at the kitchenette table gripping a mug, staring at the closet, barely moving."
+      start_s: 0
+      end_s: 4
+  camera:
+    framing: "WS, kitchenette"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (morning): pale morning daylight through the window plus warm practicals, high fill, soft short shadows."
+  keyframes: []
+  references: []
+  continuity:
+    - "Date 1 uses his morning-after look (date-1 morning-after file): wild hair, dark eye bags, same clothes as sc01."
+    - "Not possessed, just wrecked."
+    - "This kitchenette framing is the cereal-table repeat setup, reused in sc05-sh130 (the match calm at the table, its opposite)."
+  acceptance:
+    - id: AC1
+      criterion: "Date 1 has wild hair and dark eye bags."
+    - id: AC2
+      criterion: "He grips a mug with both hands at the kitchenette table."
+    - id: AC3
+      criterion: "He looks toward the closet."
+    - id: AC4
+      criterion: "Morning daylight; no blue light."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Drip, clock tick."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

@@ -1,0 +1,50 @@
+schema: animation-studio/shot@1
+id: sc01-sh100
+scene: sc01
+spec_version: 1
+spec:
+  title: "Date 1 sees the drawer and swallows"
+  purpose: "Date 1 finally notices something is wrong; his fear starts. (script shot 1.10)"
+  duration_s: 2
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-1"
+      action: "He turns his head toward the dresser, sees the open drawer and swallows."
+      start_s: 0
+      end_s: 2
+  camera:
+    framing: "CU, Date 1"
+    angle: "slightly low"
+    movement: "locked off"
+  lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks."
+  keyframes: []
+  references: []
+  continuity:
+    - "Eyeline toward the dresser, screen left (the dresser is left of the couch)."
+  acceptance:
+    - id: AC1
+      criterion: "Date 1 turns his head toward screen left."
+    - id: AC2
+      criterion: "His face or throat shows a visible gulp."
+    - id: AC3
+      criterion: "Cold blue light on his face."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Gulp.\nCOVERAGE: UNDER 4 s (2 s): proposal: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

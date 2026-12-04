@@ -1,0 +1,61 @@
+schema: animation-studio/shot@1
+id: sc01-sh160
+scene: sc01
+spec_version: 1
+spec:
+  title: "Into the closet: 'one evening, Greg!'"
+  purpose: "Kathy locks the demon away, a routine she clearly does often. (script shot 1.16)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date1-red, version: 1}
+    - {asset: greg, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "She shoves Greg into the closet."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: "kathy"
+      action: "She says one line at him."
+      start_s: 1.5
+      end_s: 3
+    - order: 3
+      who: "kathy"
+      action: "She slams the closet door; it rattles once, then goes still."
+      start_s: 3
+      end_s: 4
+  camera:
+    framing: "MS, closet door"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+  keyframes: []
+  references: []
+  continuity:
+    - "Continues sc01-sh150's drag; the closet stays shut through sc01-sh180 and rattles in sc01-sh190."
+  acceptance:
+    - id: AC1
+      criterion: "Greg ends fully inside the closet."
+    - id: AC2
+      criterion: "Kathy closes the closet door."
+    - id: AC3
+      criterion: "The door shakes once, then is still in the last frame."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: \"Just stay in this closet for *one* evening, Greg!\" Slam, rattle."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

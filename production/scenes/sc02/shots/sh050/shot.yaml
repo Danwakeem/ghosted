@@ -1,0 +1,50 @@
+schema: animation-studio/shot@1
+id: sc02-sh050
+scene: sc02
+spec_version: 1
+spec:
+  title: "Kathy, mid-chew: 'Happens all the time'"
+  purpose: "She is completely unbothered by being dumped. (script shot 2.5)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "Mid-chew, flat, she says one line."
+      start_s: 0
+      end_s: 4
+  camera:
+    framing: "CU, Kathy, centered"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "SNAP-BACK: hard cut (no fade) to DEADPAN warm, even light on Kathy; centered, locked-off close-up held a beat long."
+  keyframes: []
+  references: []
+  continuity:
+    - "Holding the cereal bowl and spoon from sc02-sh030."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy's face is centered in a close-up."
+    - id: AC2
+      criterion: "She is chewing."
+    - id: AC3
+      criterion: "Her mouth moves for a line; her expression stays flat."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (mid-chew): \"Yeah, no, totally. Happens all the time. Don't worry about it.\" Crunch."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []
