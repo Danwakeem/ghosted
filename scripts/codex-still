@@ -40,7 +40,9 @@ Save the final image as output.png in the current directory. Do not create, edit
 and do not run any other commands."
 
 # --ignore-user-config: skip the owner's personal Codex MCP servers and settings (auth is kept).
-codex exec -C $dir -s workspace-write --skip-git-repo-check --ephemeral --ignore-user-config --color never \
+# project_doc_max_bytes=0: don't load the repo's AGENTS.md (it made Codex stop and ask instead of drawing).
+codex exec -C $dir -s workspace-write --skip-git-repo-check --ephemeral --ignore-user-config \
+  -c project_doc_max_bytes=0 --color never \
   -o $dir/codex-last-message.txt "${refs[@]}" -- "$instructions" < /dev/null > $dir/codex.log 2>&1 \
   || die "codex exited with an error; see production/inbox/$job/codex.log"
 

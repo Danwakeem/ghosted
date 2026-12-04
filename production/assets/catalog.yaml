@@ -396,3 +396,23 @@ assets:
             from_take: null
         notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
         approval: R-0023
+  kathy-date1-arrival:
+    type: character
+    name: Kathy (Date 1 arrival)
+    description: "Date 1 look before the change, shots 1.1-1.12: fitted red ribbed V-neck knit top, charcoal wide-leg trousers, walnut belt, gold hoops, hair down (D-0012)"
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T22:28:51Z
+        files:
+          - path: assets/characters/kathy-date1-arrival/v001/design-sheet.png
+            role: design-sheet
+            sha256: df8a3ea9450e9d52361d24ae632726c141f419c137ac780175eb91f2ea552ae4
+            from_take: null
+          - path: assets/characters/kathy-date1-arrival/v001/hero.png
+            role: hero
+            sha256: 230d138a61fbacb0057c5949db93aaca78752d6decfdecf4fa470cd394791c83
+            from_take: null
+        notes: "codex-still kathy-date1-arrival-sheet and kathy-date1-arrival-hero-2 (prompts/design-sheet.md, prompts/hero.md). Per D-0012: mildly flirty, PG. Fitted Date 1 red (#B3242E) ribbed V-neck knit top with pushed-up sleeves, high-waisted charcoal tailored wide-leg trousers, thin walnut belt, small clutch; same hair, gold hoops and black block heels as kathy-date1-red v1 for continuity. Sleeves and trousers read clearly different from the bare-shouldered knee-length slip dress revealed in 1.13. Candidate; sheet lacks the requested title text."
+        approval: null
