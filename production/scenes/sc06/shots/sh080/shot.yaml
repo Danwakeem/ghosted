@@ -13,8 +13,13 @@ spec:
   actions:
     - order: 1
       who: null
-      action: "Black screen with the title card."
+      action: "Black screen with the title card 'Ghosted'."
       start_s: 0
+      end_s: 2
+    - order: 2
+      who: null
+      action: "Black; one faucet drip is heard."
+      start_s: 2
       end_s: 3
   camera:
     framing: "Full-frame black title card"
@@ -27,14 +32,14 @@ spec:
     - "The faucet drip sound bookends the film (it opens sc01-sh010)."
   acceptance:
     - id: AC1
-      criterion: "The frame is black with the title card text."
+      criterion: "The frame is black with the title 'Ghosted'."
     - id: AC2
-      criterion: "It holds for 3 s."
+      criterion: "The card holds, then a single drip lands on black; 3 s in total."
   strategy:
     capability: text-to-image
     model: null
-    notes: "No video generation: the editor builds this card (FFmpeg or Remotion). A capability is set only because the schema requires one; title card text is not specified in the script."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): One faucet drip.\nCOVERAGE: No generation: built in the edit (black card, title text, drip sound)."
+    notes: "No video generation: the editor builds this card (FFmpeg or Remotion). A capability is set only because the schema requires one. The card reads 'Ghosted' (D-0012 item 12)."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): One faucet drip.\nCOVERAGE (agreed, D-0012 item 13): no generation: built in the edit (black card, title 'Ghosted', then one drip)."
   limits:
     max_attempts: 3
     budget_usd: 0

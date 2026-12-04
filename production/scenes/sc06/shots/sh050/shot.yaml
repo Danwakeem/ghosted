@@ -36,7 +36,7 @@ spec:
     - "ANCHOR FRAME: identical framing, set layout and lighting to sc01-sh010 (the anchor wide, also used in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010, sc06-sh050); start from sc01-sh010's approved empty-set frame."
     - "Demons in battered state: small, slumped, white clay bandage and black eye (locked D-0007)."
     - "Room still a little wrecked from sc05-sh080."
-    - "Kathy's outfit for this morning shot is unresolved: the catalog lists kathy-match-burgundy for scenes 5-6, the style guide prompt kit uses KATHY (EVERYDAY) for 6.2-6.4; recorded provisionally as kathy (everyday)."
+    - "Kathy in her everyday look (kathy: mauve hoodie, charcoal sweats, slippers, messy bun with a pen): she is not on a date (D-0012 item 2). Burgundy was only the night of the match (sc05-sh010 to sh120)."
   acceptance:
     - id: AC1
       criterion: "Framing matches sc01-sh010's anchor frame: same camera position, same layout left to right (bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right), camera does not move."

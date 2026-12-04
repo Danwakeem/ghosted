@@ -32,6 +32,7 @@ spec:
   continuity:
     - "Continues from sc01-sh120: same doorway."
     - "Eyeline screen left toward Greg and Date 1 at the couch."
+    - "Outfit change (D-0012 item 1): she went into the bathroom in kathy-date1-arrival (sc01-sh055) and comes out in kathy-date1-red; kathy-date1-red holds for the rest of sc01."
     - "First appearance of the Date 1 dress: fitted knee-length red slip dress, thin straps, small gold hoops, hair down in loose waves (PG)."
   acceptance:
     - id: AC1
@@ -46,7 +47,7 @@ spec:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Silence.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate together with sc01-sh120 as one continuous clip (same setup, continuous action) and cut it apart in the edit; fallback: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Silence.\nCOVERAGE (agreed, D-0012 item 13): generated together with sc01-sh120 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash."
   limits:
     max_attempts: 3
     budget_usd: 0

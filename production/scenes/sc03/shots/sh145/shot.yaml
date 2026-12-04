@@ -1,0 +1,63 @@
+schema: animation-studio/shot@1
+id: sc03-sh145
+scene: sc03
+spec_version: 1
+spec:
+  title: "Kathy: 'God, I hope not.' ... 'Wednesday works.'"
+  purpose: "Button the scene: she hates the routine and books it anyway. (script shot 3.14b)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "Eyes on the abandoned guitar, she sighs and says one short line."
+      start_s: 0
+      end_s: 1.5
+    - order: 2
+      who: "kathy"
+      action: "A beat: she holds still."
+      start_s: 1.5
+      end_s: 2.5
+    - order: 3
+      who: "kathy"
+      action: "She looks up at Reverend Miles and says one short line, flat."
+      start_s: 2.5
+      end_s: 4
+  camera:
+    framing: "CU, Kathy, centered"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN: warm, even practical lamp light (#FFC77A), high fill, soft short shadows, nothing hidden."
+  keyframes: []
+  references: []
+  continuity:
+    - "Kathy in her everyday look (kathy: mauve hoodie, charcoal sweats, slippers, messy bun with a pen): she is not on a date (D-0012 item 2)."
+    - "Eyeline first toward the guitar (where sc03-sh135 left it), then up to Reverend Miles (opposite to his eyeline in sc03-sh140)."
+  acceptance:
+    - id: AC1
+      criterion: "Kathy's face is centered in a close-up; she wears the mauve hoodie."
+    - id: AC2
+      criterion: "She looks off toward the guitar and her mouth moves for one short line."
+    - id: AC3
+      criterion: "She holds still for a beat."
+    - id: AC4
+      criterion: "She raises her eyes and her mouth moves for a second short line; her expression stays flat throughout."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (sigh, eyes on the guitar): \"God, I hope not.\" (beat, looks up) \"Wednesday works.\"\nCOVERAGE (agreed, D-0012 item 13): 4 s, generated at length; no trim.\nRE-PACED (D-0012 item 4): second half of the old 3.14."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

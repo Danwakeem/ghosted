@@ -1,0 +1,56 @@
+schema: animation-studio/shot@1
+id: sc03-sh135
+scene: sc03
+spec_version: 1
+spec:
+  title: "He runs out the door; the guitar stays"
+  purpose: "Date 2 flees, leaving his guitar behind for the button. (script shot 3.13b)"
+  duration_s: 3
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-2, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-2"
+      action: "Date 2 runs out through the front door, still screaming."
+      start_s: 0
+      end_s: 2
+    - order: 2
+      who: null
+      action: "The front door slams shut; his guitar is left behind, leaning against the couch."
+      start_s: 2
+      end_s: 3
+  camera:
+    framing: "MS, Date 2 and the front door, his guitar in frame"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN: warm, even practical lamp light (#FFC77A), high fill, soft short shadows, nothing hidden."
+  keyframes: []
+  references: []
+  continuity:
+    - "Continues sc03-sh130: normal face, no rim light."
+    - "His guitar stays in the apartment; its place in this shot sets Kathy's eyeline in sc03-sh145."
+  acceptance:
+    - id: AC1
+      criterion: "Date 2 exits through the front door without his guitar."
+    - id: AC2
+      criterion: "The front door is shut in the last frame."
+    - id: AC3
+      criterion: "The guitar is still in the room in the last frame."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Scream trailing off, running feet, door slam.\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.\nRE-PACED (D-0012 item 4): second half of the old 3.13."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

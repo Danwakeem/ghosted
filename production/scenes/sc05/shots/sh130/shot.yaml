@@ -38,7 +38,7 @@ spec:
   continuity:
     - "Exact repeat of sc02-sh010's framing; the match sits where Date 1 sat."
     - "Smash cut from night."
-    - "Kathy's outfit for this morning shot is unresolved: the catalog lists kathy-match-burgundy for scenes 5-6, the style guide prompt kit uses KATHY (EVERYDAY) for 6.2-6.4; recorded provisionally as kathy (everyday)."
+    - "Kathy in her everyday look (kathy: mauve hoodie, charcoal sweats, slippers, messy bun with a pen): she is not on a date (D-0012 item 2). Burgundy was only the night of the match (sc05-sh010 to sh120)."
   acceptance:
     - id: AC1
       criterion: "Same kitchenette framing as sc02-sh010."
@@ -48,6 +48,8 @@ spec:
       criterion: "The match sits relaxed with neat hair (no eye bags)."
     - id: AC4
       criterion: "Kathy enters and both are smiling by the end."
+    - id: AC5
+      criterion: "Kathy wears her everyday mauve hoodie, not the burgundy dress."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash

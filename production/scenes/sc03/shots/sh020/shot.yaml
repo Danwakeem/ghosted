@@ -45,7 +45,7 @@ spec:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Paper peel, laugh.\nCOVERAGE: UNDER 4 s (2 s): proposal: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.\nNOTE: On-screen text: put the note's text in the keyframe still or composite it in the edit; do not rely on the video model to letter it."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Paper peel, laugh.\nCOVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.\nON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it."
   limits:
     max_attempts: 3
     budget_usd: 0

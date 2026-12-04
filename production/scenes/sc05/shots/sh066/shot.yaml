@@ -1,0 +1,53 @@
+schema: animation-studio/shot@1
+id: sc05-sh066
+scene: sc05
+spec_version: 1
+spec:
+  title: "They both crack up"
+  purpose: "The shared joke lands: they bond. (script shot 5.6c)"
+  duration_s: 2
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-match-burgundy, version: 1}
+    - {asset: the-match, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy, the-match"
+      action: "Kathy and the match crack up laughing together on the couch, his phone lowered."
+      start_s: 0
+      end_s: 2
+  camera:
+    framing: "MS, couch (same setup as sc01-sh020 and sc05-sh060)"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "Matches sc05-sh060's last frame positions (after the sc05-sh063 insert); the phone is lowered."
+    - "Kathy's laugh comes right after her first smile (sc05-sh040); she can use her smile face."
+    - "Doug still clings to the wall behind the match (if the wall is in frame)."
+  acceptance:
+    - id: AC1
+      criterion: "Both laugh openly, seated close on the mustard couch."
+    - id: AC2
+      criterion: "The match's phone is lowered or put away."
+    - id: AC3
+      criterion: "Warm lamp light on them."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Laughing.\nCOVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

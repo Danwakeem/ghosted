@@ -9,7 +9,6 @@ spec:
   aspect_ratio: "16:9"
   characters:
     - {asset: kathy, version: 1}
-    - {asset: date-2, version: 1}
   environment: {asset: apartment, version: 1}
   props: []
   actions:
@@ -27,8 +26,8 @@ spec:
   references: []
   continuity:
     - "ANCHOR FRAME: identical framing, set layout and lighting to sc01-sh010 (the anchor wide, also used in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010, sc06-sh050); start from sc01-sh010's approved empty-set frame."
-    - "Kathy in her everyday look, carrying groceries."
-    - "Whether possessed Date 2 is visible in this wide is unresolved (he stands in the middle of the room in sc03-sh080)."
+    - "Kathy in her everyday look (kathy: mauve hoodie, charcoal sweats, slippers, messy bun with a pen): she is not on a date (D-0012 item 2). She carries groceries."
+    - "Possessed Date 2 is hidden in this wide and revealed only by the sc03-sh080 push-in (D-0012 item 6). He must not be visible anywhere in the frame; the cinematographer picks a position the anchor camera cannot see (e.g. behind the opened front door) that sc03-sh080 then matches."
   acceptance:
     - id: AC1
       criterion: "Framing matches sc01-sh010's anchor frame: same camera position, same layout left to right (bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right), camera does not move."
@@ -36,11 +35,13 @@ spec:
       criterion: "Kathy enters through the front door carrying grocery bags."
     - id: AC3
       criterion: "She stops in the doorway."
+    - id: AC4
+      criterion: "Date 2 is not visible anywhere in the frame."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Keys, bag rustle.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Keys, bag rustle.\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
   limits:
     max_attempts: 3
     budget_usd: 0

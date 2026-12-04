@@ -26,7 +26,7 @@ spec:
       end_s: 3
     - order: 3
       who: "doug"
-      action: "He settles against the wall behind the match."
+      action: "He climbs onto the wall behind the match and clings there, long fingers splayed."
       start_s: 3
       end_s: 4
   camera:
@@ -38,14 +38,14 @@ spec:
   references: []
   continuity:
     - "The couple on the couch from sc05-sh020; they don't react."
-    - "Doug stays behind the match for sc05-sh060."
+    - "Doug clings to the wall (D-0012 item 10) behind the match through sc05-sh066; sc05-sh070 starts from there."
   acceptance:
     - id: AC1
       criterion: "The front door opens with nobody pushing it."
     - id: AC2
       criterion: "Doug (bottle green, yellow eyes, long fingers, backward horse legs with hooves) walks in."
     - id: AC3
-      criterion: "He ends against the wall behind the match."
+      criterion: "He ends clinging to the wall behind the match, hooves off the floor."
     - id: AC4
       criterion: "The couple stays on the couch."
   strategy:

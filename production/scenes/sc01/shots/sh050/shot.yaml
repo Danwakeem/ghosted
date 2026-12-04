@@ -3,12 +3,12 @@ id: sc01-sh050
 scene: sc01
 spec_version: 1
 spec:
-  title: "She heads for the bathroom: 'Don't get scared'"
-  purpose: "Kathy leaves him alone with the warning, setting up the scare and her later entrance. (script shot 1.5)"
-  duration_s: 4
+  title: "She stands, a little flirty: 'Don't get scared'"
+  purpose: "Kathy leaves him alone with the warning, setting up the scare and her later entrance. (script shot 1.5a)"
+  duration_s: 3
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-red, version: 1}
+    - {asset: kathy-date1-arrival, version: 1}
     - {asset: date-1, version: 1}
   environment: {asset: apartment, version: 1}
   props: []
@@ -20,39 +20,35 @@ spec:
       end_s: 1
     - order: 2
       who: "kathy"
-      action: "Looking back at Date 1, she says one line."
+      action: "Standing, looking back down at Date 1, she says one line."
       start_s: 1
-      end_s: 2.5
-    - order: 3
-      who: "kathy"
-      action: "She walks into the bathroom and the door shuts behind her."
-      start_s: 2.5
-      end_s: 4
+      end_s: 3
   camera:
-    framing: "MS, Kathy standing from the couch and exiting to the bathroom door"
+    framing: "MS, couch: Kathy rising beside seated Date 1"
     angle: "eye level, straight-on"
     movement: "locked off"
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes: []
   references: []
   continuity:
-    - "Screen direction: the bathroom door is screen right of the couch (far right of the set)."
-    - "Ends with the bathroom door closed; it reopens in sc01-sh120."
-    - "OPEN QUESTION: the script does not say what Kathy wears before she changes in 1.13; recorded provisionally as kathy-date1-red (her Date 1 look)."
+    - "Continues from sc01-sh040 on the couch."
+    - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
+    - "Screen direction: she exits screen right toward the bathroom door (far right of the set) in sc01-sh055."
+    - "Her line may run over the cut into sc01-sh055."
   acceptance:
     - id: AC1
-      criterion: "Kathy stands up from the couch."
+      criterion: "Kathy stands up from the couch in her arrival look."
     - id: AC2
-      criterion: "Her mouth moves for one line while she looks back at Date 1."
+      criterion: "Her mouth moves for one line while she looks down at Date 1."
     - id: AC3
-      criterion: "She goes through the bathroom door and it is closed in the last frame."
+      criterion: "Date 1 stays seated on the couch."
     - id: AC4
-      criterion: "Date 1 stays on the couch."
+      criterion: "Warm lamp light only, no blue."
   strategy:
-    capability: first-last-frame
+    capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (a little flirty): \"Gonna slip into something. Don't get scared of anything.\" Door click.\nNOTE: STAGING RISK: stand, line and exit are three beats in 4 s, and per the layout the couch (left-center) and the bathroom door (far right) are far apart for one MS. Consider a last-frame keyframe of the closed door, or a split (director's call)."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (a little flirty): \"Gonna slip into something. Don't get scared of anything.\"\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.\nRE-PACED (D-0012 item 4): the old 4 s 1.5 (stand, line and exit in one MS) is split into 1.5a (this shot) and 1.5b (sc01-sh055, the exit), because the couch and the bathroom door are too far apart for one MS."
   limits:
     max_attempts: 3
     budget_usd: 0

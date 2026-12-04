@@ -8,7 +8,7 @@ spec:
   duration_s: 5
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-red, version: 1}
+    - {asset: kathy-date1-arrival, version: 1}
     - {asset: date-1, version: 1}
   environment: {asset: apartment, version: 1}
   props: []
@@ -39,12 +39,14 @@ spec:
     - "ANCHOR FRAME: this shot defines the anchor wide reused exactly in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010 and sc06-sh050; approve its set and lighting first and keep its empty-set first frame as the base for those shots."
     - "Set layout, camera left to right: bed and dresser, mustard couch with the floor (flicker) lamp, front door centered with sticky notes beside it, closet, kitchenette, bathroom door at far right."
     - "D-0010 matched action cut: this shot's last frame and sc01-sh020's first frame show the same moment of the fall from the two camera positions (cinematographer makes the pair)."
-    - "OPEN QUESTION: the script does not say what Kathy wears before she changes in 1.13; recorded provisionally as kathy-date1-red (her Date 1 look)."
+    - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
     - id: AC1
       criterion: "Wide, straight-on dollhouse view with the layout left to right: bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right; camera does not move."
     - id: AC2
       criterion: "A neon-yellow sticky note is on the wall beside the front door (its text 'Please stop' legible, or fixed in the keyframe or the edit)."
+    - id: AC6
+      criterion: "Kathy wears her arrival look (kathy-date1-arrival), not the red slip dress."
     - id: AC3
       criterion: "Kathy and Date 1 enter through the front door, kissing."
     - id: AC4
@@ -55,7 +57,7 @@ spec:
     capability: first-last-frame
     model: seedance-2.5
     notes: "Hero shot (D-0008, D-0010): the anchor frame repeated exactly in five later shots and the first real Seedance test, so set and lighting must be right. First frame: empty anchor set; last frame: the mid-fall moment matched to sc01-sh020. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Drip, keys, giggling."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Drip, keys, giggling.\nON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it (here, the 'Please stop' sticky note)."
   limits:
     max_attempts: 3
     budget_usd: 0

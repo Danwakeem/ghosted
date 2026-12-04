@@ -8,7 +8,7 @@ spec:
   duration_s: 3
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-red, version: 1}
+    - {asset: kathy-date1-arrival, version: 1}
   environment: {asset: apartment, version: 1}
   props: []
   actions:
@@ -31,7 +31,7 @@ spec:
   references: []
   continuity:
     - "Continues from sc01-sh020: on the couch, Date 1 just off-frame."
-    - "OPEN QUESTION: the script does not say what Kathy wears before she changes in 1.13; recorded provisionally as kathy-date1-red (her Date 1 look)."
+    - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
     - id: AC1
       criterion: "Kathy's face is centered in a close-up on the couch."
@@ -43,7 +43,7 @@ spec:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): \"By the way, my apartment's haunted.\"\nCOVERAGE: UNDER 4 s (3 s): proposal: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): \"By the way, my apartment's haunted.\"\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
   limits:
     max_attempts: 3
     budget_usd: 0

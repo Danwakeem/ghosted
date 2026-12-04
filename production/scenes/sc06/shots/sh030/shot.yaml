@@ -39,7 +39,7 @@ spec:
   continuity:
     - "Continues sc06-sh020; neither turns around."
     - "The match kicks his demon (Doug), Kathy slaps hers (Greg)."
-    - "Kathy's outfit for this morning shot is unresolved: the catalog lists kathy-match-burgundy for scenes 5-6, the style guide prompt kit uses KATHY (EVERYDAY) for 6.2-6.4; recorded provisionally as kathy (everyday)."
+    - "Kathy in her everyday look (kathy: mauve hoodie, charcoal sweats, slippers, messy bun with a pen): she is not on a date (D-0012 item 2). Burgundy was only the night of the match (sc05-sh010 to sh120)."
   acceptance:
     - id: AC1
       criterion: "The match's leg kicks backward and Kathy's hand slaps backward at the same time."
@@ -51,7 +51,7 @@ spec:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Thwack, smack.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate together with sc06-sh010 as one continuous clip (same setup, continuous action) and cut it apart in the edit; fallback: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Thwack, smack.\nCOVERAGE (agreed, D-0012 item 13): generated together with sc06-sh010 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash."
   limits:
     max_attempts: 3
     budget_usd: 0

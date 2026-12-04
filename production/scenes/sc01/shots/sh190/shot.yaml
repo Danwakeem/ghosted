@@ -8,6 +8,7 @@ spec:
   duration_s: 6
   aspect_ratio: "16:9"
   characters:
+    - {asset: kathy-date1-red, version: 1}
     - {asset: date-1, version: 1}
     - {asset: greg, version: 1}
   environment: {asset: apartment, version: 1}
@@ -20,7 +21,7 @@ spec:
       end_s: 1
     - order: 2
       who: "date-1"
-      action: "A shape sits bolt upright on the couch all night."
+      action: "Date 1 sits bolt upright on the couch all night, wide awake."
       start_s: 0
       end_s: 6
     - order: 3
@@ -33,6 +34,11 @@ spec:
       action: "Sunrise: light and shadows sweep across the room into morning."
       start_s: 4
       end_s: 6
+    - order: 5
+      who: "kathy"
+      action: "Kathy sleeps peacefully in the bed (left of the set) all night, barely moving."
+      start_s: 0
+      end_s: 6
   camera:
     framing: "WS, the anchor frame, time-lapse"
     angle: "eye level, straight-on"
@@ -42,7 +48,8 @@ spec:
   references: []
   continuity:
     - "ANCHOR FRAME: identical framing, set layout and lighting to sc01-sh010 (the anchor wide, also used in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010, sc06-sh050); start from sc01-sh010's approved empty-set frame."
-    - "Date 1 upright on the couch all night is locked (D-0007)."
+    - "Date 1 upright on the couch all night is locked (D-0007); Kathy asleep in the bed while he sits up is the owner's answer (D-0012 item 7)."
+    - "Kathy still in the red slip dress (kathy-date1-red), mostly under the covers."
     - "Ends in morning light that sc02-sh010 picks up."
   acceptance:
     - id: AC1
@@ -52,14 +59,16 @@ spec:
     - id: AC3
       criterion: "The closet door visibly shakes more than once."
     - id: AC4
-      criterion: "A figure sits upright on the couch the whole shot."
+      criterion: "Date 1 sits upright on the couch the whole shot (a silhouette in the dark, clearer as morning comes)."
+    - id: AC6
+      criterion: "Kathy lies still, asleep in the bed, the whole shot."
     - id: AC5
       criterion: "Light and shadows move across the room in fast motion."
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Sped-up rattles; birdsong at the end.\nNOTE: Where Kathy is during the night is unstated (asleep in the bed corner is the obvious option; director's call)."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Sped-up rattles; birdsong at the end."
   limits:
     max_attempts: 3
     budget_usd: 0

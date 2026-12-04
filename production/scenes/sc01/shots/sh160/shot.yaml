@@ -36,7 +36,7 @@ spec:
   keyframes: []
   references: []
   continuity:
-    - "Continues sc01-sh150's drag; the closet stays shut through sc01-sh180 and rattles in sc01-sh190."
+    - "Continues sc01-sh155's drag; the closet stays shut through sc01-sh180 and rattles in sc01-sh190."
   acceptance:
     - id: AC1
       criterion: "Greg ends fully inside the closet."

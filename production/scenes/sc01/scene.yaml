@@ -1,8 +1,29 @@
 schema: animation-studio/scene@1
 id: sc01
-title: "The first date"
-summary: "She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Target 67 s."
+title: The first date
+summary: "She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Target 71 s (re-paced from 67 s, D-0012)."
 environment: apartment
-characters: [kathy-date1-red, date-1, greg]
-shots: [sh010, sh020, sh030, sh040, sh050, sh060, sh070, sh080, sh090, sh100, sh110, sh120, sh130, sh140, sh150, sh160, sh170, sh180, sh190]
-notes: "19 shots, 67 s (script rows 1.1 to 1.19). Shot numbers map N.M to scNN-shM0."
+characters: [kathy-date1-arrival, kathy-date1-red, date-1, greg]
+shots:
+  - sh010
+  - sh020
+  - sh030
+  - sh040
+  - sh050
+  - sh055
+  - sh060
+  - sh070
+  - sh080
+  - sh090
+  - sh100
+  - sh110
+  - sh120
+  - sh130
+  - sh140
+  - sh150
+  - sh155
+  - sh160
+  - sh170
+  - sh180
+  - sh190
+notes: "21 shots, 71 s (script rows 1.1 to 1.19). Shot numbers map N.M to scNN-shM0; split rows take the in-between number (1.5a sh050, 1.5b sh055; 1.15a sh150, 1.15b sh155). Kathy wears kathy-date1-arrival in 1.1-1.12 and kathy-date1-red from 1.13 (D-0012)."

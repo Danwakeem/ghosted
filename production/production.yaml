@@ -21,9 +21,9 @@ defaults:
   max_parallel_jobs: 2
 generation:
   # dry-run records takes without contacting any provider. The owner switches to live.
-  mode: dry-run
+  mode: live
   # Providers agents may use. The owner adds paid providers here.
-  allowed_providers: [mock]
+  allowed_providers: [mock, openrouter]
 review:
   # Optional: run the continuity review in another harness or model family, e.g.
   # "opencode run --agent continuity-supervisor".

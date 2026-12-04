@@ -1,0 +1,57 @@
+schema: animation-studio/shot@1
+id: sc03-sh034
+scene: sc03
+spec_version: 1
+spec:
+  title: "Montage c: awake in bed, clutching the guitar"
+  purpose: "The nights get worse: he lies awake while the lamp strobes. (script shot 3.3c)"
+  duration_s: 2.5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-2, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: null
+      action: "Night: the lamp light strobes over the bed in steps."
+      start_s: 0
+      end_s: 2.5
+    - order: 2
+      who: "date-2"
+      action: "Date 2 lies wide awake in the bed, eyes open, clutching his guitar to his chest."
+      start_s: 0
+      end_s: 2.5
+  camera:
+    framing: "MS, the bed"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "Night SCARE: the floor lamp strobes in steps between dark and cold blue (#7FB8C9) over the bed; deep blacks between flashes."
+  keyframes: []
+  references: []
+  continuity:
+    - "One of the four 3.3 montage beats (3.3a-3.3d, sc03-sh030/032/034/036), each its own setup, about 2.5 s; 10 s in total (D-0012 item 3)."
+    - "Date 2's guitar appears here; it stays in the apartment through sc03."
+    - "If Kathy is in the bed she is asleep and still (cinematographer's call)."
+  acceptance:
+    - id: AC1
+      criterion: "Night; the light over the bed strobes."
+    - id: AC2
+      criterion: "Date 2 lies in the bed with his eyes wide open."
+    - id: AC3
+      criterion: "He holds his guitar against his chest."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Lamp buzz. Upbeat music with a nervous edge (locked, D-0007) runs across 3.3a-3.3d.\nCOVERAGE (agreed, D-0012 item 13): 2.5 s on screen: generate 4 s (Seedance's minimum) and trim to the best 2.5 s in the edit, about $0.24 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

@@ -8,7 +8,7 @@ spec:
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-red, version: 1}
+    - {asset: kathy-date1-arrival, version: 1}
     - {asset: date-1, version: 1}
   environment: {asset: apartment, version: 1}
   props: []
@@ -38,7 +38,7 @@ spec:
   continuity:
     - "D-0010 matched action cut: first frame shows the same moment of the fall as sc01-sh010's last frame (same poses, outfits, screen direction)."
     - "This MS couch framing is the couch repeat setup, reused in sc05-sh020, sc05-sh060, sc05-sh080 and sc05-sh100."
-    - "OPEN QUESTION: the script does not say what Kathy wears before she changes in 1.13; recorded provisionally as kathy-date1-red (her Date 1 look)."
+    - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
     - id: AC1
       criterion: "First frame shows Kathy and Date 1 in the same mid-fall poses as the last frame of sc01-sh010."

@@ -25,6 +25,7 @@ spec:
   references: []
   continuity:
     - "Same locked-off exterior framing for sc04-sh010 to sh050: building front straight-on from across the street, her second-floor window, street door and stoop, streetlamp."
+    - "The people move sped up along with the sky (D-0012 item 11): quick, jerky time-lapse walking and running, not normal stop-motion speed."
     - "Sky time-lapse is locked (D-0007)."
     - "Each cycle's last frame (sunrise) matches the next cycle's first frame."
   acceptance:
@@ -38,7 +39,7 @@ spec:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Street ambience.\nCOVERAGE: UNDER 4 s (3 s): proposal: generate together with sc04-sh020 as one continuous clip (same setup, continuous action) and cut it apart in the edit; fallback: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Street ambience.\nCOVERAGE (agreed, D-0012 item 13): generated together with sc04-sh020 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash."
   limits:
     max_attempts: 3
     budget_usd: 0

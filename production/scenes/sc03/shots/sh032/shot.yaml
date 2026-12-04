@@ -1,0 +1,60 @@
+schema: animation-studio/shot@1
+id: sc03-sh032
+scene: sc03
+spec_version: 1
+spec:
+  title: "Montage b: Greg in the fridge"
+  purpose: "He keeps trying: even the fridge is haunted and he just closes it. (script shot 3.3b)"
+  duration_s: 2.5
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-2, version: 1}
+    - {asset: greg, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "date-2"
+      action: "Day: Date 2 opens the narrow kitchenette fridge; Greg is crammed inside, red eyes glowing."
+      start_s: 0
+      end_s: 1
+    - order: 2
+      who: "date-2"
+      action: "He closes the fridge door and smiles nervously."
+      start_s: 1
+      end_s: 2.5
+  camera:
+    framing: "MS, Date 2 at the kitchenette fridge"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "DEADPAN (morning): pale morning daylight through the window plus warm practicals, high fill, soft short shadows. Greg's own cold blue light (#7FB8C9) inside the fridge only."
+  keyframes: []
+  references: []
+  continuity:
+    - "One of the four 3.3 montage beats (3.3a-3.3d, sc03-sh030/032/034/036), each its own setup, about 2.5 s; 10 s in total (D-0012 item 3)."
+    - "The fridge is the narrow fridge in the kitchenette."
+    - "Greg is unseen before and after this beat."
+  acceptance:
+    - id: AC1
+      criterion: "Daylight in the room."
+    - id: AC2
+      criterion: "Greg (black, red eyes) is visible inside the open fridge."
+    - id: AC3
+      criterion: "Date 2 closes the fridge door."
+    - id: AC4
+      criterion: "He ends with a nervous smile."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Fridge door open and shut. Upbeat music with a nervous edge (locked, D-0007) runs across 3.3a-3.3d.\nCOVERAGE (agreed, D-0012 item 13): 2.5 s on screen: generate 4 s (Seedance's minimum) and trim to the best 2.5 s in the edit, about $0.24 extra per attempt on seedance-2.5-flash."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

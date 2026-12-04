@@ -3,7 +3,7 @@ id: sc02-sh070
 scene: sc02
 spec_version: 1
 spec:
-  title: "A fresh 'Please stop' note on the closet"
+  title: "She writes a fresh 'Please stop' note on the closet"
   purpose: "Kathy's answer to the breakup: back to routine with her pest. (script shot 2.7)"
   duration_s: 5
   aspect_ratio: "16:9"
@@ -14,18 +14,18 @@ spec:
   actions:
     - order: 1
       who: "kathy"
-      action: "She takes another bite of cereal."
+      action: "She takes another bite of cereal, then sets the bowl down on the kitchenette counter."
       start_s: 0
-      end_s: 1
+      end_s: 1.5
     - order: 2
       who: "kathy"
-      action: "She walks to the closet."
-      start_s: 1
-      end_s: 3
+      action: "She walks to the closet door, a neon-yellow sticky pad and a marker in her hands."
+      start_s: 1.5
+      end_s: 2.5
     - order: 3
       who: "kathy"
-      action: "She sticks a fresh neon-yellow 'Please stop' note on the closet door."
-      start_s: 3
+      action: "She sticks a blank note on the closet door and writes 'Please stop' on it with the marker, right there on the door."
+      start_s: 2.5
       end_s: 5
   camera:
     framing: "MS, closet"
@@ -35,20 +35,24 @@ spec:
   keyframes: []
   references: []
   continuity:
+    - "She writes the note on the spot (D-0012 item 8): the marker squeak is the writing."
+    - "Kathy in her everyday look (kathy: mauve hoodie, charcoal sweats, slippers, messy bun with a pen): she is not on a date (D-0012 item 2)."
     - "The closet note is locked (D-0007) and stays on the closet door in later scenes."
     - "Coffee spill from sc02-sh020 still on the table if visible."
   acceptance:
     - id: AC1
-      criterion: "Kathy is eating cereal at the start."
+      criterion: "Kathy is eating cereal at the start and puts the bowl down."
     - id: AC2
       criterion: "She walks to the closet door."
     - id: AC3
+      criterion: "She writes on a sticky note stuck to the closet door, marker in her hand."
+    - id: AC4
       criterion: "A neon-yellow sticky note is on the closet door at the end (text 'Please stop' legible, or fixed in a keyframe or the edit)."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Marker squeak.\nNOTE: Props: bowl, spoon and note in two hands. The 'marker squeak' suggests she writes the note on the spot; the action says she sticks it on (director to clarify)."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Hands and props risk (bowl, pad, marker): an intermediate keyframe at the writing moment may help."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Marker squeak.\nON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it.\nNOTE: Sticking the blank note on the door and writing on it there keeps her to one prop per hand (D-0012 item 8: she writes it on the spot)."
   limits:
     max_attempts: 3
     budget_usd: 0

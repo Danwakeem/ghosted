@@ -68,6 +68,7 @@ models:
     inputs:
       first_frame: {}
       last_frame: {}
+    fixed: {generate_audio: false}
     params: {duration_s: "duration:int", aspect_ratio: aspect_ratio, resolution: resolution, seed: "seed:int"}
     limits: {min_duration_s: 4, max_duration_s: 30, resolutions: [480p, 720p, 1080p]}
     pricing: {per: second, usd: 0.24, source: "derived: OpenRouter SKU video_tokens $0.0000107 x 21,600 tokens/s at 720p = $0.231/s; 1080p costs more"}
@@ -80,6 +81,7 @@ models:
     inputs:
       first_frame: {}
       last_frame: {}
+    fixed: {generate_audio: false}
     params: {duration_s: "duration:int", aspect_ratio: aspect_ratio, resolution: resolution, seed: "seed:int"}
     limits: {min_duration_s: 4, max_duration_s: 30, resolutions: [480p, 720p]}
     pricing: {per: second, usd: 0.16, source: "derived: OpenRouter SKU video_tokens $0.000007 x 21,600 tokens/s at 720p = $0.151/s"}

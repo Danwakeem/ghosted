@@ -31,6 +31,7 @@ spec:
   references: []
   continuity:
     - "Kathy in her everyday look (mauve hoodie, charcoal sweats, slippers, bun with a pen)."
+    - "Her messy bun with the pen is her 'hair done' (D-0012 item 8): no new hairstyle."
   acceptance:
     - id: AC1
       criterion: "Kathy wears the mauve hoodie and charcoal sweatpants."
@@ -38,11 +39,13 @@ spec:
       criterion: "She pours cereal from a box into a bowl."
     - id: AC3
       criterion: "Her mouth moves once for a short greeting."
+    - id: AC4
+      criterion: "Her hair is in her usual messy bun with a pen through it."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Humming; KATHY (bright): \"Morning!\"\nNOTE: Pouring is a hands-and-particles risk; a keyframe of the pour may help. The script says 'hair done'; her everyday design is a messy bun."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Humming; KATHY (bright): \"Morning!\"\nNOTE: Pouring is a hands-and-particles risk; a keyframe of the pour may help."
   limits:
     max_attempts: 3
     budget_usd: 0

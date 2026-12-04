@@ -42,6 +42,7 @@ spec:
   references: []
   continuity:
     - "Same locked-off exterior framing for sc04-sh010 to sh050: building front straight-on from across the street, her second-floor window, street door and stoop, streetlamp."
+    - "The people move sped up along with the sky (D-0012 item 11): quick, jerky time-lapse walking and running, not normal stop-motion speed."
     - "Kathy's teal off-the-shoulder sweater dress, the one cold color allowed (seen only from across the street)."
   acceptance:
     - id: AC1
@@ -58,7 +59,7 @@ spec:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Muffled, surprisingly high scream; running feet.\nNOTE: Pacing call: the sky is time-lapse, but do the figures move at normal stop-motion speed or also sped up?"
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Muffled, surprisingly high scream; running feet.\nCOVERAGE (agreed, D-0012 item 13): generated together with sc04-sh010 as one continuous clip (same setup, continuous time-lapse) and cut apart in the edit."
   limits:
     max_attempts: 3
     budget_usd: 0

@@ -3,9 +3,9 @@ id: sc01-sh150
 scene: sc01
 spec_version: 1
 spec:
-  title: "She drags Greg by the ear toward the closet"
-  purpose: "Kathy handles her demon like a pest, deflating the scare. (script shot 1.15)"
-  duration_s: 4
+  title: "She marches over and grabs Greg by the ear"
+  purpose: "Kathy handles her demon like a pest, deflating the scare. (script shot 1.15a)"
+  duration_s: 3
   aspect_ratio: "16:9"
   characters:
     - {asset: kathy-date1-red, version: 1}
@@ -16,46 +16,40 @@ spec:
   actions:
     - order: 1
       who: "kathy"
-      action: "She marches across the room to Greg at the couch."
+      action: "She marches across the room to Greg, looming over Date 1 at the couch."
       start_s: 0
-      end_s: 1.5
+      end_s: 2
     - order: 2
       who: "kathy"
-      action: "She grabs Greg by his one pointed ear."
-      start_s: 1.5
-      end_s: 2.5
-    - order: 3
-      who: "greg"
-      action: "She drags him toward the closet while he flails and shrinks to about her height."
-      start_s: 2.5
-      end_s: 4
+      action: "She reaches up and pinches Greg by his one pointed ear, and holds it."
+      start_s: 2
+      end_s: 3
   camera:
-    framing: "WS, room from the couch to the closet"
+    framing: "WS, room from the bathroom door to the couch"
     angle: "eye level, straight-on"
     movement: "locked off"
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
   keyframes: []
   references: []
   continuity:
-    - "Greg moves from scare shape to sulking state (roughly her height, slouched, eyes dim)."
-    - "Screen direction: from the couch (left-center) toward the closet beside the front door (center-right)."
+    - "Hard cut from the snap-back in sc01-sh140: the room is warm again; Greg is still in his scare shape."
+    - "Screen direction: she crosses from the bathroom door (far right) toward the couch (left-center)."
     - "Date 1 stays frozen on the couch."
+    - "Ends on the ear grab; sc01-sh155 starts from the same hold (matched cut)."
   acceptance:
     - id: AC1
-      criterion: "Kathy holds Greg by his single pointed ear with one hand."
+      criterion: "Kathy, in the red slip dress, crosses the room toward the couch."
     - id: AC2
-      criterion: "Greg is dragged toward the closet and is about Kathy's height by the end."
+      criterion: "In the last frame she holds Greg's single pointed ear between her fingers with one hand."
     - id: AC3
-      criterion: "Greg's limbs flail."
+      criterion: "Date 1 remains on the couch."
     - id: AC4
       criterion: "Room lit warm; Greg keeps his own blue light."
-    - id: AC5
-      criterion: "Date 1 remains on the couch."
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Squeaky demon whine.\nNOTE: STAGING RISK: march, ear grab and drag are three beats in 4 s, and a hand gripping a small ear is high risk; suggest an intermediate keyframe at the grab."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. A hand gripping a small ear is high risk: make the last frame a keyframe of the grab (it also seeds sc01-sh155)."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Quick footsteps.\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.\nRE-PACED (D-0012 item 4): the old 4 s 1.15 (march, grab, drag) is split into 1.15a (this shot) and 1.15b (sc01-sh155, the drag)."
   limits:
     max_attempts: 3
     budget_usd: 0

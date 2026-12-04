@@ -1,0 +1,51 @@
+schema: animation-studio/shot@1
+id: sc05-sh063
+scene: sc05
+spec_version: 1
+spec:
+  title: "ECU insert: Reverend Miles tops his favorites too"
+  purpose: "Pay off the speed-dial gag: his exorcist is the same as hers. (script shot 5.6b)"
+  duration_s: 2
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: the-match, version: 1}
+  environment: {asset: apartment, version: 1}
+  props: []
+  actions:
+    - order: 1
+      who: "the-match"
+      action: "Held still: the match's phone screen fills the frame, his favorites list with 'Reverend Miles' as the top entry, his clay thumb at the edge of the phone."
+      start_s: 0
+      end_s: 2
+  camera:
+    framing: "ECU, phone screen (mirrors sc03-sh100)"
+    angle: "eye level, straight-on"
+    movement: "locked off (a small push may be added in the edit)"
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+  keyframes: []
+  references: []
+  continuity:
+    - "Mirrors sc03-sh100 exactly: same favorites screen design, same framing, same 'Reverend Miles' entry at the top; only the hand and phone case differ (his)."
+    - "Between sc05-sh060 (he turns the phone to her) and sc05-sh066 (they crack up)."
+  acceptance:
+    - id: AC1
+      criterion: "A phone screen fills the frame showing a favorites list in the same design as sc03-sh100."
+    - id: AC2
+      criterion: "The top entry reads 'Reverend Miles'."
+    - id: AC3
+      criterion: "The hand on the phone is the match's (pale clay, black sleeve), not Kathy's."
+  strategy:
+    capability: text-to-image
+    model: null
+    notes: "Still, not a video job (D-0012 items 9 and 13): a keyframe image held for 2 s, made like sc03-sh100's (ideally an image-edit of it) via scripts/codex-still (D-0003). Capability is a first guess; the animator decides."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): A soft beat of music; their laughter starts on the cut to sc05-sh066.\nCOVERAGE (agreed, D-0012 item 13): a held still (keyframe image), with the screen text and any small push added in the edit; no video job.\nON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it."
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

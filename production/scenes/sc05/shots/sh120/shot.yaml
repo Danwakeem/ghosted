@@ -22,11 +22,16 @@ spec:
       who: "greg, doug"
       action: "They trudge to the front door."
       start_s: 1.5
-      end_s: 3
+      end_s: 2.5
     - order: 3
+      who: "greg"
+      action: "On the way out, Greg slaps a neon-yellow 'Please stop' note on the front door."
+      start_s: 2.5
+      end_s: 3.2
+    - order: 4
       who: "greg, doug"
-      action: "One slaps a 'Please stop' note on the door on the way out; the door clicks shut."
-      start_s: 3
+      action: "They slip out and the door clicks shut, the note on it."
+      start_s: 3.2
       end_s: 4
   camera:
     framing: "MS, the demons and the front door"
@@ -37,21 +42,23 @@ spec:
   references: []
   continuity:
     - "Both demons in their sulking state (shrunken, slouched, eyes dim)."
-    - "The door note is locked (D-0007)."
+    - "The door note is locked (D-0007); Greg is the one who slaps it on (D-0012 item 10)."
   acceptance:
     - id: AC1
       criterion: "Greg and Doug are in sulking posture with drooped heads."
     - id: AC2
       criterion: "They go out through the front door."
     - id: AC3
-      criterion: "A neon-yellow sticky note is on the front door at the end."
+      criterion: "Greg (black, red eyes) slaps a neon-yellow sticky note on the front door."
+    - id: AC5
+      criterion: "The note is on the front door at the end (text 'Please stop' legible, or fixed in a keyframe or the edit)."
     - id: AC4
       criterion: "The door is shut in the last frame."
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Two sad hums, door click.\nNOTE: Which demon slaps the note is unspecified."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Two sad hums, door click.\nON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it.\nNOTE: Four beats in 4 s; a mid-shot keyframe of the slap may help."
   limits:
     max_attempts: 3
     budget_usd: 0

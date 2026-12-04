@@ -3,9 +3,9 @@ id: sc05-sh060
 scene: sc05
 spec_version: 1
 spec:
-  title: "Pet owners: Reverend Miles is his favorite too"
-  purpose: "They bond over their demons. (script shot 5.6)"
-  duration_s: 5
+  title: "Pet owners: she points at the closet, he pulls up his phone"
+  purpose: "They bond over their demons like pet owners. (script shot 5.6a)"
+  duration_s: 3
   aspect_ratio: "16:9"
   characters:
     - {asset: kathy-match-burgundy, version: 1}
@@ -15,19 +15,14 @@ spec:
   actions:
     - order: 1
       who: "kathy"
-      action: "Kathy points at the closet."
+      action: "Kathy points at the closet, chatting."
       start_s: 0
       end_s: 1.5
     - order: 2
       who: "the-match"
-      action: "The match pulls out his phone and shows it: Reverend Miles at the top of his favorites."
+      action: "The match pulls out his phone and turns the screen toward her."
       start_s: 1.5
-      end_s: 3.5
-    - order: 3
-      who: "kathy, the-match"
-      action: "They both crack up laughing."
-      start_s: 3.5
-      end_s: 5
+      end_s: 3
   camera:
     framing: "MS, couch (same setup as sc01-sh020)"
     angle: "eye level, straight-on"
@@ -36,19 +31,20 @@ spec:
   keyframes: []
   references: []
   continuity:
-    - "The phone favorites screen matches sc03-sh100's design."
+    - "Doug clings to the wall behind the match from sc05-sh050 (if the wall is in frame)."
+    - "Cuts to the phone insert sc05-sh063, then back to the couch in sc05-sh066."
   acceptance:
     - id: AC1
       criterion: "Kathy points toward the closet."
     - id: AC2
-      criterion: "The match holds up a phone toward Kathy."
+      criterion: "By the end the match holds up a phone with its screen toward Kathy."
     - id: AC3
-      criterion: "Both laugh in the last part of the shot."
+      criterion: "Both stay seated on the mustard couch in warm light."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Laughing.\nNOTE: The phone payoff ('Reverend Miles' at the top) isn't readable in an MS; consider an ECU insert matching sc03-sh100 (director's call)."
+  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Chatting.\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.\nINSERT (D-0012 item 9): the old 5 s 5.6 is split around the new ECU phone insert: 5.6a (this shot), 5.6b (sc05-sh063, the insert, a still), 5.6c (sc05-sh066, they crack up)."
   limits:
     max_attempts: 3
     budget_usd: 0
