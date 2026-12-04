@@ -5,6 +5,13 @@
   "agents": {
     "continuity-supervisor": {
       "model": "openai/gpt-6.2-sol#medium"
+    },
+    // D-0011 (rules are experimental): the cinematographer keeps its keyframe prompts with the
+    // shot's other prompts, as AGENTS.md asks.
+    "cinematographer": {
+      "permissions": [
+        { "action": "edit", "resource": "*production/scenes/*/shots/*/prompts/*", "effect": "allow" }
+      ]
     }
   }
 }

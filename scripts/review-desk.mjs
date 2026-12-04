@@ -84,6 +84,9 @@ function details(r) {
     parts.push(`<p>${esc(sp.purpose ?? '')}</p><p>${esc(sp.duration_s)} s · model ${esc(s.model ?? sp.strategy?.model ?? '?')} · up to ${esc(s.max_attempts)} take(s) · at most $${Number(s.budget_usd ?? 0).toFixed(2)}${s.estimate_per_take_usd ? ` · about $${Number(s.estimate_per_take_usd).toFixed(2)} per take` : ''}</p>`);
     if (sp.actions?.length) parts.push(`<p><b>Action</b></p><ol>${sp.actions.map((a) => `<li>${esc(typeof a === 'string' ? a : a.description ?? JSON.stringify(a))}</li>`).join('')}</ol>`);
     if (sp.acceptance?.length) parts.push(`<p><b>Accept when</b></p><ul>${sp.acceptance.map((a) => `<li>${esc(typeof a === 'string' ? a : a.criterion ?? JSON.stringify(a))}</li>`).join('')}</ul>`);
+    const pdir = prod(root, 'scenes', s.shot.split('-')[0], 'shots', s.shot.split('-')[1], 'prompts');
+    const pfile = existsSync(pdir) ? readdirSync(pdir).filter((f) => /^t\d{3}\.md$/.test(f)).sort().at(-1) : null;
+    if (pfile) parts.push(`<p><b>Video prompt</b> (${esc(pfile)})</p><pre class="diff" style="white-space:pre-wrap">${esc(readFileSync(join(pdir, pfile), 'utf8'))}</pre>`);
     const frames = [...(sp.keyframes ?? []), ...(sp.references ?? [])];
     if (frames.length) parts.push(`<div class="grid">${frames.map((k) => `<figure>${mediaTag(k.path)}<figcaption>${esc(k.role)}</figcaption></figure>`).join('')}</div>`);
   }
