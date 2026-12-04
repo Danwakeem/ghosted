@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0005
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:57:26Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:57:26Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (Date 1, red slip dress)' (kathy-date1-red) v1 canonical
+subject:
+  asset: kathy-date1-red
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy-date1-red/v001/hero.png
+      sha256: fcdec68d0fdcc0ba48547ec92c7ea5e4b37c931192b4dce6e0ae640b8f3ae9b7
+    - path: assets/characters/kathy-date1-red/v001/design-sheet.png
+      sha256: 7a9b82163bf5f0204d024b89f84df62cf53b2ed35048c8b312efc6b7af877e9f

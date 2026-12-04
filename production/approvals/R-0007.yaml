@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0007
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:57:34Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:57:34Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (Date 3, teal sweater dress)' (kathy-date3-teal) v1 canonical
+subject:
+  asset: kathy-date3-teal
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy-date3-teal/v001/hero.png
+      sha256: 6f4fff310806d8a7562ed70c35da3ff511621af38ffe1421452a363021c923c9
+    - path: assets/characters/kathy-date3-teal/v001/design-sheet.png
+      sha256: b3bdbe0f8bf8d7b14eedb32179d0bc2bbf63c0a97d429eb5760a3e88c69ec866

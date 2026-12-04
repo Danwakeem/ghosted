@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0004
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:57:20Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:57:20Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (everyday)' (kathy) v1 canonical
+subject:
+  asset: kathy
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy/v001/hero.png
+      sha256: 35a6361a9adee16d9eb07c2d6f47147d5f32325f18dc6a5ba755d4522961979a
+    - path: assets/characters/kathy/v001/design-sheet.png
+      sha256: a3894bc2ff13b6d691b2109b1ec6a066f8e7e3f672bbdda69c86e380405fbb3b
+    - path: assets/characters/kathy/v001/expression-smile.png
+      sha256: a25a454c1ac544156a3b1bbf421d0cb165317c4227d29b5515c753486171d5d4

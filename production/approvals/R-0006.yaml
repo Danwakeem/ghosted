@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0006
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:57:30Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:57:30Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (Date 2, mustard wrap dress)' (kathy-date2-mustard) v1 canonical
+subject:
+  asset: kathy-date2-mustard
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy-date2-mustard/v001/hero.png
+      sha256: bf5f835a60f47e9ef5de3ad8ab71df3f3a435315a321fbe466570a592ba49057
+    - path: assets/characters/kathy-date2-mustard/v001/design-sheet.png
+      sha256: d808b76dfeaa53147944ff582a70cd852a18adcb26f75e1478add2c049e0c817

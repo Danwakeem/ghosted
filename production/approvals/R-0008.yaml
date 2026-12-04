@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0008
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:57:57Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:57:57Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (Date 4, lavender sundress)' (kathy-date4-lavender) v1 canonical
+subject:
+  asset: kathy-date4-lavender
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy-date4-lavender/v001/hero.png
+      sha256: d81fee477cc27d98a0cd690f34c77f471fb0785113105f3098a4246990e39796
+    - path: assets/characters/kathy-date4-lavender/v001/design-sheet.png
+      sha256: 8689f2cc04db4ada16a0463748f909b7f568ae2d2e6b77a3459480e486073b2e
