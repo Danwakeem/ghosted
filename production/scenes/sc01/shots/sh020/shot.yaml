@@ -3,51 +3,65 @@ id: sc01-sh020
 scene: sc01
 spec_version: 1
 spec:
-  title: "They land on the couch, making out"
-  purpose: "Finish the fall from 1.1 closer to the couch so the date is in full swing. (script shot 1.2)"
+  title: They land on the couch, making out
+  purpose: Finish the fall from 1.1 closer to the couch so the date is in full swing. (script shot 1.2)
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-arrival, version: 1}
-    - {asset: date-1, version: 1}
-  environment: {asset: apartment, version: 1}
+    - asset: kathy-date1-arrival
+      version: 1
+    - asset: date-1
+      version: 1
+  environment:
+    asset: apartment
+    version: 1
   props: []
   actions:
     - order: 1
-      who: "kathy, date-1"
-      action: "Picks up the fall from sc01-sh010 at the same moment, closer to the couch."
+      who: kathy, date-1
+      action: Picks up the fall from sc01-sh010 at the same moment, closer to the couch.
       start_s: 0
       end_s: 1
     - order: 2
-      who: "kathy, date-1"
-      action: "They land on the mustard couch together."
+      who: kathy, date-1
+      action: They land on the mustard couch together.
       start_s: 1
       end_s: 2
     - order: 3
-      who: "kathy, date-1"
-      action: "They keep kissing on the couch."
+      who: kathy, date-1
+      action: They keep kissing on the couch.
       start_s: 2
       end_s: 4
   camera:
     framing: "MS, couch: Kathy and Date 1 on the mustard couch, floor lamp beside it"
-    angle: "eye level, straight-on"
-    movement: "locked off"
-  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
-  keyframes: []
+    angle: straight-on, same axis as the sc01-sh010 anchor (perpendicular to the back wall), camera moved forward to the couch and lowered to about the couple's waist height
+    movement: locked off
+    lens_mm: 50
+    notes: "Couch fills the lower frame from the left edge to about 0.63 of width (right armrest not visible); dresser edge and plant behind its left arm; lower window with rust curtains and city lights above; floor lamp at about 0.71-0.87 with its round base on the floor; a sliver of the open front doorway at the right edge; the coffee table soft in the bottom-left foreground. Shallow macro depth of field, focus on the couple."
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A); key from the floor lamp at frame right (same source and side as the anchor wide), warm wash on the wall around it; dresser candle-lamp glow at upper left; high fill, soft short shadows; window shows warm out-of-focus city dots. No blue or green."
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh020/keyframes/first-frame-v1.png
+      sha256: 66c6fc95b21f192c9e31c5b6bdcd3f8f2017337ad699b88ab4571d204d74659e
+    - role: last_frame
+      path: scenes/sc01/shots/sh020/keyframes/last-frame-v1.png
+      sha256: 41794ae240679066586dd4153ef94fa54e3e72517804c4023c1aa72146c48f94
   references: []
   continuity:
     - "D-0010 matched action cut: first frame shows the same moment of the fall as sc01-sh010's last frame (same poses, outfits, screen direction)."
-    - "This MS couch framing is the couch repeat setup, reused in sc05-sh020, sc05-sh060, sc05-sh080 and sc05-sh100."
+    - "Matched-cut geometry (D-0010): the camera moves straight forward along the anchor's axis (no pan, no line crossing): it frames the region of the anchor from the dresser's right edge to just past the open doorway's left jamb. The couple travels right to left in both shots: Kathy on the left tipping back about 45 degrees, arms around Date 1's neck, one heel kicked up, hair swinging out over the couch; Date 1 on the right falling forward, one arm around her waist, his other hand reaching for the cushions, back foot lifting. Floor lamp stays camera-right of the couch, open doorway beyond it."
+    - "End state (last frame): landed in the same direction, Kathy lying back with her head at the LEFT end (against the rust throw by the left armrest), Date 1 leaning over her from the right with his right foot on the floor at the couch's right end; cream pillow at the right end of the seat. Both fully clothed, PG. sc01-sh030 (CU, her, pulling back mid-kiss) inherits this."
+    - This MS couch framing is the couch repeat setup, reused in sc05-sh020, sc05-sh060, sc05-sh080 and sc05-sh100.
     - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
     - id: AC1
-      criterion: "First frame shows Kathy and Date 1 in the same mid-fall poses as the last frame of sc01-sh010."
+      criterion: First frame shows Kathy and Date 1 in the same mid-fall poses as the last frame of sc01-sh010.
     - id: AC2
-      criterion: "They land on the mustard couch by about 2 s."
+      criterion: They land on the mustard couch by about 2 s.
     - id: AC3
-      criterion: "At the end both are on the couch, kissing."
+      criterion: At the end both are on the couch, kissing.
     - id: AC4
-      criterion: "The floor lamp beside the couch is lit warm."
+      criterion: The floor lamp beside the couch is lit warm.
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
@@ -57,9 +71,14 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-04T22:51:12Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Keyframes from the cinematographer serve as the board for the first test

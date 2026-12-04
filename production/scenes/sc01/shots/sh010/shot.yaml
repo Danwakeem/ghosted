@@ -4,13 +4,17 @@ scene: sc01
 spec_version: 1
 spec:
   title: "Anchor wide: they burst in and topple toward the couch"
-  purpose: "Establish the apartment, its layout and its night mood in the anchor frame the film repeats, and launch the first date with energy. (script shot 1.1)"
+  purpose: Establish the apartment, its layout and its night mood in the anchor frame the film repeats, and launch the first date with energy. (script shot 1.1)
   duration_s: 5
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-arrival, version: 1}
-    - {asset: date-1, version: 1}
-  environment: {asset: apartment, version: 1}
+    - asset: kathy-date1-arrival
+      version: 1
+    - asset: date-1
+      version: 1
+  environment:
+    asset: apartment
+    version: 1
   props: []
   actions:
     - order: 1
@@ -19,52 +23,70 @@ spec:
       start_s: 0
       end_s: 1.5
     - order: 2
-      who: "kathy, date-1"
-      action: "The front door bursts open and Kathy and Date 1 stumble in, kissing."
+      who: kathy, date-1
+      action: The front door bursts open and Kathy and Date 1 stumble in, kissing.
       start_s: 1.5
       end_s: 3.5
     - order: 3
-      who: "kathy, date-1"
+      who: kathy, date-1
       action: "They topple toward the couch; the shot ends mid-fall, before they land (D-0010)."
       start_s: 3.5
       end_s: 5
   camera:
-    framing: "WS, the anchor frame: the whole apartment through the open fourth wall, dollhouse view"
-    angle: "eye level, straight-on"
-    movement: "locked off for the whole shot"
-  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
-  keyframes: []
+    framing: "WS, the anchor frame: the whole apartment through the open fourth wall, dollhouse view, exactly the canonical apartment v1 night design (first frame is that image, cropped to 16:9). Ceiling beam and floor slab edge frame top and bottom; bathroom door cut at far right."
+    angle: "eye level, straight-on, perpendicular to the back wall; camera height at about the puppets' shoulder height (horizon near the door's peephole)"
+    movement: locked off for the whole shot
+    lens_mm: 28
+    notes: "Wide-normal lens feel on a miniature, slight macro falloff only at the extreme foreground floor edge; everything in the room readable. Front door centered at about 0.44-0.54 of frame width; couch 0.21-0.39; floor lamp right of the couch at 0.39-0.42. Last frame: the couple stands in front of the lamp and coffee table (x about 0.25-0.55), falling screen-left onto the couch; the front door is open, swung out into the hall (nothing intrudes into the room)."
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A) from the floor lamp beside the couch (key, camera-left of the door), the dresser candle-lamp and the under-cabinet kitchen light; high fill, soft short shadows; window shows warm out-of-focus city dots. Open doorway in the last frame shows a dim warm hallway with ceiling lights. No blue or green anywhere."
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh010/keyframes/first-frame-v1.png
+      sha256: b4fdc13f84636dc70e08db0bcb32f618a59b04bf5d61817245d809a102598b23
+    - role: last_frame
+      path: scenes/sc01/shots/sh010/keyframes/last-frame-v1.png
+      sha256: f356d78630cca4b816b300f9a869d53c6ce24dd62427e022c0cbb70f643fa8fe
   references: []
   continuity:
     - "ANCHOR FRAME: this shot defines the anchor wide reused exactly in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010 and sc06-sh050; approve its set and lighting first and keep its empty-set first frame as the base for those shots."
     - "Set layout, camera left to right: bed and dresser, mustard couch with the floor (flicker) lamp, front door centered with sticky notes beside it, closet, kitchenette, bathroom door at far right."
     - "D-0010 matched action cut: this shot's last frame and sc01-sh020's first frame show the same moment of the fall from the two camera positions (cinematographer makes the pair)."
+    - "Matched-cut geometry: sc01-sh020's camera moves straight forward along this shot's axis toward the couch (no pan, no 180-degree crossing). At the cut the couple travels right to left: Kathy on the left tipping back about 45 degrees toward the couch's right end, arms around Date 1's neck, one heel kicked up; Date 1 on the right falling forward, one arm around her waist, his other hand reaching for the cushions. They are in front of the floor lamp and the coffee table, not yet landed."
+    - "First frame is the canonical apartment v1 night image, cropped to 16:9 and scaled to 1280x720; use this file as the base for the later anchor shots. Last frame keeps every set piece in place except the front door (open, swung out into the hall); residual drift: coffee table and rug sit about 2% of frame width left and lower than in the first frame."
+    - "Wardrobe at the cut: Kathy in kathy-date1-arrival (burgundy ribbed V-neck, brown belt, charcoal wide-leg trousers, dark heels, gold hoops, hair down), no clutch; Date 1 in his canonical green button-up and khakis."
     - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
     - id: AC1
       criterion: "Wide, straight-on dollhouse view with the layout left to right: bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right; camera does not move."
     - id: AC2
-      criterion: "A neon-yellow sticky note is on the wall beside the front door (its text 'Please stop' legible, or fixed in the keyframe or the edit)."
+      criterion: A neon-yellow sticky note is on the wall beside the front door (its text 'Please stop' legible, or fixed in the keyframe or the edit).
     - id: AC6
-      criterion: "Kathy wears her arrival look (kathy-date1-arrival), not the red slip dress."
+      criterion: Kathy wears her arrival look (kathy-date1-arrival), not the red slip dress.
     - id: AC3
-      criterion: "Kathy and Date 1 enter through the front door, kissing."
+      criterion: Kathy and Date 1 enter through the front door, kissing.
     - id: AC4
-      criterion: "The last frame shows them mid-fall toward the couch, not yet landed."
+      criterion: The last frame shows them mid-fall toward the couch, not yet landed.
     - id: AC5
       criterion: "Warm night lamp light only; no blue or green light anywhere."
   strategy:
     capability: first-last-frame
     model: seedance-2.5
     notes: "Hero shot (D-0008, D-0010): the anchor frame repeated exactly in five later shots and the first real Seedance test, so set and lighting must be right. First frame: empty anchor set; last frame: the mid-fall moment matched to sc01-sh020. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Drip, keys, giggling.\nON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it (here, the 'Please stop' sticky note)."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Drip, keys, giggling.
+    ON-SCREEN TEXT (agreed, D-0012 item 13): the lettering goes into the keyframe still or is composited in the edit; never rely on the video model to letter it (here, the 'Please stop' sticky note).
   limits:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-04T22:51:11Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Keyframes from the cinematographer serve as the board for the first test
