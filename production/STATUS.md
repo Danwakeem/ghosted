@@ -11,7 +11,6 @@ none yet
 
 ## Pending owner approvals
 
-- R-0001 config: Change production.yaml: logline: "" -> "Kathy's apartment is haunted by her own demon, Greg. Every ; format.resolution: "1920x1080" -> "1280x720"; budget.planned_usd: 0 -> 10; review.command: null -> "opencode run --agent continuity-supervisor --model openai/g; approvals.allow_flag: false -> true (requested by agent)
 - R-0002 config: Change providers.yaml: models.seedance-2.5: (absent) -> {"provider":"openrouter","endpoint":"bytedance/seedance-2.5"; models.seedance-2.5-flash: (absent) -> {"provider":"openrouter","endpoint":"bytedance/seedance-2.5- (requested by agent)
 - R-0003 budget: Add $10.00 to the production budget (requested by agent)
 
@@ -25,5 +24,5 @@ none
 
 ## Next actions (from the records)
 
-- owner decisions pending: R-0001, R-0002, R-0003 (`scripts/studio approve R-NNNN` in a terminal)
+- owner decisions pending: R-0002, R-0003 (`scripts/studio approve R-NNNN` in a terminal)
 - no budget approved yet: the director proposes one with `scripts/studio request budget`

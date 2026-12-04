@@ -31,6 +31,12 @@ history.
     `scripts/studio asset version --file` or `scripts/studio keyframe|reference --file`; keep
     the prompt next to the asset or in the shot's `prompts/`. Canonical status still needs the
     owner's approval.
+- **The owner decides on the review desk (decision D-0011).** `scripts/review-desk` serves a
+  phone-friendly list of pending requests and candidate designs with approve, deny and feedback
+  buttons. Agents file requests and point the owner to the desk; they never use its buttons.
+  The owner's feedback lands in `production/feedback/*.md` (`status: open`); the director reads
+  open feedback at the start of every session, acts on it, and sets `status: done` with a
+  one-line response. Process rules are experimental: propose changes to the owner and record them.
 - **Records are immutable where it matters.** Takes, approved assets and approval records are
   never edited or overwritten; a change is a new version or a new take. Never edit
   `production/approvals/`, `production/ledger/` or any `take.yaml` by hand.

@@ -2,16 +2,16 @@
 schema: animation-studio/production@1
 id: ghosted
 title: "Ghosted"
-logline: ""
+logline: "Kathy's apartment is haunted by her own demon, Greg. Every date ends the same way, until she meets a man who brings his own demon, one he has made peace with."
 format:
   aspect_ratio: "16:9"
-  resolution: 1920x1080
+  resolution: 1280x720
   fps: 24
 budget:
   currency: USD
   # The ceiling the director proposes. It does not authorize spending: only budget requests
   # the owner approves (scripts/studio approve) add money to the ledger.
-  planned_usd: 0
+  planned_usd: 10
   # Largest estimate for one image or audio job outside a shot spec (designs, keyframes, voice).
   loose_job_limit_usd: 0.25
   # Reserved per job when a model has no price in providers.yaml; null refuses unpriced models.
@@ -27,7 +27,7 @@ generation:
 review:
   # Optional: run the continuity review in another harness or model family, e.g.
   # "opencode run --agent continuity-supervisor".
-  command: null
+  command: "opencode run --agent continuity-supervisor --model openai/gpt-6.2-sol#medium"
 media:
   # How large media is shared across machines: none, git-lfs, rclone or other (see README).
   store: none
@@ -36,4 +36,4 @@ media:
 approvals:
   # false: approvals are confirmed by typing on the owner's terminal (recommended).
   # true: `scripts/studio approve R-NNNN --yes` also works without a terminal.
-  allow_flag: false
+  allow_flag: true

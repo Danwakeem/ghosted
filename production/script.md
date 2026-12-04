@@ -59,8 +59,8 @@ She warns him, his fear feeds the demon, and she deals with Greg like a pest. Da
 
 | # | Frame | What we see | Sound / line | Sec |
 |---|---|---|---|---|
-| 1.1 | WS, locked off | Night. The studio apartment: front door, couch with a side lamp, dresser, closet, kitchenette table, bathroom door. The faucet drips. A sticky note on the wall reads "Please stop." The door bursts open and she and Date 1 stumble in, kissing. | Drip, keys, giggling | 5 |
-| 1.2 | MS, couch | They fall onto the couch, making out. | Couch squeak | 4 |
+| 1.1 | WS, locked off | Night. The studio apartment: front door, couch with a side lamp, dresser, closet, kitchenette table, bathroom door. The faucet drips. A sticky note on the wall reads "Please stop." The door bursts open and she and Date 1 stumble in, kissing, and topple toward the couch; cut mid-fall (D-0010). | Drip, keys, giggling | 5 |
+| 1.2 | MS, couch | Picks up the fall from 1.1, closer to the couch: they land on it, making out (D-0010). | Couch squeak | 4 |
 | 1.3 | CU, her | She pulls back mid-kiss. Flat: "By the way, my apartment's haunted." | Line | 3 |
 | 1.4 | CU, Date 1 | He grins, sure it's a joke. "Ha. Sure it is." | Line | 2 |
 | 1.5 | MS | She stands, a little flirty. "Gonna slip into something. Don't get scared of anything." She goes into the bathroom and the door shuts. | Line, door click | 4 |

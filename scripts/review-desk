@@ -1,0 +1,27 @@
+#!/bin/zsh
+# Start the review desk (decision D-0011) and publish it through opentunnel.
+# The route has a random 16-character name, so the URL can't be guessed; there is no login.
+#   scripts/review-desk          start (or restart) and print the phone URL
+#   scripts/review-desk stop     stop the server and remove the tunnel route
+set -euo pipefail
+root=${0:A:h:h}
+port=${REVIEW_DESK_PORT:-4790}
+state=$root/.studio-cache/review-desk
+mkdir -p $state
+
+if [[ -f $state/pid ]] && kill -0 $(<$state/pid) 2>/dev/null; then kill $(<$state/pid); sleep 0.5; fi
+if [[ ${1:-} == stop ]]; then
+  opentunnel route remove $port >/dev/null 2>&1 || true
+  rm -f $state/pid; print "review desk stopped"; exit 0
+fi
+
+cd $root
+nohup node scripts/review-desk.mjs --port $port > $state/server.log 2>&1 &
+print $! > $state/pid
+sleep 1
+kill -0 $(<$state/pid) 2>/dev/null || { cat $state/server.log; exit 1; }
+opentunnel route add $port 2>&1 | tee $state/route.txt
+url=$(grep -Eo 'https://[a-z0-9.-]+\.opentunnel\.xyz' $state/route.txt | head -1 || true)
+[[ -z $url ]] && url=https://$(opentunnel status 2>/dev/null | grep -Eo "[a-z0-9]+\.[a-z0-9]+\.opentunnel\.xyz +→ +127\.0\.0\.1:$port" | awk '{print $1}')
+print -- $url > $state/url
+print "review desk: $url"

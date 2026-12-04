@@ -11,3 +11,9 @@ and cuts are not decisions files: they are approval requests in production/appro
 | [D-0003](D-0003-budget-and-generation-routes.md) | $10 development budget; stills via Codex CLI (subscription); video via Seedance on OpenRouter after mock rehearsal | 2026-12-04 |
 | [D-0004](D-0004-approvals-and-media.md) | Approvals allow --yes; no media sharing yet | 2026-12-04 |
 | [D-0005](D-0005-continuity-reviewer-model.md) | Continuity supervisor on GPT Sol 6.2, medium | 2026-12-04 |
+| [D-0006](D-0006-purpose-and-deadline.md) | For fun and learning, posted to social media, no deadline | 2026-12-04 |
+| [D-0007](D-0007-guess-details-locked.md) | All (guess) details locked as written | 2026-12-04 |
+| [D-0008](D-0008-seedance-tier.md) | Seedance 2.5 Flash first, 2.5 for hero shots | 2026-12-04 |
+| [D-0009](D-0009-audio-in-the-edit.md) | Silent video; sound built in the edit | 2026-12-04 |
+| [D-0010](D-0010-first-test-shots.md) | First test: 1.1 into 1.2, cut mid-fall | 2026-12-04 |
+| [D-0011](D-0011-review-desk-and-experimental-rules.md) | Review desk on the phone via opentunnel; process rules are experimental | 2026-12-04 |

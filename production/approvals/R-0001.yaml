@@ -1,14 +1,14 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0001
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-04T21:32:39Z
 reason: "Setup per D-0001, D-0003, D-0004, D-0005: title/logline, 1280x720 24fps, planned_usd 10, approvals --yes, reviewer command. Keeps mock-only and dry-run."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:51:09Z
+via: terminal
 note: null
 kind: config
 summary: "Change production.yaml: logline: \"\" -> \"Kathy's apartment is haunted by her own demon, Greg. Every ; format.resolution: \"1920x1080\" -> \"1280x720\"; budget.planned_usd: 0 -> 10; review.command: null -> \"opencode run --agent continuity-supervisor --model openai/g; approvals.allow_flag: false -> true"
