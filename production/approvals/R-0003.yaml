@@ -1,0 +1,16 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0003
+state: pending
+requested_by: agent
+requested_at: 2026-12-04T21:32:40Z
+reason: "D-0003 development budget: fallback for paid images (designs, keyframes, animatic stills). Stills are normally made on the ChatGPT subscription via scripts/codex-still at no ledger cost. No video."
+amount_usd: 10
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: budget
+summary: "Add $10.00 to the production budget"
+subject:
+  scope: production

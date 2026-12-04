@@ -1,0 +1,544 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "harness": "opencode",
+      "component": "agents",
+      "id": "animator",
+      "path": ".opencode/agents/animator.md",
+      "sha256": "bc78465aa3c9e1eaaaebd532235e7fcc176f2cc21501d3273cc159fc3b0c81a2"
+    },
+    {
+      "harness": "opencode",
+      "component": "agents",
+      "id": "art-director",
+      "path": ".opencode/agents/art-director.md",
+      "sha256": "34d17110cffe8038db143d2550e7a887159260a82df4dc1139589ee78613c93f"
+    },
+    {
+      "harness": "opencode",
+      "component": "agents",
+      "id": "cinematographer",
+      "path": ".opencode/agents/cinematographer.md",
+      "sha256": "2c3b66a6b9900fa5d0584a9ff0651e8e60a8c0bf2b7cdc32de6ef0aabf48eb96"
+    },
+    {
+      "harness": "opencode",
+      "component": "agents",
+      "id": "continuity-supervisor",
+      "path": ".opencode/agents/continuity-supervisor.md",
+      "sha256": "260770ce0fba796ae6680b432119bd6e1fcc10ca06172ef5c26152427f8d2a8a"
+    },
+    {
+      "harness": "opencode",
+      "component": "agents",
+      "id": "director",
+      "path": ".opencode/agents/director.md",
+      "sha256": "d76d0882d20078ff556a570866cf44fcea7bd71e66cc96926fc501c6a4ad782b"
+    },
+    {
+      "harness": "opencode",
+      "component": "agents",
+      "id": "editor",
+      "path": ".opencode/agents/editor.md",
+      "sha256": "6d45907d9b13413ec69068ff480ef56fa391953d7a2eb82d2e06e176819dbdbf"
+    },
+    {
+      "harness": "opencode",
+      "component": "agents",
+      "id": "storyboard-artist",
+      "path": ".opencode/agents/storyboard-artist.md",
+      "sha256": "9fab4e80f64a2ef6e3e40465cd18f1b978a27d90e3c790a359eeadb2b080221f"
+    },
+    {
+      "harness": "opencode",
+      "component": "commands",
+      "id": "resume",
+      "path": ".opencode/commands/studio-resume.md",
+      "sha256": "8687901e10f694a00bf6cdf43d0bde783cf393b387f0f54f3e7e163f0e27e117"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-resume",
+      "path": ".opencode/skills/animation-studio-resume/SKILL.md",
+      "sha256": "73b64d49637a6cc516fafcdbcb91e07543325e340e576d1f030e2ae4681fac64"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/SKILL.md",
+      "sha256": "2755c8f6fb902a6a343b8a80b79e36244e1a6e2f379c0117da67014a6b75ee70"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/scripts/studio-scaffold.mjs",
+      "sha256": "823aa5739eb63d7b95e9049166e3d70e05634a1a40e001523b86ef1307469d9b"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/approval.schema.json",
+      "sha256": "a138c6fb83af1322f45d9425e073da85e6c4fb624db308b04ca449d4efb417f8"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/catalog.schema.json",
+      "sha256": "956956ffa3be269386711c2000506b387e5953bfbd1b59d0a8ded72e7ed80a74"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/ledger-entry.schema.json",
+      "sha256": "0a960ea35a3166c525539cbcd1927f86b9382fa3224f7dfbdaf106b01932f804"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/production.schema.json",
+      "sha256": "e1f46ae20619c1c739bc49f15e3a6bba7d76d31e24b1765ae2e2425304c90bb1"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/providers.schema.json",
+      "sha256": "fa7b5bd1bf19284b341e9f5f5e12116a0cafac99e81ba30f9ef7008525aedb1e"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/review.schema.json",
+      "sha256": "62a595380239d37da741bafee25afb92fcf059e4fc09bdc8875eae641c020106"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/scene.schema.json",
+      "sha256": "2c0bf48c5abeb43cd2ab1a57be949de9a55ac1515989d9f20a477e17575e04dd"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/shot.schema.json",
+      "sha256": "71db37b6013ff3fa49456d994479f8598264742aedfe0b799246b612de6e3989"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/take.schema.json",
+      "sha256": "cc3e98423f6badbe44af13bcc1b2c662005b8ad92146fe5b8b23e5d48aa4fd8c"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/timeline.schema.json",
+      "sha256": "4f0e98bbd0e81ef940efca61bfdda5216af18ad68e01670d4bcfb175e052f607"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio",
+      "sha256": "69d27638f0db8367f879428192937bb8ad641139bb74cff3c25ad1d83719ca93"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-blocking.py",
+      "sha256": "5aa7e49114c04f6ea13eb42190f5cad04bba765bd8bc76078f097aa2d0194742"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/approvals.mjs",
+      "sha256": "4348dccc0f9ffd93fc44627a2cea6af8dbae512d9ecacf8605d333421844355e"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/assets.mjs",
+      "sha256": "288c391d9598a1fa95e35a0831fd96028a78681badc73564c3eb75811e2ea509"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/check.mjs",
+      "sha256": "2b238df629d489a79bed3f7c8802ce76e8851edecda44f0f538ccf6bf3069177"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/cli.mjs",
+      "sha256": "25e401b3209a6b75203cbbf8558df12b65e73e1b78505f94b6e0c956d0fc97b1"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/edit.mjs",
+      "sha256": "c5a1aaff1229a91f6169c88134831f95c9bbdd4c48930cb0f5c046e97a6d5fcb"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/jobs.mjs",
+      "sha256": "641b1e9b279a326cbe9b673a11bc095a4a004e34363cf8887148c58677c16217"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/ledger.mjs",
+      "sha256": "ddfa7068f028ea6311983b20ab498357b05b56fe006a1c8e158d975750838d44"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/media.mjs",
+      "sha256": "a251b0970167a6d0457ed0a5ec3fc17c0954a2e51abcab33a5891171af243984"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/project.mjs",
+      "sha256": "391e109529b5de875e052a82a0fa06656a23a72bb3943a9b2bfb9e6c1d93e0fb"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/providers.mjs",
+      "sha256": "991aba2ee022ef24666b335296c7abe30f79db0338397b4d4d0f78f13bf9d5e0"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/report.mjs",
+      "sha256": "de9b51d1290f81c5efe55151a56fb39cae7bf040fc4b735d26d9e5974142c542"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/schema.mjs",
+      "sha256": "a1f4f3cfd2b792a00562145f7a37c32fbbfdfcdfa0a1ab5d183ce6d6dfbcd971"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/yaml.mjs",
+      "sha256": "3cbb5990699712268ba9f963587f41e01c5cc49ff15ffc99110caa1f80351d82"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/AGENTS.md",
+      "sha256": "cb5359cf92b13fe55b76b9c85a1edbb9649b9fee98af330aadeaeb823ef03495"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/dot-env.example",
+      "sha256": "78ed82200ef2dda5776efc13e32435230dca54017cbfe8fcd4736d47f5420c1a"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/dot-gitignore",
+      "sha256": "f6e0520ce964272f073431860d6924e0897b90eacfa097d070bfa426ca09de00"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/HANDOFF.md",
+      "sha256": "697e3456a110a90d27fdfdd0dd921044bf8faafc99a9df18ca90305a48de2fe2"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/STATUS.md",
+      "sha256": "e08db2d80dd6927f182e9a179f9c821957efb8ec9dc913fe3d7438165830899b"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/STYLE_GUIDE.md",
+      "sha256": "7150f680fd931aa5974abe685f2cc27ef4124040286368c7f30e8a74ebf96526"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/approvals/README.md",
+      "sha256": "481477550f03fe4d07e8d59919980fa65d5cf108e319a94988bbc199253bfbdc"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/assets/catalog.yaml",
+      "sha256": "df0a98798c84e39581149823989ae5ee2caae9cf5897a0fa6e61060d97131c85"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/assets/characters/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/assets/environments/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/assets/props/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/assets/style-references/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/audio/dialogue/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/audio/effects/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/audio/music/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/decisions/OPEN.md",
+      "sha256": "d1288e499387357b2a76d4038a0a97a2586233d7a0d668d182c3df8fe389602d"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/decisions/README.md",
+      "sha256": "aeb50862147b77a7f466d3a25a0be544a6eeb6523aae5a8ef0ca5434889b7f41"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/edits/main.yaml",
+      "sha256": "1bb4ce3cf316557d54906845fbe4d31f8ac2f9ba92ef0faecfbdb8b2cd4de3fb"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/exports/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/ledger/README.md",
+      "sha256": "d506e5b3eaba953344e9b58100fcbf2f8fefe93490a145c439d3ae8badf602e1"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/production.yaml",
+      "sha256": "2910d300474467374abcb28c4bbe9c6cbb552e260a928a2b6a14a6a7450130fd"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/proposals/README.md",
+      "sha256": "ec8c86f58e343e8d9b047b8f88d1a96b601055e67ed6fb3f9e25c55bb38ef0fc"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/providers.yaml",
+      "sha256": "80c6aaa8f20e86bb6b80245b24cff4e6d09066dce17234d1b9c3af63758dba55"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/scenes/README.md",
+      "sha256": "dc28f03060c3a038ec8117729e907ce3954f5014275d669a1c0e69dba7c6f59f"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/script.md",
+      "sha256": "8aa5f6ea3f76f2095ac4b31b7e85c7bb18e0749674b15eba7ccef11ff1c7d3cd"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/seed/production/titles/dot-gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/snippets/agents-section.md",
+      "sha256": "197a91855aced201f0cc4f02805efbf1e0eac5fb61acc9f5e1f9ff8f6e3d4423"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/snippets/gitattributes-lfs.txt",
+      "sha256": "5f6d371993db73703f46cfef4ead5786cc9e5a7fe3ab130d65ab2561df9c907a"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "animation-studio-setup",
+      "path": ".opencode/skills/animation-studio-setup/templates/snippets/gitignore.txt",
+      "sha256": "ace9fefe5eda53f95b8885fff0ba64caef700a73c1c6c5464896bbc6ac9b598a"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-assets",
+      "path": ".opencode/skills/studio-assets/SKILL.md",
+      "sha256": "a86546eaefb4a4258756e69f72ffc83616380f38eb7c3c96c57d1c82c7c9a45d"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-budget",
+      "path": ".opencode/skills/studio-budget/SKILL.md",
+      "sha256": "383472a2867e461abe2bdc08bae33ec91ec8a9db9f581521395ba53728c26b19"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-cinematography",
+      "path": ".opencode/skills/studio-cinematography/SKILL.md",
+      "sha256": "cf5cd28f0152b075aa46f69897bbcb6e5963dbaad149441126a4e93254517bb8"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-continuity",
+      "path": ".opencode/skills/studio-continuity/SKILL.md",
+      "sha256": "74a6d3443635d8b83d2cf2cc23f7a4fcd2eb541cca5fd7e1050b5da2e24b7095"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-design",
+      "path": ".opencode/skills/studio-design/SKILL.md",
+      "sha256": "e5d50a95a0e7ed50c2434076475a9f51a03f15cc9e579aaba2f8efcf72e03aec"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-direction",
+      "path": ".opencode/skills/studio-direction/SKILL.md",
+      "sha256": "8b841120d86f2bacc0d61f9588db3ac54762c1c2d5db54bb590406a05dcef315"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-editing",
+      "path": ".opencode/skills/studio-editing/SKILL.md",
+      "sha256": "28444c5b722113870cf4d8ebcf8e9cec7fd48c0f7847221f04c9a843eda5dcce"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-generation",
+      "path": ".opencode/skills/studio-generation/SKILL.md",
+      "sha256": "a3384389bd0d4d6d3f3c6a35f64c80a1994408481be408ebd13bb161c80c220d"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-motion-blocking",
+      "path": ".opencode/skills/studio-motion-blocking/SKILL.md",
+      "sha256": "310e6786672c4aea2c30afc5c81cc660d466e692facacdb702e4b662a7554c8c"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-providers",
+      "path": ".opencode/skills/studio-providers/SKILL.md",
+      "sha256": "1734d1130e8e92eae247517a203d9e4d400451e5510aafa4ee8c7ad2fdf5c4f5"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-providers",
+      "path": ".opencode/skills/studio-providers/references/registry-examples.yaml",
+      "sha256": "a88fb6e79e885d9734f8242d9f3ba0c571e9f89cc45d09687d1c48c1c3fa3b49"
+    },
+    {
+      "harness": "opencode",
+      "component": "skills",
+      "id": "studio-storyboarding",
+      "path": ".opencode/skills/studio-storyboarding/SKILL.md",
+      "sha256": "08c9cdbd2a74cae22ddae09c7648ccc7bd16cc5a0fca9db3a1fb0fff4c90065b"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0002
+state: pending
+requested_by: agent
+requested_at: 2026-12-04T21:32:39Z
+reason: "D-0003: register Seedance 2.5 and 2.5 Flash on OpenRouter (720p prices derived from token SKUs). Not usable until openrouter is allowed in production.yaml."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: config
+summary: "Change providers.yaml: models.seedance-2.5: (absent) -> {\"provider\":\"openrouter\",\"endpoint\":\"bytedance/seedance-2.5\"; models.seedance-2.5-flash: (absent) -> {\"provider\":\"openrouter\",\"endpoint\":\"bytedance/seedance-2.5-"
+subject:
+  file: providers.yaml
+  proposed: proposals/providers-seedance.yaml
+  proposed_sha256: 6bc3d4b4eed3bc8dd823ac8c4ee7e59e543e6f447cf3bf44b32290aea8ed8db0
+  current_sha256: 80c6aaa8f20e86bb6b80245b24cff4e6d09066dce17234d1b9c3af63758dba55
+  changes:
+    - "models.seedance-2.5: (absent) -> {\"provider\":\"openrouter\",\"endpoint\":\"bytedance/seedance-2.5\""
+    - "models.seedance-2.5-flash: (absent) -> {\"provider\":\"openrouter\",\"endpoint\":\"bytedance/seedance-2.5-"

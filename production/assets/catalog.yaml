@@ -1,0 +1,398 @@
+schema: animation-studio/catalog@1
+assets:
+  kathy:
+    type: character
+    name: Kathy (everyday)
+    description: "Lead. Small, slouched, deadpan; mauve hoodie, charcoal sweats, messy bun with a pen. Includes her one real smile (shot 5.4)."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:53Z
+        files:
+          - path: assets/characters/kathy/v001/hero.png
+            role: hero
+            sha256: 35a6361a9adee16d9eb07c2d6f47147d5f32325f18dc6a5ba755d4522961979a
+            from_take: null
+          - path: assets/characters/kathy/v001/design-sheet.png
+            role: design-sheet
+            sha256: a3894bc2ff13b6d691b2109b1ec6a066f8e7e3f672bbdda69c86e380405fbb3b
+            from_take: null
+          - path: assets/characters/kathy/v001/expression-smile.png
+            role: expression-smile
+            sha256: a25a454c1ac544156a3b1bbf421d0cb165317c4227d29b5515c753486171d5d4
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  kathy-date1-red:
+    type: character
+    name: Kathy (Date 1, red slip dress)
+    description: Date 1 look, shot 1.13
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:53Z
+        files:
+          - path: assets/characters/kathy-date1-red/v001/hero.png
+            role: hero
+            sha256: fcdec68d0fdcc0ba48547ec92c7ea5e4b37c931192b4dce6e0ae640b8f3ae9b7
+            from_take: null
+          - path: assets/characters/kathy-date1-red/v001/design-sheet.png
+            role: design-sheet
+            sha256: 7a9b82163bf5f0204d024b89f84df62cf53b2ed35048c8b312efc6b7af877e9f
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  kathy-date2-mustard:
+    type: character
+    name: Kathy (Date 2, mustard wrap dress)
+    description: Date 2 look, scene 3
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:54Z
+        files:
+          - path: assets/characters/kathy-date2-mustard/v001/hero.png
+            role: hero
+            sha256: bf5f835a60f47e9ef5de3ad8ab71df3f3a435315a321fbe466570a592ba49057
+            from_take: null
+          - path: assets/characters/kathy-date2-mustard/v001/design-sheet.png
+            role: design-sheet
+            sha256: d808b76dfeaa53147944ff582a70cd852a18adcb26f75e1478add2c049e0c817
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  kathy-date3-teal:
+    type: character
+    name: Kathy (Date 3, teal sweater dress)
+    description: Date 3 look, shot 4.2
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:54Z
+        files:
+          - path: assets/characters/kathy-date3-teal/v001/hero.png
+            role: hero
+            sha256: 6f4fff310806d8a7562ed70c35da3ff511621af38ffe1421452a363021c923c9
+            from_take: null
+          - path: assets/characters/kathy-date3-teal/v001/design-sheet.png
+            role: design-sheet
+            sha256: b3bdbe0f8bf8d7b14eedb32179d0bc2bbf63c0a97d429eb5760a3e88c69ec866
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  kathy-date4-lavender:
+    type: character
+    name: Kathy (Date 4, lavender sundress)
+    description: Date 4 look, shot 4.3
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:54Z
+        files:
+          - path: assets/characters/kathy-date4-lavender/v001/hero.png
+            role: hero
+            sha256: d81fee477cc27d98a0cd690f34c77f471fb0785113105f3098a4246990e39796
+            from_take: null
+          - path: assets/characters/kathy-date4-lavender/v001/design-sheet.png
+            role: design-sheet
+            sha256: 8689f2cc04db4ada16a0463748f909b7f568ae2d2e6b77a3459480e486073b2e
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  kathy-date5-black:
+    type: character
+    name: Kathy (Date 5, little black dress)
+    description: Date 5 look, shot 4.4
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:55Z
+        files:
+          - path: assets/characters/kathy-date5-black/v001/hero.png
+            role: hero
+            sha256: ba6c65c7112f4d403b9f9ffa8e9555450ef19f278f5ed6ae9d0d581bfd139483
+            from_take: null
+          - path: assets/characters/kathy-date5-black/v001/design-sheet.png
+            role: design-sheet
+            sha256: fdd738aa6eecd12b45b458bfc1c4945cd2b2b57177b20304fd45590bec83abd7
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  kathy-match-burgundy:
+    type: character
+    name: Kathy (the match, burgundy midi + hoodie)
+    description: The match look, scenes 5-6
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:55Z
+        files:
+          - path: assets/characters/kathy-match-burgundy/v001/hero.png
+            role: hero
+            sha256: 564aa662116e9b761908f212938714051f664a69a31f90a6a53808a8beb41595
+            from_take: null
+          - path: assets/characters/kathy-match-burgundy/v001/design-sheet.png
+            role: design-sheet
+            sha256: 75705c81eb9253c8ad8a2eee481ea491cccb61ca11ac1fb62092c2943a0fbf70
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  greg:
+    type: character
+    name: Greg (Kathy's demon)
+    description: Matte ink-black clay shadow creature, red eyes, wispy smeared edges, bun lump, one pinchable pointed ear. Cold blue light.
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:56Z
+        files:
+          - path: assets/characters/greg/v001/rest.png
+            role: rest
+            sha256: f6ecaab9ae6cad13c9d496fa05f8254dd40eff26fcef49173c4acdf835e88cd8
+            from_take: null
+          - path: assets/characters/greg/v001/scare.png
+            role: scare
+            sha256: a5a80fed5038cd2c724a89fff01c5c5760896ca1373f573bc3357689632a9435
+            from_take: null
+          - path: assets/characters/greg/v001/sulk.png
+            role: sulk
+            sha256: 7fbdfe7cb0f00bf297fd7ff80f5a51606467d6e429f500636f75db92a266cc51
+            from_take: null
+          - path: assets/characters/greg/v001/battered.png
+            role: battered
+            sha256: 283cb5cb4c7c333e673aa6a6b135f64bbdf3ff8d8178be63b5c91b45652d5f9b
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  doug:
+    type: character
+    name: Doug (the match's demon)
+    description: Thin bottle-green clay figure, yellow eyes, long many-jointed fingers, backward horse legs with hooves. Green rim light.
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:56Z
+        files:
+          - path: assets/characters/doug/v001/rest.png
+            role: rest
+            sha256: 3d34808807b0bd1dc0b25b8df661ddac5b49dfa36288e1fbe6bc6000872fee12
+            from_take: null
+          - path: assets/characters/doug/v001/sulk.png
+            role: sulk
+            sha256: b5753916feb8d07015c2d2fafb6dcfbedb9e99a394d5defd7e4c057a4545ea32
+            from_take: null
+          - path: assets/characters/doug/v001/battered.png
+            role: battered
+            sha256: 09320996eff06f1d922ee40d3d91c31b9f7fd47bbd9d928c84029a100b87736e
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  demons-monster-form:
+    type: character
+    name: Greg and Doug, monster form
+    description: "Scene 6.2 only: glossy, oozing, toothy versions of both demons, keeping their colors."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:56Z
+        files:
+          - path: assets/characters/demons-monster-form/v001/monster-form-pair.png
+            role: monster-form-pair
+            sha256: 8adea7f5539340deae2e1bb0f92977d872972212b4ececfa7be19f6fcf1998d8
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  reverend-miles:
+    type: character
+    name: Reverend Miles
+    description: "Short, round older priest; bald with white side hair, half-moon glasses, oatmeal cardigan over clerical collar, bible and cross."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:57Z
+        files:
+          - path: assets/characters/reverend-miles/v001/hero.png
+            role: hero
+            sha256: d7b6d03a2b728f7a404420bcbd0119d486fef3f6a03b637aad03baf536e9f377
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  date-1:
+    type: character
+    name: Date 1
+    description: "Neat and preppy: side part, forest green button-up, khakis. Morning-after wreck for scene 2."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:57Z
+        files:
+          - path: assets/characters/date-1/v001/hero.png
+            role: hero
+            sha256: aed3156564506112dac34e6a6db58140ef711f37356659bec7c59868f390a78f
+            from_take: null
+          - path: assets/characters/date-1/v001/morning-after.png
+            role: morning-after
+            sha256: dc255dbe0dcaed2d166884e83d99e4d0fdff2e4344c866dfb2cd981069acb79c
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  date-2:
+    type: character
+    name: Date 2
+    description: "Musician: rust-red beanie, shaggy hair, band tee, guitar case. Possessed look for 3.6-3.13."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:58Z
+        files:
+          - path: assets/characters/date-2/v001/hero.png
+            role: hero
+            sha256: 2b19ea315a2b74073cd3a50712ac2bbfce7a8fd05f6c603a79a69004f27e6889
+            from_take: null
+          - path: assets/characters/date-2/v001/possessed.png
+            role: possessed
+            sha256: b12ef55f4f7c54445a93d872a0fc223a4b39d910e67001401dd159d9302b5311
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  date-3:
+    type: character
+    name: Date 3
+    description: "Tough guy: black leather jacket, beanie, carved beard, boots. Scene 4."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:58Z
+        files:
+          - path: assets/characters/date-3/v001/hero.png
+            role: hero
+            sha256: 1dd21118f99bbcd9ee68d052782f27238cbfdd096cbbb4aa996e646e37d588ec
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  date-4:
+    type: character
+    name: Date 4
+    description: "Gym guy: hot red tank, athletic shorts, sneakers. Scene 4."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:58Z
+        files:
+          - path: assets/characters/date-4/v001/hero.png
+            role: hero
+            sha256: adbd27bc2e90c337ecd22709e0321a596709a40d1fd2583f8be64d5f6649fe5c
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  date-5:
+    type: character
+    name: Date 5
+    description: Navy business suit, tie, slicked hair, briefcase. Scene 4.
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:59Z
+        files:
+          - path: assets/characters/date-5/v001/hero.png
+            role: hero
+            sha256: 89a28ab38d572f2d576fd4218698c576d1a816b25a68d36339b8b397e7c9e30c
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  the-match:
+    type: character
+    name: The match
+    description: "Calm, a little goth: black turtleneck, dark slim trousers, pale lavender accents. Scenes 5-6."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:30:59Z
+        files:
+          - path: assets/characters/the-match/v001/hero.png
+            role: hero
+            sha256: bdaa820b63a8161f77cbdfec1ba7c7f5f05e18fb66ab61d4c2c6c24c146c937d
+            from_take: null
+          - path: assets/characters/the-match/v001/design-sheet.png
+            role: design-sheet
+            sha256: 195aa0290c4d801bca08d1c28d70d8d48829372c6b0f8eeeab6eba3dda6ed0c1
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  apartment:
+    type: environment
+    name: Kathy's studio apartment
+    description: "Main set, dollhouse view. Left to right: bed and dresser, mustard couch and flicker lamp, front door with sticky notes, closet, kitchenette, bathroom door."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:31:00Z
+        files:
+          - path: assets/environments/apartment/v001/night.png
+            role: night
+            sha256: d8e325552fe136fbf0f55edc50063f100ff17345cb7b65622745b9e994f91e38
+            from_take: null
+          - path: assets/environments/apartment/v001/morning.png
+            role: morning
+            sha256: 5039b474caf64b231efe82c9460961e8a53b90c7c265e8ff4ed633c50cb5cfa7
+            from_take: null
+          - path: assets/environments/apartment/v001/scare.png
+            role: scare
+            sha256: 9b992c43402b17b521a943c0fc1f02095194552bbba2d01b8052a5af77f8b11b
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  bathroom:
+    type: environment
+    name: Bathroom insert
+    description: Toilet, shower curtain, toilet paper roll. Shots 3.4-3.6.
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:31:00Z
+        files:
+          - path: assets/environments/bathroom/v001/hero.png
+            role: hero
+            sha256: 1bb93d4804482e1919ba4de14827c1e05e7bd3be89f06385a0160d0dda9ca2b5
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null
+  building-exterior:
+    type: environment
+    name: Building front (scene 4)
+    description: "Flat brick facade seen from across the street: her window, street door and stoop, streetlamp."
+    canonical: null
+    versions:
+      - version: 1
+        status: candidate
+        created_at: 2026-12-04T21:31:00Z
+        files:
+          - path: assets/environments/building-exterior/v001/dusk.png
+            role: dusk
+            sha256: 30af924396f629086f3c1dbbaa89a7253f23056d702f7469413bde9df6a1b3fb
+            from_take: null
+          - path: assets/environments/building-exterior/v001/night.png
+            role: night
+            sha256: b46600a5fb48642c06cda9941ccdca3c9e6749a16368c551fbfed9dd604d63f9
+            from_take: null
+        notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
+        approval: null

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Decision D-0005: the continuity supervisor reviews on a different model family from the
+  // authoring agents. Merges with .opencode/agents/continuity-supervisor.md (left unchanged).
+  "agents": {
+    "continuity-supervisor": {
+      "model": "openai/gpt-6.2-sol#medium"
+    }
+  }
+}

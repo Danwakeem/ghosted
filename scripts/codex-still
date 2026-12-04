@@ -1,0 +1,54 @@
+#!/bin/zsh
+# codex-still: make ONE still image with the Codex CLI on the owner's ChatGPT subscription
+# (decision D-0003). Images only, never video. The result lands in the git-ignored
+# production/inbox/<job>/ and must then be imported with scripts/studio, for example:
+#
+#   scripts/codex-still greg-v2-sheet prompts/greg-v2.md production/assets/characters/greg/v001/rest.png
+#   scripts/studio asset version greg --file inbox/greg-v2-sheet/output.png:design-sheet --notes "codex-still greg-v2-sheet"
+#
+# Usage: scripts/codex-still <job-name> <prompt-file> [reference-image ...]
+#   job-name       lowercase kebab-case, unique (the inbox folder must not exist yet)
+#   prompt-file    the full image prompt (keep it: copy it next to the asset or shot afterwards)
+#   reference...   up to 8 images Codex should match (canonical asset versions first)
+set -euo pipefail
+
+die() { print -u2 "codex-still: $*"; exit 1; }
+(( $# >= 2 )) || die "usage: scripts/codex-still <job-name> <prompt-file> [reference-image ...]"
+job=$1 prompt=$2; shift 2
+[[ $job =~ '^[a-z0-9]+(-[a-z0-9]+)*$' ]] || die "job name must be lowercase kebab-case: $job"
+[[ -f $prompt ]] || die "no such prompt file: $prompt"
+(( $# <= 8 )) || die "at most 8 reference images"
+for r in "$@"; do [[ -f $r ]] || die "no such reference image: $r"; done
+
+command -v codex >/dev/null || die "codex is not installed (owner: brew install codex, then codex login)"
+# Subscription only: an API-key login would bill per image outside the studio ledger.
+codex login status 2>&1 | grep -q 'ChatGPT' || die "codex must be logged in with ChatGPT (not an API key); owner: codex login"
+
+root=${0:A:h:h}
+dir=$root/production/inbox/$job
+[[ -e $dir ]] && die "production/inbox/$job already exists; pick a new job name"
+mkdir -p $dir/refs
+cp $prompt $dir/prompt.md
+refs=()
+for r in "$@"; do cp $r $dir/refs/; refs+=(-i "$dir/refs/${r:t}"); done
+
+marker=$dir/.started
+touch $marker
+instructions="Use your image generation tool to create exactly one image from the brief in prompt.md \
+(read it first). Treat the attached images as the visual source of truth for characters, sets and style. \
+Save the final image as output.png in the current directory. Do not create, edit or delete any other file \
+and do not run any other commands."
+
+codex exec -C $dir -s workspace-write --skip-git-repo-check --ephemeral --color never \
+  -o $dir/codex-last-message.txt "${refs[@]}" -- "$instructions" < /dev/null > $dir/codex.log 2>&1 \
+  || die "codex exited with an error; see production/inbox/$job/codex.log"
+
+# Codex also keeps every image under ~/.codex/generated_images/; fall back to the newest one.
+if [[ ! -f $dir/output.png ]]; then
+  newest=$(find ~/.codex/generated_images -type f -name '*.png' -newer $marker 2>/dev/null | xargs ls -t 2>/dev/null | head -1 || true)
+  [[ -n $newest ]] || die "no image was produced; see production/inbox/$job/codex.log"
+  cp $newest $dir/output.png
+fi
+rm -f $marker
+print "production/inbox/$job/output.png"
+print "import: scripts/studio asset version <id> --file inbox/$job/output.png:<role>   or   scripts/studio keyframe <shot> <role> --file inbox/$job/output.png"

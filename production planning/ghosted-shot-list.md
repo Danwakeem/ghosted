@@ -1,0 +1,150 @@
+# Ghosted: Shot list
+
+Current shot list for all six scenes. Shot 1.1's wide frame is the anchor that later scenes repeat. Generate one shot at a time; each row is one Grok clip (or part of one). Art direction and prompt blocks are in ghosted-art-direction.md.
+
+Every scene broken into numbered shots for the video agent, at about 4 minutes 12 seconds total.  Anything still marked (guess) is a small detail that can change. Framing: WS wide, MS medium, CU close-up, ECU extreme close-up.
+
+Theme: each demon is that person's own baggage. She has learned to live with hers, and the film is about finding someone who has learned to live with his.
+
+The girl is Kathy. Format is 16:9, for Grok.
+
+- **Greg** (Kathy's demon): an all-black shadow creature with red eyes and a cold blue light. Not a clean silhouette of her; it shape-shifts as it tries to scare people.
+- **Doug** (the match's demon): bottle green with yellow eyes, roughly a person's shape with long fingers and horse legs.
+- **Kathy's date outfits**: a different color and style of dress on every date. Date 1 a red slip dress, Date 2 a mustard wrap dress, Dates 3 to 5 teal, lavender and black, the match a burgundy dress.
+
+## Runtime
+
+The failed dates speed up from a full scene to a montage to a time-lapse, then the twist gets room to breathe.
+
+| Scene | Target (sec) | What it does |
+|---|---|---|
+| 1. The first date | 67 | Sets the rules; she throws Greg in the closet |
+| 2. The morning after | 25 | Date 1 dumps her, and she doesn't care |
+| 3. Date #2 tries to stick it out | 51 | Possessed on the toilet, exorcised by Reverend Miles |
+| 4. The revolving door | 25 | Exterior time-lapse: three dates run out screaming |
+| 5. The twist | 57 | She meets a date with his own demon, and the demons lose |
+| 6. Final beat | 27 | They let the demons stay |
+| **Total** | **252 (about 4:12)** | Inside the 3 to 5 minute target |
+
+## Scene 1: The first date (67 sec)
+
+She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly.
+
+| # | Frame | What we see | Sound / line | Sec |
+|---|---|---|---|---|
+| 1.1 | WS, locked off | Night. The studio apartment: front door, couch with a side lamp, dresser, closet, kitchenette table, bathroom door. The faucet drips. A sticky note on the wall reads "Please stop." The door bursts open and she and Date 1 stumble in, kissing. | Drip, keys, giggling | 5 |
+| 1.2 | MS, couch | They fall onto the couch, making out. | Couch squeak | 4 |
+| 1.3 | CU, her | She pulls back mid-kiss. Flat: "By the way, my apartment's haunted." | Line | 3 |
+| 1.4 | CU, Date 1 | He grins, sure it's a joke. "Ha. Sure it is." | Line | 2 |
+| 1.5 | MS | She stands, a little flirty. "Gonna slip into something. Don't get scared of anything." She goes into the bathroom and the door shuts. | Line, door click | 4 |
+| 1.6 | MS, Date 1 | Alone and relaxed, he checks his hair in his phone camera. Behind him, the lamp flickers once. | Lamp buzz | 4 |
+| 1.7 | CU, lamp | The lamp stutters, and the warm light swaps to the cold demon light. | Buzz, click | 2 |
+| 1.8 | WS | A shadow rises on the wall behind him that isn't his: all black, too tall, shifting shape, with two red eyes opening. It's her demon, Greg. He hasn't noticed. | Low hum starts | 4 |
+| 1.9 | CU, dresser | A drawer slides open on its own, slowly. | Wood scrape | 3 |
+| 1.10 | CU, Date 1 | He turns, sees the drawer, and swallows. | Gulp | 2 |
+| 1.11 | MS, slow push-in | Greg leans over him and grows as he gets more scared. He freezes. | Hum rises | 5 |
+| 1.12 | MS, slow push-in on bathroom door | The door creaks open slowly, backlit. For a beat it plays like she's about to be the next victim. | Hum holds, creak | 3 |
+| 1.13 | MS | She steps out in a semi-sexy outfit (kept PG), ready for the evening to continue, and sees Greg looming over him. Her face holds still. Suspense. | Silence | 3 |
+| 1.14 | CU, her | She rolls her eyes. "Oh my god. Not *now*." | Line | 2 |
+| 1.15 | WS | She marches across the room, grabs Greg by the ear (the demon puppet needs a pinchable ear), and drags him toward the closet. Greg flails. | Squeaky demon whine | 4 |
+| 1.16 | MS, closet | She shoves him in. "Just stay in this closet for *one* evening, Greg!" She slams the door. It rattles once, then goes still. | Line, slam, rattle | 4 |
+| 1.17 | CU, Date 1 | White as a sheet. "I had no idea you were serious." | Line | 3 |
+| 1.18 | MS, two-shot | "I told you. Come on, let's just ignore it." She tugs him back toward the couch by his collar. He glances at the closet and reluctantly goes along. | Line | 4 |
+| 1.19 | WS, locked off (same as 1.1), time-lapse | Night to day in fast motion. Lights out, the closet door rattling in bursts, a shape on the couch sitting bolt upright all night (guess), shadows sweeping across the room as the sun comes up. | Sped-up rattles, birdsong at the end | 6 |
+
+## Scene 2: The morning after (25 sec)
+
+The roles flip: he dumps her, and she couldn't care less. The contrast between his sleepless wreck and her fresh morning is the joke.
+
+| # | Frame | What we see | Sound / line | Sec |
+|---|---|---|---|---|
+| 2.1 | WS, kitchenette | Morning light. Date 1 sits at the table, not possessed but wrecked: wild hair, dark eye bags, gripping a mug, staring at the closet. | Drip, clock tick | 4 |
+| 2.2 | CU, Date 1 | The closet door creaks a half inch. He flinches and spills his coffee. | Creak, splash | 2 |
+| 2.3 | MS | She breezes in, refreshed and humming, hair done, and pours herself cereal. "Morning!" | Humming, line | 4 |
+| 2.4 | CU, Date 1 | "I can't... I can't do this. I can't handle it." | Line | 3 |
+| 2.5 | CU, her | Mid-chew, totally unbothered. "Yeah, no, totally. Happens all the time. Don't worry about it." | Line, crunch | 4 |
+| 2.6 | WS | He grabs his shoes and bolts out the front door without putting them on. The door slams. | Running, slam | 3 |
+| 2.7 | MS, closet | She takes another bite, walks to the closet, and sticks a fresh "Please stop" note on the door (guess). | Marker squeak | 5 |
+
+## Scene 3: Date #2 tries to stick it out (51 sec)
+
+A faster, montage-style version of the routine. Date 2 really tries to stay, gets possessed anyway, and Reverend Miles is on speed dial. 
+
+| # | Frame | What we see | Sound / line | Sec |
+|---|---|---|---|---|
+| 3.1 | WS, locked off (same as 1.1) | Night. She and Date 2 stumble in, kissing. | Drip, giggling | 3 |
+| 3.2 | CU, her | Without pulling away, she holds up a sticky note: "MY APARTMENT IS HAUNTED." He laughs. | Paper peel, laugh | 2 |
+| 3.3 | Montage, 2 sec cuts over several days | He tries to stick it out. Night: drawers fly open and he flinches, then gives her a shaky thumbs up. Day: Greg is inside the fridge when he opens it; he closes it and smiles nervously. Night: the lamp strobes over the bed and he's wide awake, clutching his guitar. Day: she heads out with a tote bag, "Back in an hour!" He waves, sweating. | Upbeat music with a nervous edge (guess) | 10 |
+| 3.4 | MS, bathroom | Date 2 on the toilet, framed from the waist up, reading a magazine. The light flickers. | Buzz | 3 |
+| 3.5 | CU | Greg rises over the shower curtain. Date 2 looks up. The toilet paper unspools by itself. | Hum, paper spinning | 3 |
+| 3.6 | CU, Date 2 | A scream, cut short. Replacement face swap to possessed. | Scream, sting | 2 |
+| 3.7 | WS, locked off (same as 1.1) | She comes home with groceries and stops in the doorway. | Keys, bag rustle | 3 |
+| 3.8 | MS, slow push-in on her | Date 2 stands stiff in the middle of the room, head on backward. Hold on her face: will she finally be scared? | Hum, silence | 4 |
+| 3.9 | CU, her | Eye roll. "Ugh, Greg, you have *got* to be kidding. Not again. Not another one. Why? Every time." | Line | 5 |
+| 3.10 | ECU, phone screen | Her favorites list. The top entry is "Reverend Miles." She taps it. | Tap, ring | 2 |
+| 3.11 | CU, her | Phone to her ear, flat: "Hey. Got another one." | Line | 2 |
+| 3.12 | WS, time skip | Reverend Miles, older, in a cardigan with a bible, holds a cross over Date 2. Greg peels out of him and slinks back into the closet. She leans on the counter, eating cereal. | Chanting, whoosh | 5 |
+| 3.13 | MS | Date 2 snaps back to normal, looks around, screams, and runs out the door. His guitar stays behind. | Scream, door slam | 3 |
+| 3.14 | CU, Reverend Miles | He packs up: "Same time next week?" She sighs, eyes on the guitar Date 2 left behind. "God, I hope not." She waits a beat, looks up at him, and says flatly, "Wednesday works." | Line | 4 |
+
+## Scene 4: The revolving door (25 sec)
+
+One locked-off exterior shot in time-lapse. The sky cycles day to night while date after date goes in and runs out screaming. This needs one extra set: the front of her building with her window and the street door (a flat facade is enough).
+
+| # | Frame | What we see | Sound / line | Sec |
+|---|---|---|---|---|
+| 4.1 | WS exterior, locked off | Dusk. Her building's front, with her window lit and the street door below. The sky starts moving in time-lapse. | Street ambience | 3 |
+| 4.2 | Same, cycle 1 | She walks in with Date 3: a tough-looking guy in a leather jacket, beanie and beard. Night falls fast. Her window flickers blue. A muffled, surprisingly high scream. He bursts out the door and sprints off. The sun comes up. | Scream, running feet | 6 |
+| 4.3 | Same, cycle 2 | She walks in with Date 4: a clean-shaven gym guy with big muscles, in a tank top and shorts. Night. The window strobes, and we hear a crash, a slide whistle and a shriek. He runs out wearing a lampshade. Sunrise. | Crash, slide whistle, shriek | 6 |
+| 4.4 | Same, cycle 3 | She walks in with Date 5, in a business suit. Night. The window goes black, and we hear a cat yowl and her voice: "GREG!" He runs out in his socks. Sunrise. | Yowl, line, running | 6 |
+| 4.5 | Same, cycle 4 | She walks in alone with takeout for one. Night. The window glows warm and quiet. This sets up her loneliness before Scene 5. | Quiet street | 4 |
+
+## Scene 5: The twist, a date with his own demon (57 sec)
+
+The match brings his own demon, one he's made peace with the way she has with hers. She lights up for the first time in the film, they bond over it, and they're so into each other that they never notice the two demons wrecking the room behind them. The match is calm and a little goth. His demon is Doug.
+
+| # | Frame | What we see | Sound / line | Sec |
+|---|---|---|---|---|
+| 5.1 | WS, locked off (same as 1.1) | Night. The door opens, but this time they walk in talking and laughing, not kissing. | Laughing | 4 |
+| 5.2 | MS, couch | They sit close. She, flat as always: "By the way, my apartment's haunted." | Line | 3 |
+| 5.3 | CU, the match | Unbothered: "Yeah, I figured. Mine kind of follows me around too." | Line | 3 |
+| 5.4 | CU, her, slow zoom in | She doesn't say anything. She just smiles, the first time her face has moved in the film. | Warm, romantic music begins | 4 |
+| 5.5 | WS | The front door creaks open by itself. Doug slips in: bottle green, yellow eyes, long fingers, clopping on horse legs. He settles on the wall behind the match. | Door creak, second hum, music continues | 4 |
+| 5.6 | MS, couch | They bond, swapping notes like pet owners. She points at the closet. He pulls up his phone, and Reverend Miles is at the top of his favorites too. They both crack up. | Laughing | 5 |
+| 5.7 | MS, wall | Greg (black, red eyes) and Doug (bottle green, yellow eyes) rise side by side, size each other up, then nod. They're teaming up. | Two hums lock into one chord | 3 |
+| 5.8 | MS, couch, demons in the background | The couple is lost in conversation, sharing popcorn, totally into each other. Behind them the demons go wild: the lamp strobes, drawers fly open, the TV snaps to static, books fly off the shelf, one demon hangs upside down from the ceiling. The couple never notices. | Romantic music over the chaos | 12 |
+| 5.9 | CU, popcorn bowl | Their hands meet in the bowl. A small pool of warm light holds on them while the room stays cold. | Music swells | 3 |
+| 5.10 | MS, couch | They kiss, slower and more real than Scene 1. | Music | 3 |
+| 5.11 | WS | The demons freeze mid-scare and stare at the kiss, disgusted and annoyed that nobody is paying attention to them. | Chaos stops, music keeps going | 3 |
+| 5.12 | MS, the demons | They look at each other, drop their heads, and trudge out the front door. One slaps a "Please stop" note on the door on the way out (guess). | Two sad hums, door click | 4 |
+| 5.13 | WS, kitchenette, smash cut | Morning. Two bowls of cereal. The match is rested and calm at the table, the opposite of Date 1 in 2.1. She walks in refreshed and they smile at each other. | Crunch, drip | 6 |
+
+## Scene 6: Final beat (27 sec)
+
+The demons make one last try at their most monstrous, and the couple swats them away without looking. Instead of getting rid of them for good, they let them stay, which is the theme in one line.
+
+| # | Frame | What we see | Sound / line | Sec |
+|---|---|---|---|---|
+| 6.1 | MS, kitchenette | Same morning. They wash two bowls side by side, chatting. | Water, clink | 3 |
+| 6.2 | WS, slow push-in | Behind them, both demons creep up in full inhuman form, as creepy as they've ever been: oozing, dripping, limbs too long, jaws open. | Wet squelches, hums building | 5 |
+| 6.3 | MS, two-shot | Without looking, in perfect unison, he kicks his demon and she slaps hers. | Thwack, smack | 3 |
+| 6.4 | WS | Both demons fly out of frame. The couple keeps washing dishes like nothing happened. | Distant crash, water | 2 |
+| 6.5 | WS, locked off (same as 1.1) | Warm light. The demons, small and battered (a bandage, a black eye, guess), slump on the couch side by side. The couple squeezes in next to them with cereal. | Crunch, a demon whimpers | 5 |
+| 6.6 | CU, the match | "Should we call the Reverend to bless the house again?" | Line | 3 |
+| 6.7 | CU, her | She glances at the injured demons. "Nah, we're good." | Line | 3 |
+| 6.8 | Black | Title card. One faucet drip. | Drip | 3 |
+
+## Guesses to confirm
+
+Each of these is written into the shots above as my best guess; a one-word answer is enough to lock it.
+
+- [x] The ending: the battered demons slump on the couch, he asks about calling the Reverend, and she says "Nah, we're good." (set by Dan)
+- [x] Scene 4 adds one small extra set: the front of her building, which can be a flat facade.
+- [x] Scene 4 ends with her coming home alone with takeout for one, to set up the twist.
+- [x] The match also has Reverend Miles in his favorites (5.6).
+- [x] Doug makes clopping hoof sounds when he moves.
+- [x] The apartment is one studio room: front door, couch with lamp, dresser, closet, kitchenette table, bathroom door.
+- [x] Kathy's dress colors per date: red, mustard, teal, lavender, black, burgundy.
+- [x] In 6.3 he kicks his demon and she slaps hers.
+- [x] Date looks: Date 1 neat and preppy, Date 2 beanie and guitar case, Dates 3 to 5 set by Dan (leather jacket, gym guy, suit), the match calm and a little goth.
+- [ ] Small touches still marked (guess) in the shots: Date 1 upright all night (1.19), the closet note (2.7), the montage music (3.3), the demons' door note (5.12), the bandage and black eye (6.5).
