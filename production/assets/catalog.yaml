@@ -360,6 +360,24 @@ assets:
             from_take: null
         notes: Imported from assets/ at setup (owner's pre-production designs, made in ChatGPT). Candidate until the owner approves.
         approval: R-0021
+      - version: 2
+        status: candidate
+        created_at: 2026-12-04T22:56:38Z
+        files:
+          - path: assets/environments/apartment/v002/night.png
+            role: night
+            sha256: 03136db5bafa331ab1b793aae15e22c6ba4822856781fb6fff98e674cec31aff
+            from_take: null
+          - path: assets/environments/apartment/v002/morning.png
+            role: morning
+            sha256: a5d78113f591049d4fe1dff08ab09e2e91fd1dbd536981460f0b4010563672b3
+            from_take: null
+          - path: assets/environments/apartment/v002/scare.png
+            role: scare
+            sha256: e8920dcc7feb83c82c1d5359f60fe5ac603e86aa8e6b4242f5409740e904523e
+            from_take: null
+        notes: "v2: front door re-hinged on the right (D-0015); nothing else changed. Edits of v001 via codex-still apartment-v2-night/-morning/-scare (prompts/v2-*.md); morning and scare scaled 1670->1671 px wide to match v1."
+        approval: null
   bathroom:
     type: environment
     name: Bathroom insert
