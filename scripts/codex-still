@@ -39,7 +39,8 @@ instructions="Use your image generation tool to create exactly one image from th
 Save the final image as output.png in the current directory. Do not create, edit or delete any other file \
 and do not run any other commands."
 
-codex exec -C $dir -s workspace-write --skip-git-repo-check --ephemeral --color never \
+# --ignore-user-config: skip the owner's personal Codex MCP servers and settings (auth is kept).
+codex exec -C $dir -s workspace-write --skip-git-repo-check --ephemeral --ignore-user-config --color never \
   -o $dir/codex-last-message.txt "${refs[@]}" -- "$instructions" < /dev/null > $dir/codex.log 2>&1 \
   || die "codex exited with an error; see production/inbox/$job/codex.log"
 

@@ -1,0 +1,21 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0013
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:21Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:21Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Greg and Doug, monster form' (demons-monster-form) v1 canonical
+subject:
+  asset: demons-monster-form
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/demons-monster-form/v001/monster-form-pair.png
+      sha256: 8adea7f5539340deae2e1bb0f92977d872972212b4ececfa7be19f6fcf1998d8

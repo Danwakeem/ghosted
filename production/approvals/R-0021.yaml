@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0021
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:56Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:57Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make environment 'Kathy's studio apartment' (apartment) v1 canonical
+subject:
+  asset: apartment
+  version: 1
+  type: environment
+  files:
+    - path: assets/environments/apartment/v001/night.png
+      sha256: d8e325552fe136fbf0f55edc50063f100ff17345cb7b65622745b9e994f91e38
+    - path: assets/environments/apartment/v001/morning.png
+      sha256: 5039b474caf64b231efe82c9460961e8a53b90c7c265e8ff4ed633c50cb5cfa7
+    - path: assets/environments/apartment/v001/scare.png
+      sha256: 9b992c43402b17b521a943c0fc1f02095194552bbba2d01b8052a5af77f8b11b

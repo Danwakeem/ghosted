@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0020
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:52Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:52Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'The match' (the-match) v1 canonical
+subject:
+  asset: the-match
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/the-match/v001/hero.png
+      sha256: bdaa820b63a8161f77cbdfec1ba7c7f5f05e18fb66ab61d4c2c6c24c146c937d
+    - path: assets/characters/the-match/v001/design-sheet.png
+      sha256: 195aa0290c4d801bca08d1c28d70d8d48829372c6b0f8eeeab6eba3dda6ed0c1

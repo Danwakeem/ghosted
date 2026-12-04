@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0015
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:28Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:28Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Date 1' (date-1) v1 canonical
+subject:
+  asset: date-1
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/date-1/v001/hero.png
+      sha256: aed3156564506112dac34e6a6db58140ef711f37356659bec7c59868f390a78f
+    - path: assets/characters/date-1/v001/morning-after.png
+      sha256: dc255dbe0dcaed2d166884e83d99e4d0fdff2e4344c866dfb2cd981069acb79c

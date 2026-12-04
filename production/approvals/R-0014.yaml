@@ -1,0 +1,21 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0014
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:24Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:24Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Reverend Miles' (reverend-miles) v1 canonical
+subject:
+  asset: reverend-miles
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/reverend-miles/v001/hero.png
+      sha256: d7b6d03a2b728f7a404420bcbd0119d486fef3f6a03b637aad03baf536e9f377

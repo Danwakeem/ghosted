@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0012
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:17Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:17Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Doug (the match's demon)' (doug) v1 canonical
+subject:
+  asset: doug
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/doug/v001/rest.png
+      sha256: 3d34808807b0bd1dc0b25b8df661ddac5b49dfa36288e1fbe6bc6000872fee12
+    - path: assets/characters/doug/v001/sulk.png
+      sha256: b5753916feb8d07015c2d2fafb6dcfbedb9e99a394d5defd7e4c057a4545ea32
+    - path: assets/characters/doug/v001/battered.png
+      sha256: 09320996eff06f1d922ee40d3d91c31b9f7fd47bbd9d928c84029a100b87736e

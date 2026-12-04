@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0010
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:05Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:05Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (the match, burgundy midi + hoodie)' (kathy-match-burgundy) v1 canonical
+subject:
+  asset: kathy-match-burgundy
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy-match-burgundy/v001/hero.png
+      sha256: 564aa662116e9b761908f212938714051f664a69a31f90a6a53808a8beb41595
+    - path: assets/characters/kathy-match-burgundy/v001/design-sheet.png
+      sha256: 75705c81eb9253c8ad8a2eee481ea491cccb61ca11ac1fb62092c2943a0fbf70

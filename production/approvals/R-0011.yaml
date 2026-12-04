@@ -1,0 +1,27 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0011
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:12Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:12Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Greg (Kathy's demon)' (greg) v1 canonical
+subject:
+  asset: greg
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/greg/v001/rest.png
+      sha256: f6ecaab9ae6cad13c9d496fa05f8254dd40eff26fcef49173c4acdf835e88cd8
+    - path: assets/characters/greg/v001/scare.png
+      sha256: a5a80fed5038cd2c724a89fff01c5c5760896ca1373f573bc3357689632a9435
+    - path: assets/characters/greg/v001/sulk.png
+      sha256: 7fbdfe7cb0f00bf297fd7ff80f5a51606467d6e429f500636f75db92a266cc51
+    - path: assets/characters/greg/v001/battered.png
+      sha256: 283cb5cb4c7c333e673aa6a6b135f64bbdf3ff8d8178be63b5c91b45652d5f9b

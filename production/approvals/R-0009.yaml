@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0009
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:58:01Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:58:01Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make character 'Kathy (Date 5, little black dress)' (kathy-date5-black) v1 canonical
+subject:
+  asset: kathy-date5-black
+  version: 1
+  type: character
+  files:
+    - path: assets/characters/kathy-date5-black/v001/hero.png
+      sha256: ba6c65c7112f4d403b9f9ffa8e9555450ef19f278f5ed6ae9d0d581bfd139483
+    - path: assets/characters/kathy-date5-black/v001/design-sheet.png
+      sha256: fdd738aa6eecd12b45b458bfc1c4945cd2b2b57177b20304fd45590bec83abd7

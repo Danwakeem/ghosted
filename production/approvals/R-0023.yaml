@@ -1,0 +1,23 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0023
+state: approved
+requested_by: agent
+requested_at: 2026-12-04T21:59:05Z
+reason: Owner chose it on the review desk
+amount_usd: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-04T21:59:05Z
+via: flag
+note: Made canonical on the review desk
+kind: asset
+summary: Make environment 'Building front (scene 4)' (building-exterior) v1 canonical
+subject:
+  asset: building-exterior
+  version: 1
+  type: environment
+  files:
+    - path: assets/environments/building-exterior/v001/dusk.png
+      sha256: 30af924396f629086f3c1dbbaa89a7253f23056d702f7469413bde9df6a1b3fb
+    - path: assets/environments/building-exterior/v001/night.png
+      sha256: b46600a5fb48642c06cda9941ccdca3c9e6749a16368c551fbfed9dd604d63f9
