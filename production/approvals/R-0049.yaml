@@ -1,0 +1,20 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0049
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T03:34:37Z
+reason: "Owner asked for more parallel work: allow 4 generation jobs in flight (was 2). Spend is still capped per shot; the ledger lock keeps reservations safe."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: config
+summary: "Change production.yaml: defaults.max_parallel_jobs: 2 -> 4"
+subject:
+  file: production.yaml
+  proposed: proposals/production-parallel-4.yaml
+  proposed_sha256: 71fcec41477acf1204bff011675712c307d1cf228af55a81b57e98744815ea40
+  current_sha256: e76922951675ae24118a72cae6f2482800d8db0df50e76ff82c290f07d9f660e
+  changes: ["defaults.max_parallel_jobs: 2 -> 4"]

@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0048
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T02:48:05Z
 reason: "Batch 2 (D-0017): Flash, 720p; the generated clip is trimmed to script screen time in the edit. "
 amount_usd: 2
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T03:32:58Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh100 \"Date 1 sees the drawer and swallows\" (spec v1): up to 3 take(s), at most $2.00"
 subject:
