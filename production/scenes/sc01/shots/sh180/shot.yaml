@@ -68,7 +68,7 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: generating
+  status: in-review
   spec_approval: R-0097
   approved_take: null
   blocked_reason: null
@@ -159,3 +159,8 @@ state:
       to: generating
       by: Dan Jarvis
       note: R-0097 approved
+    - at: 2026-12-05T20:07:54Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t010 is ready for review

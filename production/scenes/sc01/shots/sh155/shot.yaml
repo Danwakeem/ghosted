@@ -74,11 +74,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: approved
+  status: revision
   spec_approval: R-0093
-  approved_take: t008
+  approved_take: null
   blocked_reason: null
-  revision_note: "Restage: Greg trails behind Kathy on her left (couch side) the whole way; the end frame shows her pinching his pointed ear"
+  revision_note: "Owner approved t008 but noted 'Kathy has 3 arms'; one retake on the remaining attempt, t008 stays the fallback"
   history:
     - at: 2026-12-05T02:01:15Z
       from: planned
@@ -155,3 +155,8 @@ state:
       to: approved
       by: Dan Jarvis
       note: "R-0096: take t008"
+    - at: 2026-12-05T20:08:24Z
+      from: approved
+      to: revision
+      by: agent
+      note: "Owner approved t008 but noted 'Kathy has 3 arms'; one retake on the remaining attempt, t008 stays the fallback"

@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t010
+target:
+  kind: shot
+  shot: sc01-sh130
+  dir: scenes/sc01/shots/sh130
+attempt: 2
+status: completed
+created_at: 2026-12-05T20:06:55Z
+updated_at: 2026-12-05T20:08:00Z
+spec_version: 3
+spec_sha256: 3d385ab6d422e56ec2c1b5510b5f214eb8582f6ff2450cf0ac937095a314d16b
+spec_approval: R-0089
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Only the woman moves. The bathroom door is rigid painted wood, fixed in place and not moving at all, ajar at exactly the same angle from the first frame to the last: its edges, including its BOTTOM edge along the floor, stay perfectly straight and still, and the brass knob keeps its round shape the whole time. Right away the woman steps out of the warm-lit bathroom doorway in her red slip dress and heels, one step forward past the door without touching it, and stops in front of it. By one second she is looking straight toward screen left, at the couch across the room, head and eyes turned to screen left, and she holds that exact look, completely still, until the end of the shot, ending exactly as in the final image. She never looks to screen right and never looks at the camera: no glance away, no head turn back. Her face stays her flat deadpan the whole time, completely still: heavy half-lowered eyelids, mouth closed, no smile, no surprise. The door, its bottom edge, its knob, the floor, the table, chairs and kitchenette stay perfectly still and solid. SCARE light: the room stays dark and cold blue; warm bathroom light rims her hair and shoulders from behind. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh130/keyframes/first-frame-v1.png
+      sha256: 4f24563f729b82e9eebbf82c47041fb7982647c071c9eca5bb7d7084337956a8
+    - role: last_frame
+      path: scenes/sc01/shots/sh130/keyframes/last-frame-v1.png
+      sha256: 9c1631324a3b35e70bfe41b7bd770cee3fe56271c8720a04f7d6a4a5bf93302f
+idempotency_key: bfaad61fd43cf21125e6431a2ab790194caf4d280e12b2ec7de358283749b932
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796501215-ESxolkl8Wj1xbrlOPmuw
+  submitted_at: 2026-12-05T20:07:08Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796501215-ESxolkl8Wj1xbrlOPmuw
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh130/takes/t010/output-1.mp4
+    sha256: 82396e12a86750b96197e57d23977d7c749bb6b5ae67c3ca73f73b76cea2dd5a
+    bytes: 2018455
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

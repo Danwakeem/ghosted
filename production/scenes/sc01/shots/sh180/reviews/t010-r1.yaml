@@ -1,0 +1,56 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t010-r1
+shot: sc01-sh180
+take: t010
+spec_version: 4
+spec_sha256: a0803771017135c098ebb80a795357ad7e35cb3f0d5c48be8de802723f68fd98
+media:
+  - path: scenes/sc01/shots/sh180/takes/t010/output-1.mp4
+    sha256: c32afc2e602fd5a518d17ff6ad9e26161f08a1b98531c6d65d90a13880ea7400
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T20:08:42Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Kathy holds Date 1's shirt collar and pulls him.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: Date 1 turns his head toward the closet once.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Both move toward the couch.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

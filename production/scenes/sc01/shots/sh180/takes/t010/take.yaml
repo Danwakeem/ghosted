@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t010
+target:
+  kind: shot
+  shot: sc01-sh180
+  dir: scenes/sc01/shots/sh180
+attempt: 1
+status: completed
+created_at: 2026-12-05T20:06:37Z
+updated_at: 2026-12-05T20:07:54Z
+spec_version: 4
+spec_sha256: a0803771017135c098ebb80a795357ad7e35cb3f0d5c48be8de802723f68fd98
+spec_approval: R-0097
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. From the very first frame the woman's fingers are hooked into the back of the standing man's shirt collar, gripping the collar fabric, not his jaw or face. Right away, within the first second, she tugs him by the collar back down onto the couch, the shirt collar visibly pulling as he goes, and he sits down reluctantly at the center-right of the couch. On the way down, with his eyes open, he glances once over his shoulder past her toward screen right, at the off-screen closet; then, seated, he looks up at her. She stays standing beside the couch's right end, by the lamp, her other hand on her hip. Both stay fully in frame the whole time. As she tugs she speaks quietly, breezily, with small, closed-lip mouth movements only: no teeth, no wide mouth. Her face is otherwise completely still, deadpan and unbothered: eyes open under heavy half-lowered lids, with at most one slow, deadpan blink, never shut for long; brows relaxed; mouth corners relaxed; no smile, no grimace. Both end still, mouths closed, exactly as in the final image. The lamp, couch, pillow and throw stay perfectly still. DEADPAN light: warm, even lamp light, no blue. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: last_frame
+      path: scenes/sc01/shots/sh180/keyframes/last-frame-v2.png
+      sha256: e9443b9ef040b1905b83302297f08a1fb1ab59ae3b52938e4fe236ed8d2ca41b
+    - role: first_frame
+      path: scenes/sc01/shots/sh180/keyframes/first-frame-v4-2.png
+      sha256: 7f81bddd5370d05b2b791e5c78aceb4ac4335a27e55dbb6fe8d923e084cb9da0
+idempotency_key: 26dd075062002cba957865d08a8ebef9d75e5e20b4bfb125e9bd302d5556a9b6
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796501197-P2BfQKdZBLJ5yezV3Lww
+  submitted_at: 2026-12-05T20:06:55Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796501197-P2BfQKdZBLJ5yezV3Lww
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh180/takes/t010/output-1.mp4
+    sha256: c32afc2e602fd5a518d17ff6ad9e26161f08a1b98531c6d65d90a13880ea7400
+    bytes: 3611072
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null
