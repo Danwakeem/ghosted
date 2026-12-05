@@ -1,0 +1,69 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh140
+take: t004
+spec_version: 1
+spec_sha256: b989abeacaa588c03e554b09f043a051f9b9717ed8027e758e2242667d825cb2
+media:
+  - path: scenes/sc01/shots/sh140/takes/t004/output-1.mp4
+    sha256: 48978d33b17f426a442fb504da276bfc3e92ccbd11d82539715454f4c60454d8
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T13:11:36Z
+methods: [take-record, ffprobe, contact-sheet-8fps, ffmpeg-eye-and-mouth-crops, canonical-assets, adjacent-footage-and-keyframes]
+evidence:
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t004/contact-sheet.png
+    note: Full-frame lighting, framing and expression overview.
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t004/roll-every3-0-30.png
+    note: Every third source frame (zero-based) through the upward roll.
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t004/face-native-28-58.png
+    note: Consecutive 24 fps face crops through the mouth opening and return.
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t004/next-sh150-t002-f0.png
+    note: Approved following shot opens warm with Kathy by the bathroom looking left, Greg's cold light confined to the couch side.
+criteria:
+  - id: AC1
+    criterion: Kathy's face is centered in a close-up in warm light.
+    result: pass
+    evidence: "Frame 0 matches the warm centered close-up key, and the face, soft amber lamp and pink door remain framed throughout. No blue carryover or fade within the take."
+  - id: AC2
+    criterion: She rolls her eyes.
+    result: pass
+    evidence: "Frames 0–6 start half-lidded; f9 (~0.38 s) pupils start up and to screen right, f15–30 ride high, then descend through f34–45 (~1.42–1.88 s). The up-and-back reads as an eye roll, eyes open."
+  - id: AC3
+    criterion: Her mouth moves for one short line.
+    result: fail
+    evidence: "Under D-0020 this is a still, deadpan base with small closed-lip motion, not audible or exact speech. F33–48 (~1.38–2.00 s) visibly expose the teeth and open the jaw, widest around f39–43; the mouth returns flat at f49 (~2.04 s). Not a clean base as delivered."
+checks:
+  identity:
+    result: pass
+    note: "Canonical Kathy face, rosy cheeks and heavy resting lids; Date 1 wavy hair, hoops and red straps match. Temporary lid lift is motivated by the roll."
+  action:
+    result: fail
+    note: "Eye roll works and there is no clear smile; a sustained open, toothy mouth replaces the restrained deadpan base during the return."
+  visual_consistency:
+    result: pass
+    note: "Warm even matte clay and sculpted hair consistent with the snap-back key and style guide."
+  camera:
+    result: pass
+    note: "Centered locked-off close-up; blurred lamp, foliage and door hardware stay registered."
+  object_permanence:
+    result: pass
+    note: "Hoops and visible background props persist."
+  timing:
+    result: pass
+    note: "4.042 s, 1280x720, 24 fps, silent. For repaired picture, test [0.000, 2.750) to retain the eye roll plus ~0.7 s of neutral hold at current pacing. A 2 s head trim still includes the tooth exposure and loses the fully closed reset."
+  continuity:
+    result: uncertain
+    note: "Unapproved sh130 t006 and its last key show cold room, red dress and leftward gaze; t004 starts warm on the matching outfit, so the intended hard cut is plausible. Approved sh150 t002 f0 and its first key return to the warm wide with Kathy at the bathroom. Final incoming cut not established."
+findings:
+  - severity: blocking
+    at_s: 1.375
+    description: "Retain the eye roll and quiet brows, but replace the sustained teeth/jaw opening on f33–48 with a neutral, nearly closed base. A trim alone cannot retain the return of the eyes without the opening. Review the revised base before lip-sync."
+limitations:
+  - "Frame-based visual review by GPT-6.2 Sol; no video-analysis model or real-time cut playback available. Native frames cover the mouth failure; 8 fps sampling elsewhere does not establish exact cadence or every brief blink."
+  - "Silent by design. No dialogue, phoneme accuracy or final lip-sync result judged; no owner read was timed against this window."
+confidence: high
+recommendation: revise
+summary: "The warm snap-back and eye roll work. Visible teeth and jaw opening from ~1.38 to 2.00 s fail the D-0020 base requirement. Preserve the roll and aim for roughly 2.75 s after repair."

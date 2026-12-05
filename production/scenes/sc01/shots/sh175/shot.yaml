@@ -27,11 +27,11 @@ spec:
       end_s: 2.5
     - order: 3
       who: date-1
-      action: "He lands on his feet beside the floor lamp, just right of it in front of the closed front door, hunched and staring screen right toward the closet; the pillow drops onto the couch seat."
+      action: "He lands on his feet in front of the couch's right end, LEFT of the floor lamp (D-0021), hunched and staring screen right toward the closet; the pillow drops back onto the couch seat at its right end."
       start_s: 2.5
       end_s: 4
   camera:
-    framing: "MS, the couch setup at the lamp end: the couch's right end with the cream pillow at left, the lit floor lamp center, the closed front door at right; wide enough to hold him seated and then standing, head to knees"
+    framing: "MS, the warm couch setup (the same camera as sc01-sh060 v2, the warm couch clean plate): dresser and couch at left and center, the window behind, the lit floor lamp right of center, the front door's edge at the right frame edge; wide enough to hold him seated and then standing, head to shoes"
     angle: eye level, straight-on
     movement: locked off
   lighting: "SNAP-BACK / DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. No blue: Greg is shut in the closet and unseen."
@@ -40,14 +40,14 @@ spec:
       path: scenes/sc01/shots/sh175/keyframes/first-frame-v1.png
       sha256: 5ee523bea5e84db63cc29c6e348bf949330b8def18bc1f187a612d9ebb19272a
     - role: last_frame
-      path: scenes/sc01/shots/sh175/keyframes/last-frame-v1.png
-      sha256: 228023de5b009667ea89bbcf4bd76c60d0e52f2e213652de6b33b73a8649d1ae
+      path: scenes/sc01/shots/sh175/keyframes/last-frame-v1-2.png
+      sha256: f194758f676459ee9dd1f9e9f4e607c0054c2c8c6e43260515ebfa7806e81cd6
   references: []
   continuity:
     - "Out of sc01-sh170 (1.17 close-up): same seated pose at the couch's lamp end (center-right, D-0018), same pale replacement-face tone, eyes wide, both hands on the cream pillow."
     - "Position (D-0018 as amended by D-0019): seated center-right through 1.17, standing from this shot on."
-    - "End pose matches sc01-sh180's first frame (keyframes/first-frame-v1.png): Date 1 standing just right of the floor lamp, in front of the closed front door (hinged on the right, D-0015), hunched, hands empty, looking screen right toward the closet. Kathy is not in this frame; she enters 1.18 already at his left."
-    - The pillow ends on the couch seat (1.18's first frame shows the cream pillow on the couch).
+    - "End pose (D-0021): Date 1 standing in front of the couch's right end, LEFT of the floor lamp (the lamp at his right, as in 1.17's close-up), hunched, hands empty, looking screen right toward the closet. sc01-sh180 v2 opens on these exact pixels (same camera) with Kathy added at his right, coming from the closet side."
+    - The pillow ends upright on the couch seat at its right end, its resting place (1.18's frames show it there).
     - "The closet is off screen at right; only its rattle is heard (the eyeline screen right sells it)."
     - "Placement after 1.17 is the director's (D-0019); the owner may move the shot to the slam in 1.16."
   acceptance:
@@ -56,7 +56,7 @@ spec:
     - id: AC2
       criterion: "He jumps up off the couch; the pillow leaves his hands in mid-air."
     - id: AC3
-      criterion: In the last frame he stands just right of the floor lamp in front of the closed front door, hunched, hands empty, looking screen right, matching sc01-sh180's first frame.
+      criterion: "In the last frame he stands in front of the couch's right end, left of the floor lamp, hunched, hands empty, looking screen right, matching sc01-sh180's first frame (D-0021)."
     - id: AC4
       criterion: The pillow is on the couch seat (or at rest, not in the air) in the last frame.
     - id: AC5
@@ -64,7 +64,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009); no dialogue. FIRST + LAST FRAME: the start pose continues 1.17 seated, and the end pose must land exactly on 1.18's first frame (D-0016: Seedance lands very close to the last frame, so it must show the exact standing instant; avoid hold instructions, make holds in the edit). Cinematographer makes both frames from the couch setup and sh180's first frame. Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, as planned: the seated start continues 1.17 and the standing end must land on 1.18. Both frames are codex edits of the warm couch clean plate (inbox/sc01-plate-couch-warm, the base of sh060 v2), composited back onto that plate through a difference mask, so the couch, lamp, window and door are pixel-identical in both frames and the camera is the same as sh060's. First: Date 1 seated at the couch's lamp end (D-0018), the pale replacement-face tone of sc01-sh170, both hands clutching the cream pillow to his chest, shoulders up mid-flinch, eyes glancing hard to screen right. Last (end instant): the pillow at rest on the couch seat near the right end; Date 1 standing just right of the lamp's pole and base, in front of the front door's edge at frame right, hunched, knees bent, arms hanging, hands empty, head and eyes to screen right, mouth closed, the same pose as sc01-sh180's first frame. Prompt: a rattle startles him, he jumps up with arms flung up, the pillow flies out of his hands and drops onto the seat, he lands beside the lamp. The lamp and furniture stay still. Frames: codex-still jobs sc01-sh175-first-v1 and sc01-sh175-last-v1 (prompts keyframes/prompt-first-frame.md and prompt-last-frame.md; prompts/ is not writable for the cinematographer). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons: flinch in the first 0.5 s, the leap by 1 s, the pillow onto the seat, the landing just right of the lamp as the exact end instant; he passes in front of the lamp without touching it (it stands between his seat and his landing spot); furniture still; DEADPAN warm light, no blue. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009); the rattle is an editor sound note. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009); no dialogue. FIRST + LAST FRAME: the start pose continues 1.17 seated, and the end pose must land exactly on 1.18's first frame (D-0016: Seedance lands very close to the last frame, so it must show the exact standing instant; avoid hold instructions, make holds in the edit). Cinematographer makes both frames from the couch setup and sh180's first frame. Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, as planned: the seated start continues 1.17 and the standing end must land on 1.18. Both frames are codex edits of the warm couch clean plate (inbox/sc01-plate-couch-warm, the base of sh060 v2), composited back onto that plate through a difference mask, so the couch, lamp, window and door are pixel-identical in both frames and the camera is the same as sh060's. First: Date 1 seated at the couch's lamp end (D-0018), the pale replacement-face tone of sc01-sh170, both hands clutching the cream pillow to his chest, shoulders up mid-flinch, eyes glancing hard to screen right. Last (end instant), redrawn for D-0021 (keyframes/last-frame-v1-2.png): the pillow upright on the seat at the couch's right end (its resting place); Date 1 standing in front of the couch's right armrest, LEFT of the lamp (the lamp at his right, as in 1.17's close-up), hunched, knees bent, arms hanging, hands empty, head and eyes to screen right, mouth closed. Only his silhouette is pasted onto the plate, using an Apple Vision foreground mask of codex-still job sc01-sh175-last-v2 (prompt keyframes/prompt-last-frame-v2.md), so the couch arm behind his legs and the lamp are the plate's pixels. sc01-sh180 v2 starts on this exact frame. Prompt: a rattle startles him, he jumps up with arms flung up, the pillow flies out of his hands and drops onto the seat, he lands in front of the couch's right end, left of the lamp, without touching it. The superseded v1 end frame (right of the lamp) is kept for the record only. The lamp and furniture stay still. Frames: codex-still jobs sc01-sh175-first-v1 and sc01-sh175-last-v1 (prompts keyframes/prompt-first-frame.md and prompt-last-frame.md; prompts/ is not writable for the cinematographer). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons: flinch in the first 0.5 s, the leap by 1 s, the pillow onto the seat, the landing as the exact end instant (v1 text, before D-0021: just right of the lamp; now left of it, in front of the couch); furniture still; DEADPAN warm light, no blue. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009); the rattle is an editor sound note. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Closet rattle (off screen, at the start); a high yelp from Date 1 as he jumps; the soft thump of the pillow landing.
     COVERAGE (agreed, D-0012 item 13): about 2 s on screen: generate 4 s (Seedance's minimum) and trim to about 2 s in the edit (the jump and the landing), about $0.32 extra per attempt on seedance-2.5-flash.

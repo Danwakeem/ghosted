@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh130
 scene: sc01
-spec_version: 1
+spec_version: 2
 spec:
   title: Kathy steps out in the red dress and sees Greg
   purpose: Kathy's reveal in her date outfit, and the suspense of whether she'll finally be scared. (script shot 1.13)
@@ -64,11 +64,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: in-review
-  spec_approval: R-0064
+  status: revision
+  spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: null
+  revision_note: "Owner chose new attempts: door edge still jumps at 0.9 s in t006"
   history:
     - at: 2026-12-05T02:01:14Z
       from: planned
@@ -100,3 +100,8 @@ state:
       to: in-review
       by: studio
       note: take t002 is ready for review
+    - at: 2026-12-05T13:27:07Z
+      from: in-review
+      to: revision
+      by: agent
+      note: "spec v2: Owner chose new attempts: door edge still jumps at 0.9 s in t006"

@@ -1,0 +1,83 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh160
+take: t004
+spec_version: 1
+spec_sha256: 02d8f979af210051f73238b8ded894f230156d8191a49325c3cb5e22c077b4a0
+media:
+  - path: scenes/sc01/shots/sh160/takes/t004/output-1.mp4
+    sha256: 3ff4c080c5bd85733e03e3ab39d90012a58ecdd5bfd3abfaa943fc5aea53031b
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T13:11:36Z
+methods: [take-record, ffprobe, contact-sheet-8fps, ffmpeg-face-and-shove-crops, ffmpeg-native-closure, canonical-assets, adjacent-footage-and-keyframes]
+evidence:
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/contact-sheet.png
+    note: Whole-shot staging and end state.
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/shove-every3-0-24.png
+    note: Two-handed contact and release, every third native frame from f0.
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/face-native-every3-0-48.png
+    note: Face crops at every third source frame; early open-jaw and tooth shapes.
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/panels-native-55-70.png
+    note: Consecutive source frames showing both panels through the slam and immediate settle.
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/closure-native-49-80.png
+    note: Consecutive 24 fps detail through the closure and the start of the blue spill.
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/tail-every4-80-120.png
+    note: Tail samples through final frame, including the proposed 4 s out.
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/next-sh170-t002-f0.png
+    note: Approved warm reaction close-up, closet out of frame.
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t004/later-sh190-t002-f0.png
+    note: Approved later wide shows closet shut with blue through the slats.
+criteria:
+  - id: AC1
+    criterion: Greg ends fully inside the closet.
+    result: pass
+    evidence: "F0–12 Kathy presses him back from the threshold; he is framed inside behind the panel plane at f57–58 and wholly occluded at f59 (~2.46 s). No part emerges through f120; blue leaks through the closed slats. Interior occupancy after closure is inferred."
+  - id: AC2
+    criterion: Kathy closes the closet door.
+    result: pass
+    evidence: "F49–56 she reaches across both leaves; both swing inward in f57–58 and meet at f59. Her palm lands on the closed panel. The remaining gap and her body pose snap to closure over one source frame."
+  - id: AC3
+    criterion: The door shakes once, then is still in the last frame.
+    result: fail
+    evidence: "F59–64 (~2.46–2.67 s) show contact and a small one-direction settling shift (center seam about 4 px left from f59–60 to f61–64), not a distinct post-slam shake. Slats and knobs hold thereafter; the emerging blue glow is light, not panel motion. Still at f95 (trim) and f120 (source)."
+checks:
+  identity:
+    result: pass
+    note: "Kathy's red slip, waves and hoops match Date 1 red v1; Greg's ink-black silhouette, drooping red eyes, bun and cyan rim match Greg v1 sulk. Kathy's expression is a performance issue, not an identity change."
+  action:
+    result: fail
+    note: "Final two-handed push is legible despite little travel; clutch-free release and hand-led closure work. F6–15 show open jaw/teeth during the push; f30–42 add toothy or rounded open shapes. Heavy lids alone do not make this the restrained D-0020 deadpan base. No distinct shake after the slam."
+  visual_consistency:
+    result: pass
+    note: "Warm clay set and localized cold on Greg carry into the slats. Closet, notes and fridge match the approved apartment layout and shot keys."
+  camera:
+    result: pass
+    note: "Locked, straight-on. Entry door jamb, notes and fridge do not shift with the slam."
+  object_permanence:
+    result: pass
+    note: "Both louvered leaves and their hardware remain recognizable through closure; no readable loss of Greg before door occlusion."
+  timing:
+    result: pass
+    note: "5.042 s, 1280x720, 24 fps, silent. [0.000, 4.000) (f0–95) covers push, closure at 2.46 s and ~1.5 s for the rattle/hold. Closure is earlier than the v1 action window; confirm the final recorded read fits the early closure in the lip-sync edit."
+  continuity:
+    result: uncertain
+    note: "sh155 has no approved take; v2 last key has Kathy holding shrunk Greg in front of a still-shut closet, whereas sh160 first key starts hands on torso with closet already open. A cut clearly advancing the action may work; the actual incoming transition is unverified. Approved sh170 t002 and its first key match the warm reaction cut but cannot show closet state. Approved sh190 t002 starts with compatible closed, blue-lit slats."
+findings:
+  - severity: blocking
+    at_s: 0.25
+    description: "Wide jaw and visible teeth during the shove, then renewed open shapes before closure, fail the D-0020 base. Keep the shove and world staging, but keep Kathy's mouth close to neutral until the owner-voice lip-sync pass."
+  - severity: blocking
+    at_s: 2.54
+    description: "AC3 requires a visible shake then stillness; the source has a small seating shift but no readable separate rattle. The generated take need not supply it: a brief, localized shake of the panels against the locked jamb plus a distinct rattle SFX could sell the beat, followed by stillness. Sound alone or a generic whole-frame shake would not demonstrate that the doors shook. Re-review the finished cue; any sound-only waiver is an owner decision."
+  - severity: minor
+    at_s: 2.458
+    description: "Both leaves clearly start swinging but the last gap jumps shut in one frame. Check how abrupt the final pose change reads at speed with the slam sound."
+limitations:
+  - "Frame-based review by GPT-6.2 Sol; no video-analysis model or real-time edited playback available. Native closure frames resolve the visible slam/settle, not subpixel motion. Exact palm/finger contacts and small note lettering are not fully verified."
+  - "No approved lead-in; the closed-to-open jump is judged against its keyframe only. Final voice, lip-sync, rattle sound and edit shake do not exist in the reviewed take and were not assessed."
+confidence: high
+recommendation: revise
+summary: "Shove and closure work; preserve [0, 4) as the timing target. Fix the toothy mouth base and make the single visual rattle readable in the edit with a localized panel shake plus sound, or have the owner explicitly waive the visual criterion."

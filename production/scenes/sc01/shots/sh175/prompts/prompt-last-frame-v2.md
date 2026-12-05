@@ -1,0 +1,9 @@
+Edit, 16:9 landscape claymation still. Last frame of GHOSTED shot 1.17b (sc01-sh175), v2 (D-0021): Date 1 has leapt up and landed, LEFT of the lamp, in front of the couch.
+
+Image 1 is the frame to edit: the empty couch setup, warm lamp light. Change NOTHING in the set: the mustard couch, the rust throw, the window, the curtains, the dresser, the lit floor lamp (it stays exactly where it is, at the right), the edge of the front door, the coffee table, the rug and the floor stay exactly as in image 1. Same camera, same crop, same warm light.
+
+ADD:
+1. The cream throw pillow lies tossed on the couch seat near its right end, slightly askew, at rest.
+2. DATE 1 (image 2 is his design; image 3 is his pale face and look in this scene) STANDING on the floor in FRONT of the couch's right end, between the couch's right armrest and the floor lamp, the lamp to his RIGHT (screen right) and a little behind him, not overlapping him. Full figure from head to shoes, feet planted on the floor just in front of the couch, at true scale with the couch (his belt a little above the couch's seat, his head below the bottom of the lampshade). Pose: hunched, shoulders up, knees a little bent, arms hanging tense at his sides, hands EMPTY, body three-quarter toward screen right, head and wide eyes turned hard to screen RIGHT (toward the off-screen closet), mouth closed in a tight nervous line. Pale, chalky off-white face, white as a sheet, as in image 3. Neat brown side-parted hair, slightly mussed, forest green button-up tucked into khakis, brown belt, brown shoes. Natural anatomy, four or five clay fingers per hand.
+
+Nobody else. DEADPAN light: warm, even lamp light (#FFC77A), soft short shadows. No blue light, no creature. Handmade matte claymation, visible thumbprints and tool marks, shallow macro depth of field. No text.

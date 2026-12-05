@@ -28,20 +28,21 @@ spec:
       start_s: 1
       end_s: 3
   camera:
-    framing: "MS, couch: Kathy rising beside seated Date 1"
+    framing: "MS, the warm couch setup (the warm couch clean plate): Kathy already halfway up from the couch's left end, beside Date 1 seated center-right"
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes:
-    - role: first_frame
-      path: scenes/sc01/shots/sh050/keyframes/first-frame-v2.png
-      sha256: cf2f6f9f14d4ba788b6d0981c2182f35687c1179b0ebeea63bc6ce9034fc0bef
     - role: last_frame
       path: scenes/sc01/shots/sh050/keyframes/last-frame-v2.png
       sha256: 928593bc88ac5d5b0cf1b43cfc11fef5adc459297fa344cec448c9237f1837a0
+    - role: first_frame
+      path: scenes/sc01/shots/sh050/keyframes/first-frame-v3.png
+      sha256: dce88a9133ed9096b43c90f40ddf75f9fba3626369ec3e7c91f1a741760bee87
   references: []
   continuity:
     - Continues from sc01-sh040 on the couch.
+    - "Spec v3 (D-0021): the shot opens with Kathy already halfway up from the couch's LEFT end (hips off the seat, left hand pushing off the armrest, right hand on her knee), eyes OPEN under heavy lids, looking back at Date 1 (center-right, D-0018). Her eyes stay open through the rise; three takes closed them."
     - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
     - "Screen direction: she exits screen right toward the bathroom door (far right of the set) in sc01-sh055."
     - Her line may run over the cut into sc01-sh055.
@@ -57,7 +58,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line; guide track only. Cinematographer: FIRST + LAST FRAME, because where she ends up matters. Spec v2 (D-0018): first: Date 1 sitting up CENTER-RIGHT (just left of the cream pillow, the end nearest the lamp), smiling at her; Kathy rising from the LEFT end by the throw, glancing back at him, deadpan, mouth closed. Last (the end instant, D-0016): Kathy standing at frame LEFT, in front of the couch's left arm and the dresser, body three-quarter to camera and screen right, hand on hip, other hand empty (no bag), glancing back at him, deadpan, mouth closed; Date 1 identical, center-right. Both frames are composites onto the empty couch plate (inbox/sc01-plate-couch-warm), and the last frame changes only Kathy. If the lips fight the fixed last frame, fall back to first-frame-only. Frames v1-2 (owner note on R-0042): Kathy's face in both frames is her canonical deadpan (heavy half-lowered lids, flat closed mouth, round rosy face, no lashes or eyeliner); only her head was replaced. The flirtiness lives in her pose and glance, and the prompt must not ask for a smile. Animator, spec v2 (2026-12-04): prompt prompts/t002.md. D-0018 positions (she rises from the LEFT end, Date 1 center-right); deadpan, no smile (owner note on R-0042); line starts within the first second and ends by 4 s because the last frame's mouth is closed. Run: --resolution 720p --duration 5 --param generate_audio=true. Audio ON (D-0017): guide track only, muted in the edit; same Flash price with or without audio. Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line; guide track only. Cinematographer, spec v3 (D-0021): new FIRST frame keyframes/first-frame-v3.png; the last frame (last-frame-v2.png) is unchanged. Kathy is already halfway up from the couch's left end, hips clear of the seat, left hand pushing off the armrest, right hand on her right knee, head turned to Date 1 with her eyes OPEN (heavy deadpan lids, pupils clearly visible), flat closed mouth. Date 1, the couch and the rest are first-frame-v2's pixels; only Kathy's zone (the couch's left half) comes from codex-still job sc01-sh050-first-v4 (prompt keyframes/prompt-first-frame-v3.md), composited through a difference mask. Prompt: she finishes standing in the first second with her eyes open the whole time (say 'eyes stay open, no blink'), then the line. Earlier notes follow. Cinematographer: FIRST + LAST FRAME, because where she ends up matters. Spec v2 (D-0018): first: Date 1 sitting up CENTER-RIGHT (just left of the cream pillow, the end nearest the lamp), smiling at her; Kathy rising from the LEFT end by the throw, glancing back at him, deadpan, mouth closed. Last (the end instant, D-0016): Kathy standing at frame LEFT, in front of the couch's left arm and the dresser, body three-quarter to camera and screen right, hand on hip, other hand empty (no bag), glancing back at him, deadpan, mouth closed; Date 1 identical, center-right. Both frames are composites onto the empty couch plate (inbox/sc01-plate-couch-warm), and the last frame changes only Kathy. If the lips fight the fixed last frame, fall back to first-frame-only. Frames v1-2 (owner note on R-0042): Kathy's face in both frames is her canonical deadpan (heavy half-lowered lids, flat closed mouth, round rosy face, no lashes or eyeliner); only her head was replaced. The flirtiness lives in her pose and glance, and the prompt must not ask for a smile. Animator, spec v2 (2026-12-04): prompt prompts/t002.md. D-0018 positions (she rises from the LEFT end, Date 1 center-right); deadpan, no smile (owner note on R-0042); line starts within the first second and ends by 4 s because the last frame's mouth is closed. Run: --resolution 720p --duration 5 --param generate_audio=true. Audio ON (D-0017): guide track only, muted in the edit; same Flash price with or without audio. Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (a little flirty): "Gonna slip into something. Don't get scared of anything."
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.

@@ -12,49 +12,64 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T13:11:36Z
-methods: [pending]
-evidence: []
+methods: [take-record, ffprobe, contact-sheet-8fps, ffmpeg-native-entry-and-crops, ffmpeg-ssim, canonical-assets, adjacent-footage-and-keyframes]
+evidence:
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t006/contact-sheet.png
+    note: Full-shot overview of staging and hold.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t006/entry-native-0-29.png
+    note: Consecutive 24 fps entry frames, numbered from zero.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t006/door-detail-0-18-21-22-24-30-40-71.png
+    note: Native-size door crops at the listed source frame indices, row-wise.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t006/settle-every3-27-72.png
+    note: Every third native frame from 27 through 72.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t006/prev-sh120-t002-f96.png
+    note: Approved incoming take's final picture frame.
 criteria:
   - id: AC1
     criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 21–71: fitted red slip, thin shoulder straps, gold hoops and long loose waves; both hoops readable once she clears the jamb."
   - id: AC2
     criterion: She steps out of the bathroom doorway and stops.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frame 0 empty; by 21–30 (~0.88–1.25 s) she crosses the threshold; both feet are planted by ~frame 39 (1.63 s), then she holds."
   - id: AC3
     criterion: Her face stays still with half-lowered eyelids.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Visible face in frames 10–71: heavy lids over open eyes, closed flat mouth and no smile or grimace. Head/eyes settle into the look without a change in expression."
   - id: AC4
     criterion: She looks toward screen left.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "At frame 18 (0.75 s) the visible pupil is leftward; after she clears the jamb both pupils are left of center and hold screen left through frame 71. No readable glance right or back to camera in the inspected sequence."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Rosy rounded clay face and heavy lids match canonical Kathy v1; dress, heels, hoops and wavy hair match Date 1 red v1."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "The entrance, plant and deadpan leftward hold read clearly."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Dark blue kitchenette and warm bathroom rim/spill match the scare-side key and incoming footage; matte clay finish holds."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked straight-on doorway view. Jamb, table, chair, fridge and sink stay registered."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "The brass knob remains round and distinct until Kathy occludes it (~f30–33). But f18 vs f21–24 shows the lower free edge jumping left and up, making the edge slant while its top and knob barely move. It is visible beside her before occlusion; not a rigid swing or camera shift."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "4.042 s, 1280x720, 24 fps, no audio. Recommend [0.000, 3.000) (f0–71) for a repaired picture: retains matching empty start, step and over a second of held look."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: fail
+    note: "Approved sh120 t002 f96 to t006 f0 matches the open door, knobs/jamb and spill (whole-frame SSIM 0.983450). That carried door deforms on entry. sh140 has no approved take; its first key and candidate support the intended hard snap to warm and matching wardrobe."
+findings:
+  - severity: blocking
+    at_s: 0.875
+    description: "The highlighted door changes shape as Kathy comes through. Against f18, the lower free edge is roughly 40 px farther left in f21–24, while the upper edge and round knob scarcely move. Preserve the incoming rigid door plate and mask Kathy in front only where she actually overlaps it. Keep this eyeline and performance."
+limitations:
+  - "GPT-6.2 Sol inspected stills; no video-analysis model or real-time cut playback available. Native frames cover the door transition; 8 fps elsewhere can miss brief shifts, finger details or small set text."
+  - "The couch is offscreen; screen direction is visible, exact point of regard is inferred from staging. Outgoing seam was checked against a key and unapproved candidate, not locked footage."
+confidence: high
+recommendation: revise
+summary: "All four formal criteria pass. The eyeline and round knob are fixed, but the lower door edge still visibly jumps and slants. Repair the door while preserving the 0–3 s window."
