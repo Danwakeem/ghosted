@@ -22,8 +22,14 @@ spec:
     framing: MS, bathroom door
     angle: slightly low
     movement: slow push-in on the bathroom door
-  lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Backlight from inside the bathroom."
-  keyframes: []
+  lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Backlight from inside the bathroom is WARM (#FFC77A, a vanity bulb): the only warm light in the frame."
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh120/keyframes/first-frame-v1.png
+      sha256: 0020f13726d5657516d8079eec956f780e7de64588f9f5d3a78c3d67d402d6ef
+    - role: last_frame
+      path: scenes/sc01/shots/sh120/keyframes/last-frame-v1.png
+      sha256: 4f24563f729b82e9eebbf82c47041fb7982647c071c9eca5bb7d7084337956a8
   references: []
   continuity: [Same bathroom door Kathy closed in sc01-sh050.]
   acceptance:
@@ -36,9 +42,9 @@ spec:
     - id: AC4
       criterion: The camera moves slowly in.
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, because the door's swing and the warm light are the whole shot. First: MS, slightly low, the table and chairs soft in the foreground left, fridge and kitchenette behind, the pink bathroom door (hinged on its LEFT edge, knob on the right) closed but for a hair: a thin WARM sliver at the knob edge and a thin warm line on the floor; the rest of the room cold blue and dark (storyboard fix: the gap light is warm, not bluish). Last (end instant): the same view cropped about 10 percent tighter toward the door (the push-in's end), the door swung about a third open into the room toward camera, the warm-lit bathroom (vanity bulb) visible through the gap, a wedge of warm light on the floor, the doorway empty. COVERAGE: when sh120 and sh130 are generated as one clip, use this first frame and sc01-sh130's last frame (sh130's first frame is this shot's last frame, the same file). Frames: codex-still jobs sc01-sh120-first-b3v2 (an edit of the open-door frame, so the two register) and sc01-sh120-last-b3v1, last frame cropped 1505x847 at 167,47 before scaling (prompts in keyframes/)."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Hum holds, creak.
     COVERAGE (agreed, D-0012 item 13): generated together with sc01-sh130 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash.
@@ -47,7 +53,7 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: storyboarded
+  status: keyframes-ready
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -58,3 +64,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T03:53:37Z
+      from: storyboarded
+      to: keyframes-ready
+      by: agent
+      note: Batch 3 keyframes attached (cinematographer)

@@ -49,7 +49,13 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: Night (lights out, dark room, city dots in the window) running to DEADPAN morning light.
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh190/keyframes/first-frame-v1.png
+      sha256: f25d4f5f80e2539da9b59301ffe6e96d001507495c0efb2d260424320b65f9b7
+    - role: last_frame
+      path: scenes/sc01/shots/sh190/keyframes/last-frame-v1.png
+      sha256: 5f177da7e0f1a9cf687a539ff7242012c9e7ae0574b713d62bd09600ae2aeba9
   references: []
   continuity:
     - "ANCHOR FRAME: identical framing, set layout and lighting to sc01-sh010 (the anchor wide, also used in sc01-sh190, sc03-sh010, sc03-sh070, sc05-sh010, sc06-sh050); start from sc01-sh010's approved empty-set frame."
@@ -72,7 +78,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME: a time-lapse needs both ends of the light pinned, and the poses must not change. First: the anchor wide at night, lights out (lamp, dresser candle and kitchen light off), city dots in the window, the closed louvered closet glowing faint blue through its slats; Kathy asleep on her side in the bed, quilt to her shoulder, red strap at the shoulder; Date 1 bolt upright at the couch's lamp end (D-0018), clutching the cream pillow, eyes wide. Last (end instant): the same frame in morning light, warm sunbeams across the floor and rug, the closet glow gone, same poses, Date 1 now visibly a wreck (eye bags). Prompt: fast-motion night, closet doors rattling in bursts, then sunrise light sweeping across the room; the people barely move. Frames: codex-still job sc01-sh190-first-b3v1 (an edit of the anchor) and sc01-sh190-last-b3v1 (a relight of the first). They aren't composited onto the anchor, because the whole frame is relit; codex held the layout within a few px of sc01-sh010 (the couch is slightly smaller). Prompts in keyframes/."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Sped-up rattles; birdsong at the end.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh190-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
@@ -80,7 +86,7 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: storyboarded
+  status: keyframes-ready
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -91,3 +97,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T03:53:40Z
+      from: storyboarded
+      to: keyframes-ready
+      by: agent
+      note: Batch 3 keyframes attached (cinematographer)

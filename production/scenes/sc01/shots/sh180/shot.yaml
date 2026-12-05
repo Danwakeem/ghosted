@@ -61,7 +61,7 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: storyboarded
+  status: keyframes-ready
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -72,3 +72,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T03:53:39Z
+      from: storyboarded
+      to: keyframes-ready
+      by: agent
+      note: Batch 3 keyframes attached (cinematographer)

@@ -34,7 +34,13 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh150/keyframes/first-frame-v1.png
+      sha256: b32f6768996a9c4a06cd30695fc12aabccaa3f4f7e0e6a68e37027d81520bbb9
+    - role: last_frame
+      path: scenes/sc01/shots/sh150/keyframes/last-frame-v1.png
+      sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
   references: []
   continuity:
     - "Hard cut from the snap-back in sc01-sh140: the room is warm again; Greg is still in his scare shape."
@@ -53,7 +59,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. A hand gripping a small ear is high risk: make the last frame a keyframe of the grab (it also seeds sc01-sh155)."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. A hand gripping a small ear is high risk: make the last frame a keyframe of the grab (it also seeds sc01-sh155). Cinematographer: FIRST + LAST FRAME, for the ear grab. First: the anchor wide, warm, lamp on; Kathy just outside the open bathroom door at far right (red dress, heels, deadpan, facing screen left); Date 1 frozen at the couch's lamp end (D-0018) clutching the cream pillow; Greg in scare form risen up the wall behind the couch, claws spread, bun, one pointed ear on the right of his head, red eyes, his own blue rim light. Last (end instant): Kathy on the rug at the couch's right end beside the lamp, right arm up pinching Greg's ear, left hand on hip, deadpan; Greg's head pulled down and tilted, eyes squeezed; Date 1 and the rest identical. Compositing: the first frame is codex-still sc01-sh150-first-b3v1 laid onto the exact anchor through a difference mask. The right two thirds (door, closet, kitchen, bathroom) are the anchor's pixels, but the couch corner was redrawn: codex moved the couch, lamp and coffee table about 20 to 30 px left and resized them, and a clean-plate fit (sc01-sh150-plate-b3v1) failed because the plate drifted too. Against sc01-sh010 the couch and lamp sit slightly left. The last frame is sc01-sh150-last-b3v1 composited onto the first frame, so within the shot nothing moves but Kathy and Greg's head. Prompts in keyframes/."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Quick footsteps.
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
@@ -63,7 +69,7 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: storyboarded
+  status: keyframes-ready
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -74,3 +80,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T03:53:38Z
+      from: storyboarded
+      to: keyframes-ready
+      by: agent
+      note: Batch 3 keyframes attached (cinematographer)

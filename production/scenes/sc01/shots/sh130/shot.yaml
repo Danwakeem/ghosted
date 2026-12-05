@@ -30,7 +30,13 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg's cold light still fills the room."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh130/keyframes/first-frame-v1.png
+      sha256: 4f24563f729b82e9eebbf82c47041fb7982647c071c9eca5bb7d7084337956a8
+    - role: last_frame
+      path: scenes/sc01/shots/sh130/keyframes/last-frame-v1.png
+      sha256: 9c1631324a3b35e70bfe41b7bd770cee3fe56271c8720a04f7d6a4a5bf93302f
   references: []
   continuity:
     - "Continues from sc01-sh120: same doorway."
@@ -47,9 +53,9 @@ spec:
     - id: AC4
       criterion: She looks toward screen left.
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, because her reveal pose and eyeline are the point. First: the same file as sc01-sh120's last frame (the door a third open, warm-lit bathroom, nobody yet). Last (end instant): Kathy one step out in front of the open door, standing still, red slip dress, gold hoops, hair down, dark low heels, body three-quarter to camera, head and eyes turned to screen LEFT toward the couch (storyboard fix: not at the camera), canonical deadpan, mouth closed; warm bathroom rim on her hair and shoulders, cold blue room light on her front. Composited onto the first frame through a difference mask so the room doesn't drift. COVERAGE: for the combined sh120+sh130 clip, use sc01-sh120's first frame and this last frame. Frames: codex-still job sc01-sh130-last-b3v1 (prompt keyframes/prompt-last-frame.md)."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Silence.
     COVERAGE (agreed, D-0012 item 13): generated together with sc01-sh120 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash.
@@ -58,7 +64,7 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: storyboarded
+  status: keyframes-ready
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -69,3 +75,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T03:53:37Z
+      from: storyboarded
+      to: keyframes-ready
+      by: agent
+      note: Batch 3 keyframes attached (cinematographer)
