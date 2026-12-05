@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0034
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T00:49:11Z
+reason: "Review t004-r1: approve with trim 00:00:02:22-00:00:06:01 (1.5 s hold, then the fast entry; ends airborne). The full 6 s take has a 4.4 s frozen hold, so it is only usable trimmed (about 3.1 s on screen)."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh010 take t004 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh010
+  take: t004
+  spec_version: 2
+  spec_sha256: c0386a88922ac38f91720efd6f9b7e8932d85188dfd6cda2fe45bff0126ca309
+  media:
+    - path: scenes/sc01/shots/sh010/takes/t004/output-1.mp4
+      sha256: 3b15871af5248594801cd7a3f2929a041ee4fe7cc9361bf977a320cdaec27db4
+  review: scenes/sc01/shots/sh010/reviews/t004-r1.yaml
+  recommendation: approve
+  blocking_findings: 0
