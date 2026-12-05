@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t003
+target:
+  kind: shot
+  shot: sc01-sh090
+  dir: scenes/sc01/shots/sh090
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:19:22Z
+updated_at: 2026-12-05T12:19:22Z
+spec_version: 2
+spec_sha256: fe04c67cc5566e5e885a1b9bf0b0b609dabcdd10f8eba0219bb34217f26b7389
+spec_approval: R-0061
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the walnut dresser in cold blue light. Starting within the first half second, the top drawer slides straight out on its own, slowly, steadily and level, with no hands and nobody in frame, until it stands half open exactly as in the final image. Only the top drawer moves: the middle and bottom drawers and their knobs stay perfectly still and closed, as do the books, plant, candle jar and leaf shadows on the wall. Cold blue light from low right, long hard shadows, deep blacks, no warm light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte clay with tool marks."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh090/keyframes/first-frame-v1.png
+      sha256: c51ea6d4cdb8d9074e0d2086a3e506fcaec8f4b9065cad84fb49796e0f791abb
+    - role: last_frame
+      path: scenes/sc01/shots/sh090/keyframes/last-frame-v2.png
+      sha256: 9b6571664c43529ae7de9f19bd2dc4a83372c145807a4e46f83a48b95d2089ce
+idempotency_key: ab036658a46adedfdf3691f73a90068ace7a87f6f0db8cac6191ff3aaea6ca53
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

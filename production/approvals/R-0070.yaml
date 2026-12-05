@@ -1,0 +1,83 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0070
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:19:35Z
+reason: "Batch 3 (1.11-1.19). Prompt prompts/t001.md; take length in spec, trimmed in the edit. Dialogue guide track (D-0017)."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh180 \"'Let's just ignore it': she tugs him back to the couch\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh180
+  spec_version: 1
+  spec_sha256: 7c42bc1620d6d34c57a6e6d529ce6cc716d1ad240240926e26554a704e996b65
+  max_attempts: 3
+  budget_usd: 2
+  capability: image-to-video
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "'Let's just ignore it': she tugs him back to the couch"
+    purpose: "Kathy tries to rescue the date; he goes along, uneasy. (script shot 1.18)"
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: She says one line and takes Date 1 by the collar.
+        start_s: 0
+        end_s: 1.5
+      - order: 2
+        who: kathy
+        action: She tugs him toward the couch.
+        start_s: 1.5
+        end_s: 4
+      - order: 3
+        who: date-1
+        action: He glances back at the closet once and reluctantly goes along.
+        start_s: 2
+        end_s: 3
+    camera:
+      framing: MS, two-shot, Kathy and Date 1
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh180/keyframes/first-frame-v1.png
+        sha256: f0e4f310ca18f87ff2c553c2aaaa2e45a41f0520b9711333a26efaf07f81c26f
+    references: []
+    continuity:
+      - Closet shut and still (from sc01-sh160).
+      - "Date 1 is standing: he jumped up off the couch in fright in sc01-sh175 (1.17b, D-0019) and starts here where that shot ends, just right of the floor lamp in front of the front door, hunched, hands empty, looking screen right toward the closet. The cream pillow is back on the couch."
+    acceptance:
+      - id: AC1
+        criterion: Kathy holds Date 1's shirt collar and pulls him.
+      - id: AC2
+        criterion: Date 1 turns his head toward the closet once.
+      - id: AC3
+        criterion: Both move toward the couch.
+    strategy:
+      capability: image-to-video
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST FRAME ONLY: the tug back to the couch is loose movement and the end pose isn't a story point; a last frame would add risk to her lips and the walk. First: MS two-shot, left to right the couch's lamp end with the cream pillow, the lit floor lamp, Kathy, Date 1, the closed front door, the 'Please stop' note and the closet edge at right. Date 1 has got up from his spot at the lamp end (D-0018) and edged toward the front door, hunched, nervous; Kathy beside him, face clearly to camera, deadpan, mouth closed, her hand already on his shirt collar at the back of his neck (the 'takes him by the collar' beat is the first instant). Prompt: she says the line, tugs him screen left toward the couch, he glances back screen right at the closet once and goes along. Frame: codex-still job sc01-sh180-first-b3v1 (prompt keyframes/prompt-first-frame.md). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Line and tug start together right away; he glances back at the closet once. Run: --resolution 720p --param generate_audio=true (duration_s is the take length, 4 s). Audio ON (D-0017): quotes the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit; same Flash price with or without audio. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: "I told you. Come on, let's just ignore it."
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh180-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

@@ -1,0 +1,85 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0068
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:19:35Z
+reason: "Batch 3 (1.11-1.19). Prompt prompts/t001.md; take length in spec, trimmed in the edit. Dialogue guide track (D-0017)."
+amount_usd: 3
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh160 \"Into the closet: 'one evening, Greg!'\" (spec v1): up to 3 take(s), at most $3.00"
+subject:
+  shot: sc01-sh160
+  spec_version: 1
+  spec_sha256: 02d8f979af210051f73238b8ded894f230156d8191a49325c3cb5e22c077b4a0
+  max_attempts: 3
+  budget_usd: 3
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.8
+  spec:
+    title: "Into the closet: 'one evening, Greg!'"
+    purpose: Kathy locks the demon away, a routine she clearly does often. (script shot 1.16)
+    duration_s: 5
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+      - asset: greg
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: She shoves Greg into the closet.
+        start_s: 0
+        end_s: 1.5
+      - order: 2
+        who: kathy
+        action: She says one line at him.
+        start_s: 1.5
+        end_s: 3
+      - order: 3
+        who: kathy
+        action: "She slams the closet door; it rattles once, then goes still."
+        start_s: 3
+        end_s: 4
+    camera:
+      framing: MS, closet door
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh160/keyframes/first-frame-v1.png
+        sha256: 43fd5cf0a6394a6426d687934bff1d2306f8d240a1314e16b7d3fe367a553f1c
+      - role: last_frame
+        path: scenes/sc01/shots/sh160/keyframes/last-frame-v1.png
+        sha256: 8a36399521f782cdf7addb27763ff8f033d3e572b48fa5e507a58a4578a20e6c
+    references: []
+    continuity:
+      - "Continues sc01-sh155's drag; the closet stays shut through sc01-sh180 and rattles in sc01-sh190."
+    acceptance:
+      - id: AC1
+        criterion: Greg ends fully inside the closet.
+      - id: AC2
+        criterion: Kathy closes the closet door.
+      - id: AC3
+        criterion: The door shakes once, then is still in the last frame.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST + LAST FRAME, because the end state matters (Greg fully inside, the doors shut and still). First: MS straight-on at the closet, front door at left (hinges on its right edge, D-0015), sticky notes, louvered bifold doors folded open; Kathy (red dress, heels, deadpan, mouth closed) shoving the shrunken sulking Greg in with both palms. Last (end instant, after the single rattle): doors closed and still, a faint blue glow leaking through the slats and under the doors (it carries into sc01-sh190), Kathy beside them, right palm flat on the door, left hand on hip, deadpan, mouth closed. Prompt: shove, she says the line, she swings the doors shut, one rattle, still. Frames: codex-still jobs sc01-sh160-first-b3v1 and sc01-sh160-last-b3v1 (prompts in keyframes/). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. 5 s, not 4: shove, an 11-syllable line, the slam and one rattle must all finish before the closed-mouth last frame. Run: --resolution 720p --param generate_audio=true (duration_s is the take length, 5 s). Audio ON (D-0017): quotes the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit; same Flash price with or without audio. Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: "Just stay in this closet for *one* evening, Greg!" Slam, rattle.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh160-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 3

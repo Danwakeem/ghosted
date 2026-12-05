@@ -5,7 +5,7 @@ spec_version: 1
 spec:
   title: She drags Greg, flailing, to the closet
   purpose: Greg shrinks from monster to pest as she hauls him off. (script shot 1.15b)
-  duration_s: 3
+  duration_s: 4
   aspect_ratio: "16:9"
   characters:
     - asset: kathy-date1-red
@@ -59,7 +59,7 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Cinematographer: FIRST FRAME ONLY for now. First: the same file as sc01-sh150's last frame (matched cut: Kathy pinching the huge Greg's ear at the couch's lamp end, Date 1 frozen). The planned last frame (Kathy at the closed closet holding the shrunken, sulking Greg by the ear, her other hand on the closet knob, Date 1 unchanged; prompt keyframes/prompt-last-frame.md) wasn't made: the ChatGPT image quota ran out (codex-still job sc01-sh155-last-b3v1 failed, usage limit until 22:50). The drag ends on a cut to the closet MS (sc01-sh160), so the exact end pose matters less; prompt the walk screen right past the front door to the closet, and Greg shrinking to her height and flailing. If the first takes wander or Greg doesn't shrink, add the last frame from that prompt, composited onto this first frame, and switch to first-last-frame."
+    notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST FRAME ONLY for now. First: the same file as sc01-sh150's last frame (matched cut: Kathy pinching the huge Greg's ear at the couch's lamp end, Date 1 frozen). The planned last frame (Kathy at the closed closet holding the shrunken, sulking Greg by the ear, her other hand on the closet knob, Date 1 unchanged; prompt keyframes/prompt-last-frame.md) wasn't made: the ChatGPT image quota ran out (codex-still job sc01-sh155-last-b3v1 failed, usage limit until 22:50). The drag ends on a cut to the closet MS (sc01-sh160), so the exact end pose matters less; prompt the walk screen right past the front door to the closet, and Greg shrinking to her height and flailing. If the first takes wander or Greg doesn't shrink, add the last frame from that prompt, composited onto this first frame, and switch to first-last-frame. Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. First frame only until the last frame exists (Codex quota); if takes wander or Greg doesn't shrink, add it and switch to first-last-frame. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Squeaky demon whine.
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
@@ -67,9 +67,9 @@ spec:
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh155-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 2
 state:
-  status: keyframes-ready
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -85,3 +85,13 @@ state:
       to: keyframes-ready
       by: agent
       note: Batch 3 keyframes attached (cinematographer)
+    - at: 2026-12-05T12:19:34Z
+      from: keyframes-ready
+      to: storyboarded
+      by: agent
+      note: keyframes ready
+    - at: 2026-12-05T12:19:34Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0067

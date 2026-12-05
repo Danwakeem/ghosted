@@ -1,0 +1,73 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0063
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:19:33Z
+reason: "Batch 3 (1.11-1.19). Prompt prompts/t001.md; take length in spec, trimmed in the edit."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh120 \"The bathroom door creaks open, backlit\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh120
+  spec_version: 1
+  spec_sha256: 612a22d6e657b552eb61e56949b26af3da195d7a5790fa1e041c5d004d94679d
+  max_attempts: 3
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: The bathroom door creaks open, backlit
+    purpose: "Misdirect: for a beat it plays like Kathy is the next victim. (script shot 1.12)"
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters: []
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: null
+        action: "The bathroom door creaks open slowly, light spilling from behind it; no one steps out yet."
+        start_s: 0
+        end_s: 3
+    camera:
+      framing: MS, bathroom door
+      angle: slightly low
+      movement: slow push-in on the bathroom door
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Backlight from inside the bathroom is WARM (#FFC77A, a vanity bulb): the only warm light in the frame."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh120/keyframes/first-frame-v1.png
+        sha256: 0020f13726d5657516d8079eec956f780e7de64588f9f5d3a78c3d67d402d6ef
+      - role: last_frame
+        path: scenes/sc01/shots/sh120/keyframes/last-frame-v1.png
+        sha256: 4f24563f729b82e9eebbf82c47041fb7982647c071c9eca5bb7d7084337956a8
+    references: []
+    continuity: [Same bathroom door Kathy closed in sc01-sh050.]
+    acceptance:
+      - id: AC1
+        criterion: The bathroom door swings open partway.
+      - id: AC2
+        criterion: Light comes from behind the door.
+      - id: AC3
+        criterion: Nobody is visible in the doorway yet.
+      - id: AC4
+        criterion: The camera moves slowly in.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME, because the door's swing and the warm light are the whole shot. First: MS, slightly low, the table and chairs soft in the foreground left, fridge and kitchenette behind, the pink bathroom door (hinged on its LEFT edge, knob on the right) closed but for a hair: a thin WARM sliver at the knob edge and a thin warm line on the floor; the rest of the room cold blue and dark (storyboard fix: the gap light is warm, not bluish). Last (end instant): the same view cropped about 10 percent tighter toward the door (the push-in's end), the door swung about a third open into the room toward camera, the warm-lit bathroom (vanity bulb) visible through the gap, a wedge of warm light on the floor, the doorway empty. COVERAGE: when sh120 and sh130 are generated as one clip, use this first frame and sc01-sh130's last frame (sh130's first frame is this shot's last frame, the same file). Frames: codex-still jobs sc01-sh120-first-b3v2 (an edit of the open-door frame, so the two register) and sc01-sh120-last-b3v1, last frame cropped 1505x847 at 167,47 before scaling (prompts in keyframes/). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Generated separately from sc01-sh130, not as one sh120-first to sh130-last clip: the shared frame (door a third open, doorway empty) pins the empty-doorway beat, which a single clip would likely collapse (D-0016: Seedance compresses timing). The combined clip (6 s, about $0.96) stays a fallback. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Hum holds, creak.
+      COVERAGE (agreed, D-0012 item 13): generated together with sc01-sh130 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh120-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

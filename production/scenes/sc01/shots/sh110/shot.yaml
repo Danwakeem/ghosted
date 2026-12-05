@@ -67,16 +67,16 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5
-    notes: "Hero shot: the film's signature scare and the style guide's worked test shot; Greg must stay on model as he appears. Start frame without Greg (style guide frame prompt). Fingers curling onto the arm is a hands risk: a last-frame keyframe with the fingers in place may help. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, because Greg must arrive on model and the fingers on the arm are a hands risk the model should land on, not invent. First: low, close MCU beside Date 1 at the couch's lamp end (D-0018), his left shoulder nearest camera, clutching the cream pillow, eyes darted to screen right, mouth closed; dead lamp soft in the background; cold blue key from low left; the dark wall behind his left shoulder empty (no creature, no shadow). Last (end instant, D-0016): the same frame cropped about 8 percent tighter (the push-in's end), Greg's head with bun, one pointed ear and red eyes peeking over that shoulder, one long black hand curled over the shoulder and upper arm; Date 1 unchanged. Prompt: steady slow push-in throughout; nothing happens for the first half; the eyes open in the dark, the head rises, then the fingers curl; Date 1 does not turn. Frames: codex-still jobs sc01-sh110-first-b3v1 and sc01-sh110-last-b3v1 (prompts in keyframes/)."
+    notes: "Hero shot: the film's signature scare and the style guide's worked test shot; Greg must stay on model as he appears. Start frame without Greg (style guide frame prompt). Fingers curling onto the arm is a hands risk: a last-frame keyframe with the fingers in place may help. Cinematographer: FIRST + LAST FRAME, because Greg must arrive on model and the fingers on the arm are a hands risk the model should land on, not invent. First: low, close MCU beside Date 1 at the couch's lamp end (D-0018), his left shoulder nearest camera, clutching the cream pillow, eyes darted to screen right, mouth closed; dead lamp soft in the background; cold blue key from low left; the dark wall behind his left shoulder empty (no creature, no shadow). Last (end instant, D-0016): the same frame cropped about 8 percent tighter (the push-in's end), Greg's head with bun, one pointed ear and red eyes peeking over that shoulder, one long black hand curled over the shoulder and upper arm; Date 1 unchanged. Prompt: steady slow push-in throughout; nothing happens for the first half; the eyes open in the dark, the head rises, then the fingers curl; Date 1 does not turn. Frames: codex-still jobs sc01-sh110-first-b3v1 and sc01-sh110-last-b3v1 (prompts in keyframes/). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Hero (D-0008/D-0010): seedance-2.5, kept. 5 s: 2.5 s of trembling, then the eyes, the peek and the fingers by 4 s; the push-in is the one camera move (the last frame is the tighter crop). Run: --resolution 720p (duration_s is the take length, 5 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 5 s x $0.24 = $1.20; 3 x $1.20 = $3.60, cap $4."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence, shaky breathing, a nervous gulp, then a low hum rising as the eyes open and a faint wet clay squelch as the fingers curl.
     STAGING (D-0012 item 5): the owner's revised test staging replaces the earlier 'Greg leans over him and grows'; the style guide's 'Test shot: 1.11' section has the frame and motion prompts.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh110-board-v2 cropped to 1280x720 (prompt: references/storyboard-prompt.md). v2: v1 put Greg over the wrong shoulder. It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 4
 state:
-  status: keyframes-ready
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -92,3 +92,13 @@ state:
       to: keyframes-ready
       by: agent
       note: Batch 3 keyframes attached (cinematographer)
+    - at: 2026-12-05T12:19:32Z
+      from: keyframes-ready
+      to: storyboarded
+      by: agent
+      note: keyframes ready
+    - at: 2026-12-05T12:19:33Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0062

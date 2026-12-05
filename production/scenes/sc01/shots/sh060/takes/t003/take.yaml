@@ -1,0 +1,47 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t003
+target:
+  kind: shot
+  shot: sc01-sh060
+  dir: scenes/sc01/shots/sh060
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:19:21Z
+updated_at: 2026-12-05T12:19:21Z
+spec_version: 2
+spec_sha256: 274c3a3a0dd71c852a9b3c0499ef85374181bd227e161f0311a3bd871802af95
+spec_approval: R-0059
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Alone at the center-right of the couch, the man holds his phone up as a mirror in his left hand and pats and smooths his hair with his right, tilting his head to check each side, pleased with himself. About two seconds in, the floor lamp just behind him on the right flickers once in hard steps, off, on, off, on, then burns steady and warm again, with no fade. He does not notice and keeps fixing his hair. The couch, pillow and lamp stay perfectly still. Warm lamp light apart from the flicker. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh060/keyframes/first-frame-v2.png
+      sha256: cabd3aa31dd659c2f7a6c29c3f44cb7c88dfb89a281a441ce8a875aaa6dc3829
+idempotency_key: 3c9a3df15c57e749b47dd2c715ecd54492142541e4e2d5370a316d57f2c6d1ec
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

@@ -1,0 +1,96 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0062
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:19:33Z
+reason: "Batch 3 (1.11-1.19). Prompt prompts/t001.md; take length in spec, trimmed in the edit."
+amount_usd: 4
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh110 \"Greg peeks over Date 1's left shoulder\" (spec v1): up to 3 take(s), at most $4.00"
+subject:
+  shot: sc01-sh110
+  spec_version: 1
+  spec_sha256: bb476628a0df05211ece31a15896146ec30b6d5794846bf7892ea576f06ab5e0
+  max_attempts: 3
+  budget_usd: 4
+  capability: first-last-frame
+  model: seedance-2.5
+  estimate_per_take_usd: 1.2
+  spec:
+    title: Greg peeks over Date 1's left shoulder
+    purpose: "The scare peaks from right beside the victim: Greg appears over Date 1's shoulder as his fear grows. (script shot 1.11)"
+    duration_s: 5
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+      - asset: greg
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: date-1
+        action: "Date 1 sits frozen on the couch clutching a throw pillow; he trembles, swallows hard and his eyes dart sideways. Nothing else happens yet."
+        start_s: 0
+        end_s: 2.5
+      - order: 2
+        who: greg
+        action: In the dark behind Date 1's left shoulder two small red eyes open, and Greg slowly peeks out over that shoulder.
+        start_s: 2.5
+        end_s: 4
+      - order: 3
+        who: greg
+        action: "Greg's long black clay fingers curl slowly over Date 1's left upper arm; Date 1 freezes completely and does not turn around."
+        start_s: 4
+        end_s: 5
+    camera:
+      framing: MCU, Date 1 from the chest up, three-quarters toward camera, his left shoulder and upper arm nearest the camera with dark empty wall behind them
+      angle: low and close, at couch-cushion height, as if the viewer sits right beside him on the couch
+      movement: very slow, steady push-in
+      notes: "Owner's revised staging (D-0012 item 5; style guide 'Test shot: 1.11'). The cinematographer finalizes lens and light."
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Shallow depth of field: the room behind him softly blurred but recognizable."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh110/keyframes/first-frame-v1.png
+        sha256: 08c725e557e0138e41fc52a007afb1d471105fae0d880d522be65b96dbd47de3
+      - role: last_frame
+        path: scenes/sc01/shots/sh110/keyframes/last-frame-v1.png
+        sha256: 82c6ee5a0912288a09661dd791db6573b8eab0b1c359e0a43ded52ef04a2cbba
+    references: []
+    continuity:
+      - Drawer from sc01-sh090 stays open (if it is in frame).
+      - "Start frame has no creature and no creature shadow (the style guide's test-shot frame prompt); Greg appears only from about 2.5 s."
+      - "Greg on model: matte ink black, smeared wispy edges, messy bun-shaped lump, one small pointed ear (needed for sc01-sh150), glowing red eyes, no other features."
+      - "Date 1 clutches a throw pillow here (style guide frame prompt); keep it consistent with sc01-sh170 and sh180 (still holding it, or set down off-screen)."
+    acceptance:
+      - id: AC1
+        criterion: The camera sits low and close beside Date 1, his left shoulder nearest the camera, and pushes in slowly through the whole shot.
+      - id: AC2
+        criterion: "For about the first 2.5 s only Date 1 is in frame: no creature, no extra shadow."
+      - id: AC3
+        criterion: Two red eyes open in the dark behind his left shoulder and Greg (matte black, smeared edges, one pointed ear) peeks over that shoulder.
+      - id: AC4
+        criterion: In the last frame Greg's long black fingers are curled over Date 1's left upper arm.
+      - id: AC5
+        criterion: Date 1 stays frozen and never turns around.
+      - id: AC6
+        criterion: "Cold blue light; no warm lamp light."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5
+      notes: "Hero shot: the film's signature scare and the style guide's worked test shot; Greg must stay on model as he appears. Start frame without Greg (style guide frame prompt). Fingers curling onto the arm is a hands risk: a last-frame keyframe with the fingers in place may help. Cinematographer: FIRST + LAST FRAME, because Greg must arrive on model and the fingers on the arm are a hands risk the model should land on, not invent. First: low, close MCU beside Date 1 at the couch's lamp end (D-0018), his left shoulder nearest camera, clutching the cream pillow, eyes darted to screen right, mouth closed; dead lamp soft in the background; cold blue key from low left; the dark wall behind his left shoulder empty (no creature, no shadow). Last (end instant, D-0016): the same frame cropped about 8 percent tighter (the push-in's end), Greg's head with bun, one pointed ear and red eyes peeking over that shoulder, one long black hand curled over the shoulder and upper arm; Date 1 unchanged. Prompt: steady slow push-in throughout; nothing happens for the first half; the eyes open in the dark, the head rises, then the fingers curl; Date 1 does not turn. Frames: codex-still jobs sc01-sh110-first-b3v1 and sc01-sh110-last-b3v1 (prompts in keyframes/). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Hero (D-0008/D-0010): seedance-2.5, kept. 5 s: 2.5 s of trembling, then the eyes, the peek and the fingers by 4 s; the push-in is the one camera move (the last frame is the tighter crop). Run: --resolution 720p (duration_s is the take length, 5 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 5 s x $0.24 = $1.20; 3 x $1.20 = $3.60, cap $4."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence, shaky breathing, a nervous gulp, then a low hum rising as the eyes open and a faint wet clay squelch as the fingers curl.
+      STAGING (D-0012 item 5): the owner's revised test staging replaces the earlier 'Greg leans over him and grows'; the style guide's 'Test shot: 1.11' section has the frame and motion prompts.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh110-board-v2 cropped to 1280x720 (prompt: references/storyboard-prompt.md). v2: v1 put Greg over the wrong shoulder. It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 4

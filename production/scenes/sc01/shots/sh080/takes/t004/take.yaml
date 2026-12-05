@@ -1,0 +1,49 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh080
+  dir: scenes/sc01/shots/sh080
+attempt: 1
+status: submitting
+created_at: 2026-12-05T12:19:36Z
+updated_at: 2026-12-05T12:19:36Z
+spec_version: 2
+spec_sha256: 64b55a473a57dc2db90a1499940600f38f1df07903eb52e85ec66715dd694377
+spec_approval: R-0060
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away a black shadow creature rises from behind the couch back and climbs the wall behind the seated man: matte ink-black clay with smeared, wispy edges that shift every frame, growing too tall, its arms stretching into long clawed fingers as its shape keeps changing. By about 2.5 seconds two glowing red eyes have opened, and they stay open, looking down at him, ending exactly as in the final image. He keeps smiling down at his phone and never looks up. The lamp stays dead; the couch, pillow and lamp stay still. Cold blue light only. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; the creature moves smoother and stranger than the rest."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh080/keyframes/first-frame-v2.png
+      sha256: c7a6d3a5881e39f43991c1ee75a63a1b23478cc74b6207d34e784822c982b695
+    - role: last_frame
+      path: scenes/sc01/shots/sh080/keyframes/last-frame-v2.png
+      sha256: 08ab9e4b7d970e1114cea96bcb1fae90d95b1ee28ab16700b4b2c5b0d78090bc
+idempotency_key: 390885d03b0cf281bafd225b193f0a2543dd9a4abd5489e49675c302ce035c01
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null

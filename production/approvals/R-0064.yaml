@@ -1,0 +1,84 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0064
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:19:33Z
+reason: "Batch 3 (1.11-1.19). Prompt prompts/t001.md; take length in spec, trimmed in the edit."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh130 \"Kathy steps out in the red dress and sees Greg\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh130
+  spec_version: 1
+  spec_sha256: f62039c22e74a51bb5c5379bfe74b55516847c176e79a728bf527af296bb1569
+  max_attempts: 3
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: Kathy steps out in the red dress and sees Greg
+    purpose: Kathy's reveal in her date outfit, and the suspense of whether she'll finally be scared. (script shot 1.13)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: Kathy steps out of the bathroom doorway in the red slip dress.
+        start_s: 0
+        end_s: 1.5
+      - order: 2
+        who: kathy
+        action: "She stops and looks toward the couch (screen left); her face holds still."
+        start_s: 1.5
+        end_s: 3
+    camera:
+      framing: MS, Kathy in the bathroom doorway
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg's cold light still fills the room."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh130/keyframes/first-frame-v1.png
+        sha256: 4f24563f729b82e9eebbf82c47041fb7982647c071c9eca5bb7d7084337956a8
+      - role: last_frame
+        path: scenes/sc01/shots/sh130/keyframes/last-frame-v1.png
+        sha256: 9c1631324a3b35e70bfe41b7bd770cee3fe56271c8720a04f7d6a4a5bf93302f
+    references: []
+    continuity:
+      - "Continues from sc01-sh120: same doorway."
+      - Eyeline screen left toward Greg and Date 1 at the couch.
+      - "Outfit change (D-0012 item 1): she went into the bathroom in kathy-date1-arrival (sc01-sh055) and comes out in kathy-date1-red; kathy-date1-red holds for the rest of sc01."
+      - "First appearance of the Date 1 dress: fitted knee-length red slip dress, thin straps, small gold hoops, hair down in loose waves (PG)."
+    acceptance:
+      - id: AC1
+        criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
+      - id: AC2
+        criterion: She steps out of the bathroom doorway and stops.
+      - id: AC3
+        criterion: Her face stays still with half-lowered eyelids.
+      - id: AC4
+        criterion: She looks toward screen left.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME, because her reveal pose and eyeline are the point. First: the same file as sc01-sh120's last frame (the door a third open, warm-lit bathroom, nobody yet). Last (end instant): Kathy one step out in front of the open door, standing still, red slip dress, gold hoops, hair down, dark low heels, body three-quarter to camera, head and eyes turned to screen LEFT toward the couch (storyboard fix: not at the camera), canonical deadpan, mouth closed; warm bathroom rim on her hair and shoulders, cold blue room light on her front. Composited onto the first frame through a difference mask so the room doesn't drift. COVERAGE: for the combined sh120+sh130 clip, use sc01-sh120's first frame and this last frame. Frames: codex-still job sc01-sh130-last-b3v1 (prompt keyframes/prompt-last-frame.md). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Generated separately from sc01-sh120 (see its notes); this first frame is sh120's last frame. Deadpan face, no surprise. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Silence.
+      COVERAGE (agreed, D-0012 item 13): generated together with sc01-sh120 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh130-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

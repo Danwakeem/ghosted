@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh055
+  dir: scenes/sc01/shots/sh055
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:19:21Z
+updated_at: 2026-12-05T12:19:21Z
+spec_version: 2
+spec_sha256: a8d6f4944b3f3f916b778283eddb7597b5548888c57f5e5e118da776031e7f13
+spec_approval: R-0058
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman starts walking toward screen right, crossing in front of the couch and the coffee table, nearer the camera than they are, then past the front door, the closet and the kitchen table to the bathroom door at the far right. She opens it, steps inside, and it swings shut behind her, ending exactly as in the final image, with her gone and the door closed. The man stays seated at center-right, following her with his eyes only. The front door, closet, coffee table, kitchen table, chairs and all furniture stay perfectly still. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 5
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh055/keyframes/first-frame-v2.png
+      sha256: 336c116dcccd8fd0cf3b4afbf31e60a77774af16802a9ed4f27fdd727eb79293
+    - role: last_frame
+      path: scenes/sc01/shots/sh055/keyframes/last-frame-v2.png
+      sha256: b871e2b45a6afcbdeb7adb10de36408ad0c7a331330b8aa1f21a9b2309a488a1
+idempotency_key: 5a283d6838b1010e86020ed9a8aa0eafec3eb462d3e6adcc4228da79d8f288ef
+estimate_usd: 0.8
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

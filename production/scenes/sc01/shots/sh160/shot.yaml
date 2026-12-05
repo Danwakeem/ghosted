@@ -5,7 +5,7 @@ spec_version: 1
 spec:
   title: "Into the closet: 'one evening, Greg!'"
   purpose: Kathy locks the demon away, a routine she clearly does often. (script shot 1.16)
-  duration_s: 4
+  duration_s: 5
   aspect_ratio: "16:9"
   characters:
     - asset: kathy-date1-red
@@ -57,15 +57,15 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST + LAST FRAME, because the end state matters (Greg fully inside, the doors shut and still). First: MS straight-on at the closet, front door at left (hinges on its right edge, D-0015), sticky notes, louvered bifold doors folded open; Kathy (red dress, heels, deadpan, mouth closed) shoving the shrunken sulking Greg in with both palms. Last (end instant, after the single rattle): doors closed and still, a faint blue glow leaking through the slats and under the doors (it carries into sc01-sh190), Kathy beside them, right palm flat on the door, left hand on hip, deadpan, mouth closed. Prompt: shove, she says the line, she swings the doors shut, one rattle, still. Frames: codex-still jobs sc01-sh160-first-b3v1 and sc01-sh160-last-b3v1 (prompts in keyframes/)."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST + LAST FRAME, because the end state matters (Greg fully inside, the doors shut and still). First: MS straight-on at the closet, front door at left (hinges on its right edge, D-0015), sticky notes, louvered bifold doors folded open; Kathy (red dress, heels, deadpan, mouth closed) shoving the shrunken sulking Greg in with both palms. Last (end instant, after the single rattle): doors closed and still, a faint blue glow leaking through the slats and under the doors (it carries into sc01-sh190), Kathy beside them, right palm flat on the door, left hand on hip, deadpan, mouth closed. Prompt: shove, she says the line, she swings the doors shut, one rattle, still. Frames: codex-still jobs sc01-sh160-first-b3v1 and sc01-sh160-last-b3v1 (prompts in keyframes/). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. 5 s, not 4: shove, an 11-syllable line, the slam and one rattle must all finish before the closed-mouth last frame. Run: --resolution 720p --param generate_audio=true (duration_s is the take length, 5 s). Audio ON (D-0017): quotes the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit; same Flash price with or without audio. Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: "Just stay in this closet for *one* evening, Greg!" Slam, rattle.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh160-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 3
 state:
-  status: keyframes-ready
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -81,3 +81,13 @@ state:
       to: keyframes-ready
       by: agent
       note: Batch 3 keyframes attached (cinematographer)
+    - at: 2026-12-05T12:19:35Z
+      from: keyframes-ready
+      to: storyboarded
+      by: agent
+      note: keyframes ready
+    - at: 2026-12-05T12:19:35Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0068

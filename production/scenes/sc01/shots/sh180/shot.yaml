@@ -55,15 +55,15 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST FRAME ONLY: the tug back to the couch is loose movement and the end pose isn't a story point; a last frame would add risk to her lips and the walk. First: MS two-shot, left to right the couch's lamp end with the cream pillow, the lit floor lamp, Kathy, Date 1, the closed front door, the 'Please stop' note and the closet edge at right. Date 1 has got up from his spot at the lamp end (D-0018) and edged toward the front door, hunched, nervous; Kathy beside him, face clearly to camera, deadpan, mouth closed, her hand already on his shirt collar at the back of his neck (the 'takes him by the collar' beat is the first instant). Prompt: she says the line, tugs him screen left toward the couch, he glances back screen right at the closet once and goes along. Frame: codex-still job sc01-sh180-first-b3v1 (prompt keyframes/prompt-first-frame.md)."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST FRAME ONLY: the tug back to the couch is loose movement and the end pose isn't a story point; a last frame would add risk to her lips and the walk. First: MS two-shot, left to right the couch's lamp end with the cream pillow, the lit floor lamp, Kathy, Date 1, the closed front door, the 'Please stop' note and the closet edge at right. Date 1 has got up from his spot at the lamp end (D-0018) and edged toward the front door, hunched, nervous; Kathy beside him, face clearly to camera, deadpan, mouth closed, her hand already on his shirt collar at the back of his neck (the 'takes him by the collar' beat is the first instant). Prompt: she says the line, tugs him screen left toward the couch, he glances back screen right at the closet once and goes along. Frame: codex-still job sc01-sh180-first-b3v1 (prompt keyframes/prompt-first-frame.md). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Line and tug start together right away; he glances back at the closet once. Run: --resolution 720p --param generate_audio=true (duration_s is the take length, 4 s). Audio ON (D-0017): quotes the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit; same Flash price with or without audio. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: "I told you. Come on, let's just ignore it."
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh180-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 2
 state:
-  status: keyframes-ready
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -79,3 +79,13 @@ state:
       to: keyframes-ready
       by: agent
       note: Batch 3 keyframes attached (cinematographer)
+    - at: 2026-12-05T12:19:35Z
+      from: keyframes-ready
+      to: storyboarded
+      by: agent
+      note: keyframes ready
+    - at: 2026-12-05T12:19:35Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0070

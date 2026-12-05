@@ -5,7 +5,7 @@ spec_version: 1
 spec:
   title: She marches over and grabs Greg by the ear
   purpose: Kathy handles her demon like a pest, deflating the scare. (script shot 1.15a)
-  duration_s: 3
+  duration_s: 4
   aspect_ratio: "16:9"
   characters:
     - asset: kathy-date1-red
@@ -59,7 +59,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. A hand gripping a small ear is high risk: make the last frame a keyframe of the grab (it also seeds sc01-sh155). Cinematographer: FIRST + LAST FRAME, for the ear grab. First: the anchor wide, warm, lamp on; Kathy just outside the open bathroom door at far right (red dress, heels, deadpan, facing screen left); Date 1 frozen at the couch's lamp end (D-0018) clutching the cream pillow; Greg in scare form risen up the wall behind the couch, claws spread, bun, one pointed ear on the right of his head, red eyes, his own blue rim light. Last (end instant): Kathy on the rug at the couch's right end beside the lamp, right arm up pinching Greg's ear, left hand on hip, deadpan; Greg's head pulled down and tilted, eyes squeezed; Date 1 and the rest identical. Compositing: the first frame is codex-still sc01-sh150-first-b3v1 laid onto the exact anchor through a difference mask. The right two thirds (door, closet, kitchen, bathroom) are the anchor's pixels, but the couch corner was redrawn: codex moved the couch, lamp and coffee table about 20 to 30 px left and resized them, and a clean-plate fit (sc01-sh150-plate-b3v1) failed because the plate drifted too. Against sc01-sh010 the couch and lamp sit slightly left. The last frame is sc01-sh150-last-b3v1 composited onto the first frame, so within the shot nothing moves but Kathy and Greg's head. Prompts in keyframes/."
+    notes: "Default model per D-0008 (Flash first). A hand gripping a small ear is high risk: make the last frame a keyframe of the grab (it also seeds sc01-sh155). Cinematographer: FIRST + LAST FRAME, for the ear grab. First: the anchor wide, warm, lamp on; Kathy just outside the open bathroom door at far right (red dress, heels, deadpan, facing screen left); Date 1 frozen at the couch's lamp end (D-0018) clutching the cream pillow; Greg in scare form risen up the wall behind the couch, claws spread, bun, one pointed ear on the right of his head, red eyes, his own blue rim light. Last (end instant): Kathy on the rug at the couch's right end beside the lamp, right arm up pinching Greg's ear, left hand on hip, deadpan; Greg's head pulled down and tilted, eyes squeezed; Date 1 and the rest identical. Compositing: the first frame is codex-still sc01-sh150-first-b3v1 laid onto the exact anchor through a difference mask. The right two thirds (door, closet, kitchen, bathroom) are the anchor's pixels, but the couch corner was redrawn: codex moved the couch, lamp and coffee table about 20 to 30 px left and resized them, and a clean-plate fit (sc01-sh150-plate-b3v1) failed because the plate drifted too. Against sc01-sh010 the couch and lamp sit slightly left. The last frame is sc01-sh150-last-b3v1 composited onto the first frame, so within the shot nothing moves but Kathy and Greg's head. Prompts in keyframes/. Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. The march starts right away; the ear grab is pinned by the last frame (hands risk). Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Quick footsteps.
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
@@ -67,9 +67,9 @@ spec:
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh150-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 2
 state:
-  status: keyframes-ready
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -85,3 +85,13 @@ state:
       to: keyframes-ready
       by: agent
       note: Batch 3 keyframes attached (cinematographer)
+    - at: 2026-12-05T12:19:34Z
+      from: keyframes-ready
+      to: storyboarded
+      by: agent
+      note: keyframes ready
+    - at: 2026-12-05T12:19:34Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0066
