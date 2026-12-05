@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0091
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T14:27:15Z
+reason: "Review t002-r1: escalated only because his hand and shoe overlap the lamp in the image, so the reviewer couldn't confirm he clears it. Watch 1.0-3.0 s (the 2 s cut). Lands left of the lamp, matching 1.18."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh175 take t002 (continuity: escalate, confidence medium)"
+subject:
+  shot: sc01-sh175
+  take: t002
+  spec_version: 1
+  spec_sha256: 051eeba3e914cef5e9bfaa757204f845afa7069b4c2ceeaf3fc9658fbcb4a5a4
+  media:
+    - path: scenes/sc01/shots/sh175/takes/t002/output-1.mp4
+      sha256: 466a4b5a31458c5791ab74ecd12fc8a22cc020dae905d44a73edc27faecc30d0
+  review: scenes/sc01/shots/sh175/reviews/t002-r1.yaml
+  recommendation: escalate
+  blocking_findings: 0

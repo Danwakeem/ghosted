@@ -1,0 +1,77 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t006-r1
+shot: sc01-sh080
+take: t006
+spec_version: 3
+spec_sha256: 8513a0ae4f2b6848c4f562b2bd953fc95b80f3d8936ad2f162fd28555789e832
+media:
+  - path: scenes/sc01/shots/sh080/takes/t006/output-1.mp4
+    sha256: 7f6682cec0b13cbda288f5432f5b361bc2d5123c409ab46b17393b5bc37082e9
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T13:53:16Z
+methods:
+  - GPT-6.2 Sol visual inspection of an 8 fps contact sheet, native-frame stills, and targeted FFmpeg frame crops; no video-understanding model available in this session.
+  - "FFprobe and take record: silent 1280x720, 24 fps, 97 frames (4.041667 s). Native frame n is zero-based with time n/24."
+  - Compared v3 keyframes, Date 1 v1 hero, Greg v1 scare, apartment v2 night/scare and approved neighboring takes/keyframes.
+  - Compared sampled grayscale patches of shade, pole and base against n0 in all 97 frames by minimum absolute luma difference over candidate integer shifts.
+evidence:
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t006/contact-sheet.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t006/native-00-96-step4.png
+    note: Native frames n0–96 at step 4, row-major.
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t006/native-45-64-eyes.png
+    note: Consecutive cropped native frames, row-major.
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t006/native-95.png
+    note: Last included frame for a 4.000 s edit from source start.
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t006/cuts-sh070-sh090.png
+    note: Top row sh070 end keyframe, approved sh070 t002 n47, sh080 n0; bottom row sh080 n95, sh090 first keyframe, approved sh090 t004 n0.
+criteria:
+  - id: AC1
+    criterion: Greg is matte ink black with smeared, shifting edges and rises on the wall behind the couch, taller than Date 1.
+    result: pass
+    evidence: "n0: no Greg. n12 (~0.50 s): dark crown emerges behind Date 1. n20–36 (~0.83–1.50 s): black torso rises and the blue-edged arms spread into shifting, smeared claws. n40 and n95: Greg's crown is at the top of frame, well above Date 1; ink-black mass reads against the cold rim."
+  - id: AC2
+    criterion: Two glowing red eyes open by the end.
+    result: pass
+    evidence: "Eyes dark at n45–47; a pair starts glowing at n48 (~2.00 s), plainly red by n50 (~2.08 s), still both visible at n60 (2.50 s) and n95 (3.958 s)."
+  - id: AC3
+    criterion: Date 1 stays facing away and does not react.
+    result: pass
+    evidence: "n0, n20, n40, n60 and n95: Date 1 remains seated center-right with both hands on the phone and gaze down; no look back, head turn, or visible startle in the sampled sequence."
+  - id: AC4
+    criterion: "Cold blue light; no warm lamp light."
+    result: pass
+    evidence: "n0–96 sampled: dark shade and cold side/rim light on wall and couch; the city dots are distant and the practical never glows warm."
+checks:
+  identity:
+    result: pass
+    note: Date 1's sculpted side part, brows, collared green shirt and khakis match the hero design. Greg has the canonical dark clay silhouette, bun-like crown, recurved claws, cold rim and paired red eyes; mouth stays dark as staged.
+  action:
+    result: pass
+    note: Rise, stretching silhouette and eye reveal read in order; the phone-focused date remains unaware.
+  visual_consistency:
+    result: pass
+    note: The textured couch setup and cold, hard shadow carry through the reveal; the scare plate's later open-drawer dressing is not introduced.
+  camera:
+    result: pass
+    note: Eye-level couch framing stays locked; window, couch and door edge do not reframe.
+  object_permanence:
+    result: pass
+    note: "No repeat of t004's lamp slide. At 1280x720 all 97 native frames gave a best-match shift of (0, 0) px for each sampled shade, pole and base patch relative to n0 (horizontal search +/-112 px; local vertical search +/-5 px). Pillow, throw and phone remain in place at sampled frames."
+  timing:
+    result: pass
+    note: "Use source [0.000, 4.000) s, native n0–95; drop n96. Both eyes are established before 2.5 s and hold to the cut."
+  continuity:
+    result: pass
+    note: "Approved sh070 t002 at the 2 s cut and at source end has the dead blue-lit fabric shade and hard wall shadow seen here at n0. The approved sh090 t004 starts with the cold-blue dresser closed, with matching plant/books/jar/curtain cues; the cut to the insert does not require Greg in frame."
+findings:
+  - severity: note
+    description: The v3 lamp stays planted while Greg's claw reaches toward it; the 4 s edit retains the full eye reveal.
+limitations:
+  - "Frame-based review, not real-time playback. Fast intervening movement and fine finger/phone details were not assessed; lamp tracking tests integer translation of selected patches, not subpixel or per-pixel equality."
+  - Silent take; hum and the final sound cut were not judged.
+confidence: high
+recommendation: approve
+summary: Approve for a 4.000 s edit from source start. The lamp-slide blocker is resolved, the eyes read by about 2.08 s, and Date 1 remains unaware.

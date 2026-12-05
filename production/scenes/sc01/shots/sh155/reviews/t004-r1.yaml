@@ -1,0 +1,86 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh155
+take: t004
+spec_version: 2
+spec_sha256: 50d2adcd3621142a6d5f6bab1ff00f1cd5491e3cdecff99432ce04b56f353137
+media:
+  - path: scenes/sc01/shots/sh155/takes/t004/output-1.mp4
+    sha256: 8c796364859fcf0a8fd39aa98e437e7f00a95534bb1572822c74668e4a5843dd
+reviewer:
+  agent: continuity-supervisor
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T13:53:19Z
+methods:
+  - "GPT-6.2 Sol visual review of studio/FFmpeg 8 fps samples, quarter-second sheet, selected full frames and native-rate crossover (n = zero-based source frame at 24 fps, time = n/24). No video-input reviewer available."
+  - "Take record and ffprobe agree: 1280x720, 24 fps, 97 frames / 4.042 s, no audio. Compared v2 keyframes, adjacent cut references, the style guide and canonical Kathy red v1, Greg scare/sulk v1, Date 1 v1 and apartment night v2."
+evidence:
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t004/quarter-seconds.png
+    note: "Full wide at n0, 6, 12 … 96, left to right, then down."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t004/overhead-source-46-65.png
+    note: "Consecutive native frames, same reading order; crossover, grip and facial occlusion."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t004/kathy-eyes-source-24-40.png
+    note: "Consecutive native frames; half-lowered but open eyes."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t004/source-71-trim-tail.png
+    note: "Last picture of a straight 0–3 s trim."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t004/source-72-95-96-3.png
+    note: "Source n96, settled end pose."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t004/sh150-t002-conformed-tail.png
+    note: "Actual exit picture from the approved preceding take's current 3 s conform."
+criteria:
+  - id: AC1
+    criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
+    result: fail
+    evidence: "n0 opens on the right-hand pinch. Around n54–56 (2.25–2.33 s), the raised arm crosses her face and the grip appears to swap hands; by n56 her right hand is on her hip. At n96 the raised left hand is at a hair tendril by the bun, with the pointed ear visibly free on Greg's screen-right side. The v2 last keyframe itself shows that misplaced grip."
+  - id: AC2
+    criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
+    result: pass
+    evidence: "n0 to n72 shows the pair moving screen right from couch to closet. At n96 Greg has stopped in front of the shut louvered doors, roughly Kathy's height, upright and drooping. This passes the literal destination/size criterion, not the specified steady shrink during the drag."
+  - id: AC3
+    criterion: Greg's limbs flail.
+    result: pass
+    evidence: "n18, n36, n48, n54 and n71 show alternating raised and extended claw poses; the arms settle by n84–96."
+  - id: AC4
+    criterion: "Room lit warm; Greg keeps his own blue light."
+    result: pass
+    evidence: "Warm lamps, walls and window lights hold through n0–96; Greg has a cold blue rim and local halo that follows him from the couch to the closet."
+  - id: AC5
+    criterion: Date 1 remains on the couch.
+    result: pass
+    evidence: "Date 1 stays at the lamp end with the cream pillow in his lap, visible in the full-width samples from n0 to n96."
+checks:
+  identity:
+    result: pass
+    note: "Red slip, heels, hoops and carved dark waves match Kathy; heavy-lidded open deadpan reads in unobstructed samples (e.g. n24–40 and n96). Date 1's side part, green shirt and khakis match. Greg's bun, red eyes and cold rim carry through to a recognizable sulk silhouette with dimmer, drooping eyes."
+  action:
+    result: fail
+    note: "Travel and flailing land; a convincing same-ear hold and steady visible shrink during travel do not. The body stays large and trails above/behind her over most of the walk."
+  visual_consistency:
+    result: pass
+    note: "Warm handmade clay plate reads consistently; no obvious ballooning independent of the flailing or collapse into a puddle. The overhead reorientation is a staging problem, not a palette change."
+  camera:
+    result: pass
+    note: "Locked straight-on dollhouse wide; couch and closet stay in shot, with no visible cuts or zoom."
+  object_permanence:
+    result: pass
+    note: "Large set pieces and pillow persist; closet and front door stay closed, bathroom door remains open as in the anchors. Greg temporarily obscures the window and lamp."
+  timing:
+    result: fail
+    note: "Greg is still a broad overhead scare form at n54 (2.25 s); n60–72 show the late contraction toward Kathy's height, and the recognizable drooping sulk reads around n84 (3.50 s). A 0–3 s trim ends on n71 with bright eyes and a claw raised. A tail trim loses the matched couch-end departure. About 1.35x whole-take speed preserves both endpoints but puts the crossover at about 1.67 s of 3 s and leaves the shrink back-loaded. A variable retime cannot create intermediate shrink poses on the earlier travel or fix the grip."
+  continuity:
+    result: uncertain
+    note: "n0 visually matches the approved sh150 t002 raw and conformed exit; the two opening/closing anchor images for that cut share a hash. n96 matches the sh155 end staging and hands off spatially to sh160's tighter first keyframe, which begins with the closet already open and a two-handed shove. No approved sh160 take to verify the cut in motion."
+findings:
+  - severity: blocking
+    at_s: 2.25
+    description: "Greg stays large and sweeps overhead through most of the drag, then contracts near the closet. Revise for visibly progressive shrink while walking and a settled sulk by the 3 s edit point, with the doors shut."
+  - severity: blocking
+    at_s: 2.33
+    description: "The right-hand ear pinch does not survive the crossover; the hand switches and the final pinch is on a bun tendril, not the visible pointed ear. Fix the end anchor, then keep the original hand on the same ear as they move."
+limitations:
+  - "Frame-based only. Native-rate crossover shows an arm overlap/blend, not exact finger mechanics; Kathy's eyelids are partly hidden there and cannot be certified for every source frame."
+  - "Retime judged from source frame timing, not a rendered conform or real-time viewing. No approved sh160 cut for comparison. Dialogue/lip sync not assessed."
+confidence: high
+recommendation: revise
+summary: "Good departure and final blocking, but neither a 3 s trim nor a retime is a spec-compliant salvage: the shrink starts too late and the ear grip breaks. A full retime is only a fallback if those defects are knowingly accepted."

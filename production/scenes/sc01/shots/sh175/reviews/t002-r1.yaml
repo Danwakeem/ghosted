@@ -1,0 +1,92 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh175
+take: t002
+spec_version: 1
+spec_sha256: 051eeba3e914cef5e9bfaa757204f845afa7069b4c2ceeaf3fc9658fbcb4a5a4
+media:
+  - path: scenes/sc01/shots/sh175/takes/t002/output-1.mp4
+    sha256: 466a4b5a31458c5791ab74ecd12fc8a22cc020dae905d44a73edc27faecc30d0
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T13:53:16Z
+methods:
+  - GPT-6.2 Sol visual inspection of 8 fps contact sheet, native stills and consecutive FFmpeg crops through the jump and landing; no video-understanding model available in this session.
+  - "FFprobe and take record: silent 1280x720, 24 fps, 97 frames (4.041667 s). Native frame n is zero-based with time n/24."
+  - Compared Date 1 v1 hero, apartment v2 night, sh175 keyframes, approved sh170 t002 and keyframe, and sh180 v2 first keyframe plus candidate t006 n0.
+  - Compared sampled grayscale patches of shade, pole and base against n0 in all 97 frames by minimum absolute luma difference over candidate integer shifts.
+evidence:
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/native-32-46-takeoff.png
+    note: n32–39, 40, 41, 45, 46 in row-major order.
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/native-38-49-lamp.png
+    note: Consecutive native frames showing hand crossing the shade and pole in projection.
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/native-42.png
+    note: Airborne; hand overlaps the shade and shoe projects over the pole.
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/native-47-60-floor.png
+    note: Consecutive frames of foot plant and pillow coming to rest.
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/cut-from-sh170-to-n24.png
+    note: Top row sh170 keyframe and approved t002 n71; bottom row sh175 keyframe and proposed cut-in n24.
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/cut-n71-to-sh180.png
+    note: Proposed last included frame n71, sh180 first keyframe v2, sh180 candidate t006 n0.
+  - path: scenes/sc01/shots/sh175/reviews/evidence/t002/native-96.png
+    note: Last source frame.
+criteria:
+  - id: AC1
+    criterion: At the start Date 1 sits at the right (lamp) end of the mustard couch, pale, clutching the cream pillow.
+    result: pass
+    evidence: "n0 and the proposed in-frame n24: Date 1 is pale, seated center-right at the lamp end, eyes wide and both hands wrapped around the cream pillow."
+  - id: AC2
+    criterion: "He jumps up off the couch; the pillow leaves his hands in mid-air."
+    result: pass
+    evidence: "n35–36 (1.458–1.500 s): head and shoulders duck sharply. n37–39 (1.542–1.625 s): launches; n40–44 (1.667–1.833 s): both feet clear, arms up. n45–46 (~1.88–1.92 s): pillow separates as he comes down; n47–48 (~1.96–2.00 s) shows the pillow clearly free above him."
+  - id: AC3
+    criterion: In the last frame he stands in front of the couch's right end, left of the floor lamp, hunched, hands empty, looking screen right, matching sc01-sh180's first frame (D-0021).
+    result: pass
+    evidence: "Both shoes are planted by n47–48 and knees absorb the landing. At proposed out-frame n71 (2.958 s) and source last n96 (4.000 s), he is hunched in front of the couch's right end, feet and torso left of the lamp pole, hands empty and gaze screen right. Pose, pillow and set align visually with the sh180 v2 first keyframe; Kathy is newly at his collar."
+  - id: AC4
+    criterion: The pillow is on the couch seat (or at rest, not in the air) in the last frame.
+    result: pass
+    evidence: "The pillow is still dropping at n57 (2.375 s), reaches the right seat at n58 (2.417 s), and is upright and resting in n60, n71 and n96."
+  - id: AC5
+    criterion: "Warm lamp light throughout; no blue light and no Greg in frame; the camera does not move."
+    result: pass
+    evidence: "Warm lit shade and amber set through n0–96 samples, no scare-blue or Greg. Window sash, door edge and couch register across n0, n42, n58 and n96."
+checks:
+  identity:
+    result: pass
+    note: Canonical side-part sculpt, heavy brows, forest-green shirt, khakis and brown shoes read throughout. Pale face matches the approved sh170 state.
+  action:
+    result: uncertain
+    note: "Visible recoil, leap, pillow release and left-of-lamp landing are established. No-touch staging is uncertain: foreground hand overlaps the shade at n38–46 and passes across the pole in projection at n47–48; a shoe also overlaps the pole near the apex. No visible lamp deflection. Offscreen rattle is an editorial sound cue, not present in the take."
+  visual_consistency:
+    result: pass
+    note: Warm miniature set and clay finish hold; brief softness on takeoff does not change his identity.
+  camera:
+    result: pass
+    note: Locked couch composition; both seated and landed poses have head and shoes in frame. Raised fingers skim the top edge near the apex.
+  object_permanence:
+    result: pass
+    note: One pillow is held, flies, and rests on the seat without duplication. The shade and base track at zero integer shift over all 97 frames; the lower pole patch is within 1 px in either axis of n0, with no visible displacement or wobble.
+  timing:
+    result: pass
+    note: "Yes, use source [1.000, 3.000) s, n24–71 inclusive (48 frames). This keeps about 0.46 s seated before the clear recoil (n35), the launch and foot plant, and about 0.58 s from pillow touchdown to the cut. A head trim [0, 2) misses the pillow settling. The clear leap is late in source time versus the 1 s target, but falls about 0.6–0.7 s into the proposed edit. Place the rattle just before the recoil."
+  continuity:
+    result: pass
+    note: "Approved sh170 t002 n71 and its first keyframe carry the same pale face, pillow grip, warm lamp on his right; n24 opens wider without a seat change. At n71 the cut matches sh180 v2's first keyframe and candidate t006 n0 in set registration, Date 1's footwear/stance, eyeline, and pillow position. Kathy appears already at his collar on the cut, as staged; no approved sh180 take exists."
+findings:
+  - severity: major
+    at_s: 1.75
+    description: "The hand and shoe overlap the lamp in projection during the leap. The lamp does not visibly react and there is no confirmed hit, but these frames cannot establish clearance. Escalate whether the overlap reads as a brush; if it does, revise the arc to leave a visible gap while preserving the left-side landing."
+  - severity: note
+    at_s: 1.458
+    description: "The early eye squeeze around 0.33–0.50 s is subtle; the unmistakable recoil immediately before launch is later and is retained by the 2 s trim. The closet is offscreen; add the rattle in the edit."
+limitations:
+  - "Frame-based review; no real-time cut or mixed sound was assessed. A silent take cannot establish rattle timing or causality without the editorial effect."
+  - "Every native frame around the near-lamp overlap was sampled, but a single 2D view cannot prove hand/shoe depth clearance. The prop tracking measures displacement, not contact."
+  - "Outgoing comparison is to the required keyframe and an unapproved candidate's first frame, not an approved sh180 cut."
+confidence: medium
+recommendation: escalate
+summary: "The jump, landing, pillow and cut fit exactly 2 s (source n24–71). No confirmed blocking failure; escalate the ambiguous lamp clearance rather than assuming no touch."

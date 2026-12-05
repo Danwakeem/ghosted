@@ -1,0 +1,85 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t006-r1
+shot: sc01-sh180
+take: t006
+spec_version: 2
+spec_sha256: 67dd2df905ed3bf4076748003b5ffe27e815ada2e4fb2f4a3b30990e3cd20452
+media:
+  - path: scenes/sc01/shots/sh180/takes/t006/output-1.mp4
+    sha256: a25784f25f083cdb0c785169f841b6455bf5befd052a61fb75d9e45b50c62bff
+reviewer:
+  agent: continuity-supervisor
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T13:53:19Z
+methods:
+  - "GPT-6.2 Sol visual review of studio/FFmpeg 8 fps samples and native-rate crops (n = zero-based source frame at 24 fps, time = n/24). No video-input reviewer available."
+  - "Take record and ffprobe agree: 1280x720, 24 fps, 97 frames / 4.042 s, no audio. Compared the v2 anchors, D-0020/D-0021, adjacent cut references, the style guide, canonical Kathy red v1, Date 1 v1 and apartment night v2."
+evidence:
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/contact-sheet.png
+    note: "Full framing and couch return across the shot."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/grip-source-0-12-18-21-24.png
+    note: "Jaw-line contact to apparent neckline/shoulder contact, in filename order."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/landing-source-24-33.png
+    note: "Every source frame of the landing and rightward head turn, left to right then down."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/date-eyeline-source-24-96-step3.png
+    note: "From the landing to the held seated eyeline."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/eyes-source-34-54.png
+    note: "Every source frame around closure onset; open through n44, fully shut n45–54."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/eyes-source-55-80.png
+    note: "Every source frame from reopening through return to the held face."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/source-72-95-96-2.png
+    note: "Source n95, last frame in the proposed 4 s trim."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t006/sh190-t002-head.png
+    note: "Approved next shot's opening, a later-in-the-night setup."
+criteria:
+  - id: AC1
+    criterion: Kathy holds Date 1's shirt collar and pulls him.
+    result: uncertain
+    evidence: "The hand at n0–12 reads as pinching beside the cheek/jaw rather than hooking shirt fabric. At n18–24 it drops toward the shirt neckline/shoulder as he moves, but distinct fabric capture is not clear. The pull reads; a collar hold is not established."
+  - id: AC2
+    criterion: Date 1 turns his head toward the closet once.
+    result: uncertain
+    evidence: "One brief further rightward head turn during the landing (n24–28, 1.00–1.17 s), much earlier than the 2–3 s action window. At its farthest right his eyes are closed; by n33 he is looking back up screen right toward Kathy, who is also in that direction. The closet is off-screen, and there is no separate readable closet glance at n48–72."
+  - id: AC3
+    criterion: Both move toward the couch.
+    result: pass
+    evidence: "Both shift screen left from the lamp toward the couch; Date 1 drops onto the center-right cushion left of the cream pillow by n30–33 (1.25–1.38 s) and Kathy ends standing at couch right. Both are head-to-shoes in the wide samples."
+checks:
+  identity:
+    result: fail
+    note: "Kathy's dark waves, hoops, red slip and heels are on model and Date 1 matches the canonical green shirt, khakis and side part. Kathy's eyes fully close at n45–54, breaking the required open-eyed deadpan; mouth motion was not used to judge this."
+  action:
+    result: uncertain
+    note: "Reseating is clear; the fabric grip and closet-specific glance are not. Date 1's peak rightward turn occurs mid-drop, eyes closed."
+  visual_consistency:
+    result: pass
+    note: "Warm clay look, material and lighting hold on the couch plate in all sampled sections."
+  camera:
+    result: pass
+    note: "Locked couch two-shot with the lamp right of center and the front-door edge at far right. No visible reframing or cropped heads/shoes."
+  object_permanence:
+    result: pass
+    note: "Couch, lamp, window, throw and cream pillow persist. The pillow is briefly occluded on the way down and visible at the end."
+  timing:
+    result: fail
+    note: "The clip mechanically trims to [0, 4.000 s), n0–95, dropping only n96 and holding the intended end pose. This cannot remove the internal eye closure or clarify the grip. The landing reads before the nominal start of the 1.5–4 s pull window, and the turn during it is earlier than the 2–3 s glance window."
+  continuity:
+    result: uncertain
+    note: "D-0021 staging checks out: n0 starts hunched left of the lamp, hands empty and pillow on the couch, matching sh175's updated last keyframe. n95 matches the seat/standing arrangement in sh180's last keyframe. Approved sh190 t002 begins on the later nighttime wide, Date 1 on the lamp end with the pillow, Kathy in bed, closet shut and blue-lit. No approved sh175 to verify the incoming cut; closet is outside sh180's frame."
+findings:
+  - severity: blocking
+    at_s: 1.875
+    description: "Both of Kathy's eyes are shut at n45–54 (1.875–2.250 s sampled endpoints, 10 frames / about 0.42 s), reopening at n55. This is a sustained break from D-0020, not just heavy lids; mouth-only lip sync will not fix it. Keep both eyes open and brows relaxed throughout."
+  - severity: major
+    at_s: 0
+    description: "The opening touch reads at the jaw; later fingers reach the shirt neckline/shoulder but the collar hook is ambiguous. Put the fingers visibly on the collar seam in the opening anchor and show the cloth pulling before he sits."
+  - severity: major
+    at_s: 1.125
+    description: "The only distinct rightward head turn peaks with eyes shut on the landing. Separate an eyes-open glance past Kathy toward the off-screen closet from his final look up at her."
+limitations:
+  - "Frame-based only; crops show visible contact but not hidden fingers or pressure on fabric. The closet is off-frame and shares screen direction with Kathy."
+  - "Incoming continuity is keyframe-only (sh175 unapproved). No continuous playback or post-lip-sync pass examined; the source is silent and speech and mouth motion were not scored."
+confidence: high
+recommendation: revise
+summary: "Keep the D-0021 blocking and 4 s edit length, but revise the eye closure and make the collar pull and closet glance read distinctly. The 4 s tail trim does not address the internal defects."

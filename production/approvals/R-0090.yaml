@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0090
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T14:27:15Z
+reason: "Review t006-r1: approve, high confidence. The lamp holds; trim 0-4 s."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh080 take t006 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh080
+  take: t006
+  spec_version: 3
+  spec_sha256: 8513a0ae4f2b6848c4f562b2bd953fc95b80f3d8936ad2f162fd28555789e832
+  media:
+    - path: scenes/sc01/shots/sh080/takes/t006/output-1.mp4
+      sha256: 7f6682cec0b13cbda288f5432f5b361bc2d5123c409ab46b17393b5bc37082e9
+  review: scenes/sc01/shots/sh080/reviews/t006-r1.yaml
+  recommendation: approve
+  blocking_findings: 0

@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh180
 scene: sc01
-spec_version: 2
+spec_version: 3
 spec:
   title: "'Let's just ignore it': she tugs him back to the couch"
   purpose: "Kathy tries to rescue the date; he goes along, uneasy. (script shot 1.18)"
@@ -68,11 +68,11 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: in-review
-  spec_approval: R-0086
+  status: awaiting-approval
+  spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: "D-0021: Date 1 standing LEFT of the lamp in front of the couch; Kathy tugs him down onto it"
+  revision_note: "Retake: grip at the collar, not the jaw (review t006-r1); cap including earlier spend"
   history:
     - at: 2026-12-05T02:01:16Z
       from: planned
@@ -124,3 +124,13 @@ state:
       to: in-review
       by: studio
       note: take t006 is ready for review
+    - at: 2026-12-05T14:27:15Z
+      from: in-review
+      to: revision
+      by: agent
+      note: "spec v3: Retake: grip at the collar, not the jaw (review t006-r1); cap including earlier spend"
+    - at: 2026-12-05T14:27:15Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0092
