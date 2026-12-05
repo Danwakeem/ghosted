@@ -74,8 +74,8 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0093
   approved_take: null
   blocked_reason: null
   revision_note: "Restage: Greg trails behind Kathy on her left (couch side) the whole way; the end frame shows her pinching his pointed ear"
@@ -140,3 +140,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0093
+    - at: 2026-12-05T19:47:43Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0093 approved

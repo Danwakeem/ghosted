@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0092
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T14:27:15Z
 reason: "1.18 retake: Kathy grabs his COLLAR (t006 started at his jaw). Slow blinks are fine (D-0022). The cap includes $1.83 already spent."
 amount_usd: 3
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T19:47:36Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh180 \"'Let's just ignore it': she tugs him back to the couch\" (spec v3): up to 2 take(s), at most $3.00"
 subject:

@@ -68,8 +68,8 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0092
   approved_take: null
   blocked_reason: null
   revision_note: "Retake: grip at the collar, not the jaw (review t006-r1); cap including earlier spend"
@@ -134,3 +134,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0092
+    - at: 2026-12-05T19:47:36Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0092 approved

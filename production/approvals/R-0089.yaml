@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0089
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T13:53:11Z
 reason: "Same as R-0087 (1.13, door held still). The cap was too low: $1.83 already spent on earlier versions. $4 = 1.83 + 2 takes."
 amount_usd: 4
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T19:47:23Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh130 \"Kathy steps out in the red dress and sees Greg\" (spec v3): up to 2 take(s), at most $4.00"
 subject:

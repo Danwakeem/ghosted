@@ -68,9 +68,9 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: in-review
+  status: approved
   spec_approval: R-0075
-  approved_take: null
+  approved_take: t006
   blocked_reason: null
   revision_note: "Review t004-r1: rebuild last frame on the first frame so the lamp can't move"
   history:
@@ -134,3 +134,8 @@ state:
       to: in-review
       by: studio
       note: take t006 is ready for review
+    - at: 2026-12-05T19:47:27Z
+      from: in-review
+      to: approved
+      by: Dan Jarvis
+      note: "R-0090: take t006"

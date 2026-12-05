@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0093
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T14:34:45Z
 reason: "1.15b v3, restaged: Greg trails behind Kathy on her left and never crosses her; the end frame shows her clearly pinching his pointed ear. Prompt prompts/t004.md. The cap includes $1.83 already spent."
 amount_usd: 4
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T19:47:43Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh155 \"She drags Greg, flailing, to the closet\" (spec v3): up to 2 take(s), at most $4.00"
 subject:

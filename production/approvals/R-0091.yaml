@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0091
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T14:27:15Z
 reason: "Review t002-r1: escalated only because his hand and shoe overlap the lamp in the image, so the reviewer couldn't confirm he clears it. Watch 1.0-3.0 s (the 2 s cut). Lands left of the lamp, matching 1.18."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T19:47:32Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh175 take t002 (continuity: escalate, confidence medium)"
 subject:
