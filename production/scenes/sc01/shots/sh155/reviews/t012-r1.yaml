@@ -1,0 +1,88 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t012-r1
+shot: sc01-sh155
+take: t012
+spec_version: 4
+spec_sha256: 3d67d780a57ffdba381de92c3346d48fdda2c84b3a4187ec39337f192d9fc4d2
+media:
+  - path: scenes/sc01/shots/sh155/takes/t012/output-1.mp4
+    sha256: 2525e5951f8f1b755f0454a878036a76312a2c336b903bde93ee050022c5d699
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T23:20:06Z
+methods:
+  - "GPT-6.2 Sol visual review: studio contact sheet and FFmpeg source-pixel anatomy and ear/drag crops at native 24 fps across all 97 frames. Date 1 inspected during the occlusion and on either side. Frame indices n are zero-based. Media: 1280x720, 4.042 s, silent."
+  - "Read spec v4 before the take record. Compared its two pinned keyframes, canonical Kathy red v1, Greg scare/sulk v1, Date 1 v1, apartment night v2, approved sh150 t002 tail and sh160 first keyframe/provisional t004 opening."
+evidence:
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/contact-sheet.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/body-n012-023.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/body-n024-035.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/body-n036-047.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/drag-n024-035.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/drag-n036-047.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/drag-n060-071.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/drag-n072-083.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/body-n084-095.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/candidate-cut-poses.png
+    note: "n6, 7, 62, 69, 71, 74, 77, 80 in reading order."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/pose-n096.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/sh150-t002-n96.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t012/sh160-t004-n0.png
+criteria:
+  - id: AC1
+    criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
+    result: pass
+    evidence: "The grip tracks the short pointed ear projecting from the side of Greg's head below his bun (n0, n24–47, n60–77, n96), not the upper curls. No visible release. The same raised right arm remains connected at Kathy's shoulder through the step and turn; the left arm stays on her hip."
+  - id: AC2
+    criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
+    result: pass
+    evidence: "Kathy leads right and Greg's head and body trail to her screen left. He contracts from the broad airborne scare form (n0–47) into the upright sulk (feet down around n70–71), near Kathy's height at n74–77. Kathy stops at the closed louvers, feet planted by about n62."
+  - id: AC3
+    criterion: Greg's limbs flail.
+    result: pass
+    evidence: "Raised claws fold and swing back around n20–30; he makes repeated claw/limb sweeps at n35–60 and his arms drop as he settles at n72–76."
+  - id: AC4
+    criterion: "Room lit warm; Greg keeps his own blue light."
+    result: pass
+    evidence: "Room keeps amber practicals; Greg carries the blue rim at n0, n36 and n77. The blue on the window at the start is local spill, not a room-wide lighting change."
+  - id: AC5
+    criterion: Date 1 remains on the couch.
+    result: pass
+    evidence: "Date 1 hugs the pillow at the lamp end throughout. Greg covers his face during the pass, but his legs stay planted and the same face and crossed-arm pose reappear in place."
+checks:
+  identity:
+    result: pass
+    note: "Kathy: two arms attached at the shoulders, two hands, two legs, two eyes and one pupil per open eye. Pinch shows thumb and forefinger, other fingers curled/partly hidden; hip hand shows about four digits with thumb not separately resolved. No hanging third arm in the turn or n96. Greg: two red eyes (no distinct pupils), one visible pointed ear; two clearly traceable claw arms/hands at opening, roughly four or five tips where clear, plus merged scare-form ribbons (no discrete legs countable then). By n74–96, two attached arms/hands with about four digits each and two feet/legs. Date 1: two arms across pillow, two hands with overlapping digits (about four on the clearer hand), two legs and two eyes with one pupil each when unoccluded."
+  action:
+    result: pass
+    note: "Pinch, screen-left trail, flail, shrink and stop are present; the shrink reads most strongly late rather than as a perfectly uniform scale change."
+  visual_consistency:
+    result: pass
+    note: "Kathy and Date 1 read on model; Greg's bun, eyes and blue rim carry through both forms. The flattened mid-drag pose briefly masks Date 1's reaction but does not cross Kathy or change his seat."
+  camera:
+    result: pass
+    note: "Locked anchor wide; closet, front door, kitchen and frame edges hold; no push or cut."
+  object_permanence:
+    result: pass
+    note: "Pillow, notes, doors and furniture persist. Slight couch-end/window/lamp change as Greg clears the window; the main set stays registered."
+  timing:
+    result: pass
+    note: "Use source n6–77 inclusive, [0.250, 3.250) s. Lose six frames of near-static pickup, retain the matching grab, and see the settled upright sulk rather than cutting during Greg's final drop at n71. The second blink stays out."
+  continuity:
+    result: pass
+    note: "n6 retains the ear-grab composition of approved sh150 t002's last frame. Correct closed-closet destination. Provisional outgoing cut to sh160 is a deliberate time skip if used: its keyframe and t004 start already show open doors and Greg on the other side of Kathy. Not a pose match; check that ellipsis in the cut."
+findings:
+  - severity: minor
+    at_s: 1.21
+    description: "Greg streams almost horizontally across Date 1, partially masking the face from roughly n24 and fully obscuring it around n31–44, with eyes reappearing as the ribbons clear (~1.9 s). He remains on Kathy's left. The overlap reads as occlusion, not a duplicated face or changed seat; keep the continuous drag rather than jump past it."
+  - severity: note
+    at_s: 0.583
+    description: "Relaxed blink around n14–19 (~0.58–0.79 s) under D-0022; second closure starts around n85 (~3.54 s), outside the proposed 72-frame cut."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-analysis model or real-time playback. Crops show contact in projection, not touch pressure or occluded pinching fingers; claw/ribbon separations and individual digits aren't resolvable in every pose."
+  - "No approved sh160 take to verify the outgoing cut. No audio/whine to assess. Trim assessed from native stills, not a rendered conform."
+confidence: high
+recommendation: approve
+summary: "approve with edit fix — conform to [0.250, 3.250) s (n6–77) for the completed stop and one blink. Two connected arms, right-hand ear pinch, and leftward trail hold, including the corrected last pose. No blocking findings. The schema encodes this conditional editorial recommendation as approve."

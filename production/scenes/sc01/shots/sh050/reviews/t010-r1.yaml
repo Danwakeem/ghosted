@@ -1,0 +1,82 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t010-r1
+shot: sc01-sh050
+take: t010
+spec_version: 5
+spec_sha256: 41ef15d54bee25ec33440f4063e2d9af35d69511fc27354cd40b1092d543d067
+media:
+  - path: scenes/sc01/shots/sh050/takes/t010/output-1.mp4
+    sha256: cc904725a966b45800e0bf9321993c9c96de127e7d5f715084660518cd256195
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T23:20:06Z
+methods:
+  - "GPT-6.2 Sol visual review: studio contact sheet, FFmpeg source-pixel crops at native 24 fps through the rise and facial motion, and comparison stills. Frame indices n are zero-based. Media: 1280x720, 121 frames / 5.042 s, silent."
+  - "Read spec v5 before the take record. Compared both pinned keyframes, last-frame-v2, arrival and Date 1 v1 designs, apartment night v2, approved sh040 t002 tail and approved sh055 t004 opening."
+evidence:
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/contact-sheet.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/body-n000-011.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/body-n012-023.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/date-native-body-poses.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/trousers-poses.png
+    note: "n0, 6, 7, 9, 13, 22, 71, 120 in reading order."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/face-n048-059.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/face-n072-083.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/face-n084-095.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/pose-n120.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/sh040-t002-n96.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t010/sh055-t004-n0.png
+criteria:
+  - id: AC1
+    criterion: Kathy stands up from the couch in her arrival look.
+    result: pass
+    evidence: "n0 starts halfway up at the couch's left armrest; n5–16 she pushes off and straightens, settling hand on hip. Red knit, gold hoops, dark belted wide-leg trousers and pumps match the arrival look. See separate trouser texture finding."
+  - id: AC2
+    criterion: Her mouth moves for one line while she looks down at Date 1.
+    result: pass
+    evidence: "Pass as a silent dialogue plate under D-0020, not as finished speech. n24–71 she keeps the look toward Date 1 with a mostly flat closed mouth and only very small variation of the lip line. No readable articulation of the line in the recommended cut; use the later owner-voice lip-sync, with the line allowed to carry over the cut."
+  - id: AC3
+    criterion: Date 1 stays seated on the couch.
+    result: pass
+    evidence: "n0, n24, n49, n71 and n120: Date 1 stays on the lamp-side cushion, hands on knees, looking left at Kathy."
+  - id: AC4
+    criterion: Warm lamp light only, no blue.
+    result: pass
+    evidence: "Amber practicals and warm window dots at n0, n24, n71 and n120; no blue wash."
+checks:
+  identity:
+    result: pass
+    note: "Kathy: two connected arms, two hands, two legs, two eyes, one pupil per open eye. Four to five visible digits per hand where pose permits; the hanging hand hides some tips. Date 1: two connected arms, two hands resting at the thighs, roughly four to five visible digits each, two legs, two eyes and one pupil each. No extra limbs visible in the rise. Kathy's left eye has one pupil in n120 and the v5 last keyframe; the extra dark mark visible in v2 is absent."
+  action:
+    result: pass
+    note: "Rise and side glance play cleanly before the edit out; the performance remains deadpan within the selected window."
+  visual_consistency:
+    result: pass
+    note: "Matte clay and warm palette hold. The trousers acquire dark/red texture patches during the rise; nonblocking, but visible at source scale."
+  camera:
+    result: pass
+    note: "Locked straight-on medium; window, lamp and couch edges remain in register."
+  object_permanence:
+    result: pass
+    note: "Couch, cushion, throw, lamps and foreground cup/plant persist; Kathy doesn't acquire a bag or any other prop."
+  timing:
+    result: pass
+    note: "Use source n0–71 inclusive, [0.000, 3.000) s. This is the best contiguous 72 frames: it keeps the start of the rise and excludes the entire second blink and wide mouth. Only one relaxed blink remains."
+  continuity:
+    result: pass
+    note: "sh040's approved close-up has Date 1 leaning on one hand; sh050 opens with hands on knees, a small pose reset across the angle change, same seat/eyeline. n71 matches Kathy's hand-on-hip, couch-left staging and his seated pose at the start of approved sh055, the wider rightward exit."
+findings:
+  - severity: note
+    at_s: 2.04
+    description: "First blink n49–52 (~2.04–2.17 s) is relaxed, allowed by D-0022. Second closes n79–82 (~3.29–3.42 s). Wide openings/visible teeth recur n85–104 (~3.54–4.33 s). Cut at 3.000 s, not through either later event."
+  - severity: minor
+    at_s: 0.292
+    description: "A dark/red mark on the screen-right upper thigh first reads at n7 and is clear by n9 (~0.38 s); irregular neighboring trouser shading stays through n120. It's already in the pinned last image (and t008), not a transient removed by a trim. If it reads at delivery size, try a feathered local paint/clone on the settled pose and track it through the onset, not a whole-body hold or another generation against the same keyframe."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-analysis model or real-time playback. Native-rate crops cover fast movement; angle and resolution obscure some fingertips. The optional paint fix was not mocked up."
+  - "Silent source. No owner voice or final lip-sync inspected; verify the final dialogue pass for line timing and facial shape."
+confidence: high
+recommendation: approve
+summary: "approve with edit fix — conform to [0.000, 3.000) s (n0–71) before cut review. The double pupil is gone; the retained blink is on model. The trousers mark survives the trim but is nonblocking. Review again after lip-sync. The schema encodes this conditional editorial recommendation as approve."

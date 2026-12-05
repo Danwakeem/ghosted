@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0103
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T23:24:07Z
+reason: "Kathy drags Greg to the closet by his ear. Two arms the whole way this time (checked frame by frame); Greg trails behind her and shrinks. The editor uses 0.25-3.25 s."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh155 take t012 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh155
+  take: t012
+  spec_version: 4
+  spec_sha256: 3d67d780a57ffdba381de92c3346d48fdda2c84b3a4187ec39337f192d9fc4d2
+  media:
+    - path: scenes/sc01/shots/sh155/takes/t012/output-1.mp4
+      sha256: 2525e5951f8f1b755f0454a878036a76312a2c336b903bde93ee050022c5d699
+  review: scenes/sc01/shots/sh155/reviews/t012-r1.yaml
+  recommendation: approve
+  blocking_findings: 0

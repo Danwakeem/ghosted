@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0102
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T23:24:07Z
+reason: Kathy gets up and gives him the look. The double pupil is gone. The editor uses the first 3 seconds, which drops a second blink and a toothy mouth at the end. Her line gets your voice through lip-sync later.
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh050 take t010 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh050
+  take: t010
+  spec_version: 5
+  spec_sha256: 41ef15d54bee25ec33440f4063e2d9af35d69511fc27354cd40b1092d543d067
+  media:
+    - path: scenes/sc01/shots/sh050/takes/t010/output-1.mp4
+      sha256: cc904725a966b45800e0bf9321993c9c96de127e7d5f715084660518cd256195
+  review: scenes/sc01/shots/sh050/reviews/t010-r1.yaml
+  recommendation: approve
+  blocking_findings: 0
