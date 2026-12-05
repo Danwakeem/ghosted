@@ -6,53 +6,57 @@ resumes from it with skill `animation-studio-resume`, after checking it against
 
 ## Current focus
 
-Setup is done (D-0001 to D-0011). The owner reviews and approves on the review desk from a phone
-(D-0011). Next creative work: the first real test, shots 1.1 into 1.2 with a mid-fall cut (D-0010).
+Scene 1, the second batch: shots 1.3 to 1.10 (sc01-sh030, 040, 050, 055, 060, 070, 080, 090 and
+100), with dialogue in 1.3, 1.4 and 1.5a (D-0017). 1.1 and 1.2 are done: approved takes sh010
+t004 and sh020 t002, cut at the owner's "tightest" points (D-0016), in `production/edits/main.yaml`.
+The owner approved the scene 1 animatic's pacing, but wants to judge it again with motion and dialogue.
 
 ## In flight
 
-- The review desk server runs on this Mac (127.0.0.1:4790, pid in
-  `.studio-cache/review-desk/pid`), published through opentunnel. The URL is in
-  `.studio-cache/review-desk/url` (git-ignored). Restart with `scripts/review-desk`; it does not
-  survive a reboot yet.
-- No generation jobs. Mode dry-run; only `mock` is allowed.
+- The cinematographer is making keyframes for the batch-2 shots (at most 24 codex-still runs, no
+  cost). It reports a contact sheet at `production/inbox/sc01-batch2-frames.jpg`. Check its report
+  or `git status` for uncommitted keyframes before doing anything else.
+- The review desk server runs on this Mac (127.0.0.1:4790), published through opentunnel. The URL
+  is in `.studio-cache/review-desk/url`. If it's down, restart it with `scripts/review-desk`. Pages:
+  pending requests, candidate designs, Takes, and "Record dialogue lines" (`/lines`, which reads
+  `production/audio/dialogue/lines.yaml`).
 
-## Update 2026-12-04 (later)
+## Pending owner decisions
 
-- All 20 v1 designs are canonical. 66 shot records exist (sc01-sc06), and the owner answered the
-  14 script questions (D-0012) and the test budget question (D-0013).
-- Running: the storyboard artist is applying D-0012 to script.md and the shots; the art director
-  is designing `kathy-date1-arrival` (D-0012 item 1) with scripts/codex-still. Neither commits.
-- On the review desk: R-0024 (Seedance silent) and R-0025 (allow OpenRouter, live mode).
-  OPENROUTER_API_KEY is set.
-- Next: the owner reviews the arrival design; the cinematographer makes the 1.1/1.2 mid-fall
-  keyframes; mock rehearsal; spec requests for sc01-sh010 (Seedance 2.5) and sc01-sh020 (Flash)
-  within the $10.
-
-## Pending owner decisions (from earlier; R-0002 and R-0003 have since been approved)
-
-On the review desk:
-- R-0002 providers.yaml: Seedance 2.5 and 2.5 Flash on OpenRouter (owner said approve in chat).
-- R-0003 $10 development budget (owner said approve in chat).
-- 20 candidate designs (v1 of every catalog asset): "Make canonical" or feedback.
-
-Always check `production/feedback/` for open owner feedback first.
+- R-0038 (providers.yaml: fal sync-3 lip-sync at $0.14/s) and R-0039 (allow fal), on the desk.
+- The owner adds FAL_KEY to `.env` "tomorrow". Agents can't read or edit `.env`, and never open
+  credential links. Verify it only with `scripts/studio providers`.
+- The owner records the scene 1 lines on the desk's "Record dialogue lines" page; 1.3, 1.4 and 1.5a
+  matter first.
 
 ## Next actions, in order
 
-1. Owner approves R-0002 and R-0003 on the desk, and reviews the candidate designs.
-2. Smoke-test `scripts/codex-still` with one still and import it.
-3. Storyboard artist: scenes sc01 to sc06 and the shot contracts from script.md (1.1 is
-   sc01-sh010, 1.2 is sc01-sh020, ...), then the sc01 storyboard and animatic for the desk.
-4. Cinematographer: the 1.1/1.2 matched mid-fall cut (1.1's last frame and 1.2's first frame),
-   made with `scripts/codex-still` from the canonical apartment, Kathy (Date 1 look) and Date 1.
-5. Animator: adapt the Grok prompt kit to Seedance (silent video, D-0009), then a mock rehearsal
-   of sc01-sh010 end to end.
-6. Seedance switch: owner sets `OPENROUTER_API_KEY` in `.env`; the director proposes
-   `allowed_providers: [mock, openrouter]` and `generation.mode: live`; then spec requests for
-   sc01-sh010 and sc01-sh020 (Flash by default, D-0008).
+1. Review the cinematographer's batch-2 keyframes. Show the owner the contact sheet; revise per
+   their notes.
+2. Animator: Seedance prompts per D-0016 (no hold instructions; the end frame shows the exact end
+   instant). Dialogue shots quote the line and use `--param generate_audio=true` as a guide track
+   (D-0017). Flash at 4 s, 720p, about $0.64 a take. Set the limits, then file spec requests
+   (about $12 for the batch with retries).
+3. After the owner approves them: generate one take each (at most 2 jobs in parallel); the
+   continuity reviewer (`--model openai/gpt-6.2-sol#medium`, passed explicitly) reviews; then take
+   requests. The editor extends the timeline.
+4. Dialogue: once FAL_KEY is set and R-0038 and R-0039 are approved, run a lip-sync pass on the
+   dialogue takes with the owner's newest recording (spec bump to add `source_video` and `audio`
+   inputs). The editor mixes the owner's voice and mutes Seedance's guide audio.
+
+## Known issues
+
+- The cinematographer's permission to write `shots/*/prompts/` (`.opencode/opencode.jsonc`)
+  doesn't take effect, probably because the generated agent file's rules are applied after it.
+  The director moves prompts from `keyframes/` or `references/` into `prompts/`.
+- Storyboards live in `references/storyboard-v1.png` but aren't in the spec, because the schema
+  has no `storyboard` role. The animatic tool shows stills only and can't play takes.
+- zsh: write `${var}` before a `:` (zsh reads `$var:e` and `$var:l` as modifiers).
+
+## Budget
+
+Approved $110 (R-0003 $10, R-0036 $100); charged $3.40; $106.60 remaining.
 
 ## Running unattended
 
-- The review desk server and the opentunnel route (see In flight). Stop with
-  `scripts/review-desk stop`.
+- The review desk server and the opentunnel route. Stop with `scripts/review-desk stop`.
