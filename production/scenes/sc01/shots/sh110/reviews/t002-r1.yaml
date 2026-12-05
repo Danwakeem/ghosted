@@ -12,57 +12,89 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:31:08Z
-methods: [pending]
-evidence: []
+methods:
+  - "Frame-based visual review by GPT-6.2 Sol: studio frames at 8 fps, plus targeted FFmpeg samples at 12 fps and exact endpoint frames."
+  - "FFprobe duration/frame count; grayscale patch tracking on couch, lamp and window across the take; visual comparison to canonical assets and adjacent coverage."
+evidence:
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/contact-sheet.png
+    note: "Overview from the 8 fps extraction."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/camera-0-30-60-90-119-120.png
+    note: "Full-frame comparison; tiles use zero-based 24 fps source indices in reading order."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/early-wall-n32-to-56-step2.png
+    note: "Unbrightened wall crops before red is visible."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/reveal-n44-to-80-step2.png
+    note: "12 fps crop of silhouette and eyes."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/contact-n86-to-120-step2.png
+    note: "12 fps crop of fingertips approaching and curling onto sleeve."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/date1-n0-to-56-step4.png
+    note: "Opening expression comparison."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/source-last-n120.png
+    note: "Exact source endpoint at 5.000 s."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/sh100-t004-last.png
+    note: "Approved prior take's exact endpoint."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t002/sh100-t004-n47.png
+    note: "Approved prior take, just before the script's two-second cut point if cut from zero."
 criteria:
   - id: AC1
     criterion: The camera sits low and close beside Date 1, his left shoulder nearest the camera, and pushes in slowly through the whole shot.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Low chest-up couch-side view, with the near left shoulder on screen right as in both spec keyframes. From n0 through n119 the shot tightens without a cut; at half resolution the window patch moves 12 px left and the lamp 30 px right, with outward motion in each half-second sample."
   - id: AC2
     criterion: "For about the first 2.5 s only Date 1 is in frame: no creature, no extra shadow."
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "n0 is clear, but by n50 (2.08 s) the bun-shaped silhouette is plainly visible over the couch behind Date 1, and it grows through n56 (2.33 s). The dark appears occupied well before the specified 2.5 s."
   - id: AC3
     criterion: Two red eyes open in the dark behind his left shoulder and Greg (matte black, smeared edges, one pointed ear) peeks over that shoulder.
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "The final pose nails the correct shoulder and design, but the reveal reads head first, eyes second: the rising bun/head is visible by n50 (2.08 s), the first red sliver around n58 (2.42 s), and the second comes into view around n70 (2.92 s) as the head clears the shoulder. It does not read as two red eyes opening in empty darkness before Greg peeks."
   - id: AC4
     criterion: In the last frame Greg's long black fingers are curled over Date 1's left upper arm.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "The fingertips rise from behind the left sleeve around n88–94 (3.67–3.92 s), travel over its top and hook down onto the fabric around n102–108 (4.25–4.50 s). Both proposed cut endpoint n119 and source endpoint n120 show the long black fingers curled over the left upper arm. No obvious pop-through or duplicate hand in the sampled progression."
   - id: AC5
     criterion: Date 1 stays frozen and never turns around.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Date 1 stays rigid around the pillow, with the same forward-facing head orientation from n0 through n120. At n90, n108 and n120 he still looks sideways without turning his head or twisting toward Greg."
   - id: AC6
     criterion: "Cold blue light; no warm lamp light."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Cold raking blue is present from n0; the floor lamp stays dark, and at n90–120 Greg has a blue rim and red eyes, with no visible warm lamp spill. The pre-existing blue key does not visibly originate from Greg in this image."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Greg matches the shot-specific eyes-only pose and canonical v001 rest head: ink-black clay, bun, wisps, one pointed ear (screen right), two red eyes and no mouth; the expanded mask/mouth in scare.png is not called for here. Date 1's swept hair, face and green shirt match his v001 hero."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Head-first reveal reverses the staging. Left-arm contact and no-turn play clearly. In the opening face crop the gaze is already sideways and changes little; no distinct dart, tremble or gulp reads clearly."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte clay and textured clothing stay coherent with both shot keyframes and the apartment v002 scare palette; blue rim and shadows hold without a warm wash."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Consistent low couch-side composition and gradual outward movement of background landmarks support a steady push-in look, not just Greg or Date 1 changing scale."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Pillow stays in both hands; couch tufting, window and lamp remain identifiable as the frame tightens. Dresser and drawer are out of view."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Early silhouette shortens the empty hold. FFprobe confirms 121 frames at 24 fps (5.041667 s), 1280x720, silent. Exact five-second trim if retained: source [0.000, 5.000) s, n0–119 inclusive; drop n120 only. n119 already has the full grip; trimming does not fix the reveal."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "Approved sh100 t004 n47 and its exact endpoint agree on Date 1, couch and cold key. His eyes go from screen left there to screen right at sh110's opening, and the pillow is already in his hands here (not visible in the previous tighter crop); check that the cut reads as a new glance, not an eyeline mismatch. sh120 has no approved take; its first/last keyframes support the cool room and intentional warm bathroom sliver, but the actual outgoing cut remains unverified."
+findings:
+  - severity: blocking
+    at_s: 2.08
+    description: "AC2/AC3: a readable creature silhouette breaks the empty hold and precedes the eyes. Keep the wall clear to about 2.5 s; reveal both red points in the dark before bringing the head and hand into view."
+  - severity: major
+    at_s: 0
+    description: "The opening reads as an almost fixed sideways stare. If revising, give Date 1 a small readable dart and gulp/tremble before the freeze without letting him turn."
+  - severity: minor
+    at_s: 0
+    description: "The incoming cut changes gaze direction and introduces the pillow already in hand; check the cut with the intended sh100 trim."
+limitations:
+  - "No video-capable inspection model was available in this session. Still samples can miss single-frame events, fine motion cadence, a small throat movement and brief finger/sleeve intersections. Greg's thumb and wrist attachment are largely occluded."
+  - "Frame-based evidence establishes the blue palette and dead lamp, not that all blue illumination comes exclusively from Greg off-screen. The blue key is already visible before Greg enters."
+  - "Silent take; breathing, gulp sound and hum not judged. Drawer outside frame. Outgoing comparison is keyframes only because sh120 is unapproved."
+confidence: high
+recommendation: revise
+summary: "Revise the early head-first reveal; preserve the low steady push-in, on-model Greg, left-arm grip and Date 1's no-turn hold. For a five-second reference cut use 0.000–5.000 s (out exclusive)."

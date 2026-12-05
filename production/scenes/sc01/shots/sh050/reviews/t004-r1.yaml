@@ -12,49 +12,84 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:31:40Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review. Read spec v2 first, then t002-r1 and the t004 record. Compared with canonical Kathy v1 deadpan, arrival v1 wardrobe, Date 1 v1, apartment v2 night, and the shot's v2 endpoints."
+  - "Studio 8 fps overview; FFmpeg native 24 fps face sheets and selected whole frames. Frame references below are zero-based source frame numbers. FFprobe confirms 1280x720, 121 frames at 24 fps (5.042 s picture) and AAC through 5.056 s; FFmpeg spectrogram and -32 dB silence detection for guide timing."
+  - "Compared sh040's approved t002 end and opening keyframe, plus sh055's v2 opening and candidate t004 start."
+evidence:
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/contact-sheet.png
+    note: "Whole-shot room, light and blocking overview."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/face-0.png
+    note: "Native f0–23, left to right then down: closing, reopening and first visible articulation."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/face-1.png
+    note: "Native f24–47: first speech beat and repeated stretched mouth poses."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/face-2.png
+    note: "Native f48–71: speech settles, then hip pose and inter-phrase hold."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/face-3.png
+    note: "Native f72–95: second speech beat."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/face-4.png
+    note: "Native f96–119: last articulation and flat-mouth hold."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/blocking.png
+    note: "Native frames 0, 5, 12, 16, 17, 20, 23, 48, 56, 72, 88, 101, in order."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/guide-spectrum.png
+    note: "Guide timing only; neither wording nor sync established."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t004/sh040-approved-end.png
+    note: "Last picture from the preceding approved t002."
 criteria:
   - id: AC1
     criterion: Kathy stands up from the couch in her arrival look.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f0–17: rises from the left cushion in the ribbed red V-neck, dark belted trousers, hoops and sculpted waves of the arrival variant. By f56 she is hand-on-hip, other hand empty, as in the endpoint. Facial performance is assessed separately."
   - id: AC2
     criterion: Her mouth moves for one line while she looks down at Date 1.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Visible dialogue: f23–50 and f73–100 show two connected phrase beats with a predominantly screen-right sidelong look toward seated Date 1; she returns to a flat rest mouth between them. This passes the visible mouth/eyeline criterion, not exact wording or the deadpan performance."
   - id: AC3
     criterion: Date 1 stays seated on the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "In the overview and blocking sheet Date 1 remains on the center-right cushion just left of the cream pillow; only small head and expression changes."
   - id: AC4
     criterion: Warm lamp light only, no blue.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Amber practicals and warm city dots throughout the sampled picture; no blue spill."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Recognizable canonical cast and correct wardrobe. The v2 keys and Kathy v1 hero establish visible pupils under heavy lids and a flat rest mouth; the full eye closure during the push-up and repeated taut speech shapes lose that performance."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Left-cushion push-up, down/right glance and line action read. Hand settles to hip between phrases, not at the start of the line."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Warm palette, sculpted clay materials and recognizable couch set hold aside from the facial acting noted above."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked, straight-on couch medium. Window uprights, door edge and lamp hold; no push, cut or pan seen."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Throw, pillow, practicals, foreground plant and mug remain in place in the sampled picture; no clutch."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "The rise completes within the first second, but visible articulation starts at f23 (~0.96 s) and does not settle flat until f101 (~4.21 s). A post-reopen 72-frame trim [f17, f89) starts already nearly upright with hands off the cushion and ends at 3.708 s exclusive, mid-warning. A 72-frame trim ending after the line instead misses the rise and first articulation. An ADR bridge is allowed, but does not restore the missing rise or fix the face."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "Approved sh040 t002 ends with Date 1 leaning on his hand; f0 here opens upright with both hands low (posture reset across the cut; pillow, warm light, and reciprocal eyeline hold). The full neutral hand-on-hip endpoint matches sh055 v2 and candidate t004 f0 in pose, screen sides and warmth. Neither proposed straight trim reaches that settled endpoint; the outgoing take is unapproved."
+findings:
+  - severity: blocking
+    at_s: 0.208
+    description: "Both lids cover the pupils at f5–15 (~0.21–0.63 s sampled, roughly 0.46 s of picture); f16 is only beginning to reopen and f17 restores the glance. This covers the cushion push and most of the rise, reading as closed-eye exertion rather than the authored half-lidded deadpan. Keep pupils visible during the rise."
+  - severity: blocking
+    at_s: 1.125
+    description: "Mouth is convincingly flat at rest and not smiling, but the retake still has repeated horizontally stretched, uneven tooth-bar poses (e.g. f27–30 and f79–82) between looser speech shapes. The tight corners read as a grimace in these poses, not just as teeth in speech. Keep the jaw and corners relaxed and let the glance and hip carry the flirtiness."
+  - severity: major
+    at_s: 3.708
+    description: "Removing the closed-eye rise does not yield a usable 3 s rise-plus-line trim. Tighten the inter-phrase hold or plan an ADR bridge into the wide; retain the seated push and a clean visual handoff."
+  - severity: minor
+    at_s: 0
+    description: "Incoming cut skips Date 1 straightening up from his hand-at-temple pose; confirm the posture reset plays in sequence."
+limitations:
+  - "Frame-based only; no video-capable review or direct audio listening was available. Full-speed expression and cut rhythm, detailed finger motion, and transient whole-frame artifacts between overview samples are unverified."
+  - "AAC signal has two principal speech-like groups around 1.02–2.17 s and 3.12–4.22 s. Exact words, delivery, phoneme sync, and the ADR bridge were not verified."
+confidence: high
+recommendation: revise
+summary: "The retake delivers the staged rise and both visible phrase beats, but the eyes close through most of the rise and the speaking mouth still has strained poses. A post-reopen 3 s cut loses the readable push-off and truncates the warning. Preserve the half-lidded side glance and relaxed articulation, and tighten or bridge the line."

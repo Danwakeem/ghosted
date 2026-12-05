@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0076
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:33:44Z
+reason: "Review t002-r1: approve, high confidence. Use the final 3 s (source frames 25-96)."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh120 take t002 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh120
+  take: t002
+  spec_version: 1
+  spec_sha256: 612a22d6e657b552eb61e56949b26af3da195d7a5790fa1e041c5d004d94679d
+  media:
+    - path: scenes/sc01/shots/sh120/takes/t002/output-1.mp4
+      sha256: 17fdc019193d6b401a077489a14d6f0eb62220496411501c9e2d737f9a718c09
+  review: scenes/sc01/shots/sh120/reviews/t002-r1.yaml
+  recommendation: approve
+  blocking_findings: 0

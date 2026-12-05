@@ -12,57 +12,89 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T12:31:36Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review of 2 fps contact sheet, full-size stills and selected native-frame sequences; no video-capable reviewer available."
+  - "FFprobe for media facts; FFmpeg for native stills and all-frame grayscale ROI measurements at 24 fps, plus a fixed-pattern fit on the floor during sunrise. Native indices below are zero-based."
+  - "Compared both contracted keyframes, approved sh010 t004 and its anchor keyframe, provisional sh180 t002 and its first keyframe, the sc02-sh010 spec, canonical apartment v2 and character v1 refs."
+evidence:
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/contact-sheet.png
+    note: "Full-shot overview at 2 fps."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/closet-native.png
+    note: "Gamma-lifted detail at n36,44,47–49,52,64,67,68,72,76,79,80,84,88. Compare with unboosted."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/closet-unboosted.png
+    note: "Native brightness; n44,47,52,64,67,72,76,79,84."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/poses-native.png
+    note: "Gamma-lifted cropped poses at n0,23,46,69,91,114,143,144."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/dawn-native.png
+    note: "Whole room at n88,94,100,106,112,118,128,143."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/sun-bands-native.png
+    note: "Same floor/rug crop at n94,98,102,106,110,114,118,123,143."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/native-luma.csv
+    note: "Full-frame luma and ROIs (x,y,w,h): closet (755,174,90,145), front door (575,190,75,240), window (285,178,123,130), floor (595,511,560,73)."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/dawn-floor-blend.csv
+    note: "Each frame's 8-bit floor luma (500x80 at x590,y510) fitted to a single mix of fixed n88 and n120 crops; residual RMS shows deviation from that simple fade."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/sh010-t004-boundaries.png
+    note: "Approved anchor take n0 and n143."
+  - path: scenes/sc01/shots/sh190/reviews/evidence/t002/sh180-t002-boundaries.png
+    note: "Unapproved preceding take, n0 and n95."
 criteria:
   - id: AC1
     criterion: "Framing matches sc01-sh010's anchor frame: same camera position, same layout left to right (bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right), camera does not move."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "n0 and n143 reproduce the straight-on sh010 anchor composition and all six set zones in order. Window, door jambs and front stage edge hold within the take. Slight layout offsets versus the approved empty frame (e.g. front-door left edge ~10 px left, ~13 px up at the top; slightly smaller couch), not a different staging or active camera move."
   - id: AC2
     criterion: The room starts dark at night and ends in morning light.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "n0 has a dark room, off practicals, warm city dots and blue closet slats. By n118–143 the window is pale gold, amber daylight fills the room, and the closet has no blue spill. The night-to-morning read is clear."
   - id: AC3
     criterion: The closet door visibly shakes more than once.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Three unboosted blue bursts around n45–51, n65–71 and n76–83 (1.88–2.13, 2.71–2.96, 3.17–3.46 s). The paired leaves physically flex/crack: the center seam widens and the door outlines change against the fixed casing at n47, n67 and n79, then return flush at n52, n72 and n84. More than just blinking slats; no Greg visible."
   - id: AC4
     criterion: Date 1 sits upright on the couch the whole shot (a silhouette in the dark, clearer as morning comes).
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "n0,23,46,69,91,114,143 retain the same bolt-upright torso, wide-eyed head and cream pillow clasp on the couch's right/lamp end. No slouch or migration; the pose resolves in daylight."
   - id: AC6
     criterion: Kathy lies still, asleep in the bed, the whole shot.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Same eyes-closed side-lying pose at far left, head on the pillow, hand tucked at her cheek/under her head and quilt at shoulder from n0 through n143; intermediate pose crops show no meaningful position change."
   - id: AC5
     criterion: Light and shadows move across the room in fast motion.
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "From n92 to n118 (3.83–4.92 s) the window and room brighten rapidly, but diagonal bands on the rug and floor brighten in place rather than sweeping. The floor test fits n96–116 to a blend of the fixed dark and light endpoints with <=2.5 gray levels RMS residual, versus ~78 levels RMS between endpoints; the registered crop strip shows effectively the same band geometry all the way through."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Date 1's carved side part, green shirt and khakis match the canonical hero; he reads tired by morning, though his hair is neater than the scene 2 morning-after design. Kathy's dark waves and visible red strap fit the v1 red-slip hero; the quilt hides the rest. Greg stays unseen."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "The performers hold and the closet really rattles. Daylight comes up but does not sweep. Room practicals are already off at the head; the city dots do fade across the opening."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Handmade clay surfaces read in both modes. No visible whole-room strobe: the night pulses are localized at the closet, the front-door luma is nearly flat before dawn, and dawn is a smooth build with a minor settle (not cyclic pumping)."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked straight-on dollhouse wide, with small static differences against the sh010 plate noted in AC1. No visible pan, zoom or cut."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Pillow, bed/quilt, furniture and kitchen props persist; no displaced set pieces. Local door flex and blue spill are the intended deviations."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "1280x720, silent, 145 frames at 24 fps (6.041667 s). Exact 6 s trim is IN n0, OUT n144 exclusive (0.000–6.000 s), preserving n0–143, all three bursts and ~1 s in morning. This does not repair AC5."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "Unapproved sh180 t002 ends warm as Kathy pulls Date 1 couchward; 1.19's dark cut and new poses read as deliberate elapsed time, not match action. sc02-sh010 has no approved take or keyframe; the daylight/no-blue handoff fits its spec but the actual cut into the table setup is unverified."
+findings:
+  - severity: blocking
+    at_s: 3.833
+    description: "AC5: dawn reads as a fade up of a static sun pattern, not a spatial sweep. Revise the dawn pass so at least one recognizable window-shadow edge visibly travels across the rug and floor before settling, without moving the camera, figures or furnishings. The six-second trim alone will not fix it."
+  - severity: minor
+    at_s: 0
+    description: "Practical lights start off rather than visibly switching off; the change from the warm preceding shot supplies the implied switch, pending that shot's final cut."
+limitations:
+  - "Frame-based review; no real-time video playback or video-capable model. All native frames were measured for luma, but not all examined visually; very fast local artifacts and perceived rattle cadence are not fully verified."
+  - "Dark wide limits small facial/wardrobe detail; no audio, so rattle/birdsong and sound-assisted timing were not judged."
+  - "Neither adjacent cut has an approved take to verify actual boundaries."
+confidence: high
+recommendation: revise
+summary: "Locked anchor-wide, held poses, three visible closet rattles and clear dawn with no sustained global flicker. Revise AC5: the daylight pattern fades up in place. Use n0–143 inclusive for a six-second edit."

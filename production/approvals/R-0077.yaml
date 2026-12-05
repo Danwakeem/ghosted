@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0077
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:33:49Z
+reason: "Review t002-r1: no picture defects; trim 0-3 s. Reviewer escalates only so you can watch it with sound: does the mouth match 'I had no idea you were serious'? (The lip-sync pass to your recording can fix small mismatches.)"
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh170 take t002 (continuity: escalate, confidence medium)"
+subject:
+  shot: sc01-sh170
+  take: t002
+  spec_version: 1
+  spec_sha256: 79baf44f3f47f03d21ffee4a1b2b405def5c90fa72ad1c0c49a32f87a4233350
+  media:
+    - path: scenes/sc01/shots/sh170/takes/t002/output-1.mp4
+      sha256: ce452b5f8b3e6aa185b2da6bc90fd2396aebaf2de8703c14efc4c4e6dbaac293
+  review: scenes/sc01/shots/sh170/reviews/t002-r1.yaml
+  recommendation: escalate
+  blocking_findings: 0

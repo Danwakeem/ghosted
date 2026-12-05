@@ -12,53 +12,72 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:31:19Z
-methods: [pending]
-evidence: []
+methods: [ffprobe, "FFmpeg 8 fps extraction and contact sheet", "native 24 fps numbered frame selection and detail crops", "visual comparison to anchor, bound and adjacent keyframes, canonical designs, and style guide"]
+evidence:
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t002/contact-sheet.png
+    note: Whole-shot drag and silhouette progression.
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t002/timing-grid.png
+    note: "Zero-based source frames 0, 12, 24, 36, 48, 54, 60, 66, 71, 79, 87, 96; row-major at 24 fps."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t002/drag-grid.png
+    note: "Crop details at frames 0, 24, 48, 60, 71 and 96."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t002/three-second-out.png
+    note: "Frame 71 (2.958 s), last included frame of a straight 0–3 s trim."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t002/last-native.png
+    note: "Decoded final frame 96, at 4.000 s."
 criteria:
   - id: AC1
     criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Continuous one-hand hold reads in samples from 0 to 4.00 s; frames 0, 24, 48, 60, 71 and 96 show her extended hand at the same pointed ear, other hand at her hip. No visible release."
   - id: AC2
     criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "The screen-right drag toward the closet is clear. Greg first flares upward and broadens (~1.0–2.0 s), then drops and compacts into a pooled silhouette; at frame 71 its top sits around Kathy's eye/forehead level with the bun included, and the visible silhouette is only about four-fifths of her height. At frame 96 he is still pooled below her head, not the roughly Kathy-height slouched figure needed at the closet for sh160."
   - id: AC3
     criterion: Greg's limbs flail.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 24, 36, 48, 54 and 60 show claws sweeping up, spreading and curling back as he is dragged; distinct flailing limbs are readable before the collapse."
   - id: AC4
     criterion: "Room lit warm; Greg keeps his own blue light."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Amber lamp, kitchenette and bathroom illumination remain warm through frames 0, 48, 71 and 96; Greg stays cold blue with a moving cool spill on the wall, notes and floor."
   - id: AC5
     criterion: Date 1 remains on the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Date 1 stays seated with the cream pillow at frames 0, 24, 71 and 96; Greg briefly occludes him during the drag (e.g. frame 48)."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Kathy and Date 1 retain canonical clothes and silhouettes; Greg retains bun, pointed ear, red eyes and claws, but the end is a flared floor puddle rather than the canonical v1 sulk form (slouched upright with distinct lower body)."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Grip, drag and flail read. Shrink is preceded by a substantial upward stretch/expansion, then resolves into a low puddled body rather than a compact standing/slouched character."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte clay, warm practicals and localized blue spill persist; shape drift is called out under identity/action."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked straight-on anchor wide; no visible cuts, zooms, or reframing."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Couch and pillow, lamp, front door, louvered closet, notes and furniture persist. Greg's blue spill changes the apparent note color without relocating the notes."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "4.042 s source, 97 frames at 24 fps, 1280x720, silent; 3 s screen duration in script/spec coverage. At the straight 3 s out, Kathy overlaps the closet's left leaf but Greg is at the front door. The extra second moves him farther right without resolving the pose or closet handoff."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: fail
+    note: "Opening grip visually matches sh150 t002. At 4.00 s Kathy is already past the closed louvered closet into the dining-table line, while Greg straddles the entry/closet area with his ear at the closet and his tail back toward the entry mat. sh160's opening keyframe stages Kathy left of Greg, pushing a roughly her-height Greg into the open closet. The wide does not deliver that setup."
+findings:
+  - severity: blocking
+    at_s: 2.5
+    description: "After the initial swell, Greg drops into a floor-pooled shape and never resolves to the compact, roughly Kathy-height sulk form. Keep recognizable anatomy, dim the eyes and make the drag reduce his size into the sh160-ready posture."
+  - severity: blocking
+    at_s: 2.958
+    description: "No clean closet arrival/handoff. At the 3 s out Greg is still in front of the entry; by the true end his ear reaches the closet but Kathy walks past while he trails behind. Pin a last-frame target with both staged at the closet for the shove, keeping the opening ear hold."
+limitations:
+  - "Frame-based review by openai/gpt-6.2-sol; no accessible video-analysis model. Sampling can miss sub-frame-interval hand slips or limb motion, and the wide limits finger anatomy and small note text."
+  - "Height is a visual comparison, not a rig measurement; Greg has no distinct feet at the end and Kathy's shoes are partly hidden by furniture at the full out."
+  - "sh150 and sh160 have no approved takes; compared the incoming candidate and outgoing keyframes rather than approved playback. Source is silent; no whine assessed."
+confidence: high
+recommendation: revise
+summary: "Keep the matched opening, grip and flail. Constrain the shrink and stop both characters at the closet in a shot that cuts at 3 s; use a closet endpoint keyframe if available. Not literally front-door-only at 4 s, but the usable 3 s out leaves Greg at the front door."

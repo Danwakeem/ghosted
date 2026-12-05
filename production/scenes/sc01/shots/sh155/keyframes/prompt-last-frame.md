@@ -1,0 +1,11 @@
+Edit, 16:9 landscape claymation still. Last frame of GHOSTED shot 1.15b (sc01-sh155), spec v2: Kathy has dragged Greg to the closet. (v2 after take t002 failed: Greg swelled, pooled into a puddle, and they overshot the closet.)
+
+Image 1 is the shot's first frame (Kathy at the couch pinching the huge Greg's ear). Keep the camera, crop, set, every object, the warm light, the open bathroom door at the far right and Date 1 EXACTLY as they are: Date 1 stays seated at the couch's right end, frozen, clutching the cream pillow, same pose, same pixels.
+
+CHANGE ONLY KATHY AND GREG:
+- Greg's big clawed scare form is GONE from the wall above the couch: the wall, the window with its curtains, and the lamp behind the couch are clear again, warm and unlit by blue. Kathy is gone from her spot by the couch (show the rug and floor there).
+- They now stand together in front of the closet, the tall louvered bifold doors to the right of the yellow sticky notes. The closet doors stay CLOSED.
+- KATHY (image 2: match her design and face exactly) has just arrived, standing on the floor at the left edge of the closet doors, full figure, small in the wide, body three-quarter to camera, facing screen RIGHT toward the closet. Her right arm is out to her side, still pinching Greg's ONE small pointed ear between thumb and fingers; her left hand on her hip. Face: canonical deadpan, heavy half-lowered eyelids, flat closed mouth. Red (#B3242E) knee-length slip dress, long dark wavy hair down, small gold hoops, dark low heels.
+- GREG (image 3 is his exact SULK form: copy it) stands upright on two stumpy legs in front of the closed closet doors beside her, shrunk to about her height (the top of his bun level with the top of her head): slouched, head drooping and tilted toward her hand by the pinched ear, eyes dim, droopy and half-closed red, a sulky little frown, edges limp and wispy. Matte ink-black clay with smeared, thin wispy edges. His thin arms flail feebly and limply at his sides. A soft cold blue glow (#7FB8C9) on him and a little blue spill on the closet doors and floor right around him; the rest of the room stays warm. NOT a puddle, not swollen, not clawed.
+
+Nothing else changes. True scale with the set; natural anatomy, four or five clay fingers. Handmade matte claymation, visible thumbprints. PG. No text other than the existing sticky notes.

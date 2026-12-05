@@ -12,45 +12,72 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:31:31Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual inspection: 8 fps studio contact sheet plus targeted FFmpeg sheets, including every decoded 24 fps frame from 3.00 s to the end (native frames numbered from zero)."
+  - "Take record, ffprobe, and FFmpeg waveform/silencedetect (-40 dB, 0.15 s minimum); guide track only per D-0017."
+  - "Compared with shot keyframes, adjacent planned keyframes, style guide, and canonical Kathy, red wardrobe, Greg and apartment references."
+evidence:
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t002/contact-sheet.png
+    note: "8 fps overview sampled to 12 tiles."
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t002/face-shove.png
+    note: "Native frames 0, 18, 24, 36, 55, 72 in reading order."
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t002/native-072-095.png
+    note: "Every frame in the 3.00 s to 4.00 s edit window, excluding the out-point."
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t002/native-096-120.png
+    note: "Every native frame from the proposed out-point to the source end."
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t002/door-detail.png
+    note: "Door crops at native frames 83–90, 95, 98, 103, 120."
+  - path: scenes/sc01/shots/sh160/reviews/evidence/t002/guide-waveform.png
+    note: "Guide audio overview, not a transcription or sound identification."
 criteria:
   - id: AC1
     criterion: Greg ends fully inside the closet.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Greg is visible behind the narrowing gap in frames 83–84 (~3.46–3.50 s); from frame 85 (~3.54 s) he is entirely hidden behind the closed doors with blue light leaking from inside. He does not reappear."
   - id: AC2
     criterion: Kathy closes the closet door.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Kathy reaches toward the panel at ~3.00 s and ends with palm on it; both panels visibly swing inward from ~3.21 s, then snap from ajar to shut between frames 84 and 85. Closure reads, although the final contact/pose jumps."
   - id: AC3
     criterion: The door shakes once, then is still in the last frame.
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "Frames 85–120 (~3.54–5.00 s) show the closed seam and knobs holding their positions without a readable separate shake-and-settle; the last frame is still. Any audio transient is not evidence of the specified door movement."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "The red-dress variant and Greg's red eyes/cold rim are recognizable. Kathy starts with canonical heavy lids and a flat mouth, but at 1.00 and 1.50 s she bares clenched teeth and draws the brows sharply down while pushing; the wide scowl at ~2.29 s also breaks the required deadpan."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Two hands on Greg and the braced lean sell the shove, though he starts at the opening and shows little backward travel until the doors hide him. The pushing/scolding overlap and the required separate post-slam rattle is missing."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Warm clay set, consistent red wardrobe and cold blue on Greg/behind the slats; no broad material or lighting shift in the sampled images."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Straight-on closet framing holds; entry door, sticky notes and fridge cues stay registered across the closure."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "The louvered pair remains identifiable through the swing and shut pose; no visible prop duplication or disappearance apart from Greg's intended occlusion."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "The file covers spec v1's 5.00 s (5.056 s container, 5.042 s picture; 1280x720 at 24 fps, audio present). Mouth movement is already visible at 0.75 s and persists at 3.00 s over the shove. The panels stop by ~3.54 s without the required rattle in the 3–4 s beat. Proposed edit only: [0.00, 4.00) retains closure and ~0.46 s of stillness, but fixes neither blocker. Guide energy persists to ~4.18 s by the threshold; verify word boundaries before using it for alignment."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "sh155's first keyframe supports the lead-in geography but no ending was available as an approved take or last keyframe. The closed, blue-lit result matches the planned closet state (not visible in sh170's Date 1 close-up; visible again in sh190's first keyframe). Neither immediate neighbor has an approved take."
+findings:
+  - severity: blocking
+    at_s: 1.0
+    description: "Kathy's narrowed angry brows and clenched teeth replace the canonical flat, half-lidded deadpan during the shove."
+  - severity: blocking
+    at_s: 3.54
+    description: "No readable shake after the slam (AC3); a sound effect alone would not repair the missing visual beat."
+  - severity: major
+    at_s: 3.50
+    description: "The swing has several lead-in frames (~3.21–3.50 s), but the remaining gap and Kathy's finishing hand/body pose snap shut into the next frame (~42 ms)."
+limitations:
+  - "Frame-based visual judgment; no video-capable review model available. Native closure frames rule out a readable rattle in the delivered picture, not subpixel motion. Small finger contacts and minor note lettering were not checked exhaustively."
+  - "Audio stream and waveform checked, not heard or transcribed; exact words, cue identity (including any audible rattle), lip sync and clean guide cut at 4.00 s are unverified."
+  - "Adjacent approved takes unavailable; planned keys only. No media or timeline was changed."
+confidence: high
+recommendation: revise
+summary: "Keep Kathy's canonical half-lidded, low-brow-effort deadpan with restrained articulation; separate the shove, line, hand-driven slam, and one visible shake/settle. Leave those beats readable before the proposed 4.00 s editorial out-point; retain the cold leak. Source remains unchanged."

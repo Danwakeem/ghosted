@@ -12,45 +12,64 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T12:31:14Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol: visual inspection of studio FFmpeg frames at 8 fps, contact sheet, dense face grid and selected full-resolution frames."
+  - "FFprobe stream facts and FFmpeg guide-audio silence detection; spec-v1, first frame, canonical designs and adjacent keyframes compared."
+evidence:
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t002/face-grid.png
+    note: "Read row-major at 8 fps, starting about 0 s."
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t002/frames/frame-0011.png
+    note: "Upward gaze with brows raised and teeth bared."
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t002/frames/frame-0015.png
+    note: "Wide, tense mouth persists as the gaze comes down."
+  - path: scenes/sc01/shots/sh140/reviews/evidence/t002/guide-timing.txt
 criteria:
   - id: AC1
     criterion: Kathy's face is centered in a close-up in warm light.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 0001–0032: centered, straight-on head-and-shoulders framing, soft amber practical light from frame one."
   - id: AC2
     criterion: She rolls her eyes.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 0007–0017 (~0.75–2.0 s): lids close briefly, pupils rise high, sweep toward screen left and settle toward the starting stare. The mouth starts moving during the roll, not after it."
   - id: AC3
     criterion: Her mouth moves for one short line.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "In the source, frames 0007–0026 (~0.75–3.13 s) show a single dialogue beat with rounded, spread and open shapes. Back to closed at frame 0027 (~3.25 s). This passes the literal mouth-motion check only; see timing and limitations for trim and exact words."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Recognizable Kathy: rounded rosy face, heavy lids and flat resting mouth match kathy/v001/design-sheet.png and the shot first frame. Red straps, gold hoops and dark waved hair match kathy-date1-red/v001/design-sheet.png."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Reads deadpan at rest, but the wide bared upper/lower teeth, pulled mouth corners and raised brows at ~1.25–1.4 s, plus renewed teeth-baring as the gaze comes down (~1.75–2.0 s and ~2.63 s), read as a grimace rather than flat annoyance. No distinct smile observed."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte clay, sculpted waves and warm look hold; the expression deviation is acting, not a costume or material change."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "The blurred lamp, wall and pink door edge/knob hold their framing; no visible pan, zoom, fade or internal cut."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Visible earrings, lamp, plant and door hardware persist at the sampled times."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "4.064 s container; 4.042 s picture, 1280x720 at 24 fps, AAC guide. Guide energy at ~0.87–2.00 s and ~2.38–3.27 s; lips are active after 2.00 and settle around 3.25 s. A contiguous 2 s source window cannot keep the whole eye-roll/dialogue beat without retiming or changing the performance."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "sh130 last keyframe is blue at the bathroom doorway; this take starts immediately warm with matching red dress/hoops. sh150 first keyframe returns to the same doorway and warm room, with Greg's blue localized. Intended hard cut is plausible; neither adjacent shot has an approved take, so the actual joins are unverified."
+findings:
+  - severity: blocking
+    at_s: 1.25
+    description: "The dialogue grimace breaks the owner's deadpan requirement. Keep the eye roll, but keep brows and cheeks quiet and use smaller neutral mouth shapes instead of stretching the lips into a teeth-baring expression."
+  - severity: blocking
+    at_s: 2.0
+    description: "A 2 s cut loses the later articulation. Start the roll/line sooner and shorten the mid-line pause if 2 s is firm. If the pace is flexible, test about 2.7–2.8 s with the recorded read; for this source, ~0.58–3.33 s is a timing reference only, not a fix for the expression."
+limitations:
+  - "Frame-based review; no video-capable playback model available. 8 fps can miss brief facial transitions and does not establish phoneme-level sync."
+  - "Guide audio was measured for signal timing, not heard or transcribed; exact words and final recorded-voice sync are unverified. Seedance audio is not for the final mix (D-0017)."
+  - "Neighbor continuity assessed against keyframes only; there is no approved adjacent footage to test the cuts."
+confidence: high
+recommendation: revise
+summary: "The snap-back framing and eye roll work. Revise the bared-teeth grimace and timing; the full beat needs more than a straight 2 s trim."

@@ -12,45 +12,61 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T12:31:14Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol: visual inspection of studio FFmpeg frames at 8 fps, contact sheet, dense face grid and selected full-resolution frames."
+  - "FFprobe stream facts and FFmpeg guide-audio silence detection; spec-v1, first frame, canonical designs and adjacent keyframes compared."
+evidence:
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t002/face-grid.png
+    note: "Read row-major at 8 fps, starting about 0 s."
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t002/frames/frame-0002.png
+    note: "Closed mouth, pale complexion, fixed wide eyes and two-handed pillow grip."
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t002/frames/frame-0013.png
+    note: "Rounded speech shape; same gaze, blocking and grip."
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t002/guide-timing.txt
 criteria:
   - id: AC1
     criterion: Date 1's face fills a close-up, eyes wide, expression frozen.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 0001–0032: a straight-on close-up with the pale face dominant, wide and unblinking eyes and a held stare. Both hands clutch the cream pillow; the lower face articulates, without a distinct independent gesture from the head, eyes or body."
   - id: AC2
     criterion: His mouth moves for one line.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 0005–0020 (~0.5–2.38 s) show one continuous run of open, rounded and spread shapes; mouth is closed by frame 0021 (~2.5 s). This passes the literal mouth-motion check; the exact sentence is not verified."
   - id: AC3
     criterion: Warm light, no Greg in frame.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Warm amber lamp, mustard couch and warm city bokeh hold across the samples. No Greg, cold cast or creature silhouette appears."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matches date-1/v001/hero.png in the side-parted sculpted hair, strong brows, ears/nose and green button-up. Chalkier skin and wide stare agree with the shot first frame and the scared beat."
   action:
     result: uncertain
-    note: ""
+    note: "The visible performance reads as frozen except for speech articulation and minor facial deformation; no clear blink, gaze shift or hand action. Cannot independently confirm the shapes match each word of the requested line."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte clay finish and pale complexion against warm upholstery hold across the samples; no visible look change."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Straight-on close-up, no visible zoom, pan, or cut; lamp edge, curtain and couch stitching hold."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Both hands stay on the same cream pillow; pillow, lamp, curtain, window and couch do not visibly jump or disappear."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "4.064 s container; 4.042 s picture, 1280x720 at 24 fps, AAC guide. Guide activity is ~0.61–2.44 s at -35 dB; lips settle by ~2.5 s. Source 0.00–3.00 s keeps the visible beat and about half a second of closed-mouth hold."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "sh160 last keyframe closes Greg away; this cut to the warm couch works as a reaction insert. Actual next shot sh175 starts with the same pale Date 1, green shirt and two-handed pillow grip; its wider keyframe aims his eyes more explicitly screen right. Check that eyeline across the eventual cut. sh180 is after sh175's jump and is not the immediate join. No approved takes at either boundary."
+findings:
+  - severity: note
+    at_s: 3.0
+    description: "No blocking picture defect observed. A 0.00–3.00 s trim looks viable; director should verify the requested words against the guide and match the owner's recorded line to the mouth before signing off."
+limitations:
+  - "Frame-based review; no video-capable playback model available. At 8 fps, brief motion between samples and subpixel/finger shifts cannot be ruled out."
+  - "Guide audio was measured for signal timing, not heard or transcribed. Exact wording and phoneme match are unverified, and there is no final owner recording in the dialogue recordings directory. D-0017 guide only."
+  - "Adjacent cuts evaluated against planned keyframes, not approved neighboring footage."
+confidence: medium
+recommendation: escalate
+summary: "Picture and 3 s trim look usable. Escalate for a playback check of the exact line and mouth match, not for regeneration on the current evidence."

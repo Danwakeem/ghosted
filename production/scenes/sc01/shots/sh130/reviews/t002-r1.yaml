@@ -12,49 +12,72 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T12:31:20Z
-methods: [pending]
-evidence: []
+methods:
+  - GPT-6.2 Sol visual inspection of FFmpeg stills and 8 fps studio contact sheet
+  - Native-resolution face crop strips at 8 fps and every source frame around the 3 s cut; quarter-second body crops
+  - Exact decoded-frame match check, take record and ffprobe (source frame 0 is 0 s)
+  - "Shot v1, keyframes and adjacent candidates; Kathy v001 for face, kathy-date1-red v001 for wardrobe, apartment v002 for set"
+evidence:
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/body-first-3s.png
+    note: Quarter-second intervals from 0 to 2.75 s in row order.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/face-first-3s.png
+    note: Every third source frame from 0 to 2.875 s in row order.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/face-cut-window.png
+    note: Every source frame 66–77 (2.750–3.208 s), row order; top right is last frame of the zero-based 3 s edit.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/face-tail.png
+    note: Every third source frame from 3 to 4 s.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/start.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/trim-out.png
+  - path: scenes/sc01/shots/sh120/reviews/evidence/t002/source-out.png
+    note: Match reference for the preceding candidate using its 3 s tail trim.
 criteria:
   - id: AC1
     criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "At 0.75–2.75 s the crops show a fitted knee-length red slip, thin straps, little gold hoops, loose dark waves and low dark heels; matches Kathy's Date 1 wardrobe sheet."
   - id: AC2
     criterion: She steps out of the bathroom doorway and stops.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frame 0 is empty; she emerges from behind the right jamb, steps over the threshold and plants both feet by about 1.75–2.0 s. The stop is present, but late relative to the 1.5 s beat."
   - id: AC3
     criterion: Her face stays still with half-lowered eyelids.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Visible face from about 0.5 s onward has heavy half-lowered lids and a flat, closed mouth consistent with Kathy v001; no smile or expression change seen in the sampled frames. Head and pupils move to aim the look, not to change expression."
   - id: AC4
     criterion: She looks toward screen left.
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "In the specified stop-and-look beat (1.5–3 s) her eyes/head favor screen right for much of the hold. Crowded against the cut, frame 71 (2.958 s) first reads clearly left in the cut-window strip; it settles left in the omitted tail. The required three-second edit does not hold the left eyeline."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: Face matches the deadpan Kathy sheet, not the smiling expression on the red-dress wardrobe sheet; outfit matches the latter.
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: She crosses and stops, but looks to the wrong side for most of the post-stop beat.
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: Cold room and front with warm bathroom rim; consistent clay look, with a slight brightness change at the incoming seam.
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: Essentially locked in the shared doorway setup; fridge and cabinet landmarks hold. Head-to-heel coverage keeps the heels and step readable.
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: Door, furniture, vanity and accessories persist across sampled frames; Kathy enters by visible motion rather than appearing mid-room.
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Source is 97 frames at 24 fps (4.042 s), 1280x720, silent. A 0–3 s cut preserves empty frame 0 but gives essentially no settled screen-left hold. Trimming 1.042 s from the front would keep the hold but start with Kathy already in the doorway."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: fail
+    note: "Incoming geometry matches closely if sh120 uses its 3 s tail ending at frame 96 (SSIM 0.946 vs 0.633 from its zero-based 3 s cut). The design keyframes match byte-for-byte, the decoded frames do not. The eyeline does not sell Greg's couch position in the 3 s cut. sh140's planned warm close-up is consistent with the snap-back and wardrobe."
+findings:
+  - severity: blocking
+    at_s: 1.5
+    description: "Move the stop up to about 1.5 s and have Kathy look directly screen left then hold it through the out-point, with the same flat mouth and heavy lids. Eliminate the screen-right detour. Preserve the empty shared opening frame."
+limitations:
+  - "Frame-based review by GPT-6.2 Sol; no video-analysis model available. The 8 fps samples outside the densely checked cut window may miss a blink, brief facial change or fine hand/heel artifacts."
+  - "Greg is offscreen; the intended target is inferred from the couch layout and sh110, not seen in this take."
+  - "No approved immediate neighboring takes (sh120 or sh140); actual cut checks use provisional media and keyframes. No edited playback was evaluated."
+confidence: high
+recommendation: revise
+summary: "The outfit, step and deadpan face work. The screen-left look arrives at the cut instead of holding; revise the timing without losing the empty match-in."

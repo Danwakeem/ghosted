@@ -12,49 +12,78 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:31:40Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review. Read spec v2 first, then t002-r1 and the t004 record; compared canonical apartment v2 night, Kathy arrival v1 and Date 1 v1 against both v2 endpoints and adjacent keyframes."
+  - "Studio 8 fps overview and targeted FFmpeg native 24 fps door and shoe crops. Frame numbers are zero-based. FFprobe and take metadata: 1280x720, 121 picture frames, 5.042 s, silent."
+evidence:
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/contact-sheet.png
+    note: "Overview of the walk, door and set."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/landmarks.png
+    note: "f0, 7, 14, 71, 102 and 120 in order: matching pose, departure, hand to door, remaining light gap, and closed endpoint."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/door-72-95.png
+    note: "Native-rate opening, amber interior and threshold crossing."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/door-96-119.png
+    note: "Native-rate disappearance, closure at f103, and closed hold."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/floor-14-31.png
+    note: "Alternating steps across the foreground rug in front of the coffee table."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/floor-32-49.png
+    note: "Rug-to-floor strides and support-shoe drift."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/floor-50-67.png
+    note: "Shoe contacts and floorboards alongside the dining table."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t004/date-reaction.png
+    note: "f0, 36, 60, 75, 93, 103, 110, 120: seat and eyeline."
 criteria:
   - id: AC1
     criterion: Kathy walks screen right from the couch to the bathroom door.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f0 establishes couch-left; f14–31 show Kathy stepping forward then screen right in front of the coffee table; she crosses the front-door/closet and dining zones and reaches the far-right knob at f71 (~2.96 s). Alternating strides are readable despite brief skating."
   - id: AC2
     criterion: She goes through the bathroom door and it is closed in the last frame.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Visible amber slit opens at f75 (3.125 s); f88–96 show Kathy and her trailing foot crossing behind the jamb. She is gone by f98; light still shows at f102 (4.250 s), door reads fully closed at f103 (4.292 s) and remains closed through actual last frame f120."
   - id: AC3
     criterion: Date 1 remains seated on the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Date 1 stays seated center-right in all samples (including f0, f71, f103, f120), hands low. The separate watch-her-go action is weak; face remains angled mainly left."
   - id: AC4
     criterion: Warm lamp light only, no blue.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f75–102: bathroom light is plainly amber/orange, with warm spill on the open door face and threshold, not the blue-violet reveal from t002. The apartment stays warm before and after."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Opening retains Kathy's sculpted waves, half-lidded glance, red knit, dark belted trousers, and hand-on-hip pose. Date 1 retains the v1 preppy green shirt, khakis and swept hair."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Core action reads in order and the door ends shut. Secondary watch-her-go beat is weak: reaction crops f60–103 show no convincing turn to the bathroom, though he stays put as required by AC3."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Warm reveal and matte miniature surfaces match the canonical night anchor; no scare-color cue visible."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Wide, straight-on locked anchor; sill, window, front-door jamb, closet and kitchen edges align across the sampled take."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Furniture, props and door hardware remain in place aside from the intended bathroom swing and ordinary occlusion; no material displacement or substitution seen."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "At source speed arrival is ~2.96 s and closure 4.29 s (about 4.2 s, not strictly by 4.200); the full beat cannot fit a straight 3 s trim. A 3 s retime of [f0, f110) at 110/72 speed (~152.8%) puts knob reach near edit 1.94 s, closure near 2.81 s, and leaves ~0.19 s closed hold. Pass for source coverage with that edit, not for unretimed timing or validated playback."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "Opening matches sh050's v2 endpoint and full candidate t004 pose; sh050's 3 s outgoing cut is unresolved. Closed endpoint matches the sh060 opening keyframe in seat and warm couch geography, with the tighter next shot already into the phone/hair action. No approved take on either immediate side to establish the live cuts."
+findings:
+  - severity: minor
+    at_s: 1.75
+    description: "Brief apparent support-foot skating, e.g. f41–44 just beyond the rug where the low shoe creeps right against stationary boards before lift. The alternating walk still reads. Check this at the proposed speed before locking picture."
+  - severity: minor
+    at_s: 3.875
+    description: "Date 1 remains seat-locked but appears to keep looking left rather than following Kathy to the right-hand door. Secondary reaction is weaker than specified; the exit and door beat are still legible."
+  - severity: note
+    at_s: 4.292
+    description: "Closure improved from t002's ~4.79 s. A straight 3 s tail trim necessarily loses the couch start; retime rather than trimming into the walk."
+limitations:
+  - "Frame-based only; no video-capable review available. Native-rate crops cover selected windows, not every stride. Fine fingertip/knob contact, exact gaze, subtle prop boil and full-speed footfall cadence are not fully resolved."
+  - "Proposed retime is calculated, not rendered or played. Recheck foot skating and readability at edit speed; source has no audio or door click. Adjacent takes are unapproved."
+confidence: medium
+recommendation: approve
+summary: "Recommend the source take: all four acceptance criteria pass and the amber bathroom fixes the prior color blocker. For 3 s of screen time, keep source 0–4.583 s (out exclusive) at ~152.8% speed and verify the gait and short closed-door hold at playback before locking."

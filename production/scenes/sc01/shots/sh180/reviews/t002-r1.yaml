@@ -12,45 +12,70 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:31:31Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual inspection: 8 fps studio contact sheet plus targeted FFmpeg sheets, including every decoded 24 fps frame from 1.50 s to the end (native frames numbered from zero)."
+  - "Compared fixed set landmarks across frames to distinguish actor travel from camera movement. Checked take record, ffprobe and FFmpeg waveform/silencedetect (-40 dB, 0.15 s minimum); guide track only per D-0017."
+  - "Compared with shot keyframes, adjacent planned keyframes, D-0019, style guide and canonical Kathy, red wardrobe, Date 1 and apartment references."
+evidence:
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t002/contact-sheet.png
+    note: "8 fps overview sampled to 12 tiles."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t002/native-036-077.png
+    note: "Every native frame 36–77, cropped to magnify face, grip and shoulder."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t002/native-078-096.png
+    note: "Every native frame from 3.25 s to the source end."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t002/landmarks.png
+    note: "Full framing at native frames 0, 36, 60, 65, 84, 95."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t002/guide-waveform.png
+    note: "Guide audio overview, not a transcription."
 criteria:
   - id: AC1
     criterion: Kathy holds Date 1's shirt collar and pulls him.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Kathy already pinches the back of the shirt collar at frame 0. The collar lifts and the arm draws taut, and his upper body follows screen left by ~2.25–2.50 s (frames 54–60); the grip still reads at 3.96 s (frame 95)."
   - id: AC2
     criterion: Date 1 turns his head toward the closet once.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Already looking generally right at the opening, he turns farther into a right profile toward the closet at ~2.33–2.50 s, holds that look, then turns back toward front/left at ~3.38–3.50 s; one distinct turn-back beat."
   - id: AC3
     criterion: Both move toward the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Both move left relative to the fixed floor lamp and door. By frame 95 (~3.96 s) Date 1 is left of the lamp and Kathy is partly out of frame on the couch side; they move toward it, not all the way to sitting (not required)."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Red dress, waves and gold hoops match Kathy's date wardrobe; Date 1's swept hair, green shirt and tan trousers match. Kathy opens on-model, then departs from the canonical heavy-lidded, flat deadpan: eyes closed ~1.71–1.92 s, exaggerated wide-open speech shape ~1.96–2.17 s, and another closure around 3.21–3.33 s. The sustained, emphatic articulation matters more than a blink in isolation."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Collar hold, pull, one glance back and leftward follow all read; Date 1 starts standing, with empty hands and hunched posture. Spoken wording was not verified."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Clay texture and warm practical lighting hold. No noticeable wardrobe or broad color shift within the take."
   camera:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Locked camera movement itself passes visually: window, lamp pole, front-door peephole and 'Please stop' note remain registered. The intended two-shot framing is lost at the end, with Kathy's face/body partly cropped at frame-left around 3.75–4.00 s because she crosses the frame, not because the camera drifts left."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Cream pillow remains on couch, lamp and door stay put, visible closet slats remain shut and still, and the collar remains attached as it stretches."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "The 4.064 s container has 4.042 s picture, 1280x720/24 fps, with guide audio. Grip is present at 0; a lead/lean appears around 2.00–2.2 s and the pull is clear by 2.25–2.50 s, late against the 1.50 s tug target but not first starting at 2.70 s. He turns in the 2–3 s window and finishes the look just after it. Proposed edit only: [0.00, 4.00) removes the last picture frame and small audio tail; the wide mouth, late tug and crop all remain. Guide falls below threshold ~3.84 s."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "D-0019 stance and geography agree with sh175's last keyframe: empty-handed, hunched, screen right of lamp, looking closetward, pillow on couch. Pillow pose and Date 1's paler sh175 face are not exact visual matches. Closet stays shut as in sh160 and sh190's opening key. sh190 is a later dark wide with Date 1 seated; this take supplies the direction of travel, not a same-pose match. Neither adjacent shot has an approved take."
+findings:
+  - severity: blocking
+    at_s: 2.0
+    description: "Large mouth shapes and sustained closed-eye beats interrupt Kathy's canonical unbothered expression. Retain half-lidded eyes and restrained jaw/mouth shapes through the line."
+  - severity: major
+    at_s: 2.25
+    description: "Pull reads late against the 1.50 s cue. Start the visible collar-driven move earlier; keep Date 1's one closetward look."
+  - severity: major
+    at_s: 3.75
+    description: "Kathy moves partly out of the locked two-shot. Preserve the lock; give both performers room screen left or shorten their travel, rather than correcting nonexistent leftward camera drift."
+limitations:
+  - "Frame-based visual judgment; no video-capable review model available. Fingers and gaze are inferred from visible contact/head direction; feet are largely below the frame. Small transient motion outside native-rate inspected windows and small note lettering were not checked exhaustively."
+  - "Audio stream and waveform checked, not heard or transcribed; exact words and lip sync unverified. The guide is not final sound."
+  - "No approved adjacent takes to judge the cuts in motion; compared planned keyframes only. No media or timeline was changed."
+confidence: high
+recommendation: revise
+summary: "All three enumerated actions read, but revise for Kathy's canonical deadpan, earlier collar-driven movement, and a locked composition that keeps both characters visible through the proposed 4.00 s out-point. Maintain D-0019's standing start and the single look back."

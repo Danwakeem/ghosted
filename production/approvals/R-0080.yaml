@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0080
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:35:40Z
+reason: "Review t006-r1: one dip now, but it runs long. Usable with an edit splice: source frames 0-46 / 52-57 / 81-95 retimed to 60 / 6 / 30 output frames (0.25 s blackout, 1.25 s warm recovery). No attempts left on this spec."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh060 take t006 (continuity: revise, confidence high)"
+subject:
+  shot: sc01-sh060
+  take: t006
+  spec_version: 2
+  spec_sha256: 274c3a3a0dd71c852a9b3c0499ef85374181bd227e161f0311a3bd871802af95
+  media:
+    - path: scenes/sc01/shots/sh060/takes/t006/output-1.mp4
+      sha256: 4dba4cd8a13a092d543ce880f59611c4317c6ec56d671ae6567d10a3e6fcc8f1
+  review: scenes/sc01/shots/sh060/reviews/t006-r1.yaml
+  recommendation: revise
+  blocking_findings: 1

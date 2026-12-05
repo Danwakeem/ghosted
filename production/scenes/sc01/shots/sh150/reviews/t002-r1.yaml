@@ -12,49 +12,69 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:31:19Z
-methods: [pending]
-evidence: []
+methods: [ffprobe, "FFmpeg 8 fps extraction and contact sheet", "native 24 fps pinch crop and exact endpoint stills", "visual comparison to anchor, bound and adjacent keyframes, canonical designs, and style guide"]
+evidence:
+  - path: scenes/sc01/shots/sh150/reviews/evidence/t002/contact-sheet.png
+    note: Overall staging and room stability.
+  - path: scenes/sc01/shots/sh150/reviews/evidence/t002/timing-grid.png
+    note: "Zero-based source frames 0, 24, 47, 59, 66, 71, 75, 79, 83, 87, 91, 96; row-major at 24 fps."
+  - path: scenes/sc01/shots/sh150/reviews/evidence/t002/pinch-native.png
+    note: "Consecutive zero-based source frames 71–90, row-major at 24 fps; crop of Greg's face and Kathy's hand."
+  - path: scenes/sc01/shots/sh150/reviews/evidence/t002/last-native.png
+    note: "Decoded final frame 96, at 4.000 s."
 criteria:
   - id: AC1
     criterion: Kathy, in the red slip dress, crosses the room toward the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 0, 24, 47 and 59 show the red-dressed Kathy striding screen left from the open bathroom, past the kitchenette and front door, onto the rug at the couch's lamp end by ~2.46 s."
   - id: AC2
     criterion: In the last frame she holds Greg's single pointed ear between her fingers with one hand.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Her reaching hand is still open at frame 71, closes onto the pointed ear at ~frame 73 (3.04 s), and remains pinched there at the true last frame 96; her other hand stays on her hip."
   - id: AC3
     criterion: Date 1 remains on the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Date 1 stays seated at the lamp end with the cream pillow in frames 0, 47, 71 and 96."
   - id: AC4
     criterion: "Room lit warm; Greg keeps his own blue light."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Frames 0–96 retain amber practicals and warm fill on the set, with cold cyan-green-blue edge light and local spill around Greg against the window."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Kathy's dark waves, hoops, red slip and block heels match the design sheet; her half-lidded expression reads deadpan. Date 1 matches the green shirt and tan trousers. Greg reads as canonical scare Greg: black clay, bun, bright red eyes, ear and spread claws."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "March, reach, pinch and hold read in order. Greg looms behind Date 1 at the couch's right/lamp end (left of center in the full wide). At frames 81–85 his head dips/tilts and his eyes squeeze or dim briefly; the eyes reopen before the last frame."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte clay and warm deadpan lighting hold through the cross and pinch; Greg's local cool treatment remains distinct."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked straight-on anchor wide; no cut or reframing visible in the sample sequence."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Entry, closet, lamp, couch, table and chairs hold their places within the shot. Date 1 retains the pillow."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Source is 4.042 s, 97 frames at 24 fps, 1280x720, silent; 4 s is the generation duration, not screen time. Script 1.15a and spec coverage call for 3 s. A straight 0–2 s or 0–3 s trim loses the grip; a tail-only 2 s window loses most of the march. Retiming the whole take to 3 s (about 1.35x) would retain both beats and the matched cut; cadence not previewed."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: pass
+    note: "Incoming warm close-up keyframe (sh140) is compatible. Anchor door/window/kitchen geography holds, with couch group slightly left vs. sh010. Decoded ending visually matches sh155 t002's opening grip and scare pose; the bound out/in keyframes are byte-identical. This is a reference/candidate check, not an approved cut."
+findings:
+  - severity: major
+    at_s: 3.042
+    description: "Grip lands too late for a head trim to the agreed 3 s, let alone 2 s. Approve only as source: preserve the cross, pinch/reaction and terminal hold in a 3 s retime; a 2 s screen cut would change the re-pace and needs a separate editorial decision."
+  - severity: note
+    at_s: 3.417
+    description: "Greg does react briefly after contact (head dips, red eyes squeeze/dim), even though the terminal pose has open eyes. No larger flinch is required by the acceptance criteria; the pinch is legible without one."
+  - severity: minor
+    at_s: 0
+    description: "Couch and lamp group sit slightly left of the sh010 anchor; stable within the take and across the candidate handoff."
+limitations:
+  - "Frame-based review by openai/gpt-6.2-sol; no accessible video-analysis model. Native sampling covers the pinch, not every frame of the march. Fine finger anatomy and small note text are not certified."
+  - "sh140 and sh155 have no approved takes; checked the incoming keyframe and outgoing keyframe plus candidate t002 opening, not approved adjacent playback."
+  - "No edit or retime preview made; playback cadence after retiming and editorial footsteps were not assessed. Source has no audio."
+confidence: high
+recommendation: approve
+summary: "All four acceptance criteria pass on the source. Approve as source for the 3 s re-pace, not a straight 2 s trim. Retain the brief reaction and final ear-hold match when retiming."

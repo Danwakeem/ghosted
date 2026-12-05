@@ -12,49 +12,69 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T12:31:20Z
-methods: [pending]
-evidence: []
+methods:
+  - GPT-6.2 Sol visual inspection of FFmpeg stills and 8 fps studio contact sheet
+  - FFmpeg exact source-frame extraction and cut comparison (SSIM); source frame 0 is 0 s
+  - Take record and ffprobe; shot v1, keyframes, adjacent candidate and apartment v002 scare plate comparison
+evidence:
+  - path: scenes/sc01/shots/sh120/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh120/reviews/evidence/t002/door-quarter-second.png
+    note: Door at 0.25 s intervals from source start.
+  - path: scenes/sc01/shots/sh120/reviews/evidence/t002/tail-trim-in.png
+    note: Source frame 25, the recommended 3 s edit in-point.
+  - path: scenes/sc01/shots/sh120/reviews/evidence/t002/trim-out.png
+    note: Source frame 71, last displayed frame if cut from source zero to 3 s.
+  - path: scenes/sc01/shots/sh120/reviews/evidence/t002/source-out.png
+    note: Source frame 96, last displayed frame of both the full take and recommended tail trim.
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t002/start.png
+    note: Adjacent candidate's actual first decoded frame.
 criteria:
   - id: AC1
     criterion: The bathroom door swings open partway.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "The pink door is barely ajar at source 1.042 s (frame 25); from 1.25 through 3.75 s the knob-side edge swings gradually left as the gap opens to show the vanity. It remains part-open at frame 96."
   - id: AC2
     criterion: Light comes from behind the door.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "The amber line at frame 25 spreads into a gold floor wedge as the bathroom bulb is revealed around 2.5 s; the chairs, fridge and kitchenette stay dark blue."
   - id: AC3
     criterion: Nobody is visible in the doorway yet.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "The gap shows only bathroom interior as it opens; no person or silhouette in the sampled frames, including frame 96."
   - id: AC4
     criterion: The camera moves slowly in.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Compare frames 25, 71 and 96: the fridge and cabinet grow modestly and the left chair progressively leaves frame as the shot tightens on the door; no internal cut evident."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: n/a
+    note: No character expected.
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: The slow opening and empty-doorway beat both read in the 3 s tail trim.
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Textured clay and fridge/sink/dining layout agree with the scare plate. The plate's blue doorway spill is superseded here by the shot-specific amber practical; the rest stays cold."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: Low, door-centered setup with gradual tightening across fixed set landmarks.
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: Mug, vase, chairs, fridge, towel and knob stay present; newly visible vanity follows the opening door.
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Source is 97 frames at 24 fps (4.042 s), 1280x720, silent. Keep frames 25–96 inclusive (1.0417–4.0417 s, out exclusive): 72 frames, exactly 3 s. The first retained frame still has only a narrow warm gap."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: pass
+    note: "For the tail trim, frame 96 and sh130 frame 0 align visually in the door edge, knob, furniture and spill; the source PNG keyframes have identical hashes, though the decoded frames are not pixel-identical. The cold scare lighting also carries from the sh110 couch keyframe/candidate."
+findings:
+  - severity: major
+    at_s: 2.958
+    description: "Do not use a head trim from zero: at source frame 71 the door edge is about 30 px farther right than on sh130 frame 0, with the furniture also offset. Use the tail trim; the actual source endpoint is a much closer match (full-frame SSIM 0.946 vs 0.633 for frame 71). These times refer to source."
+limitations:
+  - "Frame-based review by GPT-6.2 Sol; no video-analysis model available. Sampling may miss brief intermediate artifacts or fine texture changes."
+  - "The take is silent; the creak is an editorial sound cue and cannot be verified here."
+  - "No approved immediate neighboring takes (sh110 or sh130); their keyframes/candidates are provisional. sh050 has no approved take either, and its last keyframe does not show the bathroom door."
+confidence: high
+recommendation: approve
+summary: "Approve for the 3 s tail trim only: the warm, empty reveal and slow push survive, and the cut uses the shared doorway composition. No trim was applied."

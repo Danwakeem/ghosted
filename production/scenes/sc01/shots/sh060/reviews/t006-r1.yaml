@@ -12,45 +12,71 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T12:31:36Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review of 2 fps sheet, full-size still and selected native-frame sequences/face crops; no video-capable reviewer available."
+  - "FFprobe media facts, FFmpeg native stills and all-frame grayscale measurements for lamp shade, near wall, left practical and full frame. Native indices below are zero-based at 24 fps; ranges are inclusive unless noted."
+  - "Compared v2 first-frame, canonical Date 1 v1 and apartment v2, preceding sh055 v2 keyframe/provisional t004 and approved sh070 t002/keyframes."
+evidence:
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t006/contact-sheet.png
+    note: "2 fps shot overview; use native frames for exact timing."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t006/native-luma.csv
+    note: "Full-frame luma and ROIs (x,y,w,h): shade (967,35,75,90), wall (1060,245,112,110), dresser practical (140,130,60,55)."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t006/dip-native.png
+    note: "Whole frames n0,47–52,64,76–81,95."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t006/phone-flare-native.png
+    note: "Face crops, native levels, at n44–47,51–58,76–81,94,95."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t006/proposed-splice-frames.png
+    note: "n45,46,52,57,81,82: inspect both hard-cut seams and hand/phone positions."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t006/sh055-t004-boundaries.png
+    note: "Provisional only; incoming sh055 t004 n0 and n119."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t006/sh070-approved.png
+    note: "Approved outgoing sh070 t002 n0,12,24,48,72; starts warm, then bulb out and cold blue."
 criteria:
   - id: AC1
     criterion: Date 1 sits alone on the couch holding a phone up like a mirror and touching his hair.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "n0 and n45–46,52–57,81–82,95: Date 1 is alone at the right end of the seat by the cream pillow, left hand raising the same phone at eye level, looking at it and touching his side part with his right hand."
   - id: AC2
     criterion: The floor lamp behind him dims and comes back once.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Exactly one shade excursion: first fall n48 (2.000 s), down through n51, near-black plateau n52–76 (2.167–3.167 s frame starts), recovers n77–80, settled warm by n81 (3.375 s). Shade mean gray 185.8 at n47, 24.4 at n76, 185.6 at n80; no second shade dip. Count passes as written; the length and distracting face flashes do not pass the intended brief beat (see timing and findings)."
   - id: AC3
     criterion: He does not react to the flicker.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "n47–52,64,76–81: he keeps the mild smile, gaze on the phone and right hand at the hair; no discernible look toward the lamp, startle or interruption in intent."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Brown sculpted side part, brows, broad ears, green rolled-cuff shirt, belt, khakis and brown shoes match Date 1 v1 hero."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Phone-mirror primping and obliviousness read; one lamp off-and-on event, rather than t004's multiple dips. The pacing of that event is a separate failure."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Clay look and warm night palette hold; no blue wash. But conspicuous localized white face/phone-side flare at n47–50 and again n77–79 competes with the lamp beat, especially n77 while the shade is still dark."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked straight-on couch setup, matching the v2 seating and lamp geography; window, lamp base and door edge stay put."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Phone stays in the same hand; couch, pillow, lamp and background remain present through the outage. The flare is a lighting artifact, not a prop change."
   timing:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "1280x720, silent, 97 frames at 24 fps (4.041667 s). The lost full warmth spans n48–79 = 32 frames (1.333 s); even the near-black plateau n52–76 is 25 frames (1.042 s). Raw n0–95 is exactly 4.000 s but plays as a sustained outage. The only 96-frame contiguous windows, n0–95 and n1–96, both retain the entire outage and face flares."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "sh055 v2 last keyframe and provisional t004 end warm with Kathy gone, bathroom shut, Date 1 in the same seat; the phone pickup is elided on the cut in. No approved incoming take. n95 here and sh070 approved t002 n0 both show the warm scalloped shade; sh070 then kills it and introduces off-frame blue. The long raw outage makes the two beats less distinct even though the boundary color matches."
+findings:
+  - severity: blocking
+    at_s: 2
+    description: "Not ready at four seconds as a straight trim. One full-room practical-light drop lasts too long to play as a brief precursor to 1.7; the localized phone-side white flashes also draw the eye away from the lamp. Revise editorially, not by spending another attempt."
+  - severity: note
+    at_s: 2.5
+    description: "Test an internal splice: source n0–46 warm, n52–57 dark, n81–95 warm. It skips the visible edge flares and holds the dark only six frames (0.250 s). The hair hand and phone look close at both seams in stills. At source speed that's 68 frames (2.833 s), so trim alone is not enough; add 28 frames only to the warm sections by retiming. One exact 96-frame test maps the first span to output n0–59, keeps the dark at output n60–65, and maps the last warm span to n66–95. This leaves 1.25 s of warm recovery before the approved 1.7 insert. Use frame repeats rather than optical-flow morphs as a first test, and watch for visible holds, a hand jump or unintended second blink. If a four-second retimed cut cannot be made or does not play cleanly, escalate the duration/lighting tradeoff."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; all-frame luma plus selected native imagery, not real-time motion playback. Proposed splice/retime was not rendered; rhythm, seam visibility and the four-second retime remain to be checked in playback."
+  - "Fine finger anatomy, phone UI/reflection and subtle gaze shifts not established. Silent media; lamp buzz and sound-led pacing not judged."
+  - "No approved incoming sh055/sh050 or locked sequence. The bathroom door is outside the reviewed framing."
+confidence: high
+recommendation: revise
+summary: "One true lamp dip, not four, and Date 1 stays oblivious. A contiguous four-second trim cannot make it brief. Test a six-frame dark splice (source 0–46 / 52–57 / 81–95) with warm-only retiming to four seconds; verify the edit before approval."
