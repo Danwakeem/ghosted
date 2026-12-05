@@ -30,3 +30,6 @@ production/inbox/
 
 # macOS
 .DS_Store
+
+# Agents' scratch work inside the repo
+.scratch/
