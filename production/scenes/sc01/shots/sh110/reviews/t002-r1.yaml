@@ -1,0 +1,68 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh110
+take: t002
+spec_version: 1
+spec_sha256: bb476628a0df05211ece31a15896146ec30b6d5794846bf7892ea576f06ab5e0
+media:
+  - path: scenes/sc01/shots/sh110/takes/t002/output-1.mp4
+    sha256: 7c1a77b9430a626d1af77ff79b0e8fb1e3c4bf3a50c11df261e0aac137ffbbb9
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:31:08Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: The camera sits low and close beside Date 1, his left shoulder nearest the camera, and pushes in slowly through the whole shot.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: "For about the first 2.5 s only Date 1 is in frame: no creature, no extra shadow."
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Two red eyes open in the dark behind his left shoulder and Greg (matte black, smeared edges, one pointed ear) peeks over that shoulder.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: In the last frame Greg's long black fingers are curled over Date 1's left upper arm.
+    result: uncertain
+    evidence: ""
+  - id: AC5
+    criterion: Date 1 stays frozen and never turns around.
+    result: uncertain
+    evidence: ""
+  - id: AC6
+    criterion: "Cold blue light; no warm lamp light."
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

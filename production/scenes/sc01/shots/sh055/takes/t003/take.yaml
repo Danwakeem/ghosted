@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t003
+target:
+  kind: shot
+  shot: sc01-sh055
+  dir: scenes/sc01/shots/sh055
+attempt: 2
+status: dry-run
+created_at: 2026-12-05T12:27:02Z
+updated_at: 2026-12-05T12:27:02Z
+spec_version: 2
+spec_sha256: a8d6f4944b3f3f916b778283eddb7597b5548888c57f5e5e118da776031e7f13
+spec_approval: R-0058
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman starts walking briskly toward screen right, crossing in front of the couch and the coffee table, nearer the camera than they are, then past the front door, the closet and the kitchen table, her planted foot firm on the floorboards with each step. She reaches the bathroom door at the far right by about 3 seconds, opens it, steps inside, and it swings shut behind her: the door is fully shut by 4 seconds. Then the room is still, ending exactly as in the final image, with her gone and the door closed. The bathroom beyond the open door is lit warm amber, the same warm lamp light as the rest of the apartment: no blue, no violet, no cold light anywhere. The man stays seated at center-right, following her with his eyes only, still looking toward the bathroom door as it shuts. The front door, closet, coffee table, kitchen table, chairs and all furniture stay perfectly still. Warm, even lamp light everywhere. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 5
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh055/keyframes/first-frame-v2.png
+      sha256: 336c116dcccd8fd0cf3b4afbf31e60a77774af16802a9ed4f27fdd727eb79293
+    - role: last_frame
+      path: scenes/sc01/shots/sh055/keyframes/last-frame-v2.png
+      sha256: b871e2b45a6afcbdeb7adb10de36408ad0c7a331330b8aa1f21a9b2309a488a1
+idempotency_key: 9f83276e41804c3c08c23872e78c95f4dffb259db8f1aefc09ad87ef467bdcc1
+estimate_usd: 0.8
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

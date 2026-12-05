@@ -1,0 +1,56 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh170
+take: t002
+spec_version: 1
+spec_sha256: 79baf44f3f47f03d21ffee4a1b2b405def5c90fa72ad1c0c49a32f87a4233350
+media:
+  - path: scenes/sc01/shots/sh170/takes/t002/output-1.mp4
+    sha256: ce452b5f8b3e6aa185b2da6bc90fd2396aebaf2de8703c14efc4c4e6dbaac293
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T12:31:14Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Date 1's face fills a close-up, eyes wide, expression frozen.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: His mouth moves for one line.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Warm light, no Greg in frame.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

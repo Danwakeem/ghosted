@@ -1,0 +1,60 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh150
+take: t002
+spec_version: 1
+spec_sha256: 4bc849b4bd18af5e97941535c355a50deaa0598b50ad7bccd546a3f981d0b3b2
+media:
+  - path: scenes/sc01/shots/sh150/takes/t002/output-1.mp4
+    sha256: e553d5e06bbd700c22ad3eaa016b181ca8a55bc9f41e22fca4ecce8ea66b548c
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:31:19Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Kathy, in the red slip dress, crosses the room toward the couch.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: In the last frame she holds Greg's single pointed ear between her fingers with one hand.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Date 1 remains on the couch.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: "Room lit warm; Greg keeps his own blue light."
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

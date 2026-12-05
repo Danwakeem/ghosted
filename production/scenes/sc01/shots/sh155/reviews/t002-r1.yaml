@@ -1,0 +1,64 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh155
+take: t002
+spec_version: 1
+spec_sha256: f5c0855be4f70aedda7ea740d7fbe69c465da4a54876ad7144aadaf05a44eefc
+media:
+  - path: scenes/sc01/shots/sh155/takes/t002/output-1.mp4
+    sha256: 72de2c1809d44f9cfa18745a0822cc1122c5208192e57ad0c9a87ca6f971605d
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:31:19Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Greg's limbs flail.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: "Room lit warm; Greg keeps his own blue light."
+    result: uncertain
+    evidence: ""
+  - id: AC5
+    criterion: Date 1 remains on the couch.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

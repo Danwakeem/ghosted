@@ -1,0 +1,55 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t006
+target:
+  kind: shot
+  shot: sc01-sh060
+  dir: scenes/sc01/shots/sh060
+attempt: 2
+status: completed
+created_at: 2026-12-05T12:27:05Z
+updated_at: 2026-12-05T12:29:52Z
+spec_version: 2
+spec_sha256: 274c3a3a0dd71c852a9b3c0499ef85374181bd227e161f0311a3bd871802af95
+spec_approval: R-0059
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Alone at the center-right of the couch, the man holds his phone up as a mirror in his left hand and pats and smooths his hair with his right, tilting his head to check each side, pleased with himself. At exactly two seconds, the floor lamp just behind him on the right goes dark once, in one hard step, for only a quarter of a second, then snaps back on and stays on, steady and warm, for the rest of the shot. One single dip only: no flicker, no stutter, no second blink. The room dims only during that one dip and is warmly lit before and after it. He does not notice and keeps fixing his hair the whole time, never looking at the lamp. The couch, pillow and lamp stay perfectly still. Warm lamp light apart from the dip. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh060/keyframes/first-frame-v2.png
+      sha256: cabd3aa31dd659c2f7a6c29c3f44cb7c88dfb89a281a441ce8a875aaa6dc3829
+idempotency_key: b4678a67d903227e9ebbf127a087c6825f111212bd0c15b9ae52de2073fb8d67
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796473625-5wNej63ufWbilmcoZB5R
+  submitted_at: 2026-12-05T12:27:15Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796473625-5wNej63ufWbilmcoZB5R
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh060/takes/t006/output-1.mp4
+    sha256: 4dba4cd8a13a092d543ce880f59611c4317c6ec56d671ae6567d10a3e6fcc8f1
+    bytes: 3968484
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

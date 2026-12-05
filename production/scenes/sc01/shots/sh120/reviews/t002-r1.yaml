@@ -1,0 +1,60 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh120
+take: t002
+spec_version: 1
+spec_sha256: 612a22d6e657b552eb61e56949b26af3da195d7a5790fa1e041c5d004d94679d
+media:
+  - path: scenes/sc01/shots/sh120/takes/t002/output-1.mp4
+    sha256: 17fdc019193d6b401a077489a14d6f0eb62220496411501c9e2d737f9a718c09
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T12:31:20Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: The bathroom door swings open partway.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: Light comes from behind the door.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Nobody is visible in the doorway yet.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: The camera moves slowly in.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""
