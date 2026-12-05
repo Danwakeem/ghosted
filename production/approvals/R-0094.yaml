@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0094
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T19:59:27Z
+reason: "Owner (D-0023): approve with the review's splice that removes the second blink and ends before the toothy grin (see t008-r1). Lip-sync to the owner's voice follows."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh050 take t008 (continuity: revise, confidence high)"
+subject:
+  shot: sc01-sh050
+  take: t008
+  spec_version: 4
+  spec_sha256: 3dd417fa0087a00a8635af69b26519d600db4d7dc2e9968506d4a23f272cf3af
+  media:
+    - path: scenes/sc01/shots/sh050/takes/t008/output-1.mp4
+      sha256: f37e996c4061452672ff6007a69404377dc67dc91e73b766d21f6cbaac670ca5
+  review: scenes/sc01/shots/sh050/reviews/t008-r1.yaml
+  recommendation: revise
+  blocking_findings: 1

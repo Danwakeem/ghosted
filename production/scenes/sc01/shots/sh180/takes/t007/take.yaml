@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t007
+target:
+  kind: shot
+  shot: sc01-sh180
+  dir: scenes/sc01/shots/sh180
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T19:48:45Z
+updated_at: 2026-12-05T19:48:45Z
+spec_version: 3
+spec_sha256: 67dd2df905ed3bf4076748003b5ffe27e815ada2e4fb2f4a3b30990e3cd20452
+spec_approval: R-0092
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. From the very first frame the woman's fingers are hooked into the back of the standing man's shirt collar, gripping the collar fabric, not his jaw or face. Right away, within the first second, she tugs him by the collar back down onto the couch, the shirt collar visibly pulling as he goes, and he sits down reluctantly at the center-right of the couch. On the way down, with his eyes open, he glances once over his shoulder past her toward screen right, at the off-screen closet; then, seated, he looks up at her. She stays standing beside the couch's right end, by the lamp, her other hand on her hip. Both stay fully in frame the whole time. As she tugs she speaks quietly, breezily, with small, closed-lip mouth movements only: no teeth, no wide mouth. Her face is otherwise completely still, deadpan and unbothered: eyes open under heavy half-lowered lids, with at most one slow, deadpan blink, never shut for long; brows relaxed; mouth corners relaxed; no smile, no grimace. Both end still, mouths closed, exactly as in the final image. The lamp, couch, pillow and throw stay perfectly still. DEADPAN light: warm, even lamp light, no blue. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh180/keyframes/first-frame-v2.png
+      sha256: e1ca54722fb47ba50adec15aad11fa60f813a0569c2c8c968f8254002c39b18d
+    - role: last_frame
+      path: scenes/sc01/shots/sh180/keyframes/last-frame-v2.png
+      sha256: e9443b9ef040b1905b83302297f08a1fb1ab59ae3b52938e4fe236ed8d2ca41b
+idempotency_key: 3ac057c059f8caf16f4425dd3db42ef936579a955f1f45ab618779d16928b52f
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

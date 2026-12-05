@@ -28,3 +28,4 @@ and cuts are not decisions files: they are approval requests in production/appro
 | [D-0020](D-0020-kathy-dialogue-silent-lipsync.md) | Kathy talks silent + lip-sync to owner voice; 1.11 and 1.19 approved as is | 2026-12-05 |
 | [D-0021](D-0021-date1-lands-left-of-lamp.md) | 1.17b: Date 1 lands left of the lamp; 1.18 restaged; 1.5a starts mid-rise | 2026-12-05 |
 | [D-0022](D-0022-kathy-slow-blinks.md) | Kathy's slow blinks are on character; caps include earlier spend | 2026-12-05 |
+| [D-0023](D-0023-accept-with-edit-fixes.md) | Accept 1.5a, 1.13, 1.15b with edit fixes (splice, door patch); edit fixes before retakes | 2026-12-05 |

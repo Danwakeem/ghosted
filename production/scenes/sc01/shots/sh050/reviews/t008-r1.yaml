@@ -1,0 +1,85 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t008-r1
+shot: sc01-sh050
+take: t008
+spec_version: 4
+spec_sha256: 3dd417fa0087a00a8635af69b26519d600db4d7dc2e9968506d4a23f272cf3af
+media:
+  - path: scenes/sc01/shots/sh050/takes/t008/output-1.mp4
+    sha256: f37e996c4061452672ff6007a69404377dc67dc91e73b766d21f6cbaac670ca5
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T19:52:43Z
+methods:
+  - "GPT-6.2 Sol visual review of studio contact sheet and 8 fps frames; FFmpeg face strip at all 24 source frames/s, zero-based f0–120. Proposed straight cut is [0,3) s, f0–71."
+  - "Compared pinned keys, canonical arrival/Date 1 v1 and apartment v2, approved sh040 t002 at edit out f55, and approved sh055 t004 at f0. Take record: 1280x720, 24 fps, 5.042 s, no audio."
+evidence:
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/contact-sheet.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/face-f0-23.png
+    note: "All face strips are consecutive source frames, left to right then down."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/face-f24-47.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/face-f48-71.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/face-f72-95.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/face-f96-120.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/references.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/first-f0.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/cut-f71.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/adjacent-sh040-t002-f55.png
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t008/adjacent-sh055-t004-f0.png
+criteria:
+  - id: AC1
+    criterion: Kathy stands up from the couch in her arrival look.
+    result: pass
+    evidence: "F0 is already mid-rise off the couch's left end, hand braced on the armrest and other hand at knee. By about 0.75 s she is upright, settling into the hip pose, in the burgundy top and charcoal trousers."
+  - id: AC2
+    criterion: Her mouth moves for one line while she looks down at Date 1.
+    result: uncertain
+    evidence: "Under D-0020 the finished line is deferred. At f24–71 she gives Date 1 the heavy-lidded side glance when her eyes are open; mouth is effectively closed/flat in the trim. The overt mouth beat at f85–94 isn't evidence of a usable line or sync in the cut."
+  - id: AC3
+    criterion: Date 1 stays seated on the couch.
+    result: pass
+    evidence: "F0, f71 and overview throughout: Date 1 stays seated center-right by the cream pillow, looking back at her."
+  - id: AC4
+    criterion: Warm lamp light only, no blue.
+    result: pass
+    evidence: "Amber lamp, wall, couch and warm city dots at f0 and f71 and in the intervening samples; no cold key."
+checks:
+  identity:
+    result: pass
+    note: "Rosy clay face, heavy lids, long grooved hair and arrival wardrobe match Kathy; green shirt, tan trousers and swept hair match Date 1."
+  action:
+    result: fail
+    note: "Rise and glance work; two separate full closures in the trim break the single-blink direction."
+  visual_consistency:
+    result: pass
+    note: "Clay finish and amber palette hold in the intended trim; the source-tail grin is outside it."
+  camera:
+    result: pass
+    note: "Locked straight-on couch framing; lamp and window landmarks do not track the actors."
+  object_permanence:
+    result: pass
+    note: "Couch, throw, pillow and lamp remain present and spatially anchored in overview."
+  timing:
+    result: pass
+    note: "Rise completes in the first second; 72-frame window supplies an upright hold for later dialogue and excludes the teeth. Finished line timing not established."
+  continuity:
+    result: pass
+    note: "Warm couch, wardrobe and reciprocal eyelines carry from sh040 to the left-of-couch stance seen at sh055 f0. Incoming Date 1 does reset from hand-at-temple to upright hands on knees across the cut."
+findings:
+  - severity: blocking
+    at_s: 0.375
+    description: "The eyes aren't fixed. Both lids close at roughly f9–12 (0.38–0.50 s) in the rise, reopen, then close again at f43–50 (1.79–2.08 s) with a slight head dip. Neither is the long closure of the old takes, but the straight trim keeps two distinct blinks, not the single deadpan blink allowed here. Lip-sync won't fix the lids."
+  - severity: note
+    at_s: 3.792
+    description: "F91–94 (3.79–3.92 s) widen into a grin-like tooth bar. The 3.000 s straight cut excludes it completely. Don't assume lip-sync can erase the source cheek/jaw expression if this tail is included."
+  - severity: minor
+    at_s: 0
+    description: "Date 1's head and hand posture jump across the cut from approved sh040 t002 f55; check whether the change of angle and Kathy's rise cover it in sequence."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-analysis model available. Native face sampling resolves the closures, not the full-speed feel or the continuity of small hand/set details between overview samples."
+  - "No owner recording or lip-sync output evaluated. Actual dialogue coverage, cut rhythm and the proposed splice are not verified."
+confidence: high
+recommendation: revise
+summary: "Keep the rise and eyeline. The straight [0,3) s trim safely removes the toothy grin but not the second blink. Before another take, editorial could test f0–41 + f53–82 inclusive (72 frames) to remove the second blink while preserving the rise and avoiding the grin; check the seam and then the D-0020 voice bridge into sh055. This splice is a test, not a reviewed conform."

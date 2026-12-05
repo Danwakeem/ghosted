@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0095
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T19:59:27Z
+reason: "Owner (D-0023): approve; the editor patches the door's lower edge (held still from frame 0 until Kathy covers it, about frames 0-30). Trim 0-3 s."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh130 take t008 (continuity: revise, confidence high)"
+subject:
+  shot: sc01-sh130
+  take: t008
+  spec_version: 3
+  spec_sha256: 3d385ab6d422e56ec2c1b5510b5f214eb8582f6ff2450cf0ac937095a314d16b
+  media:
+    - path: scenes/sc01/shots/sh130/takes/t008/output-1.mp4
+      sha256: eee53e51f6d322ec23d8f4dfc46abf383436a23c1be55f021118646b67696f34
+  review: scenes/sc01/shots/sh130/reviews/t008-r1.yaml
+  recommendation: revise
+  blocking_findings: 1

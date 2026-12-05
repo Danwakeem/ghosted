@@ -1,0 +1,89 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t008-r1
+shot: sc01-sh155
+take: t008
+spec_version: 3
+spec_sha256: 3b144e867305cb8336aa2af5232d050038ad4d50d6f634bf8ff963ed506cc3c2
+media:
+  - path: scenes/sc01/shots/sh155/takes/t008/output-1.mp4
+    sha256: c2247f739c0af17e406f5fe139c0b6f812fc50db508d541e126c0194f3d5b134
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T19:52:45Z
+methods:
+  - "GPT-6.2 Sol visual review of 8 fps overview, FFmpeg drag strips every second native frame, and tracked 1:1 grip crops at each native frame f0–96; uncropped-body arm transition checked at f20–29. Zero-based [0,3) s cut is f0–71."
+  - "Compared canonical Kathy red, Date 1 and Greg scare/sulk v1, apartment night v2, pinned keys, approved sh150 t002 end and provisional sh160 t004 start. Take record: 1280x720, 24 fps, 4.042 s, no audio."
+evidence:
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/contact-sheet.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/arms-f20-29.png
+    note: "Native source frames in order, left to right then down, three columns."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/pinch-f0-15.png
+    note: "All pinch strips are consecutive source frames, left to right then down."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/pinch-f16-31.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/pinch-f32-47.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/pinch-f48-63.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/pinch-f64-79.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/pinch-f80-96.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/poses-f0-23-26-29-32-56-63-69.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/cut-f71.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/references.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/adjacent-sh150-t002-f96.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t008/adjacent-sh160-t004-f0.png
+criteria:
+  - id: AC1
+    criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
+    result: fail
+    evidence: "The fingers cup the pointed side ear below the bun and distinct from the hair, especially clear at f32–71; no repeat of the final hair pinch. But at f23–27 (0.96–1.13 s) a hip arm materializes on the screen-left side while the raised forearm persists and the original hip arm fades. Pinch appears to transfer from her right arm to her left through a forked/blended arm, not an anatomically continuous one-hand grip."
+  - id: AC2
+    criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
+    result: pass
+    evidence: "Greg's head and body trail screen left throughout travel, no overhead crossover. Broad scare limbs are contracting in the first second; compact silhouette develops around f30–36 and is about Kathy's height by f48–56. She plants in front of the closed louvers by roughly f63–69; f71 has Greg behind her in front of the entry."
+  - id: AC3
+    criterion: Greg's limbs flail.
+    result: pass
+    evidence: "F16–32 raised claws sweep down and out as he is pulled past the couch; f34–50 opposing arms swing and then sag as he settles."
+  - id: AC4
+    criterion: "Room lit warm; Greg keeps his own blue light."
+    result: pass
+    evidence: "Amber room practicals throughout, Greg blue-rimmed at departure, through the walk and at f71."
+  - id: AC5
+    criterion: Date 1 remains on the couch.
+    result: pass
+    evidence: "Date 1 stays at the couch's right end clutching the same pillow from f0 through f71."
+checks:
+  identity:
+    result: pass
+    note: "Kathy's wavy hair, lids and red slip and Date 1's green shirt are consistent. Greg reads as the ink-black, blue-rimmed, red-eyed scare-to-sulk design, with bun distinct from the pointed ear."
+  action:
+    result: fail
+    note: "Travel, shrink, flail and stop work, but the contact arm changes attachment in the middle of the pull."
+  visual_consistency:
+    result: fail
+    note: "Clay finish and lighting work; visible arm fork/blend f24–26 breaks character anatomy. One blink at f9–14 is in the trim; the longer second closure starts around f75, outside it."
+  camera:
+    result: pass
+    note: "Locked wide: entry, closet and kitchenette stay on their marks."
+  object_permanence:
+    result: pass
+    note: "Louvered doors remain shut; pillow and furniture persist. Minor couch/window/lamp drift as Greg clears the opening occlusion; no major set loss."
+  timing:
+    result: pass
+    note: "Shrink mostly early/mid instead of all at the end. Near-height sulk and stable closet stop visible before f71."
+  continuity:
+    result: fail
+    note: "Opening matches approved sh150 t002 ear-grab; within-shot arm continuity breaks. F71 is staged at the correct closet, but sh160's provisional start already has the doors open and Greg ahead, requiring the intended action ellipsis rather than a pose match."
+findings:
+  - severity: blocking
+    at_s: 1
+    description: "Same pointed ear, not hair, but not an unbroken same-hand pull. At f23 the raised arm still joins the near shoulder, with the other hand giving up the opposite hip pose. At f24–25 the raised forearm overlaps a second emerging arm from the near shoulder while a fading arm remains on the far side. By f27 the near arm is settling on the hip and the pinching arm comes from behind Kathy. The forearm blends/reassigns rather than carrying the original shoulder connection through the turn. Fix that transition; keep the new ear target and screen-left trail."
+  - severity: note
+    at_s: 2.958
+    description: "F71 has the boots/heels planted, Greg and Kathy nearly the same head-to-floor height, Kathy at the closed louvers. Preserve this 3 s stop. Check the cut to the provisional sh160 shove, which starts with Greg already at the open closet."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-analysis model or real-time sequence playback. The pointed ear and visible arm morph are readable, but exact individual finger mechanics and actual grip pressure are not recoverable in this wide."
+  - "Scale is screen-space silhouette, not a rig measurement. sh160 has no approved take; no locked outgoing seam or whine assessed."
+confidence: high
+recommendation: revise
+summary: "The restage fixes Greg's crossover, late shrink, closet overshoot and end hair pinch. The 3 s cut still contains a visible arm switch/blend at about 1.0 s. Preserve the matched opening and end staging, but carry one anatomically consistent gripping arm through Kathy's turn."

@@ -1,0 +1,80 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t008-r1
+shot: sc01-sh130
+take: t008
+spec_version: 3
+spec_sha256: 3d385ab6d422e56ec2c1b5510b5f214eb8582f6ff2450cf0ac937095a314d16b
+media:
+  - path: scenes/sc01/shots/sh130/takes/t008/output-1.mp4
+    sha256: eee53e51f6d322ec23d8f4dfc46abf383436a23c1be55f021118646b67696f34
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T19:52:44Z
+methods:
+  - "GPT-6.2 Sol visual review of studio overview and FFmpeg doorway crops at every native frame f0–72; f0–30 individually checked. Approximate native x positions from the dark-to-light edge gradient along y=590, cross-checked visually against stationary jamb and floor."
+  - "Compared canonical red-look v1 and apartment scare v2, pinned keys, approved sh120 t002 f96, and provisional sh140 t004 f0. Take record: 1280x720, 24 fps, 4.042 s, no audio. Judged [0,3) s, f0–71."
+evidence:
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/contact-sheet.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/door-f0-15.png
+    note: "Door strips are consecutive source frames, left to right then down."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/door-f16-30.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/door-f31-50.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/door-f51-72.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/edge-f0-4-7-12-18-22.png
+    note: "Native-resolution lower-door comparison, fixed crop across frames."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/first-f0.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/cut-f71.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/references.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/adjacent-sh120-t002-f96.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t008/adjacent-sh140-t004-f0.png
+criteria:
+  - id: AC1
+    criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
+    result: pass
+    evidence: "F9 and f71 show thin straps, fitted knee-length red slip, gold hoop detail and loose waves."
+  - id: AC2
+    criterion: She steps out of the bathroom doorway and stops.
+    result: pass
+    evidence: "Empty at f0; Kathy walks through the gap from f3, plants around f31–34 (1.29–1.42 s) and holds through f71."
+  - id: AC3
+    criterion: Her face stays still with half-lowered eyelids.
+    result: pass
+    evidence: "Heavy half-lowered lids and flat mouth on the entry and hold; f33–71 show the intentional head/eye turn resolving into deadpan with no grin or squeeze."
+  - id: AC4
+    criterion: She looks toward screen left.
+    result: pass
+    evidence: "Near-forward during the step, then pupils/head turn left around f33–38 (1.38–1.58 s) and stay there through f71; no late look-away."
+checks:
+  identity:
+    result: pass
+    note: "Rose cheeks, clay lids, loose waves and red dress agree with Kathy red-look v1."
+  action:
+    result: pass
+    note: "Empty doorway, step, settle, look left in order."
+  visual_consistency:
+    result: pass
+    note: "Room stays cold and dim with a localized warm bathroom practical and rim; handmade finish holds."
+  camera:
+    result: pass
+    note: "Straight-on locked framing: fridge, counter, fixed jamb and table stay put during door change."
+  object_permanence:
+    result: fail
+    note: "Door panel narrows and bottom/free corner shifts screen left before Kathy occludes it. Knob also softens/disappears early; the lower edge alone establishes the blocker."
+  timing:
+    result: pass
+    note: "Step finishes around the 1.5 s beat; left look reads by about 1.6 s and holds to the 3 s cut. Trim cannot remove the early door change while retaining the matched empty opening."
+  continuity:
+    result: fail
+    note: "F0 matches approved sh120 t002 f96's ajar empty door, but that exact geometry doesn't hold. F71 and sh140 first key/provisional t004 support the planned cold-to-warm snap cut, not a locked outgoing match."
+findings:
+  - severity: blocking
+    at_s: 0.167
+    description: "Door moves before the suspected 0.5–1 s interval. At y=590 the lower free boundary is about x1043 in f0, x1009 in f4 and x978 in f7 (~65 px left with the jamb fixed). It stays around x977–978 at f12–22 (0.50–0.92 s), visibly narrowed and with the floor corner drawn inward even where her legs are clear of it. By f24–30 her silhouette increasingly complicates the edge read. This is geometry change, not just occlusion."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-analysis model or full-speed edit playback. Pixel readings are approximate, not tracking while the actor overlaps the edge. Fast detail outside the dense window and small background text were not certified."
+  - "Couch target is offscreen. sh140 has no approved take; outgoing check is keyframe/provisional only."
+confidence: high
+recommendation: revise
+summary: "Keep the [0,3) s performance and leftward hold. Preserve the approved sh120 ajar geometry and knob as a fixed plate throughout, with Kathy masking the door only where she actually overlaps it. The straight trim retains the door defect."
