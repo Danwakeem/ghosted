@@ -1,0 +1,92 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0083
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T13:11:15Z
+reason: "1.15b spec v2: new end frame, Greg shrunk to his sulk form at the closet, after the first take wandered (review t002-r1)."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh155 \"She drags Greg, flailing, to the closet\" (spec v2): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh155
+  spec_version: 2
+  spec_sha256: 50d2adcd3621142a6d5f6bab1ff00f1cd5491e3cdecff99432ce04b56f353137
+  max_attempts: 3
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: She drags Greg, flailing, to the closet
+    purpose: Greg shrinks from monster to pest as she hauls him off. (script shot 1.15b)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+      - asset: greg
+        version: 1
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: Holding Greg by the ear, she drags him from the couch toward the closet beside the front door.
+        start_s: 0
+        end_s: 3
+      - order: 2
+        who: greg
+        action: Greg flails his limbs and shrinks to about her height as he is dragged.
+        start_s: 0
+        end_s: 3
+    camera:
+      framing: WS, room from the couch to the closet
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh155/keyframes/first-frame-v1.png
+        sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
+      - role: last_frame
+        path: scenes/sc01/shots/sh155/keyframes/last-frame-v2.png
+        sha256: 328ba0e5c0541e19d7fcca00e80e60da204c8b8c3f7abc96002b6793c23798cb
+    references: []
+    continuity:
+      - Starts from sc01-sh150's last frame (Kathy holding Greg's ear).
+      - Greg moves from scare shape to sulking state (roughly her height, slouched, eyes dim).
+      - "Screen direction: from the couch (left-center) toward the closet beside the front door (center-right)."
+      - Date 1 stays frozen on the couch.
+      - Ends at the closet door, where sc01-sh160 picks up.
+    acceptance:
+      - id: AC1
+        criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
+      - id: AC2
+        criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
+      - id: AC3
+        criterion: Greg's limbs flail.
+      - id: AC4
+        criterion: "Room lit warm; Greg keeps his own blue light."
+      - id: AC5
+        criterion: Date 1 remains on the couch.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer, spec v2 (2026-12-05): FIRST + LAST FRAME. Take t002 (first frame only) failed review t002-r1: Greg swelled, then pooled into a puddle, and the pair overshot the closet. The last frame now pins the end instant. Last (keyframes/last-frame-v2.png): the anchor wide, warm. Kathy (red dress, heels, deadpan, left hand on hip) has arrived at the left edge of the closed louvered closet, her right arm out, still pinching Greg's ear. Greg stands upright beside her in front of the closed closet doors in his canonical SULK form (greg v1 sulk.png), about her height (the top of his bun level with the top of her head), slouched, head drooping toward the pinch, dim droopy red eyes, limp wispy edges, a soft blue glow on him only. Date 1 stays seated at the couch's lamp end with the pillow, the wall over the couch is clear, and the closet doors stay closed (1.16 opens them). Made with codex-still job sc01-sh155-last-v2a (prompt keyframes/prompt-last-frame.md), an edit of the first frame composited back onto it. The kitchen, bathroom, front door and floor are the first frame's exact pixels. The couch corner (the wall and window where Greg was, the lamp, couch and Date 1) comes from the edit, because the first frame had no clean wall behind Greg; the lamp and couch's right arm sit about 5 to 10 px from where they are in the first frame. Prompt for v2: Greg shrinks steadily as he is dragged and never grows, stays an upright slouched figure (no puddle), and they stop at the closet doors; furniture still. Earlier note, kept for the record: FIRST FRAME ONLY for now. First: the same file as sc01-sh150's last frame (matched cut: Kathy pinching the huge Greg's ear at the couch's lamp end, Date 1 frozen). The planned last frame (Kathy at the closed closet holding the shrunken, sulking Greg by the ear, her other hand on the closet knob, Date 1 unchanged; prompt keyframes/prompt-last-frame.md) wasn't made: the ChatGPT image quota ran out (codex-still job sc01-sh155-last-b3v1 failed, usage limit until 22:50). The drag ends on a cut to the closet MS (sc01-sh160), so the exact end pose matters less; prompt the walk screen right past the front door to the closet, and Greg shrinking to her height and flailing. If the first takes wander or Greg doesn't shrink, add the last frame from that prompt, composited onto this first frame, and switch to first-last-frame. Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. First frame only until the last frame exists (Codex quota); if takes wander or Greg doesn't shrink, add it and switch to first-last-frame. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2. Animator, spec v2 (2026-12-05): prompt prompts/t002.md, from t001 with the t002-r1 fixes: Greg shrinks steadily from the first frame and never grows, stays an upright slouched figure (no puddle), they stop at the closed closet doors (pinned by last-frame-v2), furniture and doors still. Same run: --resolution 720p, 4 s, silent; 3 attempts, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Squeaky demon whine.
+      COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
+      RE-PACED (D-0012 item 4): second half of the old 1.15.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh155-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

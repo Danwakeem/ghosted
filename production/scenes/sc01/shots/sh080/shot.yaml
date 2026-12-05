@@ -68,8 +68,8 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0075
   approved_take: null
   blocked_reason: null
   revision_note: "Review t004-r1: rebuild last frame on the first frame so the lamp can't move"
@@ -124,3 +124,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0075
+    - at: 2026-12-05T12:46:44Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0075 approved

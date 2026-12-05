@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0072
-state: pending
+state: withdrawn
 requested_by: agent
 requested_at: 2026-12-05T12:26:20Z
 reason: "New shot 1.17b (D-0019): the closet rattles, Date 1 leaps up off the couch, pillow flying, landing where 1.18 starts. Flash 4 s, silent."
 amount_usd: 2
-decided_by: null
-decided_at: null
+decided_by: agent
+decided_at: 2026-12-05T13:11:14Z
 via: null
-note: null
+note: "Owner: he must land LEFT of the lamp (in front of the couch), matching 1.17's close-up"
 kind: spec
 summary: "Generate sc01-sh175 \"Date 1 leaps up in fright\" (spec v1): up to 3 take(s), at most $2.00"
 subject:

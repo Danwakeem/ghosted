@@ -6,9 +6,9 @@ target:
   shot: sc01-sh180
   dir: scenes/sc01/shots/sh180
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T12:25:11Z
-updated_at: 2026-12-05T12:26:32Z
+updated_at: 2026-12-05T13:11:14Z
 spec_version: 1
 spec_sha256: 7c42bc1620d6d34c57a6e6d529ce6cc716d1ad240240926e26554a704e996b65
 spec_approval: R-0070
@@ -52,4 +52,9 @@ outputs:
     fps: 24
     has_audio: true
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T13:11:14Z
+  reason: "D-0021: Date 1 stands left of the lamp in front of the couch; 1.18 frames are redrawn"
+  approval: null

@@ -72,11 +72,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
+  status: revision
   spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: null
+  revision_note: "Owner: he must land LEFT of the lamp (in front of the couch), matching 1.17's close-up"
   history:
     - at: 2026-12-05T12:25:23Z
       from: planned
@@ -88,3 +88,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0072
+    - at: 2026-12-05T13:11:14Z
+      from: awaiting-approval
+      to: revision
+      by: agent
+      note: R-0072 withdrawn

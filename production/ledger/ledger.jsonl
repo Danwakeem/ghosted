@@ -128,3 +128,23 @@
 {"seq":128,"at":"2026-12-05T12:35:52Z","take":"scenes/sc01/shots/sh130/takes/t003","shot":"sc01-sh130","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
 {"seq":129,"at":"2026-12-05T12:35:54Z","take":"scenes/sc01/shots/sh130/takes/t004","shot":"sc01-sh130","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
 {"seq":130,"at":"2026-12-05T12:37:07Z","take":"scenes/sc01/shots/sh130/takes/t004","shot":"sc01-sh130","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
+{"seq":131,"at":"2026-12-05T12:45:06Z","take":"scenes/sc01/shots/sh050/takes/t005","shot":"sc01-sh050","approval":null,"note":null,"type":"reserve","usd":0.8,"source":"registry","by":"studio"}
+{"seq":132,"at":"2026-12-05T12:45:06Z","take":"scenes/sc01/shots/sh050/takes/t005","shot":"sc01-sh050","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":133,"at":"2026-12-05T12:45:07Z","take":"scenes/sc01/shots/sh140/takes/t003","shot":"sc01-sh140","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":134,"at":"2026-12-05T12:45:07Z","take":"scenes/sc01/shots/sh140/takes/t003","shot":"sc01-sh140","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":135,"at":"2026-12-05T12:45:07Z","take":"scenes/sc01/shots/sh160/takes/t003","shot":"sc01-sh160","approval":null,"note":null,"type":"reserve","usd":0.8,"source":"registry","by":"studio"}
+{"seq":136,"at":"2026-12-05T12:45:07Z","take":"scenes/sc01/shots/sh160/takes/t003","shot":"sc01-sh160","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":137,"at":"2026-12-05T12:45:07Z","take":"scenes/sc01/shots/sh180/takes/t003","shot":"sc01-sh180","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":138,"at":"2026-12-05T12:45:07Z","take":"scenes/sc01/shots/sh180/takes/t003","shot":"sc01-sh180","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":139,"at":"2026-12-05T12:45:09Z","take":"scenes/sc01/shots/sh050/takes/t006","shot":"sc01-sh050","approval":null,"note":null,"type":"reserve","usd":0.8,"source":"registry","by":"studio"}
+{"seq":140,"at":"2026-12-05T12:45:28Z","take":"scenes/sc01/shots/sh140/takes/t004","shot":"sc01-sh140","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":141,"at":"2026-12-05T12:45:37Z","take":"scenes/sc01/shots/sh160/takes/t004","shot":"sc01-sh160","approval":null,"note":null,"type":"reserve","usd":0.8,"source":"registry","by":"studio"}
+{"seq":142,"at":"2026-12-05T12:45:53Z","take":"scenes/sc01/shots/sh180/takes/t004","shot":"sc01-sh180","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":143,"at":"2026-12-05T12:46:23Z","take":"scenes/sc01/shots/sh050/takes/t006","shot":"sc01-sh050","approval":null,"note":null,"type":"charge","usd":0.7623,"source":"provider","by":"studio"}
+{"seq":144,"at":"2026-12-05T12:46:24Z","take":"scenes/sc01/shots/sh140/takes/t004","shot":"sc01-sh140","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
+{"seq":145,"at":"2026-12-05T12:46:57Z","take":"scenes/sc01/shots/sh160/takes/t004","shot":"sc01-sh160","approval":null,"note":null,"type":"charge","usd":0.7623,"source":"provider","by":"studio"}
+{"seq":146,"at":"2026-12-05T12:46:58Z","take":"scenes/sc01/shots/sh180/takes/t004","shot":"sc01-sh180","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
+{"seq":147,"at":"2026-12-05T12:47:37Z","take":"scenes/sc01/shots/sh130/takes/t005","shot":"sc01-sh130","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":148,"at":"2026-12-05T12:47:37Z","take":"scenes/sc01/shots/sh130/takes/t005","shot":"sc01-sh130","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":149,"at":"2026-12-05T12:47:42Z","take":"scenes/sc01/shots/sh130/takes/t006","shot":"sc01-sh130","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":150,"at":"2026-12-05T12:49:00Z","take":"scenes/sc01/shots/sh130/takes/t006","shot":"sc01-sh130","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}

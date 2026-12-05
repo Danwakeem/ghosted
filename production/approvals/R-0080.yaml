@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0080
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T12:35:40Z
 reason: "Review t006-r1: one dip now, but it runs long. Usable with an edit splice: source frames 0-46 / 52-57 / 81-95 retimed to 60 / 6 / 30 output frames (0.25 s blackout, 1.25 s warm recovery). No attempts left on this spec."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T12:47:40Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh060 take t006 (continuity: revise, confidence high)"
 subject:

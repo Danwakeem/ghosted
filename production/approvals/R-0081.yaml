@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0081
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T12:44:32Z
 reason: "Owner chose approve as is (D-0020): Greg's outline appears about 0.3 s before his eyes, which reads as creepy. Trim 0-5 s, dropping the final frame."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T12:47:56Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh110 take t002 (continuity: revise, confidence high)"
 subject:

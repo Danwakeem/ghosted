@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh160
+  dir: scenes/sc01/shots/sh160
+attempt: 2
+status: completed
+created_at: 2026-12-05T12:45:37Z
+updated_at: 2026-12-05T12:46:57Z
+spec_version: 1
+spec_sha256: 02d8f979af210051f73238b8ded894f230156d8191a49325c3cb5e22c077b4a0
+spec_approval: R-0068
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman gives the small, sulking black shadow creature a final two-handed shove fully into the closet, an easy, unbothered push. Within the first two seconds she speaks quietly to it, scolding it like a pet, with small, closed-lip mouth movements only: no teeth, no wide mouth. Her face is otherwise completely still and deadpan the whole time, even while shoving: eyes OPEN under heavy half-lowered lids, never blinking shut; mouth corners relaxed; no smile, no grimace, no strain, no gritted teeth. At about 3 seconds she swings both louvered doors shut: they visibly swing closed over about a third of a second and slam, then rattle once, visibly, and go still, a faint blue glow leaking through the slats. She ends with one palm flat on the door and the other hand on her hip, mouth closed, exactly as in the final image. The front door, sticky notes and fridge stay still. DEADPAN light: warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 5
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh160/keyframes/first-frame-v1.png
+      sha256: 43fd5cf0a6394a6426d687934bff1d2306f8d240a1314e16b7d3fe367a553f1c
+    - role: last_frame
+      path: scenes/sc01/shots/sh160/keyframes/last-frame-v1.png
+      sha256: 8a36399521f782cdf7addb27763ff8f033d3e572b48fa5e507a58a4578a20e6c
+idempotency_key: ac59fc0581bd8c15d70ef33fe064e7899d7973ac4f0d2b6645d9eb682178faef
+estimate_usd: 0.8
+estimate_source: registry
+job:
+  id: gen-vid-1796474738-l8H1AKKcvLpOCTsCAAyf
+  submitted_at: 2026-12-05T12:45:53Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796474738-l8H1AKKcvLpOCTsCAAyf
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.7623
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh160/takes/t004/output-1.mp4
+    sha256: 3ff4c080c5bd85733e03e3ab39d90012a58ecdd5bfd3abfaa943fc5aea53031b
+    bytes: 3507502
+    media_type: video/mp4
+    duration_s: 5.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

@@ -52,9 +52,9 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: in-review
+  status: approved
   spec_approval: R-0061
-  approved_take: null
+  approved_take: t004
   blocked_reason: null
   revision_note: "Review t002-r1: last frame must keep the middle drawer and knob exactly where they are in the first frame"
   history:
@@ -98,3 +98,8 @@ state:
       to: in-review
       by: studio
       note: take t004 is ready for review
+    - at: 2026-12-05T12:46:38Z
+      from: in-review
+      to: approved
+      by: Dan Jarvis
+      note: "R-0074: take t004"

@@ -52,9 +52,9 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: in-review
+  status: approved
   spec_approval: R-0069
-  approved_take: null
+  approved_take: t002
   blocked_reason: null
   revision_note: null
   history:
@@ -88,3 +88,8 @@ state:
       to: in-review
       by: studio
       note: take t002 is ready for review
+    - at: 2026-12-05T12:47:04Z
+      from: in-review
+      to: approved
+      by: Dan Jarvis
+      note: "R-0077: take t002"

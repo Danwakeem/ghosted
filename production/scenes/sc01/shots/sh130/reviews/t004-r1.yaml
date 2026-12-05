@@ -1,0 +1,87 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh130
+take: t004
+spec_version: 1
+spec_sha256: f62039c22e74a51bb5c5379bfe74b55516847c176e79a728bf527af296bb1569
+media:
+  - path: scenes/sc01/shots/sh130/takes/t004/output-1.mp4
+    sha256: ff27a91a6b75ae9600a44d569f097441d5a08cea5ee6a0ca594790803f3f32f9
+reviewer:
+  agent: agent
+  model: GPT-6.2 Sol (openai/gpt-6.2-sol)
+created_at: 2026-12-05T12:44:54Z
+methods:
+  - "GPT-6.2 Sol visual inspection of the studio 8 fps contact sheet and FFmpeg native-frame stills/crops; source frame numbers are zero-based at 24 fps."
+  - "Every source frame 12–71 checked for eyeline (two crop sheets); targeted full-frame and door/foot checks; ffprobe and take record."
+  - "Compared spec v1 and its approved snapshot, sh120 t002 tail and decoded cut frames (SSIM), sh130 and sh140 keyframes, canonical Kathy and Date 1 red sheets, and apartment v002 scare plate."
+evidence:
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/contact-sheet.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/face-f12-35.png
+    note: "Consecutive frames 12–35, row-major."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/face-f36-71.png
+    note: "Consecutive frames 36–71, row-major."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/body-quarters.png
+    note: "Frames 0–66 every six frames, then 71, 78, 90, 96."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/feet-f25-35.png
+    note: "Consecutive frames 25–35; final tile blank."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/door-step.png
+    note: "Frames 0, 4, 6, 8, 12, 18, 25, 32, 36, 42, 71, 96."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/entry-f12.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/trim-out.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t004/seam.png
+    note: "Top two rows sh120 t002 frames 25, 72, 95, 96; bottom two sh130 t004 frames 0, 1, 2, 71."
+criteria:
+  - id: AC1
+    criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
+    result: pass
+    evidence: "Frames 12–71 show the fitted knee-length red slip, narrow straps, small gold hoops and loose sculpted waves. At frames 30 and 71 dark low heels are clear. Matches the canonical red-dress wardrobe sheet."
+  - id: AC2
+    criterion: She steps out of the bathroom doorway and stops.
+    result: pass
+    evidence: "Frame 0 is empty; frame 4 shows rim-lit hair at the edge, frame 12 shows the step across the threshold, and both heels settle around frame 29 (~1.21 s). The planted stance then holds."
+  - id: AC3
+    criterion: Her face stays still with half-lowered eyelids.
+    result: pass
+    evidence: "The visible approach and hold retain the canonical everyday Kathy's heavy half-lowered lids and small flat, closed mouth (frames 12–35 and full frame 71). No smile or startled expression; the change is in gaze, not expression."
+  - id: AC4
+    criterion: She looks toward screen left.
+    result: pass
+    evidence: "Pupils favor screen right during ingress (frames 12–24), then cross near center at 25–26 (1.04–1.08 s), clearly left by 27 (1.125 s), and stay left through every checked frame to 71 (2.958 s), also in the sampled tail. This is acquisition of the left target before the 1.5 s contract beat, not a loss of an established left hold. It misses the prompt's stricter no-right ingress but fixes t002's wrong-direction hold."
+checks:
+  identity:
+    result: pass
+    note: "Round rosy clay face, small nose and deadpan lids/mouth match canonical Kathy v1; hair, dress, hoops and heels match Date 1 red v1."
+  action:
+    result: pass
+    note: "Readable exit, foot plant and deadpan look toward the couch side, in sequence."
+  visual_consistency:
+    result: pass
+    note: "Amber bathroom bulb and floor spill rim her hair and shoulder/arm edge; cool shadow on her front and dark blue kitchenette remain through frame 71. The warm practical is specific to this setup; room palette and clay finish agree with the scare plate."
+  camera:
+    result: pass
+    note: "Locked straight-on doorway view with head-to-heel coverage as in the keyframes. Fridge, sink, table and chairs hold position; no camera motion explains the localized door deformation."
+  object_permanence:
+    result: fail
+    note: "Door edge is straight and knob distinct at frames 0 and 4. By frame 6 the edge notches inward and the knob collapses into an amber lump on the edge. At frame 12 the notch and missing intact knob are visible at full framing, beside rather than behind Kathy. Distortion remains visible around frame 18, then is masked by her settled position. Other set pieces persist."
+  timing:
+    result: pass
+    note: "1280×720, 97 frames at 24 fps (4.042 s), silent. Use 0.000–3.000 s, out exclusive (frames 0–71 inclusive, 72 frames), as the timing reference for a corrected version. This preserves the empty match-in, step and about 1.9 s leftward hold; shifting the trim past the deformation would lose the reveal."
+  continuity:
+    result: fail
+    note: "Incoming seam itself matches closely: sh120 t002 frames 25–96 are the 3 s tail, and frame 96 vs sh130 frame 0 has SSIM 0.984894. Door edge, knob, vanity spill and furniture align; source keyframes are byte-identical. The same door visibly changes shape shortly after the cut, breaking the carried doorway continuity. sh140's first keyframe supports the intentional hard cut to a warm deadpan close-up with the same hair and wardrobe; no approved sh140 take found."
+findings:
+  - severity: blocking
+    at_s: 0.25
+    description: "Preserve the rigid, partly open door and intact knob through Kathy's entrance, occluding them only when she actually crosses in front. The edge takes on a conspicuous cutout and the knob melts away from around frame 6; frame 12 shows it at delivery framing. This is the door the preceding shot asks the audience to watch, not background clay boil. Keep the matched opening and the corrected performance."
+  - severity: note
+    at_s: 1.04
+    description: "The centerward pupil movement is the brief transition into the left look, not a glance back during the hold. No eyeline retake needed for spec v1."
+limitations:
+  - "Frame-based review by GPT-6.2 Sol; no video-analysis model available and no real-time edited playback reviewed. Checks outside the dense eye/foot windows may miss brief motion, hand detail or subtle texture changes; fine set text and exact animation cadence not verified."
+  - "Greg and the couch are offscreen; left direction is visible, the exact target is inferred from the set layout and contract."
+  - "sh120 t002 is the specified cut reference and has an approve recommendation, but R-0076 was pending and the shot's approved_take was null at review. No approved immediate next take found; outgoing comparison is keyframe-only."
+confidence: high
+recommendation: revise
+summary: "All four acceptance criteria pass; the pupil transition does not undermine the leftward hold. Revise the entry's visible door/knob morph to preserve the incoming doorway continuity. Retain the 0–3 s edit window and performance."

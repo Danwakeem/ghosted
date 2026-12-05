@@ -1,0 +1,55 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh140
+  dir: scenes/sc01/shots/sh140
+attempt: 2
+status: completed
+created_at: 2026-12-05T12:45:28Z
+updated_at: 2026-12-05T12:46:24Z
+spec_version: 1
+spec_sha256: b989abeacaa588c03e554b09f043a051f9b9717ed8027e758e2242667d825cb2
+spec_approval: R-0065
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off centered close-up, static frame. Right away, within the first second, the woman rolls her eyes in a slow, exasperated arc up and back, her eyes staying open the whole time. Then she speaks quietly, annoyed, with small, closed-lip mouth movements only: no teeth, no wide mouth. Her face is otherwise completely still and deadpan: eyes OPEN under heavy half-lowered lids the whole time, never blinking shut; mouth corners relaxed; no smile, no grimace. She stops speaking by 3 seconds and her mouth rests closed and flat. Only her eyes and her lips move; the wall, lamp and door frame behind her stay still. SNAP-BACK light: warm, even lamp light, no blue. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh140/keyframes/first-frame-v1.png
+      sha256: 906debc27bd7ba4dd4d114ee616b83dd9f81f0ec185c2988d6d127987ab8e27e
+idempotency_key: 17aa71c995ffcd4c1a097c50432a7516fa4c087899b4dca79cad62c9f4795e99
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796474728-EVUaRJSL5Ixy4ZcHl64W
+  submitted_at: 2026-12-05T12:45:37Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796474728-EVUaRJSL5Ixy4ZcHl64W
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh140/takes/t004/output-1.mp4
+    sha256: 48978d33b17f426a442fb504da276bfc3e92ccbd11d82539715454f4c60454d8
+    bytes: 2054192
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

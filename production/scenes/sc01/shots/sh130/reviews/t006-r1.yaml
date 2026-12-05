@@ -1,0 +1,60 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t006-r1
+shot: sc01-sh130
+take: t006
+spec_version: 1
+spec_sha256: f62039c22e74a51bb5c5379bfe74b55516847c176e79a728bf527af296bb1569
+media:
+  - path: scenes/sc01/shots/sh130/takes/t006/output-1.mp4
+    sha256: 306ba1b6d54edb6d7043c15fdbc07c8183c4345ef68c8d5ebaab4fa61d83b6b3
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T13:11:36Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: She steps out of the bathroom doorway and stops.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Her face stays still with half-lowered eyelids.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: She looks toward screen left.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

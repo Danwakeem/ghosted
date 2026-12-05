@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t006
+target:
+  kind: shot
+  shot: sc01-sh050
+  dir: scenes/sc01/shots/sh050
+attempt: 3
+status: completed
+created_at: 2026-12-05T12:45:09Z
+updated_at: 2026-12-05T12:46:23Z
+spec_version: 2
+spec_sha256: 53a4aa9f3db8ca8600eef9f602e76ccc96b486dd98e1abbe8c2b7da999972ab2
+spec_approval: R-0057
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman pushes up from the couch's left end and stands just in front of the left armrest, one hand settling on her hip, glancing back at the seated man. Starting within the first second, as she rises, she speaks quietly to him with small, closed-lip mouth movements only: no teeth, no wide mouth. Her face is otherwise completely still and deadpan: eyes OPEN the whole time under heavy half-lowered lids, pupils visible, never blinking shut, even while she rises; mouth corners relaxed; no smile, no grimace. Her brows and lids stay steady. She stops speaking by 4 seconds and her mouth rests closed and flat, ending exactly as in the final image. The man stays seated at center-right, smiling up at her; the couch, pillow, throw and lamp stay still. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 5
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh050/keyframes/first-frame-v2.png
+      sha256: cf2f6f9f14d4ba788b6d0981c2182f35687c1179b0ebeea63bc6ce9034fc0bef
+    - role: last_frame
+      path: scenes/sc01/shots/sh050/keyframes/last-frame-v2.png
+      sha256: 928593bc88ac5d5b0cf1b43cfc11fef5adc459297fa344cec448c9237f1837a0
+idempotency_key: 46f0aa0142e87666ef383fdcd05ccf8dfcfd24a1a227636b7293b94a4e63da56
+estimate_usd: 0.8
+estimate_source: registry
+job:
+  id: gen-vid-1796474710-MSQ2Ol4BhSSYkwCNihE8
+  submitted_at: 2026-12-05T12:45:28Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796474710-MSQ2Ol4BhSSYkwCNihE8
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.7623
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh050/takes/t006/output-1.mp4
+    sha256: 2f023ea9ac8fadf791c437d9939a7eaa9162a8a514f1bff41cf2167b6822376e
+    bytes: 3196461
+    media_type: video/mp4
+    duration_s: 5.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

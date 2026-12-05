@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0079
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T12:34:30Z
 reason: "Review t004-r1: approve. Warm bathroom, set holds, door shut at 4.29 s. The editor retimes 0-4.583 s to 3 s on screen (152.8%); check the gait at playback speed."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T12:47:32Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh055 take t004 (continuity: approve, confidence medium)"
 subject:

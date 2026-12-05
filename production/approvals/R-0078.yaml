@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0078
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T12:34:08Z
 reason: "Review t002-r1: approve as source. The grip lands at 3.04 s, so the editor retimes the 4 s take to 3 s on screen to keep the march and the pinch."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T12:47:19Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh150 take t002 (continuity: approve, confidence high)"
 subject:

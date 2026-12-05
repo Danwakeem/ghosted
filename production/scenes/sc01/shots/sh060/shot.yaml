@@ -54,9 +54,9 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: in-review
+  status: approved
   spec_approval: R-0059
-  approved_take: null
+  approved_take: t006
   blocked_reason: null
   revision_note: "D-0018: Date 1 center-right on the couch"
   history:
@@ -100,3 +100,8 @@ state:
       to: in-review
       by: studio
       note: take t004 is ready for review
+    - at: 2026-12-05T12:47:40Z
+      from: in-review
+      to: approved
+      by: Dan Jarvis
+      note: "R-0080: take t006"

@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0077
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T12:33:49Z
 reason: "Review t002-r1: no picture defects; trim 0-3 s. Reviewer escalates only so you can watch it with sound: does the mouth match 'I had no idea you were serious'? (The lip-sync pass to your recording can fix small mismatches.)"
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T12:47:04Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh170 take t002 (continuity: escalate, confidence medium)"
 subject:
