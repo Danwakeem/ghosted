@@ -11,30 +11,165 @@ output:
   pix_fmt: yuv420p
   audio_codec: aac
   audio_rate: 48000
+# SCENE 1 DRAFT CUT (picture only), editor, 2026-12-05. Script order sc01 1.1-1.19; all hard cuts.
+# Frame-exact trims: 24 fps, source frames from 0, out exclusive. in_s sits just under the
+# frame time so the accurate seek keeps that frame; out_s = in_s + the clip length rounded down
+# to the millisecond, because the renderer rounds clip lengths to ms.
+# Shots with an approved take use it via `shot:` (approval-checked at render). The schema has no
+# speed change, so retimed or spliced shots (1.5b, 1.6, 1.15a) and the PLACEHOLDER stills are
+# conformed files built by edits/conform/sc01/conform.sh and pinned here by sha256.
 video:
-  # Edit points from D-0016 ("tightest"), 24 fps, frames numbered from 0, out point exclusive.
-  # in_s sits just under the frame time so the accurate seek keeps that frame. Verified frame
-  # by frame against production/inbox/sc01-cut-tightest.mp4.
+  # 1.1 sc01-sh010
   - shot: sc01-sh010
-    take: approved   # t004 (R-0034)
-    in_s: 2.9166     # frame 70 (2.917 s)
-    out_s: 5.8326    # frame 140, exclusive (5.833 s); 70 frames. Kept under 5.8333 because the
-                     # renderer rounds the clip length to ms; 2.916 s stops before frame 140.
-    note: "1.1 anchor wide: from the burst-in to the last airborne frame mid-fall (D-0010). Hard cut out."
+    take: approved   # t004
+    in_s: 2.9166
+    out_s: 5.8326
+    note: "Owner's cut point (D-0016): source frames 70-140, 70 frames. Hard cut out on the matched mid-fall (D-0010)."
+  # 1.2 sc01-sh020
   - shot: sc01-sh020
-    take: approved   # t002 (R-0035)
-    in_s: 0.5833     # frame 14 (0.583 s)
-    out_s: 4.0416    # frame 97, exclusive (end of take, 4.042 s); 83 frames
-    transition: {type: cut}
-    note: "1.2 MS couch: picks up mid-fall on the matched action; landing about 0.125 s after the cut (D-0016)."
+    take: approved   # t002
+    in_s: 0.5832
+    out_s: 4.0412
+    note: "Owner's cut point (D-0016): source frames 14-97 (to the end), 83 frames."
+  # 1.3 sc01-sh030
+  - shot: sc01-sh030
+    take: approved   # t006
+    in_s: 0.5832
+    out_s: 3.5832
+    note: "Review t006-r1: source frames 14-85 incl., 72 frames (3 s). Guide audio muted (D-0017)."
+  # 1.4 sc01-sh040
+  - shot: sc01-sh040
+    take: approved   # t002
+    in_s: 0.3332
+    out_s: 2.3332
+    note: "Review t002-r1: source frames 8-55 incl., 48 frames (2 s). Guide audio muted. Review escalated the cut out to sh050 (couple's positions swap); judge it here."
+  # 1.5a sc01-sh050
+  - path: edits/conform/sc01/sh050-placeholder.mp4
+    sha256: 87861fa569f9a1d32361bd11e6c3574f1f0b65f598cf0301b63af838c92c59df
+    in_s: 0
+    out_s: 3
+    note: "PLACEHOLDER: no approved take (revision, spec v3). First keyframe first-frame-v3.png held 3 s (script)."
+  # 1.5b sc01-sh055
+  - path: edits/conform/sc01/sh055-t004-retime.mp4
+    sha256: 2139d17bc965cd06999cf2f0d05589f5bda9cbc4fe01d55e0d9d5384f630ba3d
+    in_s: 0
+    out_s: 3
+    note: "CONFORMED from approved t004 (review t004-r1): source frames 0-109 at 110/72 (~152.8%) by frame drops, 72 frames (3 s). Built by conform/sc01/conform.sh."
+  # 1.6 sc01-sh060
+  - path: edits/conform/sc01/sh060-t006-splice.mp4
+    sha256: 105444556a85cb6ad883b08d7414b0d7e9970a53488ee47e8a4afe327ca8e5b8
+    in_s: 0
+    out_s: 4
+    note: "CONFORMED from approved t006 (review t006-r1 splice): source 0-46 / 52-57 / 81-95 retimed to 60 / 6 / 30 frames by frame repeats, 96 frames (4 s). Built by conform/sc01/conform.sh."
+  # 1.7 sc01-sh070
+  - shot: sc01-sh070
+    take: approved   # t002
+    in_s: 0
+    out_s: 1.5
+    note: "Review t002-r1 splice, part 1: source frames 0-35 (36 frames)."
+  # 1.7 sc01-sh070
+  - shot: sc01-sh070
+    take: approved   # t002
+    in_s: 1.6249
+    out_s: 2.1249
+    note: "Review t002-r1 splice, part 2: source frames 39-50 (12 frames); drops the n36-38 fade frames. 48 frames (2 s) in total."
+  # 1.8 sc01-sh080
+  - path: edits/conform/sc01/sh080-placeholder.mp4
+    sha256: c116ae3321bc294fb4ba49ae146d76cf91576f9700e2dba58d5b38f089913cd8
+    in_s: 0
+    out_s: 4
+    note: "PLACEHOLDER: no approved take (generating). First keyframe first-frame-v2.png held 4 s (script)."
+  # 1.9 sc01-sh090
+  - shot: sc01-sh090
+    take: approved   # t004
+    in_s: 0.6249
+    out_s: 3.6249
+    note: "Review t004-r1: source frames 15-86 incl., 72 frames (3 s)."
+  # 1.10 sc01-sh100
+  - shot: sc01-sh100
+    take: approved   # t004
+    in_s: 1.9166
+    out_s: 3.9166
+    note: "Review t004-r1: source frames 46-93 incl., 48 frames (2 s)."
+  # 1.11 sc01-sh110
+  - shot: sc01-sh110
+    take: approved   # t002
+    in_s: 0
+    out_s: 5.0
+    note: "Review t002-r1 reference cut: source frames 0-119, 120 frames (5 s). Owner approved as is (D-0020)."
+  # 1.12 sc01-sh120
+  - shot: sc01-sh120
+    take: approved   # t002
+    in_s: 1.0416
+    out_s: 4.0416
+    note: "Review t002-r1 tail trim: source frames 25-96, 72 frames (3 s); the tail matches sh130's doorway."
+  # 1.13 sc01-sh130
+  - path: edits/conform/sc01/sh130-placeholder.mp4
+    sha256: 320ee508c888b02f3a3ca73436aa4dbc1beabc3862a490ab69044bb802d4edc6
+    in_s: 0
+    out_s: 3
+    note: "PLACEHOLDER: no approved take (revision). First keyframe first-frame-v1.png held 3 s (script)."
+  # 1.14 sc01-sh140
+  - path: edits/conform/sc01/sh140-placeholder.mp4
+    sha256: c14c1859ec0c37c19a646c503f2d325943c26fbc60dc85b37c4969e84352109e
+    in_s: 0
+    out_s: 2
+    note: "PLACEHOLDER: no approved take (in review). First keyframe first-frame-v1.png held 2 s (script)."
+  # 1.15a sc01-sh150
+  - path: edits/conform/sc01/sh150-t002-retime.mp4
+    sha256: 6326ae8ff0dd9d3a452d141cba14a2bf5a74c89a55efc2f32f1a406e19321ea0
+    in_s: 0
+    out_s: 3
+    note: "CONFORMED from approved t002 (review t002-r1): the whole take, 97 frames retimed to 72 (4.042 s to 3 s, ~1.35x) by frame drops. Built by conform/sc01/conform.sh."
+  # 1.15b sc01-sh155
+  - path: edits/conform/sc01/sh155-placeholder.mp4
+    sha256: db1b484716de06dce0dc9eee5e3c90decd39ee019e27c1c7ee36ce0c260f7c18
+    in_s: 0
+    out_s: 3
+    note: "PLACEHOLDER: no approved take (spec awaiting approval). First keyframe first-frame-v1.png held 3 s (script)."
+  # 1.16 sc01-sh160
+  - path: edits/conform/sc01/sh160-placeholder.mp4
+    sha256: 14228c595a2e9d04192871ee8ce9596ddc0ce8223b4dd709dffd7ca9c82d19b2
+    in_s: 0
+    out_s: 4
+    note: "PLACEHOLDER: no approved take (in review). First keyframe first-frame-v1.png held 4 s (script)."
+  # 1.17 sc01-sh170
+  - shot: sc01-sh170
+    take: approved   # t002
+    in_s: 0
+    out_s: 3.0
+    note: "Review t002-r1: source 0.00-3.00 s, frames 0-71 (3 s). Guide audio muted."
+  # 1.17b sc01-sh175
+  - path: edits/conform/sc01/sh175-placeholder.mp4
+    sha256: 6fa07167a350edf614f8139e6ee507f53ad95622fdff77986a8a8fa2a44789c1
+    in_s: 0
+    out_s: 2
+    note: "PLACEHOLDER: no approved take (revision, not generated). First keyframe first-frame-v1.png held 2 s (script, D-0019)."
+  # 1.18 sc01-sh180
+  - path: edits/conform/sc01/sh180-placeholder.mp4
+    sha256: 77f4dee8f585e99ba46ede5d566e06b5b00039567d4a8d153b2fec21be43cf3a
+    in_s: 0
+    out_s: 4
+    note: "PLACEHOLDER: no approved take (revision, spec v2). First keyframe first-frame-v2.png held 4 s (script)."
+  # 1.19 sc01-sh190
+  - shot: sc01-sh190
+    take: approved   # t002
+    in_s: 0
+    out_s: 6.0
+    note: "Review t002-r1: source frames 0-143, 144 frames (6 s). Owner approved as is (D-0020)."
 audio: []
 subtitles: null
 notes: |-
-  Draft assembly, editor, 2026-12-04. Video is silent (D-0009); sound is built here later.
-  Total 153 frames = 6.375 s; the cut is at 2.917 s. Matches the owner-approved
-  production/inbox/sc01-cut-tightest.mp4 (D-0016).
+  Scene 1 draft cut, editor, 2026-12-05: 1689 frames = 70.375 s (script target 73 s; 1.1-1.2
+  run 6.375 s at the owner's cut, D-0016, against 9 s in the script). Picture only: guide audio
+  on 1.3, 1.4 and 1.17 is muted (use_clip_audio off; D-0017, D-0020); no music or effects yet.
+  PLACEHOLDERS (no approved take; spec first keyframe held for the script time, red banner):
+  1.5a sh050, 1.8 sh080, 1.13 sh130, 1.14 sh140, 1.15b sh155, 1.16 sh160, 1.17b sh175, 1.18 sh180.
+  CONFORMED (retime/splice of approved takes): 1.5b sh055 t004, 1.6 sh060 t006, 1.15a sh150 t002.
+  The 1.7 sh070 three-frame cut-out is two clips of the same approved take.
+  Not a lockable cut while placeholders remain.
 
-  SOUND PLAN (from the shots' editor sound notes; nothing sourced yet, every file gets its
+  SOUND PLAN for 1.1-1.2 (from the shots' editor sound notes; nothing sourced yet, every file gets its
   source and license in its audio entry's note):
   - sc01-sh010 (timeline 0.000-2.917 s; the edit starts at take 2.917 s, after the 1.5 s
     empty-room hold and most of the burst-in):
