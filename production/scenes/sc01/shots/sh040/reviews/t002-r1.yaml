@@ -1,0 +1,84 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh040
+take: t002
+spec_version: 1
+spec_sha256: 2fda371f341aa770c48f006a62f7724efa1c3f95d1904cbe23932094316356e0
+media:
+  - path: scenes/sc01/shots/sh040/takes/t002/output-1.mp4
+    sha256: 576e0a22c03a12f4259980b9eadfc82486f13a244ac8c39a85fb6d533e5bce5d
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T03:34:49Z
+methods:
+  - "GPT-6.2 Sol visual inspection: studio frames at 8 fps, full-size sample frames, and native 24 fps dialogue crop from FFmpeg."
+  - "Read the bound v1 contract before the take prompt; compared canonical Date 1 v001, Apartment Night v002, the style guide, and adjacent coverage."
+  - "ffprobe, FFmpeg silence detection at -35 and -42 dB and log spectrogram; Apple Speech on-device transcription and Apple Sound Analysis (classifier v1) for guide-track corroboration only."
+evidence:
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t002/contact-sheet.png
+    note: "Overview of framing, expression, lighting and background across the take."
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t002/frames/frame-0005.png
+    note: "Nominal 0.50 s, wide laugh-like shape and visible supporting hand contact."
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t002/dialogue-24fps.png
+    note: "Zero-based native frame index n = row * 8 + column, reading left to right, top to bottom; time n/24 s. Covers 0 through 2.625 s."
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t002/guide-spectrum.png
+    note: "Three main guide-track audio events and the low-level tail."
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t002/sh030-t002-end-unapproved.png
+    note: "Candidate outgoing reverse on Kathy, not an approved take."
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t002/sh020-t002-end-approved.png
+    note: "Earlier approved two-shot anchors the couch, relative positions, and lighting."
+criteria:
+  - id: AC1
+    criterion: "Date 1's face fills a close-up; he is grinning."
+    result: pass
+    evidence: "Face dominates the eye-level CU from the opening closed grin to the wide amused grin at 0.50 s and the closed grin from 2.29 s to the tail. Swept hair, heavy brows, rounded features and forest-green shirt match Date 1 v001 hero."
+  - id: AC2
+    criterion: His mouth moves for one short line.
+    result: pass
+    evidence: "One short spoken phrase: wide Ha-like opening at ~0.38–0.71 s, a smaller second opening ~1.04–1.33 s, rounded lips ~1.54–1.75 s, then spread/open and teeth-near shapes ~1.79–2.25 s before the grin closes at 2.29 s. On-device speech recognition returned 'Sure it is' at ~1.50–2.37 s, consistent with those changing mouth shapes; the first opening reads as the scripted Ha, not a separately verified word."
+  - id: AC3
+    criterion: Warm lamp light, no blue.
+    result: pass
+    evidence: "At 0, 0.50, 1.50, 2.38 and 3.88 s the amber lamp and warm city dots remain visible; skin, wall and sofa keep soft warm fill with no visible blue key, rim or flicker."
+checks:
+  identity:
+    result: pass
+    note: "Matches the v001 night/hero design in grooved side-part, sculpted brows, bead eyes, rounded nose and ears, and rolled green button-up with light buttons and chest pocket. Lower wardrobe is out of shot."
+  action:
+    result: pass
+    note: "Amused grin into Ha-like opening and articulated phrase, then back to a grin. A second smaller jaw opening coincides with a breath- or chuckle-like guide pulse before the phrase; no second line identified."
+  visual_consistency:
+    result: pass
+    note: "Matte face and arm, deeply carved hair, textured shirt and cushion, and shallow miniature focus hold across the beat. Dialogue poses sometimes hold for neighboring native frames; exact on-twos cadence not certified."
+  camera:
+    result: pass
+    note: "Eye-level, near-frontal CU with the slight head turn of the specified first-frame reference. Window edge, couch button and lamp stem stay registered; no apparent move, zoom or cut."
+  object_permanence:
+    result: pass
+    note: "Mustard tufting, cream cushion, curtain, window and lamp stay put. Screen-left supporting hand/forearm stays planted against the head without evident sliding, duplication or deformation; its fingers are mostly hidden and the other hand is off-frame."
+  timing:
+    result: pass
+    note: "Take record and ffprobe: 1280x720, 24 fps, 97 video frames (4.042 s), guide audio/container 4.064 s. Test source IN 00:00:00:08, OUT 00:00:02:08 exclusive (0.333–2.333 s, 48 frames), keeping a closed-grin frame before articulation and the return to grin. Do not take the first 2 s from source zero; that would cut the phrase."
+  continuity:
+    result: uncertain
+    note: "Incoming reverse works against sh030's first frame and unapproved t002 end: Kathy looks screen right from the rust throw and Date 1 looks screen left throughout, consistent with approved sh020 t002's couch geography. The outgoing sh050 first-frame-v1-2 shows the same warm set but Date 1 has jumped upright with both hands on his knees, looks right, and Kathy is now on the right of frame mid-rise. The revised last keyframe preserves this geography; no approved sh050 take exists to check the actual cut."
+findings:
+  - severity: major
+    at_s: 2.333
+    description: "Potential outgoing continuity break, not a defect against sh040's own framing contract: sh050's current entry swaps their relative screen positions and does not show Date 1 leaving the head-propped pose. Test the cut before locking; bridge with Kathy crossing/rising and Date 1 sitting up, or restage sh050's entry to match before she moves right."
+  - severity: minor
+    at_s: 1.07
+    description: "Guide energy: likely Ha at ~0.43–0.74 s, an extra breath/chuckle-like pulse ~1.07–1.35 s (second jaw opening), then 'Sure it is' ~1.50–2.37 s by ASR (strong FFmpeg signal ~1.58–2.28 s). No clear separate laugh or loud noise after the line in the measured tail. Mute the entire guide; replace the middle pulse with silence or a light breath rather than adding a word, and check whether its visible jaw motion needs tightening in the lip-sync pass."
+  - severity: note
+    at_s: 0.333
+    description: "Suggested picture trim is 00:00:00:08–00:00:02:08 exclusive at 24 fps. Keep source handles if the owner's delivery needs adjustment; use that recording to judge whether a lip-sync pass is needed."
+limitations:
+  - "Frame-based review by GPT-6.2 Sol; no video-capable reviewer or direct audio audition available in this session. Guide timing uses spectrum, threshold crossings and local ASR, not ear-verified boundaries; the first two pulses and very quiet tail noises cannot be identified conclusively."
+  - "Native dialogue frames support overall articulation, not phoneme-perfect sync or cadence as perceived at playback. Voice quality was intentionally not judged; final sync cannot be judged without the owner's recording."
+  - "Supporting fingers are occluded by the head, other hand and lower costume are outside the CU. Sampled tail frames can miss very brief glitches."
+  - "Neither immediate neighbor has an approved take. The incoming check uses a candidate and its keyframe; outgoing cut risk uses the current revised keyframes, not final motion."
+confidence: medium
+recommendation: escalate
+summary: "All three acceptance criteria pass; no confirmed blocker in the take itself. Keep t002 as the 2 s picture candidate and escalate the outgoing cut, where current sh050 staging swaps the couple's positions and resets Date 1's pose."

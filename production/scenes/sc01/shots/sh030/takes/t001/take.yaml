@@ -1,0 +1,47 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh030
+  dir: scenes/sc01/shots/sh030
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T03:31:46Z
+updated_at: 2026-12-05T03:31:46Z
+spec_version: 1
+spec_sha256: 95240848c299e65e2c29e5b3fc97488df80aa0ef9bf657cad7ad24281b14e92e
+spec_approval: R-0040
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the woman on the couch. She draws her head back from the kiss against the cushion, eyes on the man at frame right, and says flatly, with clear mouth movements: \"By the way, my apartment's haunted.\" Deadpan, not a joke to her: her heavy eyelids stay half-lowered, her face barely changes and she never smiles. After the line her mouth closes. His shoulder at the right edge barely moves; the couch and throw stay still. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers. Sound: only her voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh030/keyframes/first-frame-v1.png
+      sha256: 649465f404afb3f87d3fb76986ef37fdd1a13ca2fe64a19eb0ee615f843b6609
+idempotency_key: f1fa9ada3ac08f4dd53b121860d2d9003392639315471fe40e998f03567639ff
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

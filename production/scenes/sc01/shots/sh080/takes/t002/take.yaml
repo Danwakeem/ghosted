@@ -1,0 +1,63 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh080
+  dir: scenes/sc01/shots/sh080
+attempt: 1
+status: rejected
+created_at: 2026-12-05T03:33:54Z
+updated_at: 2026-12-05T03:39:29Z
+spec_version: 1
+spec_sha256: 2091e17d31c2551ad53acf4ae7e06e4dc9563a4bd6564f2152223d82d4891324
+spec_approval: R-0046
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. A black shadow creature rises from behind the couch back and climbs the wall behind the seated man: matte ink-black clay with smeared, wispy edges that shift every frame, growing too tall, its arms stretching into long clawed fingers as its shape keeps changing. Last, two glowing red eyes open and look down at him, ending exactly as in the final image. He keeps smiling down at his phone and never looks up. The lamp stays dead; the couch and lamp stay still. Cold blue light only. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; the creature moves smoother and stranger than the rest."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh080/keyframes/first-frame-v1.png
+      sha256: a5e439d5fcf803b937dca628285c38864507db58f653f30bf2aa1b0a4fc2317c
+    - role: last_frame
+      path: scenes/sc01/shots/sh080/keyframes/last-frame-v1.png
+      sha256: aec006aa79313637f198d1531e8fcd8b78cc8869e86d35a6ebcca1c1825e3078
+idempotency_key: ae3ef9590f388bb44c8a7dcbcdc210385d456db694ca45c3afb873cda03c6334
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796441635-gGc8dfyPlHQ8CVLcCrC4
+  submitted_at: 2026-12-05T03:34:10Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796441635-gGc8dfyPlHQ8CVLcCrC4
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh080/takes/t002/output-1.mp4
+    sha256: 8dafb9092d1a01da06152c5617e5ab787701c21fb766101d4353212ce7355598
+    bytes: 3634880
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T03:39:29Z
+  reason: "Owner continuity decision D-0018: Date 1 sits center-right on the couch (Kathy was under him at the left); frames are being redrawn"
+  approval: null

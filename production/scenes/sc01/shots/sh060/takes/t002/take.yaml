@@ -1,0 +1,60 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh060
+  dir: scenes/sc01/shots/sh060
+attempt: 1
+status: rejected
+created_at: 2026-12-05T03:36:11Z
+updated_at: 2026-12-05T03:39:28Z
+spec_version: 1
+spec_sha256: 0beeacb97495c8c679b358ee65776db438f50350d05d6e48c95c881783156642
+spec_approval: R-0044
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Alone on the couch, the man holds his phone up as a mirror in his left hand and pats and smooths his hair with his right, tilting his head to check each side, pleased with himself. About two seconds in, the floor lamp behind him flickers once in hard steps, off, on, off, on, then burns steady and warm again, with no fade. He does not notice and keeps fixing his hair. The couch, pillow and lamp stay perfectly still. Warm lamp light apart from the flicker. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh060/keyframes/first-frame-v1.png
+      sha256: f0c474a107fff45fef2ed46fb8e4a9d08dbb31d15e36bc11ac9c21beec2b294a
+idempotency_key: 1ae540b94cbc40fb0065bb5c41d2c1be03923732ea13c8a1b3ae6284466347e9
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796441772-zd1UMluR8zF7BOJMZ5L0
+  submitted_at: 2026-12-05T03:36:23Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796441772-zd1UMluR8zF7BOJMZ5L0
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh060/takes/t002/output-1.mp4
+    sha256: 72ec69bc81ec3beeb5f9c7a1d7f88282680cf364c0a3a7ccd63bcd19229217b0
+    bytes: 3092481
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T03:39:28Z
+  reason: "Owner continuity decision D-0018: Date 1 sits center-right on the couch (Kathy was under him at the left); frames are being redrawn"
+  approval: null

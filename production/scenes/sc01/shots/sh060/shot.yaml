@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh060
 scene: sc01
-spec_version: 1
+spec_version: 2
 spec:
   title: "Alone, Date 1 checks his hair; the lamp flickers"
   purpose: Show Date 1 relaxed and unaware while the first sign of Greg appears behind him. (script shot 1.6)
@@ -54,11 +54,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
+  status: revision
   spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: null
+  revision_note: "D-0018: Date 1 center-right on the couch"
   history:
     - at: 2026-12-05T02:01:13Z
       from: planned
@@ -70,3 +70,18 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0044
+    - at: 2026-12-05T03:33:25Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0044 approved
+    - at: 2026-12-05T03:37:21Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t002 is ready for review
+    - at: 2026-12-05T03:39:29Z
+      from: in-review
+      to: revision
+      by: agent
+      note: "spec v2: D-0018: Date 1 center-right on the couch"

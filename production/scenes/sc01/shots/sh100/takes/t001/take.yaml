@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh100
+  dir: scenes/sc01/shots/sh100
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T03:33:36Z
+updated_at: 2026-12-05T03:33:36Z
+spec_version: 1
+spec_sha256: 9b2a25c790932574da5aadb26b2f1beed3edb189962c8c28efaf8a80fd0179cc
+spec_approval: R-0048
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the man on the couch in cold blue light, smiling down at his phone. Early in the shot something catches his eye: his smile drops and he turns his head to screen left, toward the dresser off-frame, eyes widening. He presses his lips together and swallows hard, a visible gulp in his throat and jaw, ending exactly as in the final image. Only his head and face move; the couch behind him stays still. Cold blue light from low and to the side, long hard shadows, no warm light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh100/keyframes/first-frame-v1.png
+      sha256: fe0accc73c023de67d48496c43887df3caf518f8081b16bc4b3f97e8e3a493ce
+    - role: last_frame
+      path: scenes/sc01/shots/sh100/keyframes/last-frame-v1.png
+      sha256: 618a1ae3258e198c3e1dcae2d6b0f6da4d792857b85e27adf6245f8f4221dc5a
+idempotency_key: ce0942a41e697da37130e6fbca62dc9f2ebc498c2e0e34e2a2868a53e7f21b8f
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh070
+  dir: scenes/sc01/shots/sh070
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T03:33:36Z
+updated_at: 2026-12-05T03:33:36Z
+spec_version: 1
+spec_sha256: 9bdfa6a3ea9d160f95f704f5bc1491170599e36e85b97c3792231c6a89b2a337
+spec_approval: R-0045
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the glowing fabric lampshade. Within the first second and a half the warm bulb stutters in hard steps, on, off, on, off, and dies, and the shade goes dark. At the same instant cold blue light from low left, off-frame, rakes the textured wall and throws the shade's hard shadow up the wall to the right, ending exactly as in the final image. Hard switches, no fades. The shade and stand stay perfectly still; no people. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte clay with tool marks."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh070/keyframes/first-frame-v1.png
+      sha256: 027b184faaa3d3ec551bcf729264fb37c76b068394f2ebd2d09fcd78d7c9f91d
+    - role: last_frame
+      path: scenes/sc01/shots/sh070/keyframes/last-frame-v1.png
+      sha256: c7678de607f80ceb44d87310243fe09a27e24ba1f5060a17cc0efaa933700e2d
+idempotency_key: cb70ff26dc06c3ea54142d089eacadb7ce4b29516b362af4105bfe555d473775
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

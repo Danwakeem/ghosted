@@ -1,0 +1,89 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh030
+take: t002
+spec_version: 1
+spec_sha256: 95240848c299e65e2c29e5b3fc97488df80aa0ef9bf657cad7ad24281b14e92e
+media:
+  - path: scenes/sc01/shots/sh030/takes/t002/output-1.mp4
+    sha256: 94ba21dd972bf862e556f166a94e933494e83c47f5b819cbd5cedd43c1df8344
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T03:34:45Z
+methods:
+  - "GPT-6.2 Sol visual review of 8 fps extracted stills and FFmpeg native-24-fps opening/face sheets; no video-capable review model available."
+  - "FFprobe stream inspection; FFmpeg spectrogram and silencedetect (-35 to -50 dB, 90 ms minimum); on-device macOS Speech recognition of a review-only audio extract."
+  - "Compared with Kathy v001 and Date 1 arrival v001 design sheets, apartment night v002, sh030 first frame, sh020 approved t002 last frame and end keyframe, and sh040 first keyframe."
+evidence:
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t002/pullback-native-24fps.png
+    note: "Every source frame 0–23, row-major, 0-based at 24 fps."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t002/face-native-24fps.png
+    note: "Source frames 12–75, row-major at 24 fps."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t002/face-tail-native-24fps.png
+    note: "Source frames 72–96, row-major at 24 fps."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t002/frames/frame-0028.png
+    note: "8 fps sample at about 3.375 s; open speaking mouth, not a smile."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t002/frames/frame-0031.png
+    note: "8 fps sample at about 3.75 s; flat resting mouth, heavy lids."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t002/sh020-approved-t002-last.png
+    note: "Actual last video frame of the approved predecessor, not just its end keyframe."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t002/guide-spectrogram.png
+    note: "Voiced clusters near 1.61–2.18 s and 2.58–3.65 s. Earlier, much quieter broadband sound is not part of the transcribed line."
+criteria:
+  - id: AC1
+    criterion: Kathy's face is centered in a close-up on the couch.
+    result: pass
+    evidence: "At 0.00, 1.75 and 3.75 s Kathy fills the center against the mustard couch and rust throw; Date 1 remains a soft foreground edge at right."
+  - id: AC2
+    criterion: She moves her head back as if breaking off a kiss.
+    result: fail
+    evidence: "sh020 approved t002 ends on lip contact. At sh030 f0 Kathy is already facing Date 1 from the cushion with a visible gap. F0–18 (0.00–0.75 s) show a small left/down settle, not a clearly played withdrawal; the couch seam also creeps left. The dialogue-preserving 3 s trim begins after essentially all of that settle."
+  - id: AC3
+    criterion: "Her mouth moves for one short line; eyelids stay half-lowered and she does not smile."
+    result: pass
+    evidence: "Lips open around f37 (1.54 s), alternate rounded/open/narrow shapes in the two speech bursts and return to a flat line at f89 (3.71 s). A near-closed reset before 'my' and a wider opening around the start of 'haunted' are consistent with the guide words. On-device transcription matched the line. Throughout the native-frame face sheets the upper lids stay heavy and half-lowered; briefly visible teeth are articulation, not a smile."
+checks:
+  identity:
+    result: pass
+    note: "Round rosy clay face, small nose, heavy lids and flat resting mouth match canonical Kathy v001. Long grooved charcoal waves and gold hoops are the arrival variant. Visible red ribbed V-neck and covered shoulders match the arrival knit, not the red slip. Trousers/belt/shoes are below the crop."
+  action:
+    result: fail
+    note: "Deadpan delivery reads, but the cut supplies the kiss break that this shot is meant to play. Give Kathy a legible backward move relative to Date 1 and the cushion."
+  visual_consistency:
+    result: pass
+    note: "Soft warm amber practical light and no blue flicker. Matte sculpted face, carved knit ridges and chunky grooved hair match the clay reference. Hair silhouette and locks hold in reviewed frames. No visible city dots in this tight crop."
+  camera:
+    result: pass
+    note: "Centered, near-eye-level close-up with a slight angle toward Date 1 as in the supplied keyframe; no obvious cut or zoom. Small local couch-seam drift while the throw stays put in the opening."
+  object_permanence:
+    result: pass
+    note: "Mustard upholstery, rust throw, curtain, practical glow, hoops, hair and Date 1's right-edge silhouette persist; no visible prop pop or duplication. No hands enter the reviewed close-up."
+  timing:
+    result: fail
+    note: "1280×720, 24 fps, 97 frames (4.042 s picture, 4.064 s audio/container). Guide speech onset ~1.61 s, end ~3.65 s, with a gap ~2.18–2.58 s; late against the spec's 1–3 s action window. ASR word bounds are coarser (1.56–3.75 s). No straight 3 s trim retains both the full opening beat and the full visible line."
+  continuity:
+    result: fail
+    note: "The approved sh020 ending matches couch, throw, warm light, outfits and screen direction (Kathy left / Date 1 right). The action does not match through the cut: lip contact to already separated. sh040's first keyframe has a compatible reverse eyeline (Date 1 looks left), but no sh040 take is approved."
+findings:
+  - severity: blocking
+    at_s: 0
+    description: "AC2: the take opens after the kiss has already broken, and the residual recline does not clearly sell the pullback. Preserve Kathy's face and the right-edge eyeline, but start closer to the preceding kiss pose and show a distinct withdrawal within the opening beat."
+  - severity: major
+    at_s: 1.61
+    description: "The guide line runs too late to keep the opening and the closing mouth in a straight three-second cut. Bring the line forward and tighten the mid-line pause so the mouth is flat again by 3.00 s; align the owner's recording and verify any lip-sync pass without changing the eyelids or resting expression."
+  - severity: minor
+    at_s: 0.5
+    description: "A couch seam creeps slightly left during the head settle while the throw remains fixed. Keep the set locked during the revised motion."
+  - severity: note
+    at_s: 0.75
+    description: "Temp dialogue-only edit: source IN 00:00:00:18, OUT 00:00:03:18 exclusive at 24 fps (0.750–3.750 s). This preserves the guide line and a closed-mouth frame, but sacrifices the opening settle; do not treat it as a fix for AC2. Mute Seedance in the final edit."
+limitations:
+  - "Frame-based vision only. Native 24 fps sheets cover the opening and face, not all full-frame motion at native cadence; the precise on-twos feel and brief peripheral artifacts are not established."
+  - "Both characters' hands are cropped or occluded; finger count and release of the neck/waist contact from sh020 cannot be verified. Arrival trousers, belt, shoes and most of the window are not visible."
+  - "Speech times are approximate energy/spectrogram boundaries backed by local ASR, not a listening-based phoneme timing pass. Guide voice quality was ignored. Exact viseme sync and sync to the owner's still-unavailable recording were not verified."
+  - "Outgoing continuity is against sh040's first keyframe only; no approved sh040 take exists."
+confidence: medium
+recommendation: revise
+summary: "Canonical deadpan, arrival look, warm clay close-up and plausible guide-line articulation hold. Revise the kiss break and bring the dialogue forward so both beats fit the scripted three seconds."

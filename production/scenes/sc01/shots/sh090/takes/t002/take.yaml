@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh090
+  dir: scenes/sc01/shots/sh090
+attempt: 1
+status: completed
+created_at: 2026-12-05T03:34:56Z
+updated_at: 2026-12-05T03:35:57Z
+spec_version: 1
+spec_sha256: 2ffffabe8a6f71e6d85bf06567e1b1656f5ffd5a1a7fc5e5eceb030c8c054159
+spec_approval: R-0047
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: Locked-off camera, static frame. Close-up of the walnut dresser in cold blue light. The top drawer slides straight out on its own, slowly and steadily and level, with no hands and nobody in frame, until it stands half open exactly as in the final image, a folded knit sweater showing inside. The other drawers, the books, the plant, the candle jar and the leaf shadows on the wall stay perfectly still. Cold blue light from low right, long hard shadows, deep blacks, no warm light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte clay with tool marks.
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh090/keyframes/first-frame-v1.png
+      sha256: c51ea6d4cdb8d9074e0d2086a3e506fcaec8f4b9065cad84fb49796e0f791abb
+    - role: last_frame
+      path: scenes/sc01/shots/sh090/keyframes/last-frame-v1-2.png
+      sha256: 45612f809d3d9fcaeb59d75aeeb5c18de9fea02f4b8777fd8eb09f887d733cbc
+idempotency_key: 7e2ae82db3910f16a75e29bea072f426a9de25f12cf7f7a32b9cc9ab8f3117de
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796441697-rUlbdyekoLXTo3wnhn6C
+  submitted_at: 2026-12-05T03:35:10Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796441697-rUlbdyekoLXTo3wnhn6C
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh090/takes/t002/output-1.mp4
+    sha256: 9f5ca80fd0f7b5745112b73b75f05da31d9b0ac762ce1021c6ee3f73f9fc5b14
+    bytes: 2819078
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null
