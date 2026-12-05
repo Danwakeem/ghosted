@@ -1,0 +1,72 @@
+{
+  "timeline": "main",
+  "timeline_sha256": "8ff7127f734ead3e140b685242d2a62593e73f0cf8a6897b643c82926ea2f04f",
+  "locked_by": null,
+  "draft": true,
+  "rendered_at": "2026-12-05T01:53:54Z",
+  "output": {
+    "path": "exports/main/main-DRAFT/main-DRAFT.mp4",
+    "sha256": "4493f8eef6e85897810e873c49bec5860d531415d9f354f111bc5df6d4631aee",
+    "duration_s": 6.375
+  },
+  "clips": [
+    {
+      "shot": "sc01-sh010",
+      "take": "t004",
+      "path": "scenes/sc01/shots/sh010/takes/t004/output-1.mp4",
+      "sha256": "3b15871af5248594801cd7a3f2929a041ee4fe7cc9361bf977a320cdaec27db4",
+      "approved": true,
+      "in_s": 2.9166,
+      "out_s": 5.8326
+    },
+    {
+      "shot": "sc01-sh020",
+      "take": "t002",
+      "path": "scenes/sc01/shots/sh020/takes/t002/output-1.mp4",
+      "sha256": "f27f3610beb6cec82e713b30d5608b679f9162d7b00fa09c8f08d6741852d039",
+      "approved": true,
+      "in_s": 0.5833,
+      "out_s": 4.0416
+    }
+  ],
+  "audio": [],
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "args": [
+    "-y",
+    "-v",
+    "error",
+    "-ss",
+    "2.9166",
+    "-t",
+    "2.916",
+    "-i",
+    "production/scenes/sc01/shots/sh010/takes/t004/output-1.mp4",
+    "-ss",
+    "0.5833",
+    "-t",
+    "3.458",
+    "-i",
+    "production/scenes/sc01/shots/sh020/takes/t002/output-1.mp4",
+    "-filter_complex",
+    "[0:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24,format=yuv420p,settb=AVTB,setpts=PTS-STARTPTS[v0];[1:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=24,format=yuv420p,settb=AVTB,setpts=PTS-STARTPTS[v1];[v0][v1]concat=n=2:v=1:a=0[c1]",
+    "-map",
+    "[c1]",
+    "-c:v",
+    "libx264",
+    "-crf",
+    "18",
+    "-preset",
+    "medium",
+    "-pix_fmt",
+    "yuv420p",
+    "-r",
+    "24",
+    "-t",
+    "6.3740000000000006",
+    "-movflags",
+    "+faststart",
+    "-map_metadata",
+    "-1",
+    "production/exports/main/main-DRAFT/main-DRAFT.mp4"
+  ]
+}

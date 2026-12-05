@@ -4,13 +4,52 @@ schema: animation-studio/timeline@1
 id: main
 title: "Ghosted"
 output:
-  resolution: 1920x1080
+  resolution: 1280x720   # D-0001: 16:9, 720p, 24 fps
   fps: 24
   video_codec: libx264
   crf: 18
   pix_fmt: yuv420p
   audio_codec: aac
   audio_rate: 48000
-video: []
+video:
+  # Edit points from D-0016 ("tightest"), 24 fps, frames numbered from 0, out point exclusive.
+  # in_s sits just under the frame time so the accurate seek keeps that frame. Verified frame
+  # by frame against production/inbox/sc01-cut-tightest.mp4.
+  - shot: sc01-sh010
+    take: approved   # t004 (R-0034)
+    in_s: 2.9166     # frame 70 (2.917 s)
+    out_s: 5.8326    # frame 140, exclusive (5.833 s); 70 frames. Kept under 5.8333 because the
+                     # renderer rounds the clip length to ms; 2.916 s stops before frame 140.
+    note: "1.1 anchor wide: from the burst-in to the last airborne frame mid-fall (D-0010). Hard cut out."
+  - shot: sc01-sh020
+    take: approved   # t002 (R-0035)
+    in_s: 0.5833     # frame 14 (0.583 s)
+    out_s: 4.0416    # frame 97, exclusive (end of take, 4.042 s); 83 frames
+    transition: {type: cut}
+    note: "1.2 MS couch: picks up mid-fall on the matched action; landing about 0.125 s after the cut (D-0016)."
 audio: []
 subtitles: null
+notes: |-
+  Draft assembly, editor, 2026-12-04. Video is silent (D-0009); sound is built here later.
+  Total 153 frames = 6.375 s; the cut is at 2.917 s. Matches the owner-approved
+  production/inbox/sc01-cut-tightest.mp4 (D-0016).
+
+  SOUND PLAN (from the shots' editor sound notes; nothing sourced yet, every file gets its
+  source and license in its audio entry's note):
+  - sc01-sh010 (timeline 0.000-2.917 s; the edit starts at take 2.917 s, after the 1.5 s
+    empty-room hold and most of the burst-in):
+    - Drip: the faucet drip establishes the quiet room in the shot's opening hold, which this
+      cut trims away. Options for the owner/director: a few drips under a short pre-roll or the
+      fade-in, or carry the drip as a low room tone that the door bang interrupts. Effects,
+      production/audio/effects/.
+    - Keys: the door bursting open and kicked shut happens inside or just before frame 70;
+      keys jangle (and a door bang as the heel kicks it shut) sit on the door action. Check the
+      exact frames against the take when the cut grows a pre-roll.
+    - Giggling: Kathy (and Date 1) giggling and kissing sounds across the crossing and the
+      topple, carried over the cut into sc01-sh020 so the cut plays as one motion. Voice
+      approach is a future decision (D-0009); placeholder or owner-recorded.
+  - sc01-sh020 (timeline 2.917-6.375 s):
+    - Couch squeak: on the landing, about 0.125 s after the cut (timeline about 3.04 s; tune
+      to the contact frame), a springy cushion squeak and soft thump; giggles settle into
+      kissing under it.
+  - Music: none planned for these shots yet.
