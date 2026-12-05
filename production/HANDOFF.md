@@ -31,12 +31,13 @@ The owner approved the scene 1 animatic's pacing, but wants to judge it again wi
 
 ## Next actions, in order
 
-1. Review the cinematographer's batch-2 keyframes. Show the owner the contact sheet; revise per
-   their notes.
-2. Animator: Seedance prompts per D-0016 (no hold instructions; the end frame shows the exact end
-   instant). Dialogue shots quote the line and use `--param generate_audio=true` as a guide track
-   (D-0017). Flash at 4 s, 720p, about $0.64 a take. Set the limits, then file spec requests
-   (about $12 for the batch with retries).
+1. DONE: the batch-2 keyframes are committed (contact sheet `production/inbox/sc01-batch2-frames.jpg`).
+   Prompts are in `prompts/t001.md`. Spec durations are now the take length (4 or 5 s; the edit
+   trims to screen time). Spec requests R-0040 to R-0048 are filed (caps total $20; one take of
+   each is about $6). Waiting for the owner on the desk.
+2. Generate with `--prompt-file production/scenes/sc01/shots/<sh>/prompts/t001.md --resolution 720p`,
+   adding `--param generate_audio=true` for sh030, sh040 and sh050 only. Fallbacks are in each
+   shot's strategy notes (sh050: `--ignore-role last_frame`; sh080 may justify seedance-2.5).
 3. After the owner approves them: generate one take each (at most 2 jobs in parallel); the
    continuity reviewer (`--model openai/gpt-6.2-sol#medium`, passed explicitly) reviews; then take
    requests. The editor extends the timeline.
