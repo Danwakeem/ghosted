@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0037
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T01:51:53Z
 reason: "Raise the planned ceiling to match the $10 development budget plus the $100 film budget (R-0036)."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T02:21:15Z
+via: flag
+note: Approved on the review desk
 kind: config
 summary: "Change production.yaml: budget.planned_usd: 10 -> 110"
 subject:

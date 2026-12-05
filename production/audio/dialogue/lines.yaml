@@ -1,0 +1,39 @@
+# Dialogue lines the owner records (D-0017). The review desk's "Record lines" page reads this
+# list; recordings land in production/audio/dialogue/recordings/<id>-<timestamp>.<ext>
+# (git-ignored media). Delivery notes come from the script and the style guide.
+lines:
+  - id: sc01-sh030-kathy
+    shot: sc01-sh030
+    character: Kathy
+    text: "By the way, my apartment's haunted."
+    delivery: "Flat, deadpan, mid-kiss pull-back. Not a joke to her."
+  - id: sc01-sh040-date1
+    shot: sc01-sh040
+    character: Date 1
+    text: "Ha. Sure it is."
+    delivery: "Grinning, sure she's kidding."
+  - id: sc01-sh050-kathy
+    shot: sc01-sh050
+    character: Kathy
+    text: "Gonna slip into something. Don't get scared of anything."
+    delivery: "A little flirty, then dry on the second sentence."
+  - id: sc01-sh140-kathy
+    shot: sc01-sh140
+    character: Kathy
+    text: "Oh my god. Not now."
+    delivery: "Eye-roll exasperation; lean on 'now'."
+  - id: sc01-sh160-kathy
+    shot: sc01-sh160
+    character: Kathy
+    text: "Just stay in this closet for one evening, Greg!"
+    delivery: "Scolding a pet; lean on 'one'."
+  - id: sc01-sh170-date1
+    shot: sc01-sh170
+    character: Date 1
+    text: "I had no idea you were serious."
+    delivery: "White as a sheet, small voice."
+  - id: sc01-sh180-kathy
+    shot: sc01-sh180
+    character: Kathy
+    text: "I told you. Come on, let's just ignore it."
+    delivery: "Breezy, unbothered, tugging him back."

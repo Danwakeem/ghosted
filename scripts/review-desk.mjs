@@ -21,7 +21,7 @@ const STUDIO = join(root, 'scripts', 'studio');
 const FEEDBACK = prod(root, 'feedback');
 
 const MIME = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif',
-  '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.webm': 'video/webm', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.m4a': 'audio/mp4',
+  '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.webm': 'video/webm', '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.m4a': 'audio/mp4', '.ogg': 'audio/ogg',
   '.yaml': 'text/plain; charset=utf-8', '.md': 'text/plain; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
 
 // Phone-sized previews: images are scaled once with ffmpeg into .studio-cache (originals stay intact).
@@ -187,6 +187,7 @@ function listPage(flash) {
   const fb = existsSync(FEEDBACK) ? readdirSync(FEEDBACK).filter((f) => f.endsWith('.md')).sort().reverse().slice(0, 5) : [];
   return shell(prodYaml, flash, `
 <h2>Waiting for you (${pending.length})</h2>
+<div class="card list">${row('/lines', '<span class="thumb icon">🎙</span>', 'Record dialogue lines', 'Your voice for each spoken line (D-0017)')}</div>
 ${pending.length ? `<div class="card list">${pending.map((r) => row(`/r/${r.id}`, thumb(r), r.summary, `${r.id} · ${r.kind}`)).join('')}</div>` : '<div class="card">Nothing pending.</div>'}
 ${candidates.length ? `<h2>Candidate designs (${candidates.length})</h2><div class="card list">${candidates.map(({ id, a, v }) => row(`/a/${id}`,
     `<img class="thumb" src="${preview(v.files[0].path, 160)}" loading="lazy" alt="">`, a.name, `${id} v${v.version} · ${a.type}`)).join('')}</div>` : ''}
@@ -217,6 +218,48 @@ function assetPage(id) {
 <p class="meta">${esc(id)} v${v.version} · ${esc(a.type)} · ${esc(v.status)}</p><p>${esc(a.description)}</p>
 <div class="grid big">${v.files.map((f) => `<figure>${mediaTag(f.path)}<figcaption>${esc(f.role)}</figcaption></figure>`).join('')}</div>
 ${v.status === 'candidate' ? actions({ asset: id, version: v.version }, { approve: 'Make canonical' }) : ''}</div>`);
+}
+
+// Dialogue recording (D-0017): the owner records each line on the phone; files land in
+// production/audio/dialogue/recordings/ (git-ignored media). The newest take of a line is used.
+const LINES = prod(root, 'audio', 'dialogue', 'lines.yaml');
+const REC = prod(root, 'audio', 'dialogue', 'recordings');
+const AUDIO_EXT = { 'audio/mp4': 'm4a', 'audio/x-m4a': 'm4a', 'audio/aac': 'm4a', 'audio/webm': 'webm', 'audio/ogg': 'ogg', 'audio/mpeg': 'mp3', 'audio/wav': 'wav', 'audio/x-wav': 'wav', 'video/mp4': 'm4a', 'video/webm': 'webm' };
+const recordingsFor = (id) => (existsSync(REC) ? readdirSync(REC).filter((f) => f.startsWith(`${id}-`)).sort().reverse() : []);
+
+function linesPage(flash) {
+  const { prodYaml } = inbox();
+  const lines = existsSync(LINES) ? readYamlFile(LINES).lines ?? [] : [];
+  const audio = (f) => `<audio src="${media(`audio/dialogue/recordings/${f}`)}" controls preload="none" style="width:100%"></audio>`;
+  return shell(prodYaml, flash, `<p><a href="/">‹ All items</a></p>
+<p class="meta">Tap Record, say the line, tap Stop. It uploads by itself. Record as many takes as you like: the newest is used. Or attach a file you recorded elsewhere.</p>
+${lines.map((l) => {
+    const recs = recordingsFor(l.id);
+    return `<div class="card"><h3>${esc(l.character)} · ${esc(l.shot)}</h3><p class="big" style="font-size:20px">“${esc(l.text)}”</p>
+<p class="meta">${esc(l.delivery ?? '')}</p>
+<button class="ok rec" data-line="${esc(l.id)}">● Record</button>
+<label class="meta" style="display:block;margin-top:8px">or attach a file <input type="file" accept="audio/*" data-line="${esc(l.id)}" class="file"></label>
+${recs.length ? `<p class="meta">Newest take (${recs.length} total):</p>${audio(recs[0])}${recs.length > 1 ? `<details><summary class="meta">Older takes</summary>${recs.slice(1).map(audio).join('')}</details>` : ''}` : '<p class="meta">Not recorded yet.</p>'}
+</div>`;
+  }).join('')}
+<script>
+const up = async (line, blob) => {
+  const r = await fetch('/upload?line=' + encodeURIComponent(line), { method: 'POST', headers: { 'Content-Type': blob.type || 'application/octet-stream' }, body: blob });
+  location.href = '/lines?ok=' + (r.ok ? 1 : 0) + '&msg=' + encodeURIComponent(await r.text());
+};
+let rec = null, chunks = [], btn = null;
+document.querySelectorAll('.rec').forEach((b) => b.onclick = async () => {
+  if (rec && rec.state === 'recording') { rec.stop(); return; }
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    chunks = []; btn = b; rec = new MediaRecorder(stream);
+    rec.ondataavailable = (e) => chunks.push(e.data);
+    rec.onstop = () => { stream.getTracks().forEach((t) => t.stop()); b.textContent = 'Uploading…'; up(b.dataset.line, new Blob(chunks, { type: rec.mimeType })); };
+    rec.start(); b.textContent = '■ Stop'; b.className = 'no rec';
+  } catch (e) { alert('Microphone not available: ' + e.message); }
+});
+document.querySelectorAll('.file').forEach((i) => i.onchange = () => i.files[0] && up(i.dataset.line, i.files[0]));
+</script>`);
 }
 
 function shell(prodYaml, flash, body) {
@@ -332,6 +375,33 @@ createServer((req, res) => {
   let m;
   if (req.method === 'GET' && (m = /^\/r\/(R-\d{4})$/.exec(url.pathname))) return html(() => requestPage(m[1]));
   if (req.method === 'GET' && (m = /^\/a\/([a-z0-9-]+)$/.exec(url.pathname))) return html(() => assetPage(m[1]));
+  if (req.method === 'GET' && url.pathname === '/lines') {
+    const flash = url.searchParams.get('msg') ? { ok: url.searchParams.get('ok') === '1', msg: url.searchParams.get('msg') } : null;
+    return html(() => linesPage(flash));
+  }
+  if (req.method === 'POST' && url.pathname === '/upload') {
+    const id = url.searchParams.get('line') ?? '';
+    const lines = existsSync(LINES) ? readYamlFile(LINES).lines ?? [] : [];
+    const type = String(req.headers['content-type'] ?? '').split(';')[0].trim();
+    const ext = AUDIO_EXT[type];
+    if (!lines.some((l) => l.id === id)) return res.writeHead(400).end('Unknown line.');
+    if (!ext) return res.writeHead(415).end(`Unsupported audio type: ${type || 'none'}`);
+    const parts = [];
+    let size = 0;
+    req.on('data', (c) => {
+      size += c.length;
+      if (size > 50 * 1024 * 1024) req.destroy();
+      else parts.push(c);
+    });
+    req.on('end', () => {
+      mkdirSync(REC, { recursive: true });
+      const ts = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+      const file = join(REC, `${id}-${ts}.${ext}`);
+      writeFileSync(file, Buffer.concat(parts), { flag: 'wx' });
+      res.writeHead(200, { 'Content-Type': 'text/plain' }).end(`Saved ${id} (${(size / 1024).toFixed(0)} KB).`);
+    });
+    return;
+  }
   if (req.method === 'GET' && (m = /^\/t\/(sc\d{2,3}-sh\d{3}[a-z]?)\/([tia]\d{3})$/.exec(url.pathname))) return html(() => takePage(m[1], m[2]));
   if (req.method === 'GET' && url.pathname === '/media') return serveFile(req, res, url.searchParams.get('p') ?? '');
   if (req.method === 'GET' && url.pathname === '/img') {
