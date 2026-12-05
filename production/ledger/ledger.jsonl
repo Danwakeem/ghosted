@@ -3,3 +3,11 @@
 {"seq":3,"at":"2026-12-04T23:55:51Z","take":"scenes/sc01/shots/sh010/takes/t001","shot":"sc01-sh010","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
 {"seq":4,"at":"2026-12-04T23:56:00Z","take":"scenes/sc01/shots/sh010/takes/t002","shot":"sc01-sh010","approval":null,"note":null,"type":"reserve","usd":1.44,"source":"registry","by":"studio"}
 {"seq":5,"at":"2026-12-04T23:59:40Z","take":"scenes/sc01/shots/sh010/takes/t002","shot":"sc01-sh010","approval":null,"note":null,"type":"charge","usd":1.39635,"source":"provider","by":"studio"}
+{"seq":6,"at":"2026-12-05T00:41:10Z","take":"scenes/sc01/shots/sh010/takes/t003","shot":"sc01-sh010","approval":null,"note":null,"type":"reserve","usd":1.44,"source":"registry","by":"studio"}
+{"seq":7,"at":"2026-12-05T00:41:10Z","take":"scenes/sc01/shots/sh010/takes/t003","shot":"sc01-sh010","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":8,"at":"2026-12-05T00:41:10Z","take":"scenes/sc01/shots/sh020/takes/t001","shot":"sc01-sh020","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":9,"at":"2026-12-05T00:41:10Z","take":"scenes/sc01/shots/sh020/takes/t001","shot":"sc01-sh020","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":10,"at":"2026-12-05T00:41:16Z","take":"scenes/sc01/shots/sh010/takes/t004","shot":"sc01-sh010","approval":null,"note":null,"type":"reserve","usd":1.44,"source":"registry","by":"studio"}
+{"seq":11,"at":"2026-12-05T00:41:32Z","take":"scenes/sc01/shots/sh020/takes/t002","shot":"sc01-sh020","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":12,"at":"2026-12-05T00:42:43Z","take":"scenes/sc01/shots/sh020/takes/t002","shot":"sc01-sh020","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
+{"seq":13,"at":"2026-12-05T00:44:02Z","take":"scenes/sc01/shots/sh010/takes/t004","shot":"sc01-sh010","approval":null,"note":null,"type":"charge","usd":1.39635,"source":"provider","by":"studio"}

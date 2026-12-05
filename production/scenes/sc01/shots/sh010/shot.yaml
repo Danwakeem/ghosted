@@ -81,8 +81,8 @@ spec:
     max_attempts: 2
     budget_usd: 3
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: in-review
+  spec_approval: R-0032
   approved_take: null
   blocked_reason: null
   revision_note: "Owner (after t002): redraw the last frame clearly mid-air above the couch; warm-lit hallway in the prompt"
@@ -127,3 +127,13 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0032
+    - at: 2026-12-05T00:40:21Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0032 approved
+    - at: 2026-12-05T00:44:02Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t004 is ready for review

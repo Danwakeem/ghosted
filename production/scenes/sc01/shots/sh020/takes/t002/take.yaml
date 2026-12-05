@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh020
+  dir: scenes/sc01/shots/sh020
+attempt: 1
+status: completed
+created_at: 2026-12-05T00:41:32Z
+updated_at: 2026-12-05T00:42:43Z
+spec_version: 1
+spec_sha256: c29071ee70043042de2fce6794d1706ad18b3b9b55d203aa89e476ecfbdfcf67
+spec_approval: R-0033
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. The kissing couple starts in mid-air above the mustard couch, still falling; within the first second they drop onto it and the soft cushions squash under them. They settle into lying along the couch together: she on her back, head on the knitted throw at the left armrest, knees raised; he swings his planted foot up onto the seat and lies on his side between her and the couch back, partly over her. Then they keep kissing with small, slow movements, ending exactly as in the final image. The coffee table, lamp and all furniture stay perfectly still. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers. Both stay fully clothed; all light stays warm."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: last_frame
+      path: scenes/sc01/shots/sh020/keyframes/last-frame-v1-3.png
+      sha256: a708e0c71ef37df848e3f63e048b5f8b078db24c4d2f249f9179712d01abf75b
+    - role: first_frame
+      path: scenes/sc01/shots/sh020/keyframes/first-frame-v1-4.png
+      sha256: b9411dc9b39eb3a0a2fb6acf7516f6aa61c45a24b03957e27a74dd5b0556bf98
+idempotency_key: 39e91483a2855ed883d11d8d9b45dbbe69796b47332915a1a457c5d99dcb032b
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796431292-FELGyFgkWs6UrQ5S0Hsa
+  submitted_at: 2026-12-05T00:41:49Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796431292-FELGyFgkWs6UrQ5S0Hsa
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh020/takes/t002/output-1.mp4
+    sha256: f27f3610beb6cec82e713b30d5608b679f9162d7b00fa09c8f08d6741852d039
+    bytes: 3288738
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null
