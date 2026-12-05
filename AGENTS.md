@@ -37,6 +37,11 @@ history.
   The owner's feedback lands in `production/feedback/*.md` (`status: open`); the director reads
   open feedback at the start of every session, acts on it, and sets `status: done` with a
   one-line response. Process rules are experimental: propose changes to the owner and record them.
+- **Anatomy check on every frame (added after the owner caught a three-armed Kathy in 1.15b).**
+  Before attaching any keyframe, and in every continuity review, inspect each character at full
+  resolution and count arms, hands, fingers, legs, eyes and pupils, and confirm every limb
+  connects to the body. Record the counts in the shot's continuity notes or the review. Seedance
+  copies its end frame, so a bad keyframe ruins every take.
 - **Records are immutable where it matters.** Takes, approved assets and approval records are
   never edited or overwritten; a change is a new version or a new take. Never edit
   `production/approvals/`, `production/ledger/` or any `take.yaml` by hand.

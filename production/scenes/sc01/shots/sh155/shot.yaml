@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh155
 scene: sc01
-spec_version: 3
+spec_version: 4
 spec:
   title: She drags Greg, flailing, to the closet
   purpose: Greg shrinks from monster to pest as she hauls him off. (script shot 1.15b)
@@ -74,11 +74,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: in-review
-  spec_approval: R-0093
+  status: revision
+  spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: "Owner approved t008 but noted 'Kathy has 3 arms'; one retake on the remaining attempt, t008 stays the fallback"
+  revision_note: "Redraw the last frame with correct anatomy: exactly two arms, the pinching arm from her shoulder"
   history:
     - at: 2026-12-05T02:01:15Z
       from: planned
@@ -170,3 +170,8 @@ state:
       to: in-review
       by: studio
       note: take t010 is ready for review
+    - at: 2026-12-05T20:30:02Z
+      from: in-review
+      to: revision
+      by: agent
+      note: "Owner: t008 is unusable. The last keyframe itself has three arms (one from behind her hair)"
