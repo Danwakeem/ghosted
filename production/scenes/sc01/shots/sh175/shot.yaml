@@ -72,8 +72,8 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: in-review
+  spec_approval: R-0085
   approved_take: null
   blocked_reason: null
   revision_note: "Owner: he must land LEFT of the lamp (in front of the couch), matching 1.17's close-up"
@@ -98,3 +98,13 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0085
+    - at: 2026-12-05T13:49:05Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0085 approved
+    - at: 2026-12-05T13:51:17Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t002 is ready for review

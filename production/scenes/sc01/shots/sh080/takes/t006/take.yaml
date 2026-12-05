@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t006
+target:
+  kind: shot
+  shot: sc01-sh080
+  dir: scenes/sc01/shots/sh080
+attempt: 1
+status: completed
+created_at: 2026-12-05T13:50:56Z
+updated_at: 2026-12-05T13:52:08Z
+spec_version: 3
+spec_sha256: 8513a0ae4f2b6848c4f562b2bd953fc95b80f3d8936ad2f162fd28555789e832
+spec_approval: R-0075
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away a black shadow creature rises from behind the couch back and climbs the wall behind the seated man: matte ink-black clay with smeared, wispy edges that shift every frame, growing too tall, its arms stretching into long clawed fingers as its shape keeps changing. By about 2.5 seconds two glowing red eyes have opened, and they stay open, looking down at him, ending exactly as in the final image. He keeps smiling down at his phone and never looks up. The floor lamp stays exactly where it is, in the same place in every frame, dead and perfectly still, in front of the creature: its shade, pole and base never move or slide. The lamp stays dead; the couch, pillow and window stay still. Only the creature moves. Cold blue light only. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; the creature moves smoother and stranger than the rest."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh080/keyframes/first-frame-v2.png
+      sha256: c7a6d3a5881e39f43991c1ee75a63a1b23478cc74b6207d34e784822c982b695
+    - role: last_frame
+      path: scenes/sc01/shots/sh080/keyframes/last-frame-v3.png
+      sha256: 5a083fabf74ada76059887f6793d5db09b2931b3185e4cc8407405fa04d1fbfa
+idempotency_key: f6133520ed4510eae4032a1a2384ba41b9e4202b241fd9fc4ffbea1306f1087e
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796478657-8hDbe0RQj19YLhlOzoCc
+  submitted_at: 2026-12-05T13:51:13Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796478657-8hDbe0RQj19YLhlOzoCc
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh080/takes/t006/output-1.mp4
+    sha256: 7f6682cec0b13cbda288f5432f5b361bc2d5123c409ab46b17393b5bc37082e9
+    bytes: 2402332
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

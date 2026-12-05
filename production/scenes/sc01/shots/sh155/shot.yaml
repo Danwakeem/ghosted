@@ -72,8 +72,8 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: in-review
+  spec_approval: R-0083
   approved_take: null
   blocked_reason: null
   revision_note: Add the planned last frame (Greg shrunk to sulk form at the closet) and switch to first-last-frame
@@ -118,3 +118,13 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0083
+    - at: 2026-12-05T13:48:47Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0083 approved
+    - at: 2026-12-05T13:52:03Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t004 is ready for review

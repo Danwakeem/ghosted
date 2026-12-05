@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0084
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T13:28:54Z
 reason: "1.5a v3: starts with Kathy halfway up, eyes open (three takes blinked through the rise). Silent; lip-synced later (D-0020)."
 amount_usd: 2
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T13:48:53Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh050 \"She stands, a little flirty: 'Don't get scared'\" (spec v3): up to 2 take(s), at most $2.00"
 subject:

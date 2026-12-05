@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0086
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T13:28:54Z
 reason: "1.18 v2: restaged left of the lamp; Kathy tugs him back down onto the couch (D-0021). Silent; lip-synced later."
 amount_usd: 2
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T13:49:10Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh180 \"'Let's just ignore it': she tugs him back to the couch\" (spec v2): up to 2 take(s), at most $2.00"
 subject:

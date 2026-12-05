@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh155
+  dir: scenes/sc01/shots/sh155
+attempt: 1
+status: completed
+created_at: 2026-12-05T13:50:40Z
+updated_at: 2026-12-05T13:52:03Z
+spec_version: 2
+spec_sha256: 50d2adcd3621142a6d5f6bab1ff00f1cd5491e3cdecff99432ce04b56f353137
+spec_approval: R-0083
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman, still pinching the black shadow creature by its single pointed ear, drags it away from the couch toward screen right, walking briskly past the front door, and stops at the closed louvered closet doors, ending exactly as in the final image. From the first frame the creature shrinks steadily and continuously as it is dragged: it never grows, never swells, never rises up the wall. It stays an upright, slouched figure standing on its feet the whole time, never melting, pooling or spreading into a puddle, its long arms flailing as it shrinks, until it stands beside her about her height, slumped and sulking, head drooping toward the pinch, red eyes dim. Her face stays deadpan, no smile, and her grip on the ear never lets go. They stop at the closet doors; the closet stays closed. The man stays frozen on the couch. The couch, lamp, coffee table, kitchen table, chairs, front door, closet doors and sticky notes all stay perfectly still. DEADPAN light: warm, even lamp light; the creature keeps its own cold blue glow, never warm. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh155/keyframes/first-frame-v1.png
+      sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
+    - role: last_frame
+      path: scenes/sc01/shots/sh155/keyframes/last-frame-v2.png
+      sha256: 328ba0e5c0541e19d7fcca00e80e60da204c8b8c3f7abc96002b6793c23798cb
+idempotency_key: 635e885339b4c4d594be2a63085b40b9f020dcbb408a104897d9370cb2b591b1
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796478641-Fs2BoE3CLZqQrArW7ylT
+  submitted_at: 2026-12-05T13:50:56Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796478641-Fs2BoE3CLZqQrArW7ylT
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh155/takes/t004/output-1.mp4
+    sha256: 8c796364859fcf0a8fd39aa98e437e7f00a95534bb1572822c74668e4a5843dd
+    bytes: 2788056
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

@@ -68,8 +68,8 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: in-review
+  spec_approval: R-0086
   approved_take: null
   blocked_reason: null
   revision_note: "D-0021: Date 1 standing LEFT of the lamp in front of the couch; Kathy tugs him down onto it"
@@ -114,3 +114,13 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0086
+    - at: 2026-12-05T13:49:10Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0086 approved
+    - at: 2026-12-05T13:51:41Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t006 is ready for review

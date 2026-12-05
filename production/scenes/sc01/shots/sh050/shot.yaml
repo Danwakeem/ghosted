@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh050
 scene: sc01
-spec_version: 3
+spec_version: 4
 spec:
   title: "She stands, a little flirty: 'Don't get scared'"
   purpose: Kathy leaves him alone with the warning, setting up the scare and her later entrance. (script shot 1.5a)
@@ -72,7 +72,7 @@ state:
   spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: "Three takes closed her eyes during the rise: start the shot with her already partway up, eyes open (D-0021)"
+  revision_note: Re-file with a cap that includes earlier spend on this shot (caps are cumulative)
   history:
     - at: 2026-12-05T02:01:13Z
       from: planned
@@ -129,3 +129,18 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0084
+    - at: 2026-12-05T13:48:53Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0084 approved
+    - at: 2026-12-05T13:53:11Z
+      from: generating
+      to: revision
+      by: agent
+      note: "spec v4: Re-file with a cap that includes earlier spend on this shot (caps are cumulative)"
+    - at: 2026-12-05T13:53:11Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0088
