@@ -32,12 +32,15 @@ cp $prompt $dir/prompt.md
 refs=()
 for r in "$@"; do cp $r $dir/refs/; refs+=(-i "$dir/refs/${r:t}"); done
 
-# One codex-still at a time: the fallback below picks the newest image Codex saved, so parallel
-# runs could swap results. Wait up to 15 minutes for another run to finish.
-lock=$root/.studio-cache/codex-still.lock
+# At most 3 codex-still runs at once (subscription rate limits). Each run takes a free slot;
+# wait up to 15 minutes for one. Results can't be swapped: see the fallback below.
 mkdir -p $root/.studio-cache
-for i in {1..900}; do mkdir $lock 2>/dev/null && break; sleep 1; done
-[[ -d $lock && $i -lt 900 ]] || die "another codex-still run is still going (lock: .studio-cache/codex-still.lock)"
+lock=
+for i in {1..900}; do
+  for s in 1 2 3; do mkdir $root/.studio-cache/codex-still.slot$s 2>/dev/null && { lock=$root/.studio-cache/codex-still.slot$s; break; }; done
+  [[ -n $lock ]] && break; sleep 1
+done
+[[ -n $lock ]] || die "3 codex-still runs are still going (.studio-cache/codex-still.slot*)"
 trap 'rmdir $lock 2>/dev/null' EXIT
 
 marker=$dir/.started
@@ -54,11 +57,19 @@ codex exec -C $dir -s workspace-write --skip-git-repo-check --ephemeral --ignore
   -o $dir/codex-last-message.txt "${refs[@]}" -- "$instructions" < /dev/null > $dir/codex.log 2>&1 \
   || die "codex exited with an error; see production/inbox/$job/codex.log"
 
-# Codex also keeps every image under ~/.codex/generated_images/; fall back to the newest one.
+# Codex also keeps every image under ~/.codex/generated_images/. If it didn't write output.png,
+# use the image path this run's own log names; otherwise only an unambiguous single new image.
+# Never guess between several (parallel runs would swap results).
 if [[ ! -f $dir/output.png ]]; then
-  newest=$(find ~/.codex/generated_images -type f -name '*.png' -newer $marker 2>/dev/null | xargs ls -t 2>/dev/null | head -1 || true)
-  [[ -n $newest ]] || die "no image was produced; see production/inbox/$job/codex.log"
-  cp $newest $dir/output.png
+  own=$(grep -ohE "[^ \"'(]*generated_images/[^ \"')]*\.png" $dir/codex.log $dir/codex-last-message.txt 2>/dev/null | sed "s|^~|$HOME|" | while read -r p; do [[ -f $p ]] && print -- $p; done | tail -1)
+  if [[ -n $own ]]; then
+    cp $own $dir/output.png
+  else
+    new=("${(@f)$(find ~/.codex/generated_images -type f -name '*.png' -newer $marker 2>/dev/null)}")
+    new=(${new:#})
+    (( ${#new} == 1 )) || die "couldn't tell which image is this run's (${#new} new images); retry this job alone. See production/inbox/$job/codex.log"
+    cp ${new[1]} $dir/output.png
+  fi
 fi
 rm -f $marker
 print "production/inbox/$job/output.png"
