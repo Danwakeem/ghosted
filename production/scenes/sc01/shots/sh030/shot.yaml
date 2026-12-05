@@ -32,11 +32,14 @@ spec:
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes:
     - role: first_frame
-      path: scenes/sc01/shots/sh030/keyframes/first-frame-v1.png
+      path: scenes/sc01/shots/sh030/keyframes/first-frame-v2.png
+      sha256: 41412e9379166739344de887c8cf59dbfc5017a0fc2628f576f0dec521e30f13
+    - role: last_frame
+      path: scenes/sc01/shots/sh030/keyframes/last-frame-v2.png
       sha256: 649465f404afb3f87d3fb76986ef37fdd1a13ca2fe64a19eb0ee615f843b6609
   references: []
   continuity:
-    - "Continues from sc01-sh020: on the couch, Date 1 just off-frame."
+    - "Continues from sc01-sh020 (spec v2): the cut lands while they are STILL KISSING on the couch, Kathy reclined against the rust throw at the left armrest with Date 1 over her; the first frame is mid-kiss (both eyes closed, his face, cheek and shoulder entering from the right), and in the shot she pulls back to the deadpan last frame, Date 1 just off-frame right."
     - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
     - id: AC1
@@ -46,9 +49,9 @@ spec:
     - id: AC3
       criterion: "Her mouth moves for one short line; eyelids stay half-lowered and she does not smile."
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line so the mouth forms it; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video). A last frame would fix the mouth shape and fight the lip motion; the beat (pull back, say the line) ends where it starts. First frame: centered CU, Kathy semi-reclined against the rust throw on the couch's left arm, head just pulled back from the kiss, looking up toward screen right at Date 1 (a soft sliver of his shoulder and hair at frame right), deadpan, half-lowered lids, mouth closed. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4 --param generate_audio=true. Spec duration_s stays the screen time (3 s); the take is 4 s (model minimum 4) and the edit trims. Audio ON (D-0017, dialogue): --param generate_audio=true overrides the registry's fixed false; the voice is a guide track for mouth timing only and is muted in the edit. OpenRouter lists the same Flash price with or without audio (video_tokens = video_tokens_without_audio, checked 2026-12-04). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line so the mouth forms it; the audio is a guide track only. Cinematographer, spec v2: FIRST + LAST FRAME, because two takes showed Seedance can't sell the pull-back when the first frame already has them apart. First: the same centered CU MID-KISS (Kathy reclined against the rust throw, eyes closed; Date 1's face pressed to hers, eyes closed, his cheek, ear, hair and green shoulder entering from the right). Last: the previous first frame, the end of the pull-back (Kathy deadpan, half-lowered lids, mouth closed, looking up toward screen right at him; a soft sliver of his shoulder and hair at the right edge). She delivers the line between them; the fixed last frame (mouth closed) means the line must finish before the end. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4 --param generate_audio=true. Spec duration_s stays the screen time (3 s); the take is 4 s (model minimum 4) and the edit trims. Audio ON (D-0017, dialogue): --param generate_audio=true overrides the registry's fixed false; the voice is a guide track for mouth timing only and is muted in the edit. OpenRouter lists the same Flash price with or without audio (video_tokens = video_tokens_without_audio, checked 2026-12-04). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted."
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.

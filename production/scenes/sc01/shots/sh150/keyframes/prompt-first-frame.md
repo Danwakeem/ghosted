@@ -1,0 +1,10 @@
+Edit, 16:9 landscape claymation still. First frame of GHOSTED shot 1.15a (sc01-sh150).
+
+Image 1 is the frame to edit: the apartment from the locked-off anchor camera, warm lamp light. ADD three things and change NOTHING else: every object and pixel of the set stays exactly where it is (couch, cream pillow, rust throw, coffee table, rug, bed, dresser, window, floor lamp switched ON, closed front door, sticky notes, closet, fridge, kitchen table and chairs). Same camera, same crop, same warm light.
+
+1. THE BATHROOM DOOR at the far right now stands OPEN into the room, warm light from inside.
+2. KATHY (image 2: match her design, face and red slip dress exactly) stands just outside the open bathroom door at the far right, full figure, small in the wide, facing screen LEFT toward the couch, arms at her sides, about to march. Long dark wavy hair down, red (#B3242E) knee-length slip dress, dark low heels ON HER FEET. Face: her canonical deadpan, heavy half-lowered lids, flat closed mouth.
+3. DATE 1 (image 3) sits stiffly upright at the RIGHT end of the couch (the end nearest the floor lamp), next to where the cream pillow was, clutching the cream throw pillow to his chest with both hands, frozen, eyes wide, mouth closed. Forest green button-up, khakis, brown shoes flat on the floor.
+4. GREG (image 4: his scare form; image 5 shows how he looms over the couch) rises from behind the couch up the cream wall, directly over Date 1: matte ink-black clay with smeared, wispy edges, a messy bun-shaped lump on top of his head, ONE small pointed ear on the right side of his head, two glowing red eyes, long clawed arms spread wide over the window and the lamp. He leans down over Date 1. His head stays below the ceiling. Greg glows with his own cold blue rim light (#7FB8C9) that tints only him and the wall right around him; the rest of the room stays warm.
+
+Nothing else changes. Characters at true scale with the set; natural anatomy; four or five clay fingers. Handmade matte claymation, visible thumbprints, miniature tabletop set, shallow macro depth of field. PG. No text.

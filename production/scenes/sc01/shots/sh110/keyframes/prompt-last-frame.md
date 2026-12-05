@@ -1,0 +1,7 @@
+Edit, 16:9 landscape claymation still. Last frame of GHOSTED shot 1.11 (sc01-sh110): the end instant of the scare.
+
+Image 1 is the shot's first frame. Keep Date 1, the couch, the light and the room exactly as they are (same pose, same pillow, same frozen face, eyes still darted sideways, mouth closed), but frame it a little TIGHTER, as if the camera has pushed in slowly about 10 percent toward him (same angle, same height).
+
+ADD GREG (image 2 for his design; image 3 shows him at rest): in the dark empty space behind Date 1's LEFT shoulder (the shoulder nearest the camera, screen right of his head), Greg's head has peeked out over that shoulder, close behind it: a round matte ink-black clay head with smeared, wispy, thumb-dragged edges, a messy bun-shaped lump on top, ONE small pointed ear on the side of his head, and two small glowing red eyes (#E0201B) open and staring at the camera. No mouth, no other features. Below it, ONE long, thin, black clay hand with long fingers has curled over the top of Date 1's LEFT upper arm and shoulder from behind, fingertips resting on the green shirt sleeve: four long black fingers, clearly attached to an arm reaching from the dark behind him. Greg glows with his own faint cold blue rim light (#7FB8C9).
+
+Date 1 does NOT turn around and does not look at Greg; he stays frozen. SCARE light: cold blue key from low left, deep blacks, no warm light. Handmade matte claymation, visible thumbprints. No text.

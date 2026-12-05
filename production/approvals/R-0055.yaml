@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0055
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T03:51:11Z
+reason: "Review t002-r1: all criteria pass; trim 00:00:00:08-00:00:02:08. The cut to the new 1.5a (D-0018) is plausible: he's upright center-right in both."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh040 take t002 (continuity: escalate, confidence medium)"
+subject:
+  shot: sc01-sh040
+  take: t002
+  spec_version: 1
+  spec_sha256: 2fda371f341aa770c48f006a62f7724efa1c3f95d1904cbe23932094316356e0
+  media:
+    - path: scenes/sc01/shots/sh040/takes/t002/output-1.mp4
+      sha256: 576e0a22c03a12f4259980b9eadfc82486f13a244ac8c39a85fb6d533e5bce5d
+  review: scenes/sc01/shots/sh040/reviews/t002-r1.yaml
+  recommendation: escalate
+  blocking_findings: 0

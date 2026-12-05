@@ -32,8 +32,8 @@ spec:
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. The lamp flickers once in steps, not smoothly."
   keyframes:
     - role: first_frame
-      path: scenes/sc01/shots/sh060/keyframes/first-frame-v1.png
-      sha256: f0c474a107fff45fef2ed46fb8e4a9d08dbb31d15e36bc11ac9c21beec2b294a
+      path: scenes/sc01/shots/sh060/keyframes/first-frame-v2.png
+      sha256: cabd3aa31dd659c2f7a6c29c3f44cb7c88dfb89a281a441ce8a875aaa6dc3829
   references: []
   continuity: ["Continues from sc01-sh050: Kathy is in the bathroom, door shut."]
   acceptance:
@@ -46,7 +46,7 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST FRAME ONLY (image-to-video): the shot starts and ends in the same state (warm lamp, Date 1 primping), so a last frame adds nothing and could suppress the flicker. First frame: composite onto the empty couch plate (inbox/sc01-plate-couch-warm), Date 1 alone at left-center holding his phone up as a mirror in his left hand, patting his hair with his right, lamp ON and warm. Prompt the single stepped flicker explicitly (on-off-on, warm, about 2 s in) and that he does not react. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4. Spec duration_s stays the screen time (4 s); the take is 4 s (model minimum 4) and the edit trims. Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST FRAME ONLY (image-to-video): the shot starts and ends in the same state (warm lamp, Date 1 primping), so a last frame adds nothing and could suppress the flicker. First frame: composite onto the empty couch plate (inbox/sc01-plate-couch-warm), (spec v2, D-0018) Date 1 alone at CENTER-RIGHT, just left of the cream pillow, the glowing lamp just behind his shoulder on the screen-right side, holding his phone up as a mirror in his left hand, patting his hair with his right, lamp ON and warm. Prompt the single stepped flicker explicitly (on-off-on, warm, about 2 s in) and that he does not react. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4. Spec duration_s stays the screen time (4 s); the take is 4 s (model minimum 4) and the edit trims. Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Lamp buzz.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh060-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
