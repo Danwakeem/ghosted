@@ -39,8 +39,8 @@ spec:
       path: scenes/sc01/shots/sh155/keyframes/first-frame-v1.png
       sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
     - role: last_frame
-      path: scenes/sc01/shots/sh155/keyframes/last-frame-v3.png
-      sha256: 3ba7c2bede323e05cdfbfef88c3e21cf8d6edb05028d3e9c61e2d545ad6f6fe8
+      path: scenes/sc01/shots/sh155/keyframes/last-frame-v4.png
+      sha256: 00ed7c498573796475f6d3facc7fafd56bc3bf980468773e754322d343846d31
   references: []
   continuity:
     - Starts from sc01-sh150's last frame (Kathy holding Greg's ear).
@@ -50,6 +50,8 @@ spec:
     - The pinch is always on Greg's ONE small POINTED EAR, a distinct clay point on the right side of his head (the side facing her), never on his hair, bun or tendrils. In the first frame (sh150's approved end) her fingers grip the base of the ear, just below its tip.
     - Date 1 stays frozen on the couch.
     - "Ends at the closet: Kathy in front of the CLOSED louvered doors, facing right toward them, three-quarter to camera, her left arm reaching back to pinch the ear tip; Greg in his sulk form, about her height, behind her on her left (in front of the front door and sticky notes), leaning toward her. sc01-sh160 picks up there and opens the doors."
+    - "Spec v4 (owner: last-frame-v3 gave Kathy three arms): in the last frame Kathy has exactly TWO arms. Her RIGHT arm (screen left) rises from her right shoulder in front of her hair and pinches the tip of Greg's pointed ear; her LEFT hand rests on her left hip; nothing hangs at her side. She faces the camera three-quarter, turned slightly toward Greg."
+    - "Anatomy check, last frame v4 (inbox/sc01-redraws/sh155-last-v4.png, full-resolution crop inbox/sh155-anatomy.jpg): Kathy 2 arms / 2 hands (both arms attached at the shoulders) / pinch hand: thumb and index on the ear tip, the other fingers curled / hip hand: 4 fingers visible, thumb behind the hip / 2 legs / 2 eyes, 1 pupil each. Greg 2 arms / 2 hands, about 4 fingers each / 2 stumpy legs / 2 eyes / 1 pointed ear. Date 1 (unchanged) 2 arms crossed on the pillow / 2 hands / 2 legs / 2 eyes, 1 pupil each. First frame (unchanged, sh150's approved end): Kathy 2 arms (one up at the ear, one on the hip) / 2 legs / 2 eyes, 1 pupil each; Greg in scare form, many clawed arms by design, 2 eyes, 1 pointed ear; Date 1 as above."
   acceptance:
     - id: AC1
       criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
@@ -74,7 +76,7 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -175,3 +177,8 @@ state:
       to: revision
       by: agent
       note: "Owner: t008 is unusable. The last keyframe itself has three arms (one from behind her hair)"
+    - at: 2026-12-05T20:33:15Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0101
