@@ -74,9 +74,9 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: in-review
+  status: approved
   spec_approval: R-0093
-  approved_take: null
+  approved_take: t008
   blocked_reason: null
   revision_note: "Restage: Greg trails behind Kathy on her left (couch side) the whole way; the end frame shows her pinching his pointed ear"
   history:
@@ -150,3 +150,8 @@ state:
       to: in-review
       by: studio
       note: take t008 is ready for review
+    - at: 2026-12-05T20:04:36Z
+      from: in-review
+      to: approved
+      by: Dan Jarvis
+      note: "R-0096: take t008"

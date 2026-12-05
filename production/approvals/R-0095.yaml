@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0095
-state: pending
+state: denied
 requested_by: agent
 requested_at: 2026-12-05T19:59:27Z
 reason: "Owner (D-0023): approve; the editor patches the door's lower edge (held still from frame 0 until Kathy covers it, about frames 0-30). Trim 0-3 s."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T20:01:56Z
+via: flag
+note: "I don’t understand what this is asking"
 kind: take
 summary: "Approve sc01-sh130 take t008 (continuity: revise, confidence high)"
 subject:

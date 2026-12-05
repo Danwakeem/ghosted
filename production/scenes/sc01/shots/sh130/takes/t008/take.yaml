@@ -6,9 +6,9 @@ target:
   shot: sc01-sh130
   dir: scenes/sc01/shots/sh130
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T19:49:06Z
-updated_at: 2026-12-05T19:50:13Z
+updated_at: 2026-12-05T20:01:56Z
 spec_version: 3
 spec_sha256: 3d385ab6d422e56ec2c1b5510b5f214eb8582f6ff2450cf0ac937095a314d16b
 spec_approval: R-0089
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: rejected
+  by: Dan Jarvis
+  at: 2026-12-05T20:01:56Z
+  reason: "I don’t understand what this is asking"
+  approval: R-0095

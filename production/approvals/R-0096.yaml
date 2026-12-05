@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0096
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T19:59:27Z
 reason: "Owner (D-0023): approve as is. Greg trails behind and never crosses; the pinch stays on the ear. A brief arm blend at about 1.0 s is accepted. Trim 0-3 s."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T20:04:36Z
+via: flag
+note: "Don’t forget Kathy has 3 arms that needs to be fixed"
 kind: take
 summary: "Approve sc01-sh155 take t008 (continuity: revise, confidence high)"
 subject:
