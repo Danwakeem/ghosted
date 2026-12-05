@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0053
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T03:42:57Z
+reason: "Review t002-r1: usable with an edit cut. Keep source frames 0-35 and 39-50 (2.000 s), dropping 3 in-between lighting frames. No retake needed."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh070 take t002 (continuity: revise, confidence high)"
+subject:
+  shot: sc01-sh070
+  take: t002
+  spec_version: 1
+  spec_sha256: 9bdfa6a3ea9d160f95f704f5bc1491170599e36e85b97c3792231c6a89b2a337
+  media:
+    - path: scenes/sc01/shots/sh070/takes/t002/output-1.mp4
+      sha256: 012e65fc461ff18e91c09330aea810986c2bd92fd44863e5be5931738e8c29d8
+  review: scenes/sc01/shots/sh070/reviews/t002-r1.yaml
+  recommendation: revise
+  blocking_findings: 1

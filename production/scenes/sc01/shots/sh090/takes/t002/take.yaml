@@ -6,9 +6,9 @@ target:
   shot: sc01-sh090
   dir: scenes/sc01/shots/sh090
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T03:34:56Z
-updated_at: 2026-12-05T03:35:57Z
+updated_at: 2026-12-05T03:42:58Z
 spec_version: 1
 spec_sha256: 2ffffabe8a6f71e6d85bf06567e1b1656f5ffd5a1a7fc5e5eceb030c8c054159
 spec_approval: R-0047
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T03:42:58Z
+  reason: "Review t002-r1: the middle drawer knob drops ~32 px because the end keyframe moved it; fix the keyframe and retake"
+  approval: null

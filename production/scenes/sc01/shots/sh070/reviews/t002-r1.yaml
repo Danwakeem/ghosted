@@ -12,45 +12,65 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T03:40:11Z
-methods: [pending]
-evidence: []
+methods:
+  - "Frame-based visual review by GPT-6.2 Sol: studio 8 fps frames/contact sheet and FFmpeg native 24 fps sheets (zero-based n; time = n/24); original last frame inspected."
+  - "FFprobe and take record agree: silent 1280x720 at 24 fps, 97 frames, 4.041667 s."
+  - "FFmpeg RGB decode, patch means and normalized local gradient registration at delivery resolution; compared v1 endpoint and neighbor keyframes against canonical apartment v2 and the style guide."
+evidence:
+  - path: scenes/sc01/shots/sh070/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh070/reviews/evidence/t002/transition-detail.png
+    note: "Native n28–45, row-major; warm, mixed and blue states."
+  - path: scenes/sc01/shots/sh070/reviews/evidence/t002/last-native.png
+  - path: scenes/sc01/shots/sh070/reviews/evidence/t002/measurements.txt
+    note: "RGB values and per-landmark displacements/correlation; method in measure.py beside it."
+  - path: scenes/sc01/shots/sh070/reviews/evidence/t002/reference-grid.png
+  - path: scenes/sc01/shots/sh070/reviews/evidence/t002/ffprobe.txt
 criteria:
   - id: AC1
     criterion: The fabric lampshade fills the frame.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "At n0, n35, n39 and n96 the centered scalloped fabric shade dominates the CU (~56% image width, ~70% height); stem and wall only."
   - id: AC2
     criterion: The light flickers in steps, then is cold blue in the last frame.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Literal criterion met: warm on/off steps at n3/7/12/18/24/31 (0.125–1.292 s); n96 is cold blue on the wall, not emitted by the shade. The separate explicit hard-switch lighting requirement fails as delivered (see action and blocking finding)."
   - id: AC3
     criterion: No people in frame.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "All native frames n0–96 show only lamp and wall; no person or visible demon."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Scalloped mustard/brown shade, ribbed panels and turned post match the angle-specific endpoints and couch lamp in sh060/sh080 keyframes; canonical apartment v2 confirms the practical beside the couch."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Warm bulb stutters and dies; cold wall key from low left and a hard right/up cast shadow read as external light. But n36–38 show a dimmed/mixed transition before the fully blue n39, not a clean snap."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Warm practical and near-black shade under cold raking light match the DEADPAN/SCARE plates. At n39 center-shade RGB is about 28/26/27 versus low-left wall 58/103/125, consistent with an unlit shade catching a cyan rim, not a blue emitter."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "No meaningful whole-frame jump established. Warm-lit n35 to first fully blue n39: three well-matched shade patches move (-1,0), (0,+1), (0,0) px (NCC .69–.87); warm-off n30 to n39, four interior patches return (0,0), NCC .89–.95. The wall and upper rim change contrast and match poorly across the switch, so their apparent shifts do not support a camera transform."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Same ribs, seams and stem throughout. Large new wall silhouette is the directional cast shadow, not another prop."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "The completed beat fits within two seconds. For an exact 48-frame cut, use source n0–35 and n39–50 inclusive ([0,1.500) + [1.625,2.125) s), with no dissolve or interpolation; gives 12 frames of settled blue."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "Available sh060 warm first keyframe, sh080 dark-lamp first keyframe and canonical apartment v2 support the cut's warm-to-cold handoff. Neither neighbor has an approved take; cannot certify the actual joins. sh060 has no last keyframe."
+findings:
+  - severity: blocking
+    at_s: 1.5
+    description: "The stated hard switch/no fade is not met: n36 dims the warm panel, n37–38 carry a brown wall with cyan spill before clean blue at n39. Remove those three source frames in the edit and recheck the cut; no retake needed for the measured framing."
+  - severity: note
+    at_s: 1.625
+    description: "The visual snap is principally a lighting/shadow change, not a stable landmark shift. Leave stabilization off; it would risk chasing the shadow."
+limitations:
+  - "No direct video-analysis model available. Native frames inspected as stills/contact sheets, not real-time playback; reduced sheets can hide fine texture changes. No audio in source; buzz/click sync not judged."
+  - "Lighting changes reduce registration confidence on the wall and upper rim. Integer local matches cannot rule out subpixel motion or very local relighting/retexture. Greg as source is inferred from story, key direction and continuity, not directly seen."
+  - "No approved adjacent footage to verify cut playback; proposed edit was not rendered."
+confidence: high
+recommendation: revise
+summary: "Editorial revision, not a retake. Hard-cut around n36–38 and keep the 2.000 s assembly specified above. The shade stays dark under external blue and measured framing does not warrant stabilization."

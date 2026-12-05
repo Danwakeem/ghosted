@@ -12,45 +12,62 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T03:40:11Z
-methods: [pending]
-evidence: []
+methods:
+  - "Frame-based visual review by GPT-6.2 Sol: studio 8 fps frames/contact sheet and FFmpeg native 24 fps sheets (zero-based n; time = n/24), full-resolution drawer crops and original last frame."
+  - "FFprobe and take record agree: silent 1280x720 at 24 fps, 97 frames, 4.041667 s."
+  - "FFmpeg RGB decode and normalized local patch registration; compared both spec v1 endpoint keyframes, neighboring keyframes and canonical apartment v2."
+evidence:
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t002/drawer-detail.png
+    note: "Native-resolution crops of n0/24/36/71 in row-major order. Middle knob drops against the fixed seam and bottom knob."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t002/last-native.png
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t002/measurements.txt
+    note: "Displacements relative to n0; correlation of middle patch falls as top drawer shadow crosses it. Method in sh070 review evidence measure.py."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t002/reference-grid.png
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t002/ffprobe.txt
 criteria:
   - id: AC1
     criterion: A dresser drawer moves outward slowly.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Top drawer advances steadily from flush at n0 to a visible side rail and opening by n36 (1.500 s) and settles about n60–66 (2.500–2.750 s), showing the folded knit. Top knob shifts about +42 px vertically in projection by n71. This passes outward motion; middle-knob deformation separately fails the only-top-moves requirement."
   - id: AC2
     criterion: No hands or people are visible.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Native n0–96 sheets show no hands, bodies or visible operator around the drawer, bed or curtain."
   - id: AC3
     criterion: Cold blue light, long hard shadows.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "n0, n36, n71 and n96 show stable cold cyan side light from camera right, deep blacks, long crisp leaf and knob shadows, and the opening drawer's cast shadow on the middle front. No warm practical."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Walnut-toned dresser with brass knobs, books, trailing plant and dark jar matches the shot endpoints and reads as the same bed-side dresser seen at left in the canonical v2 set and sh080 last keyframe."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Top drawer moves as intended with no visible operator, but the middle knob slides downward on its closed front. This is not a second drawer opening; it reads as a local deformation during the opening."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Lighting and matte miniatures stay consistent, but the middle knob changes spacing relative to the fixed lower seam and bottom knob."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked close-up; bottom knob, books and curtain register within about 1 px per axis at n71 vs n0. No common camera motion explains the middle knob movement."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Books, leaves, jar, bed and curtain stay visually planted. Middle knob moves about 32 px down from n0 to n71 (versus bottom knob -1 px horizontally, 0 vertically); visible in the native crops despite the changing cast shadow. The end keyframe itself puts that knob roughly 30 px below its first-keyframe position."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Use [0.000,3.000) s, source n0–71 inclusive, as the timing target: closed start, slow move, brief readable open hold. No simple 3 s trim preserves both states and removes the deformation."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "Matches sh080 last keyframe's cold dresser and sh100 first keyframe's cold reaction lighting; the cool palette is consistent with both. Neither neighbor has an approved take; actual lighting joins, reaction and the drawer staying open in later Scene 1 footage are unverified."
+findings:
+  - severity: blocking
+    at_s: 1.5
+    description: "Only the top drawer may move, but the middle knob has dropped about 13 px by n36, 28 px by n48 and 32 px by n71. The moving shadow is expected; the hardware displacement is not. Match the middle knob and stationary face in both endpoint plates, then repair or retake with that geometry pinned and the changing shadow intact."
+limitations:
+  - "No direct video-analysis model available. Native frames inspected as stills/contact sheets, not real-time playback. Dark shadow lowers final middle-knob registration confidence; the magnitude is approximate, but the visible displacement and mismatched keyframes corroborate it."
+  - "Projection-plane displacement is not drawer travel in depth. Very small texture boil is not ruled out. No audio in source, so scrape sync is not judged."
+  - "Adjacent keyframes are not approved take footage; later open-state continuity was not verifiable."
+confidence: high
+recommendation: revise
+summary: "The slow hands-free opening and blue lighting work, but the middle hardware visibly slips. Correct the conflicting end plate and pin the middle drawer in a repair or retake; a trim alone will not fix it. Preserve the 3.000 s timing."

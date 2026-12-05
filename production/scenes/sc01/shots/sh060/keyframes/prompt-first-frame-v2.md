@@ -1,0 +1,7 @@
+Edit, 16:9 landscape claymation still. First frame of GHOSTED shot 1.6 (sc01-sh060), spec v2 (D-0018: Date 1 sits CENTER-RIGHT, the end nearest the lamp).
+
+Image 1 is the frame to edit: the empty couch setup from a locked-off camera. ADD Date 1 and change NOTHING else: every object stays exactly where it is (couch, rust throw on the left arm, cream pillow at the right end, dresser, plant, candle jar, window, curtains, the floor lamp ON and glowing warm, cream wall, the edge of the closed front door at the right, the blurred coffee table, mug and succulent in the foreground, rug, floor).
+
+DATE 1 (image 2; image 3 shows exactly where he sits), alone, sits on the RIGHT half of the couch seat, center-right, just left of the cream pillow, so the glowing floor lamp stands just behind his shoulder on the screen-right side. He leans back comfortably, knees bent, both feet flat on the floor. He holds his phone up at face height in his left hand (on the screen-right side), screen facing him, using it as a mirror, and with his right hand he pats the side of his neat side-parted brown hair, admiring himself with a pleased little smile. His face is in three-quarter view toward screen right, clearly visible. Forest green button-up tucked in, brown belt, khakis, brown shoes. True scale; natural anatomy, five fingers per hand at most.
+
+Handmade matte claymation, visible thumbprints and tool marks, sculpted clay hair and clothes, miniature tabletop set, shallow macro depth of field. Warm lamp light only. No text, nothing on the phone screen but a soft glow.

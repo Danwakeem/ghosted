@@ -1,0 +1,56 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh100
+take: t004
+spec_version: 1
+spec_sha256: 9b2a25c790932574da5aadb26b2f1beed3edb189962c8c28efaf8a80fd0179cc
+media:
+  - path: scenes/sc01/shots/sh100/takes/t004/output-1.mp4
+    sha256: 3a17f1580b80ecc5685fffa18cd72df551f76a4db44c1865be035c1feffd97b2
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T03:42:40Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Date 1 turns his head toward screen left.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: His face or throat shows a visible gulp.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Cold blue light on his face.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""
