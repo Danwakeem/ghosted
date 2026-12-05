@@ -72,11 +72,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
+  status: revision
   spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: "Owner notes: in the 1.2 end frame he lies on the couch with her (knee was bent the wrong way)"
+  revision_note: 1.2's first frame must match the new mid-air end frame of 1.1
   history:
     - at: 2026-12-04T22:51:12Z
       from: planned
@@ -98,3 +98,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0031
+    - at: 2026-12-05T00:12:45Z
+      from: awaiting-approval
+      to: revision
+      by: agent
+      note: R-0031 withdrawn

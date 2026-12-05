@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0031
-state: pending
+state: withdrawn
 requested_by: agent
 requested_at: 2026-12-04T23:14:58Z
 reason: "First real Seedance test, revised per owner notes: they end lying together on the couch; 4 s on seedance-2.5-flash, 720p, silent, first+last frame."
 amount_usd: 2
-decided_by: null
-decided_at: null
+decided_by: agent
+decided_at: 2026-12-05T00:12:45Z
 via: null
-note: null
+note: 1.2's first frame must match the new mid-air end frame of 1.1
 kind: spec
 summary: "Generate sc01-sh020 \"They land on the couch, making out\" (spec v1): up to 3 take(s), at most $2.00"
 subject:

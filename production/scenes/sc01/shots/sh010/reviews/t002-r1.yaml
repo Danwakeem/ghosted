@@ -1,0 +1,125 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh010
+take: t002
+spec_version: 1
+spec_sha256: 0bcc17a2cd69db9c59c9d97fbfd34c15123c39b358da53b26c1ffc38d606c2a9
+media:
+  - path: scenes/sc01/shots/sh010/takes/t002/output-1.mp4
+    sha256: f73fad6b609812501f8933bf121386d055a3e4c1782a897afdee348fee925cc1
+reviewer:
+  agent: continuity-supervisor
+  model: gpt-6.2-sol
+created_at: 2026-12-05T00:01:09Z
+methods:
+  - "GPT-6.2 Sol (openai/gpt-6.2-sol), direct visual review of stills; no video-capable review model available in this session."
+  - "Read shot spec v1 first, then take record, D-0010/D-0015 and style guide; visually compared both wide keyframes, both sh020 keyframes, canonical apartment v2 night, Kathy arrival v1 design sheet and Date 1 v1 hero."
+  - "Studio frames at 4/s; ffmpeg native-frame extraction for entry/exit edges, heel and fall, plus 8/s doorway samples and exact endpoints. ffprobe confirms 145 frames, constant 24 fps, 1280x720, silent, 6.042 s; native frame n is zero-based at n/24 s."
+  - "Checked adjacent-frame luma changes in a small couch-region crop to corroborate the stepped feel, not to certify exact animation on twos."
+evidence:
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/contact-sheet.png
+    note: "Studio overview."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/endpoints-01.png
+    note: "Native frame 0; compare to the supplied first still and canonical night design."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/endpoints-02.png
+    note: "Native frame 144 at 6.000 s; compare to supplied wide last and sh020 first stills."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/faucet-01.png
+    note: "Sink at 0–2 s, sampled every 6 frames."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/door-edges-01.png
+    note: "Native frames 49–56, row-major; door first visibly open on 53."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/door-01.png
+    note: "Native frames 36–69, every 3 frames, row-major."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/door-02.png
+    note: "Native frames 72–90, every 3 frames; cool opening and heel beat."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/door-edges-02.png
+    note: "Native frames 83–90; door closed and note briefly warps at frame 88."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/heel-02.png
+    note: "Native frames 79–88; Date 1 raises one shoe back toward the leaf before it closes."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/approach-01.png
+    note: "Native frames 99–104; compare the approach and table edge before the fall."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/contact-native-01.png
+    note: "Native frames 105–108, row-major. Frame 107 is lower left."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/contact-native-02.png
+    note: "Native frames 109–112; seat overlap becomes a clear landing."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/wide-107.png
+    note: "Last unambiguous pre-landing fall, but already visibly glitched."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/fall-03.png
+    note: "Native frames 114–125; the table snaps level at 115 and the couple settles."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/tail-01.png
+    note: "Native frames 126–137; supported pose, not a continuing fall."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t002/tail-02.png
+    note: "Native frames 138–144; supported pose persists to the final image."
+criteria:
+  - id: AC1
+    criterion: "Wide, straight-on dollhouse view with the layout left to right: bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right; camera does not move."
+    result: pass
+    evidence: "0.000, 3.750 and 6.000 s: fixed straight-on dollhouse, beam and floor slab in frame; bed/dresser, couch/lamp, centered entry, closet, kitchenette, bathroom in order. Door jamb, window and right-side cabinetry stay registered; the moving foreground furniture is local drift, not camera movement."
+  - id: AC2
+    criterion: A neon-yellow sticky note is on the wall beside the front door (its text 'Please stop' legible, or fixed in the keyframe or the edit).
+    result: pass
+    evidence: "Under the explicit keyframe allowance: the yellow wall note plainly reads 'Please stop' in the supplied first and last stills and at 0.000 and 6.000 s in the take. It is not legible continuously: the open leaf hides it from about 2.292 s and the second line briefly warps as the leaf clears, notably at 3.667 s (n88); readable again at n89. No edit fix verified."
+  - id: AC6
+    criterion: Kathy wears her arrival look (kathy-date1-arrival), not the red slip dress.
+    result: pass
+    evidence: "2.375–6.000 s: ribbed dark red top with separate charcoal trousers, dark heels, loose sculpted waves and a gold hoop visible in profile; matches arrival v1, not the slip dress. Belt/neckline partly obscured during embrace; no clutch visible, as specified for the cut."
+  - id: AC3
+    criterion: Kathy and Date 1 enter through the front door, kissing.
+    result: pass
+    evidence: "2.208 s (n53) reveal behind the opening door; at 2.292–2.625 s they cross the sill with lips together and arms around each other. Date 1's tidy side-part, green button-up and khakis match his v1 hero."
+  - id: AC4
+    criterion: The last frame shows them mid-fall toward the couch, not yet landed.
+    result: fail
+    evidence: "n107 (4.458 s) is the last unambiguous descending/no-seat-contact image; n108–109 are already overlapping the seat front with possible contact, and by n111 (4.625 s) Kathy is visibly down on the cushions, with feet still kicking up. At n144 (6.000 s) her hip/thigh is supported by the seat and a hand braces the cushion. The take closely matches the supplied last still, but that still also reads as supported, not as a clearly suspended fall."
+  - id: AC5
+    criterion: "Warm night lamp light only; no blue or green light anywhere."
+    result: fail
+    evidence: "Warm practicals and warm city dots hold, but the opened entry has a distinct navy-blue interior/threshold and cool blue-violet on the floor just inside it (n53–87, 2.208–3.625 s; clearest ~2.5–3.5 s). No visible green lighting; Date 1's canonical green shirt is wardrobe, not a light source."
+checks:
+  identity:
+    result: pass
+    note: "Both remain recognizable against canonical stills in the wide. Hands read as Kathy around his neck and Date 1 around her waist; no definite extra limb found. Feet cross/occlude and the fall gives both a conspicuous leg kick, not the planted-foot match pose."
+  action:
+    result: fail
+    note: "Empty set and faucet drip (e.g. 0.500 and 0.750 s), kiss through the door, then a backward heel gesture around 3.33–3.50 s as the door starts to close; causality reads despite partial shoe/leaf occlusion. Correct right hinge, left latch and inward opening screen-right toward closet; closed again at 3.667 s. Couple crosses left but completes the fall."
+  visual_consistency:
+    result: fail
+    note: "Convincing matte clay, carved hair and knits, soft lumpy set and stepped puppet motion; adjacent frames show real pose holds interspersed with changes, not a verified steady 12-pose/s cadence. Blue entry/threshold breaks the warm deadpan rule; table warping is not subtle clay boil."
+  camera:
+    result: pass
+    note: "No pan, zoom or cut seen; wall and frame edges hold. Opening is a close visual match to the supplied anchor and canonical night image."
+  object_permanence:
+    result: fail
+    note: "Coffee table walks screen-left, then tilts (visible by 4.333 s, marked by 4.458 s) with books, mug and plant riding it; at 4.792 s it abruptly snaps level farther left without a clear bump. By 6.000 s table is about 35 px left of opening; couch/throw and bed/quilt also reshape or shift locally, broadly consistent with the residual endpoint drift noted in spec, not with exact furniture registration."
+  timing:
+    result: fail
+    note: "Door first visibly opens at 2.208 s rather than about 1.5 s; closes by 3.667 s. Couch contact is clear by 4.625 s, about 1.38 s before the prescribed mid-fall endpoint, with a supported hold after the leg kick."
+  continuity:
+    result: fail
+    note: "Opening anchor, approach direction, identities, warm lamp side and closed exit door match the plan. No preceding shot (opens sc01); sh020 has no approved take, so compared to its registered keyframes. The wide tail looks compositionally close to sh020's first still, but sh010 has already shown a full landing and then settled, so it cannot hand off uninterrupted falling motion. The sh020 first still itself looks seat-braced/hip-supported rather than plainly suspended; sh020's last still is a distinct fully reclined landing. Re-pair the cut poses so the support state is legible in both views."
+findings:
+  - severity: blocking
+    at_s: 4.625
+    description: "AC4 / D-0010: visibly lands by 4.625 s and remains supported at 6.000 s. Save the contact and leg settle for sh020; end this wide with a readable fall toward the seat and match sh020's first pose."
+  - severity: blocking
+    at_s: 2.208
+    description: "AC5: navy-blue doorway and blue-violet threshold/floor from opening through ~3.625 s. Keep the opening dark neutral or warm without cool spill."
+  - severity: blocking
+    at_s: 4.458
+    description: "Anchor / cut continuity: the freestanding coffee table visibly tips and slides during the only unambiguous mid-fall pose, then snaps level at 4.792 s. Lock the table and dressing to the opening set; no clean matched-cut trim established."
+  - severity: note
+    at_s: 4.458
+    description: "Editorial diagnostic only: n107, source TC 00:00:04:11 at 24 fps, is the last unequivocal pre-contact fall. It is not clean (table tilted, no clear planted Date 1 foot, pose mismatch to sh020 first). n103 (4.292 s, 00:00:04:07) is the last approximately level-table approach image, not a readable fall. The trim alone cannot solve continuity."
+  - severity: minor
+    at_s: 3.667
+    description: "Opening door naturally occludes the note; lettering briefly deforms when it reappears. Keep the keyframe text or stabilize it in the edit where exposed."
+  - severity: minor
+    at_s: 2.208
+    description: "Opening hold runs about 0.7 s long before the burst; preserve the drip, but give the kiss/cross/tip beats enough time without spending the tail on a landing."
+limitations:
+  - "Frame-based visual review only. Door and fall windows were inspected at native cadence where relevant, but sparse sampling elsewhere can miss short flashes, fast transitions or one-frame deformations. Playback feel and cadence are not certified."
+  - "Wide scale, occlusion and the angle of the cushion edge prevent reliable finger counting, exact heel-to-door contact, and identification of the very first seat-contact frame (n108–110)."
+  - "Character identity is judged on readable silhouette, hair and wardrobe; fine face/hand texture and belt details not consistently resolvable. No audio to assess and no sh020 approved take to test the running cut against."
+confidence: high
+recommendation: revise
+summary: "Keep the opening anchor, puppets and correct swing. Remove the cold threshold and table motion, and block a clearly unsupported final pose that matches sh020 before either puppet lands. Latest unequivocal mid-fall is 4.458 s, but there is no clean matched-cut frame in that fall."
