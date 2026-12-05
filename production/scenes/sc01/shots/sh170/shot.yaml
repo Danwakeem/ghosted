@@ -3,49 +3,60 @@ id: sc01-sh170
 scene: sc01
 spec_version: 1
 spec:
-  title: "Date 1, white as a sheet"
-  purpose: "Date 1 realizes she was serious. (script shot 1.17)"
+  title: Date 1, white as a sheet
+  purpose: Date 1 realizes she was serious. (script shot 1.17)
   duration_s: 3
   aspect_ratio: "16:9"
   characters:
-    - {asset: date-1, version: 1}
-  environment: {asset: apartment, version: 2}
+    - asset: date-1
+      version: 1
+  environment:
+    asset: apartment
+    version: 2
   props: []
   actions:
     - order: 1
-      who: "date-1"
-      action: "Pale and frozen, wide-eyed, he says one line."
+      who: date-1
+      action: Pale and frozen, wide-eyed, he says one line.
       start_s: 0
       end_s: 3
   camera:
-    framing: "CU, Date 1"
-    angle: "eye level, straight-on"
-    movement: "locked off"
+    framing: CU, Date 1
+    angle: eye level, straight-on
+    movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes: []
   references: []
   continuity:
-    - "Still on the couch."
+    - Still on the couch.
     - "'White as a sheet' may need a paler replacement face (art director)."
   acceptance:
     - id: AC1
-      criterion: "Date 1's face fills a close-up, eyes wide, expression frozen."
+      criterion: Date 1's face fills a close-up, eyes wide, expression frozen.
     - id: AC2
-      criterion: "His mouth moves for one line."
+      criterion: His mouth moves for one line.
     - id: AC3
-      criterion: "Warm light, no Greg in frame."
+      criterion: Warm light, no Greg in frame.
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1: \"I had no idea you were serious.\"\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1: "I had no idea you were serious."
+    COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
+    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh170-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-05T02:01:15Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Board references/storyboard-v1.png (D-0016)

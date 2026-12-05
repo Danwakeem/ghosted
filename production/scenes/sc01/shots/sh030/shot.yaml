@@ -4,28 +4,31 @@ scene: sc01
 spec_version: 1
 spec:
   title: "She pulls back: 'my apartment's haunted'"
-  purpose: "Kathy delivers the warning flatly, setting up the rule and her deadpan. (script shot 1.3)"
+  purpose: Kathy delivers the warning flatly, setting up the rule and her deadpan. (script shot 1.3)
   duration_s: 3
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-arrival, version: 1}
-  environment: {asset: apartment, version: 2}
+    - asset: kathy-date1-arrival
+      version: 1
+  environment:
+    asset: apartment
+    version: 2
   props: []
   actions:
     - order: 1
-      who: "kathy"
-      action: "She pulls back from the kiss."
+      who: kathy
+      action: She pulls back from the kiss.
       start_s: 0
       end_s: 1
     - order: 2
-      who: "kathy"
+      who: kathy
       action: "Flat, half-lowered eyelids, she says one short line; her face does not change."
       start_s: 1
       end_s: 3
   camera:
-    framing: "CU, Kathy, centered"
-    angle: "eye level, straight-on"
-    movement: "locked off"
+    framing: CU, Kathy, centered
+    angle: eye level, straight-on
+    movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes: []
   references: []
@@ -34,23 +37,31 @@ spec:
     - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
   acceptance:
     - id: AC1
-      criterion: "Kathy's face is centered in a close-up on the couch."
+      criterion: Kathy's face is centered in a close-up on the couch.
     - id: AC2
-      criterion: "She moves her head back as if breaking off a kiss."
+      criterion: She moves her head back as if breaking off a kiss.
     - id: AC3
       criterion: "Her mouth moves for one short line; eyelids stay half-lowered and she does not smile."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): \"By the way, my apartment's haunted.\"\nCOVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted."
+    COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
+    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh030-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-05T02:01:13Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Board references/storyboard-v1.png (D-0016)

@@ -1,0 +1,7 @@
+Storyboard panel for the claymation short GHOSTED, shot 1.18 (sc01-sh180). One 16:9 landscape still image. A board may be a little rougher than a final frame, but the characters and set must be on model and the staging must read at a glance.
+
+References: image 1 is the film's anchor wide (set layout: mustard couch and floor lamp at left of the dark red front door, louvered closet right of the door). Image 2 is the set's warm night lighting. Image 3 is KATHY in her Date 1 red slip dress (thin straps, gold hoops, long dark wavy hair). Image 4 is DATE 1 (side-parted hair, forest green button-up, khakis).
+
+Shot: medium two-shot in the middle of the room, between the closed louvered closet (screen right, behind them) and the couch (screen left), eye level, locked off. KATHY walks toward screen left, back toward the couch, tugging DATE 1 along by his shirt collar with one hand, talking casually over her shoulder, unbothered. DATE 1 stumbles after her, pale and reluctant, glancing back over his shoulder at the closed closet door. The closet is still and shut. Warm, even night lamp light (#FFC77A), high fill, soft short shadows. No blue light, no creature visible.
+
+Handmade claymation stop-motion: sculpted matte plasticine, faint thumbprints and tool marks, tool-carved hair and clothes, miniature tabletop set, shallow macro depth of field. Not live action, not smooth CGI, not glossy, not 2D. Hands with four or five clay fingers. PG. No text except existing sticky notes; no captions, labels or panel borders.

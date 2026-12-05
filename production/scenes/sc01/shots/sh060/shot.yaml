@@ -4,17 +4,20 @@ scene: sc01
 spec_version: 1
 spec:
   title: "Alone, Date 1 checks his hair; the lamp flickers"
-  purpose: "Show Date 1 relaxed and unaware while the first sign of Greg appears behind him. (script shot 1.6)"
+  purpose: Show Date 1 relaxed and unaware while the first sign of Greg appears behind him. (script shot 1.6)
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
-    - {asset: date-1, version: 1}
-  environment: {asset: apartment, version: 2}
+    - asset: date-1
+      version: 1
+  environment:
+    asset: apartment
+    version: 2
   props: []
   actions:
     - order: 1
-      who: "date-1"
-      action: "Alone on the couch, he holds up his phone as a mirror and fixes his hair."
+      who: date-1
+      action: Alone on the couch, he holds up his phone as a mirror and fixes his hair.
       start_s: 0
       end_s: 4
     - order: 2
@@ -23,33 +26,39 @@ spec:
       start_s: 2
       end_s: 3
   camera:
-    framing: "MS, Date 1 on the couch, floor lamp behind him"
-    angle: "eye level, straight-on"
-    movement: "locked off"
+    framing: MS, Date 1 on the couch, floor lamp behind him
+    angle: eye level, straight-on
+    movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. The lamp flickers once in steps, not smoothly."
   keyframes: []
   references: []
-  continuity:
-    - "Continues from sc01-sh050: Kathy is in the bathroom, door shut."
+  continuity: ["Continues from sc01-sh050: Kathy is in the bathroom, door shut."]
   acceptance:
     - id: AC1
-      criterion: "Date 1 sits alone on the couch holding a phone up like a mirror and touching his hair."
+      criterion: Date 1 sits alone on the couch holding a phone up like a mirror and touching his hair.
     - id: AC2
-      criterion: "The floor lamp behind him dims and comes back once."
+      criterion: The floor lamp behind him dims and comes back once.
     - id: AC3
-      criterion: "He does not react to the flicker."
+      criterion: He does not react to the flicker.
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Lamp buzz."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Lamp buzz.
+    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh060-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-05T02:01:13Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Board references/storyboard-v1.png (D-0016)

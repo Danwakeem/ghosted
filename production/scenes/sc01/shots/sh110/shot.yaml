@@ -3,69 +3,81 @@ id: sc01-sh110
 scene: sc01
 spec_version: 1
 spec:
-  title: "Greg peeks over Date 1's left shoulder"
+  title: Greg peeks over Date 1's left shoulder
   purpose: "The scare peaks from right beside the victim: Greg appears over Date 1's shoulder as his fear grows. (script shot 1.11)"
   duration_s: 5
   aspect_ratio: "16:9"
   characters:
-    - {asset: date-1, version: 1}
-    - {asset: greg, version: 1}
-  environment: {asset: apartment, version: 2}
+    - asset: date-1
+      version: 1
+    - asset: greg
+      version: 1
+  environment:
+    asset: apartment
+    version: 2
   props: []
   actions:
     - order: 1
-      who: "date-1"
+      who: date-1
       action: "Date 1 sits frozen on the couch clutching a throw pillow; he trembles, swallows hard and his eyes dart sideways. Nothing else happens yet."
       start_s: 0
       end_s: 2.5
     - order: 2
-      who: "greg"
-      action: "In the dark behind Date 1's left shoulder two small red eyes open, and Greg slowly peeks out over that shoulder."
+      who: greg
+      action: In the dark behind Date 1's left shoulder two small red eyes open, and Greg slowly peeks out over that shoulder.
       start_s: 2.5
       end_s: 4
     - order: 3
-      who: "greg"
+      who: greg
       action: "Greg's long black clay fingers curl slowly over Date 1's left upper arm; Date 1 freezes completely and does not turn around."
       start_s: 4
       end_s: 5
   camera:
-    framing: "MCU, Date 1 from the chest up, three-quarters toward camera, his left shoulder and upper arm nearest the camera with dark empty wall behind them"
-    angle: "low and close, at couch-cushion height, as if the viewer sits right beside him on the couch"
-    movement: "very slow, steady push-in"
+    framing: MCU, Date 1 from the chest up, three-quarters toward camera, his left shoulder and upper arm nearest the camera with dark empty wall behind them
+    angle: low and close, at couch-cushion height, as if the viewer sits right beside him on the couch
+    movement: very slow, steady push-in
     notes: "Owner's revised staging (D-0012 item 5; style guide 'Test shot: 1.11'). The cinematographer finalizes lens and light."
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Shallow depth of field: the room behind him softly blurred but recognizable."
   keyframes: []
   references: []
   continuity:
-    - "Drawer from sc01-sh090 stays open (if it is in frame)."
+    - Drawer from sc01-sh090 stays open (if it is in frame).
     - "Start frame has no creature and no creature shadow (the style guide's test-shot frame prompt); Greg appears only from about 2.5 s."
     - "Greg on model: matte ink black, smeared wispy edges, messy bun-shaped lump, one small pointed ear (needed for sc01-sh150), glowing red eyes, no other features."
     - "Date 1 clutches a throw pillow here (style guide frame prompt); keep it consistent with sc01-sh170 and sh180 (still holding it, or set down off-screen)."
   acceptance:
     - id: AC1
-      criterion: "The camera sits low and close beside Date 1, his left shoulder nearest the camera, and pushes in slowly through the whole shot."
+      criterion: The camera sits low and close beside Date 1, his left shoulder nearest the camera, and pushes in slowly through the whole shot.
     - id: AC2
       criterion: "For about the first 2.5 s only Date 1 is in frame: no creature, no extra shadow."
     - id: AC3
-      criterion: "Two red eyes open in the dark behind his left shoulder and Greg (matte black, smeared edges, one pointed ear) peeks over that shoulder."
+      criterion: Two red eyes open in the dark behind his left shoulder and Greg (matte black, smeared edges, one pointed ear) peeks over that shoulder.
     - id: AC4
-      criterion: "In the last frame Greg's long black fingers are curled over Date 1's left upper arm."
+      criterion: In the last frame Greg's long black fingers are curled over Date 1's left upper arm.
     - id: AC5
-      criterion: "Date 1 stays frozen and never turns around."
+      criterion: Date 1 stays frozen and never turns around.
     - id: AC6
       criterion: "Cold blue light; no warm lamp light."
   strategy:
     capability: image-to-video
     model: seedance-2.5
     notes: "Hero shot: the film's signature scare and the style guide's worked test shot; Greg must stay on model as he appears. Start frame without Greg (style guide frame prompt). Fingers curling onto the arm is a hands risk: a last-frame keyframe with the fingers in place may help. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence, shaky breathing, a nervous gulp, then a low hum rising as the eyes open and a faint wet clay squelch as the fingers curl.\nSTAGING (D-0012 item 5): the owner's revised test staging replaces the earlier 'Greg leans over him and grows'; the style guide's 'Test shot: 1.11' section has the frame and motion prompts."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence, shaky breathing, a nervous gulp, then a low hum rising as the eyes open and a faint wet clay squelch as the fingers curl.
+    STAGING (D-0012 item 5): the owner's revised test staging replaces the earlier 'Greg leans over him and grows'; the style guide's 'Test shot: 1.11' section has the frame and motion prompts.
+    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh110-board-v2 cropped to 1280x720 (prompt: references/storyboard-prompt.md). v2: v1 put Greg over the wrong shoulder. It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-05T02:01:14Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Board references/storyboard-v1.png (D-0016)

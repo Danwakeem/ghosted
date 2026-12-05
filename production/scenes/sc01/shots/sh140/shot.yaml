@@ -8,19 +8,22 @@ spec:
   duration_s: 2
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-red, version: 1}
-  environment: {asset: apartment, version: 2}
+    - asset: kathy-date1-red
+      version: 1
+  environment:
+    asset: apartment
+    version: 2
   props: []
   actions:
     - order: 1
-      who: "kathy"
-      action: "She rolls her eyes and says one short line, flat and annoyed."
+      who: kathy
+      action: She rolls her eyes and says one short line, flat and annoyed.
       start_s: 0
       end_s: 2
   camera:
-    framing: "CU, Kathy, centered"
-    angle: "eye level, straight-on"
-    movement: "locked off"
+    framing: CU, Kathy, centered
+    angle: eye level, straight-on
+    movement: locked off
   lighting: "SNAP-BACK: hard cut (no fade) to DEADPAN warm, even light on Kathy; centered, locked-off close-up held a beat long."
   keyframes: []
   references: []
@@ -28,23 +31,31 @@ spec:
     - "Hard cut from SCARE to warm light: the snap back is part of the joke; never fade."
   acceptance:
     - id: AC1
-      criterion: "Kathy's face is centered in a close-up in warm light."
+      criterion: Kathy's face is centered in a close-up in warm light.
     - id: AC2
-      criterion: "She rolls her eyes."
+      criterion: She rolls her eyes.
     - id: AC3
-      criterion: "Her mouth moves for one short line."
+      criterion: Her mouth moves for one short line.
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (annoyed): \"Oh my god. Not *now*.\"\nCOVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (annoyed): "Oh my god. Not *now*."
+    COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.
+    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh140-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-05T02:01:15Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Board references/storyboard-v1.png (D-0016)

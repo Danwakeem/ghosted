@@ -1,0 +1,7 @@
+Storyboard panel for the claymation short GHOSTED, shot 1.6 (sc01-sh060). One 16:9 landscape still image. A board may be a little rougher than a final frame, but the character and set must be on model and the staging must read at a glance.
+
+References: image 1 is the couch setup in this scene (mustard couch, rust throw, cream pillow, tall fabric-shade floor lamp at the right, window with warm city dots): the authority for the set and framing. Image 2 is DATE 1 (side-parted brown hair, forest green button-up shirt, khakis, earnest face). Image 3 is the apartment's warm night lighting.
+
+Shot: medium shot of the couch, eye level, locked off. DATE 1 sits alone, relaxed, in the middle of the mustard couch, holding his phone up in one hand like a mirror and smoothing his side part with the other, pleased with himself. Behind him the tall floor lamp has just dipped: its bulb is dim and stuttering, the shade half-dark, the warm light on the wall weaker on that side. He hasn't noticed. Otherwise warm night lamp light (#FFC77A), soft shadows. No blue light yet.
+
+Handmade claymation stop-motion: sculpted matte plasticine, faint thumbprints and tool marks, simple bead eyes, tool-carved hair and clothes, miniature tabletop set, shallow macro depth of field, warm slightly faded palette. Not live action, not smooth CGI, not glossy, not 2D. Hands with four or five clay fingers. No text on the phone or anywhere; no captions, labels or panel borders.

@@ -1,0 +1,7 @@
+Storyboard panel for the claymation short GHOSTED, shot 1.13 (sc01-sh130). One 16:9 landscape still image. A board may be a little rougher than a final frame, but the character and set must be on model and the staging must read at a glance.
+
+References: image 1 is KATHY in her Date 1 red slip dress (fitted knee-length red slip dress, thin straps, small gold hoops, long dark hair in loose sculpted waves, round smooth face, heavy half-lowered eyelids). Image 2 is the apartment in the SCARE lighting; the bathroom door is the cream door at the far right.
+
+Shot: medium shot of KATHY standing in the open bathroom doorway, eye level, locked off. She has just stepped out in the red slip dress, ready for the evening, and stopped. She looks toward screen left (at the demon and her date, off-frame). Her face holds completely still: heavy half-lowered eyelids, flat closed mouth, no fear. Soft pale light from the bathroom behind her rims her hair and shoulders; the room side of her is lit by the cold blue key (#7FB8C9) from the left, coming from the demon off-frame; deep blacks, long hard shadows. Tasteful and PG: knee length, nothing sheer.
+
+Handmade claymation stop-motion: sculpted matte plasticine, faint thumbprints and tool marks, simple bead eyes, light rosy cheeks, tool-carved hair and dress, miniature tabletop set, shallow macro depth of field. Not live action, not smooth CGI, not glossy, not 2D. No text, captions, labels or panel borders.

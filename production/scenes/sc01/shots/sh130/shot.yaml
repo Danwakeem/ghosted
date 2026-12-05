@@ -3,58 +3,69 @@ id: sc01-sh130
 scene: sc01
 spec_version: 1
 spec:
-  title: "Kathy steps out in the red dress and sees Greg"
-  purpose: "Kathy's reveal in her date outfit, and the suspense of whether she'll finally be scared. (script shot 1.13)"
+  title: Kathy steps out in the red dress and sees Greg
+  purpose: Kathy's reveal in her date outfit, and the suspense of whether she'll finally be scared. (script shot 1.13)
   duration_s: 3
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-red, version: 1}
-  environment: {asset: apartment, version: 2}
+    - asset: kathy-date1-red
+      version: 1
+  environment:
+    asset: apartment
+    version: 2
   props: []
   actions:
     - order: 1
-      who: "kathy"
-      action: "Kathy steps out of the bathroom doorway in the red slip dress."
+      who: kathy
+      action: Kathy steps out of the bathroom doorway in the red slip dress.
       start_s: 0
       end_s: 1.5
     - order: 2
-      who: "kathy"
+      who: kathy
       action: "She stops and looks toward the couch (screen left); her face holds still."
       start_s: 1.5
       end_s: 3
   camera:
-    framing: "MS, Kathy in the bathroom doorway"
-    angle: "eye level, straight-on"
-    movement: "locked off"
+    framing: MS, Kathy in the bathroom doorway
+    angle: eye level, straight-on
+    movement: locked off
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg's cold light still fills the room."
   keyframes: []
   references: []
   continuity:
     - "Continues from sc01-sh120: same doorway."
-    - "Eyeline screen left toward Greg and Date 1 at the couch."
+    - Eyeline screen left toward Greg and Date 1 at the couch.
     - "Outfit change (D-0012 item 1): she went into the bathroom in kathy-date1-arrival (sc01-sh055) and comes out in kathy-date1-red; kathy-date1-red holds for the rest of sc01."
     - "First appearance of the Date 1 dress: fitted knee-length red slip dress, thin straps, small gold hoops, hair down in loose waves (PG)."
   acceptance:
     - id: AC1
-      criterion: "Kathy wears the red slip dress with thin straps and small gold hoops, hair down."
+      criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
     - id: AC2
-      criterion: "She steps out of the bathroom doorway and stops."
+      criterion: She steps out of the bathroom doorway and stops.
     - id: AC3
-      criterion: "Her face stays still with half-lowered eyelids."
+      criterion: Her face stays still with half-lowered eyelids.
     - id: AC4
-      criterion: "She looks toward screen left."
+      criterion: She looks toward screen left.
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
-  prompt_notes: "EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Silence.\nCOVERAGE (agreed, D-0012 item 13): generated together with sc01-sh120 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Silence.
+    COVERAGE (agreed, D-0012 item 13): generated together with sc01-sh120 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash.
+    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh130-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-05T02:01:14Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Board references/storyboard-v1.png (D-0016)

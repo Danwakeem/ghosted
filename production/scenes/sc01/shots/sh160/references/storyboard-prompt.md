@@ -1,0 +1,7 @@
+Storyboard panel for the claymation short GHOSTED, shot 1.16 (sc01-sh160). One 16:9 landscape still image. A board may be a little rougher than a final frame, but the characters and set must be on model and the staging must read at a glance.
+
+References: image 1 is the film's anchor wide: the closet is the tall cream louvered double door right of the dark red front door, with the neon-yellow sticky notes on the wall between them. Image 2 is the set's warm night lighting. Image 3 is KATHY in her Date 1 red slip dress (thin straps, gold hoops, long dark wavy hair). Image 4 is GREG sulking (a slouched matte ink-black clay shape, wispy edges, bun lump, one small pointed ear, dim red eyes).
+
+Shot: medium shot of the closet door, eye level, locked off. KATHY, seen from the side, shoves GREG into the open louvered closet with both hands; Greg is half inside among hanging clay clothes, squashed and sulky, one black arm still sticking out. She is shouting at him mid-line, annoyed, one hand already on the closet door ready to slam it. Warm, even night lamp light (#FFC77A), high fill; Greg alone carries his own faint cold blue glow (#7FB8C9).
+
+Handmade claymation stop-motion: sculpted matte plasticine, faint thumbprints and tool marks, tool-carved hair and clothes, miniature tabletop set, shallow macro depth of field. Not live action, not smooth CGI, not glossy, not 2D. Hands with four or five clay fingers. PG. No text except existing sticky notes; no captions, labels or panel borders.

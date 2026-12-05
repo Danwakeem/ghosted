@@ -1,0 +1,7 @@
+Storyboard panel for the claymation short GHOSTED, shot 1.3 (sc01-sh030). One 16:9 landscape still image. A board may be a little rougher than a final frame, but the characters and set must be on model and the staging must read at a glance.
+
+References: image 1 is the frame just before this shot (the couple lying on the mustard couch, kissing, warm lamp light): it is the authority for the set, the lighting and their poses. Image 2 is Kathy's outfit and face for this scene (red ribbed V-neck knit top, charcoal wide-leg trousers, walnut belt, small gold hoops, long dark sculpted wavy hair).
+
+Shot: close-up of KATHY, centered, eye level, locked off. She lies on her back on the mustard couch, head on the rust knit throw, and has just pulled her face back from Date 1's kiss. Her face is flat and unbothered: heavy half-lowered eyelids, small closed mouth starting to speak, no smile. Date 1 is only a soft out-of-focus sliver at the edge of frame (his green shirt shoulder and the back of his head). Warm, even lamp light (#FFC77A), high fill, soft short shadows; the dark window behind shows warm out-of-focus city dots.
+
+Handmade claymation stop-motion: sculpted matte plasticine, faint thumbprints and tool marks, simple bead eyes, light rosy cheeks, tool-carved hair and clothes, miniature tabletop set, shallow macro depth of field, warm slightly faded palette. Not live action, not smooth CGI, not glossy, not 2D. PG, fully clothed. No text, captions, labels, speech bubbles or panel borders.

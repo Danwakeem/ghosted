@@ -6,9 +6,9 @@ target:
   shot: sc01-sh020
   dir: scenes/sc01/shots/sh020
 attempt: 1
-status: completed
+status: approved
 created_at: 2026-12-05T00:41:32Z
-updated_at: 2026-12-05T00:42:43Z
+updated_at: 2026-12-05T01:44:16Z
 spec_version: 1
 spec_sha256: c29071ee70043042de2fce6794d1706ad18b3b9b55d203aa89e476ecfbdfcf67
 spec_approval: R-0033
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: approved
+  by: Dan Jarvis
+  at: 2026-12-05T01:44:16Z
+  reason: null
+  approval: R-0035

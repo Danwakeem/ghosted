@@ -1,0 +1,132 @@
+{
+  "scene": "sc01",
+  "built_at": "2026-12-05T02:01:20Z",
+  "panels": [
+    {
+      "shot": "sc01-sh010",
+      "seconds": 6,
+      "image": "scenes/sc01/shots/sh010/keyframes/first-frame-v1-2.png",
+      "image_sha256": "c2e3c70f52ee7f854ca940bce6b43ee8f5ebce23f2d0099d1e9c69277b66bfb7"
+    },
+    {
+      "shot": "sc01-sh020",
+      "seconds": 4,
+      "image": "scenes/sc01/shots/sh020/keyframes/first-frame-v1-2.png",
+      "image_sha256": "ca162845ebed55558f3e0a216b6aad420b2318d11780bfd4748eb239b11062b0"
+    },
+    {
+      "shot": "sc01-sh030",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh030/references/storyboard-v1.png",
+      "image_sha256": "c645c3f295cca381af11b3a5ee202cf6ffebf11e967b0ca7c9be0d7b24aeba4e"
+    },
+    {
+      "shot": "sc01-sh040",
+      "seconds": 2,
+      "image": "scenes/sc01/shots/sh040/references/storyboard-v1.png",
+      "image_sha256": "af831fd8fa95d8c2e05e60b986b44c5e42812b0e4b77e038c317d9d4a97d9243"
+    },
+    {
+      "shot": "sc01-sh050",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh050/references/storyboard-v1.png",
+      "image_sha256": "cdde1308b5d066f7d63cbfa02be479dcee6c0e248622bc676b5ed8905e4117e0"
+    },
+    {
+      "shot": "sc01-sh055",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh055/references/storyboard-v1.png",
+      "image_sha256": "4a66d1c55091695df099939a26480e158ec11df889b0bd4d634d97fea3761381"
+    },
+    {
+      "shot": "sc01-sh060",
+      "seconds": 4,
+      "image": "scenes/sc01/shots/sh060/references/storyboard-v1.png",
+      "image_sha256": "f07d68dc6e3cf6db92b69354cc9df892ba7d22b82d19e2cf72627deda795d38e"
+    },
+    {
+      "shot": "sc01-sh070",
+      "seconds": 2,
+      "image": "scenes/sc01/shots/sh070/references/storyboard-v1.png",
+      "image_sha256": "abae755d7f8d9dc324ee46c2896ec860f7bde99faeaa75fb7f9fff9552713b64"
+    },
+    {
+      "shot": "sc01-sh080",
+      "seconds": 4,
+      "image": "scenes/sc01/shots/sh080/references/storyboard-v1.png",
+      "image_sha256": "964e3bf4de6daed44dd6ddf3019b27566453b3b8fc30a19eeeee971b5327d2e9"
+    },
+    {
+      "shot": "sc01-sh090",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh090/references/storyboard-v1.png",
+      "image_sha256": "e4a6346ba3395d075f099e4daab21b5f5a90a74f47fe4c918cdb6d1b6c03d1fa"
+    },
+    {
+      "shot": "sc01-sh100",
+      "seconds": 2,
+      "image": "scenes/sc01/shots/sh100/references/storyboard-v1.png",
+      "image_sha256": "ae8336a88b93b3acf7ad56fe3ad0705306e6aeee39547f855d9e10455c306c68"
+    },
+    {
+      "shot": "sc01-sh110",
+      "seconds": 5,
+      "image": "scenes/sc01/shots/sh110/references/storyboard-v1.png",
+      "image_sha256": "21f7019161572891bd634213d0b51b9ba4211d2c315a9a63731af334d54ce179"
+    },
+    {
+      "shot": "sc01-sh120",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh120/references/storyboard-v1.png",
+      "image_sha256": "7e010470e397568328c970bd68680c516705859fa13941f53e1a3ddf307f5c26"
+    },
+    {
+      "shot": "sc01-sh130",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh130/references/storyboard-v1.png",
+      "image_sha256": "2f9898c2a3e62aa7b3f2259125a25ce418dc3003edb2dc0a388e2ba8514b39a6"
+    },
+    {
+      "shot": "sc01-sh140",
+      "seconds": 2,
+      "image": "scenes/sc01/shots/sh140/references/storyboard-v1.png",
+      "image_sha256": "c858d9b07323dbd2bb76a0a58d7652c901714d91eb05e26ec6eba706dd3430eb"
+    },
+    {
+      "shot": "sc01-sh150",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh150/references/storyboard-v1.png",
+      "image_sha256": "cecba250bf498567f6a875452e13ebe9341a06688a0a4e18aa554c6ecc9df619"
+    },
+    {
+      "shot": "sc01-sh155",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh155/references/storyboard-v1.png",
+      "image_sha256": "5b9d12003876c81617949a6312a7e838dc81e8a89c222951fc7225fb4bdffb87"
+    },
+    {
+      "shot": "sc01-sh160",
+      "seconds": 4,
+      "image": "scenes/sc01/shots/sh160/references/storyboard-v1.png",
+      "image_sha256": "7f66888e3e29445e31c0ef84bfe36d07fd28bee2ee32c8e840385b7f40e913f3"
+    },
+    {
+      "shot": "sc01-sh170",
+      "seconds": 3,
+      "image": "scenes/sc01/shots/sh170/references/storyboard-v1.png",
+      "image_sha256": "ed54791c8c85f72aa0e46742b010d982ba89d567b70f0700be27f75837cc092f"
+    },
+    {
+      "shot": "sc01-sh180",
+      "seconds": 4,
+      "image": "scenes/sc01/shots/sh180/references/storyboard-v1.png",
+      "image_sha256": "637a85e5d1b108145f2244c146656f749a52e2a95f8a90f6030e6c2ae1222a58"
+    },
+    {
+      "shot": "sc01-sh190",
+      "seconds": 6,
+      "image": "scenes/sc01/shots/sh190/references/storyboard-v1.png",
+      "image_sha256": "9355cb2d45c59d4fedfdf7fecaef9739c66ccfd08cb7babe6c077d8ca23105c2"
+    }
+  ]
+}
