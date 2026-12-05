@@ -1,0 +1,20 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0037
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T01:51:53Z
+reason: "Raise the planned ceiling to match the $10 development budget plus the $100 film budget (R-0036)."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: config
+summary: "Change production.yaml: budget.planned_usd: 10 -> 110"
+subject:
+  file: production.yaml
+  proposed: proposals/production-planned-110.yaml
+  proposed_sha256: 5686a93ab4204eb27dc76abcfd965efbc69d886c318039bcd78cebaae45c0e53
+  current_sha256: d2c77b05046f7a8543e40329314ce275a2d7edc3ce114df76c3260994724551f
+  changes: ["budget.planned_usd: 10 -> 110"]

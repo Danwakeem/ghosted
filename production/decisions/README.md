@@ -21,3 +21,4 @@ and cuts are not decisions files: they are approval requests in production/appro
 | [D-0013](D-0013-first-test-budget.md) | The $10 pays for the first Seedance test; film budget after it | 2026-12-04 |
 | [D-0014](D-0014-date2-hidden-in-bathroom-and-runtime.md) | Date 2 hides in the bathroom doorway (3.7/3.8); runtime about 4:22 | 2026-12-04 |
 | [D-0015](D-0015-front-door-rehinged.md) | Front door hinged on the right, swings in toward the closet (apartment v2) | 2026-12-04 |
+| [D-0016](D-0016-first-test-results-and-next-steps.md) | First test approved with the tightest cut; Seedance lessons; scene 1 animatic next; $100 film budget | 2026-12-04 |
