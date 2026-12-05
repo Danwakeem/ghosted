@@ -12,45 +12,74 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T12:24:26Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review of the studio 8 fps contact sheet, FFmpeg sheets covering all 97 native frames, and selected full-resolution frames and crops. Native frame numbers are zero-based (time = n/24)."
+  - "FFprobe and take record: 1280x720, 24 fps, 97 frames, 4.041667 s, silent. Measured projected movement at 720p by normalized local luma patch correlation against n0, with subpixel peak estimates. Repeated the middle-knob comparison on t002."
+  - "Compared v2 shot endpoints, canonical apartment v2 scare plate and style guide, sh080 v2 last keyframe and unapproved t004 end, and sh100 first keyframe and approved t004 reaction."
+evidence:
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/contact-sheet.png
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/native-sheet-1.png
+    note: "n0–31 in row-major order."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/native-sheet-2.png
+    note: "n32–63."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/native-sheet-3.png
+    note: "n64–95."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/native-sheet-4.png
+    note: "n96, then blank tiles."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/drawer-details.png
+    note: "Native-resolution drawer crops at n0, n36, n71, n96."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/trim-comparison.png
+    note: "Top drawer at n0, 10, 13, 15, 18, 24, 71, 86 (row-major)."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/measurements.tsv
+    note: "Displacement vs n0 and registration confidence per native frame; track.py in the same folder."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/t002-comparison.tsv
+    note: "Same method reproduces the prior take's ~32 px middle-knob drop."
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/sh080-unapproved-t004.png
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/sh100-approved-t004.png
+  - path: scenes/sc01/shots/sh090/reviews/evidence/t004/ffprobe.txt
 criteria:
   - id: AC1
     criterion: A dresser drawer moves outward slowly.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Top drawer reads closed at n15, reveals a side rail by n36 (1.500 s), projects clearly by n71 (2.958 s), and is about half open and settled by n84–86 (3.500–3.583 s). Only the top drawer opens."
   - id: AC2
     criterion: No hands or people are visible.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "No hand, person or visible operator in the full-frame n0–96 sheets or around the front, rails and drawer opening in the larger crops."
   - id: AC3
     criterion: Cold blue light, long hard shadows.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "n0, n36, n71 and n96 show a hard cold-blue camera-right key, long crisp leaf and knob shadows, and deep blacks without warm spill."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "No cast in this shot. The bed-side walnut dresser, brass knobs, books and trailing plant match the canonical apartment's left corner; jar and dresser detail match the shot plates and sh080 end keyframe. The wide scare plate is not the source for which drawer opens; use the shot's v2 endpoints for that state."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "One slow hands-free slide. The middle and bottom fronts stay shut and registered; the top drawer widens in projection as it comes forward and reveals its dark interior and folded knit."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte carved clay texture and cold contrast hold. Books, plant, jar and leaf silhouette stay visually planted throughout n0–96."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Slightly low locked dresser close-up; no visible cuts, pan or zoom. Right case patch stayed within 0.15 px per axis by local registration."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Across n0–96 vs n0, estimated maximum vertical excursion was 0.23 px for the middle knob and 0.13 px for the bottom knob; horizontal excursions were at most 0.12 and 0.06 px respectively. Lower-front texture patches stayed within 0.19 px per axis. Both knobs are effectively stationary at source resolution. At n71, t004 middle knob was ~0.15 px up vs ~32.3 px down in t002."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Use source [0.625, 3.625) s, n15–86 inclusive (72 frames at 24 fps). Starts reading closed, preserves the slow reveal, and lands on the settled open drawer. A head-aligned [0, 3) cut ends while it is still moving."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "Provisional incoming join: sh080 v2 last keyframe and unapproved t004 end show the dresser closed at left in blue scare light. The outgoing cut matches the cold lighting and screen-left reaction in approved sh100 t004; its dresser is offscreen. The final incoming edit and later Scene 1 persistence cannot yet be verified."
+findings:
+  - severity: note
+    at_s: 0.625
+    description: "Trim 0.625 s from the head rather than cutting the first three seconds; this retains a closed-looking start and includes the settled open pose. Carry the top drawer open into later Scene 1 coverage."
+limitations:
+  - "No direct video-analysis model available. All encoded frames were surveyed as reduced still tiles, with selected larger views; real-time cadence, tiny detail in deep shadow and any brief feature lost at sheet scale are not established."
+  - "Patch tracking estimates 2D displacement, not physical travel or pixel identity; subpixel values are indicative, not proof of zero motion. No audio, so scrape timing was not judged."
+  - "sh080 has no approved take; sh100 does not show the drawer. Later Scene 1 has no approved coverage to confirm that the top drawer stays open."
+confidence: high
+recommendation: approve
+summary: "All v2 acceptance criteria pass, including the top-only motion constraint. No blocking findings. Recommend the 3.000 s source trim [0.625, 3.625)."

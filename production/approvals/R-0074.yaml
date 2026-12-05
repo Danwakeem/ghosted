@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0074
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:26:53Z
+reason: "Review t004-r1: approve, high confidence. Only the top drawer moves (other knobs <0.25 px). Trim 0.625-3.625 s."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh090 take t004 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh090
+  take: t004
+  spec_version: 2
+  spec_sha256: fe04c67cc5566e5e885a1b9bf0b0b609dabcdd10f8eba0219bb34217f26b7389
+  media:
+    - path: scenes/sc01/shots/sh090/takes/t004/output-1.mp4
+      sha256: 1af5cb9798e239efff46e9d598382a3e5a6001dd9eb0a9e2bb4c49e66e54e2b2
+  review: scenes/sc01/shots/sh090/reviews/t004-r1.yaml
+  recommendation: approve
+  blocking_findings: 0

@@ -111,3 +111,4 @@
 {"seq":111,"at":"2026-12-05T12:26:19Z","take":"scenes/sc01/shots/sh110/takes/t002","shot":"sc01-sh110","approval":null,"note":null,"type":"charge","usd":1.16523,"source":"provider","by":"studio"}
 {"seq":112,"at":"2026-12-05T12:26:19Z","take":"scenes/sc01/shots/sh170/takes/t002","shot":"sc01-sh170","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
 {"seq":113,"at":"2026-12-05T12:26:32Z","take":"scenes/sc01/shots/sh180/takes/t002","shot":"sc01-sh180","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
+{"seq":114,"at":"2026-12-05T12:26:33Z","take":"scenes/sc01/shots/sh190/takes/t002","shot":"sc01-sh190","approval":null,"note":null,"type":"charge","usd":0.9135,"source":"provider","by":"studio"}
