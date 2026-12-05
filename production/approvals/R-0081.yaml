@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0081
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:44:32Z
+reason: "Owner chose approve as is (D-0020): Greg's outline appears about 0.3 s before his eyes, which reads as creepy. Trim 0-5 s, dropping the final frame."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh110 take t002 (continuity: revise, confidence high)"
+subject:
+  shot: sc01-sh110
+  take: t002
+  spec_version: 1
+  spec_sha256: bb476628a0df05211ece31a15896146ec30b6d5794846bf7892ea576f06ab5e0
+  media:
+    - path: scenes/sc01/shots/sh110/takes/t002/output-1.mp4
+      sha256: 7c1a77b9430a626d1af77ff79b0e8fb1e3c4bf3a50c11df261e0aac137ffbbb9
+  review: scenes/sc01/shots/sh110/reviews/t002-r1.yaml
+  recommendation: revise
+  blocking_findings: 1

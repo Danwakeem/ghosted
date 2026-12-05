@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh130
+  dir: scenes/sc01/shots/sh130
+attempt: 2
+status: completed
+created_at: 2026-12-05T12:35:54Z
+updated_at: 2026-12-05T12:37:07Z
+spec_version: 1
+spec_sha256: f62039c22e74a51bb5c5379bfe74b55516847c176e79a728bf527af296bb1569
+spec_approval: R-0064
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman steps out of the warm-lit bathroom doorway in her red slip dress and heels, one step forward in front of the open door, and stops. By one second she is looking straight toward screen left, at the couch across the room, head and eyes turned to screen left, and she holds that exact look, completely still, until the end of the shot, ending exactly as in the final image. She never looks to screen right and never looks at the camera: no glance away, no head turn back. Her face stays her flat deadpan the whole time, completely still: heavy half-lowered eyelids, mouth closed, no smile, no surprise. The open door, table, chairs and kitchenette stay perfectly still. SCARE light: the room stays dark and cold blue; warm bathroom light rims her hair and shoulders from behind. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh130/keyframes/first-frame-v1.png
+      sha256: 4f24563f729b82e9eebbf82c47041fb7982647c071c9eca5bb7d7084337956a8
+    - role: last_frame
+      path: scenes/sc01/shots/sh130/keyframes/last-frame-v1.png
+      sha256: 9c1631324a3b35e70bfe41b7bd770cee3fe56271c8720a04f7d6a4a5bf93302f
+idempotency_key: 83e28f987eb05e8fc6d247050cf0c2c569bbc5077066cf44d9997db4f8177afa
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796474155-CJ0rRYBT7NRZtF3K8GD5
+  submitted_at: 2026-12-05T12:36:07Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796474155-CJ0rRYBT7NRZtF3K8GD5
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh130/takes/t004/output-1.mp4
+    sha256: ff27a91a6b75ae9600a44d569f097441d5a08cea5ee6a0ca594790803f3f32f9
+    bytes: 1858027
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

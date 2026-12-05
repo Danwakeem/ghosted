@@ -25,3 +25,4 @@ and cuts are not decisions files: they are approval requests in production/appro
 | [D-0017](D-0017-dialogue-approach.md) | Owner records dialogue; Seedance speaks lines as a guide; lip-sync pass as needed; next batch 1.3-1.10 | 2026-12-04 |
 | [D-0018](D-0018-couch-positions.md) | Couch positions continue from 1.2: Kathy rises from the left; Date 1 center-right | 2026-12-05 |
 | [D-0019](D-0019-date1-jumps-up.md) | Date 1 stands in 1.18; new shot 1.17b (sh175): he jumps up in fright | 2026-12-05 |
+| [D-0020](D-0020-kathy-dialogue-silent-lipsync.md) | Kathy talks silent + lip-sync to owner voice; 1.11 and 1.19 approved as is | 2026-12-05 |

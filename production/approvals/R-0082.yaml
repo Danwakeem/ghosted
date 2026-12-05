@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0082
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:44:32Z
+reason: "Owner chose approve as is (D-0020): the dawn brightens rather than sweeps. Keep source frames 0-143 (6.000 s)."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh190 take t002 (continuity: revise, confidence high)"
+subject:
+  shot: sc01-sh190
+  take: t002
+  spec_version: 1
+  spec_sha256: 6bb0cd70c846667cccb836353fa195a080511d4e870a7c78adb508c778b6a2ff
+  media:
+    - path: scenes/sc01/shots/sh190/takes/t002/output-1.mp4
+      sha256: 19801fe6b25bbc9cd137daa617cd83cf4b109751b5b09a88bf50396ad85335a2
+  review: scenes/sc01/shots/sh190/reviews/t002-r1.yaml
+  recommendation: revise
+  blocking_findings: 1
