@@ -54,8 +54,8 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0059
   approved_take: null
   blocked_reason: null
   revision_note: "D-0018: Date 1 center-right on the couch"
@@ -90,3 +90,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0059
+    - at: 2026-12-05T12:18:21Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0059 approved

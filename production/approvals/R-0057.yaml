@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0057
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T03:52:43Z
 reason: "Spec v2 after owner notes/reviews (D-0018 positions; sh030 mid-kiss start; sh090 clean end frame). Flash 720p; prompt in prompts/."
 amount_usd: 3
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T12:18:04Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh050 \"She stands, a little flirty: 'Don't get scared'\" (spec v2): up to 3 take(s), at most $3.00"
 subject:

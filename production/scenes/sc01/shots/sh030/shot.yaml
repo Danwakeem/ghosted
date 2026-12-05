@@ -60,8 +60,8 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0056
   approved_take: null
   blocked_reason: null
   revision_note: "Reviews t002-r1 and t004: the kiss break doesn't read from an already-apart first frame; redraw the first frame mid-kiss"
@@ -96,3 +96,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0056
+    - at: 2026-12-05T12:17:50Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0056 approved

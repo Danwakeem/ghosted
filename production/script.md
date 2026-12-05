@@ -46,18 +46,19 @@ The failed dates speed up from a full scene to a montage to a time-lapse, then t
 
 | Scene | Target (sec) | What it does |
 |---|---|---|
-| 1. The first date | 71 | Sets the rules; she throws Greg in the closet |
+| 1. The first date | 73 | Sets the rules; she throws Greg in the closet |
 | 2. The morning after | 25 | Date 1 dumps her, and she doesn't care |
 | 3. Date #2 tries to stick it out | 55 | Possessed on the toilet, exorcised by Reverend Miles |
 | 4. The revolving door | 25 | Exterior time-lapse: three dates run out screaming |
 | 5. The twist | 59 | She meets a date with his own demon, and the demons lose |
 | 6. Final beat | 27 | They let the demons stay |
-| **Total** | **262 (about 4:22)** | Inside the 3 to 5 minute target |
+| **Total** | **264 (about 4:24)** | Inside the 3 to 5 minute target |
 
 The total was 252 s (4:12) before D-0012. Splitting the crowded shots 1.5, 1.15, 3.13 and 3.14 added
-8 s, and the 5.6 phone insert added 2 s. The owner judges the pacing in the animatic.
+8 s, and the 5.6 phone insert added 2 s. The new 1.17b, Date 1 jumping up (D-0019), added 2 s. The
+owner judges the pacing in the animatic.
 
-## sc01: The first date (71 sec)
+## sc01: The first date (73 sec)
 
 She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Kathy arrives in her arrival outfit (mildly sexy, PG) and comes out of the bathroom in the red slip dress in 1.13.
 
@@ -82,7 +83,8 @@ She warns him, his fear feeds the demon, and she deals with Greg like a pest. Da
 | 1.15b | WS | She drags him toward the closet. Greg flails and shrinks. | Squeaky demon whine | 3 |
 | 1.16 | MS, closet | She shoves him in. "Just stay in this closet for *one* evening, Greg!" She slams the door. It rattles once, then goes still. | Line, slam, rattle | 4 |
 | 1.17 | CU, Date 1 | White as a sheet. "I had no idea you were serious." | Line | 3 |
-| 1.18 | MS, two-shot | "I told you. Come on, let's just ignore it." She tugs him back toward the couch by his collar. He glances at the closet and reluctantly goes along. | Line | 4 |
+| 1.17b | MS, couch | The closet rattles again. He leaps up off the couch in fright, the pillow flying, and lands on his feet beside the lamp. | Rattle, yelp, pillow thump | 2 |
+| 1.18 | MS, two-shot | "I told you. Come on, let's just ignore it." He's standing; she catches him by his collar and tugs him back toward the couch. He glances at the closet and reluctantly goes along. | Line | 4 |
 | 1.19 | WS, locked off (same as 1.1), time-lapse | Night to day in fast motion. Lights out, the closet door rattling in bursts. Kathy sleeps peacefully in bed while Date 1 sits bolt upright on the couch all night. Shadows sweep across the room as the sun comes up. | Sped-up rattles, birdsong at the end | 6 |
 
 ## sc02: The morning after (25 sec)

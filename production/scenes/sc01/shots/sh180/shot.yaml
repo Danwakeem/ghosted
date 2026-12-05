@@ -42,7 +42,9 @@ spec:
       path: scenes/sc01/shots/sh180/keyframes/first-frame-v1.png
       sha256: f0e4f310ca18f87ff2c553c2aaaa2e45a41f0520b9711333a26efaf07f81c26f
   references: []
-  continuity: [Closet shut and still (from sc01-sh160).]
+  continuity:
+    - Closet shut and still (from sc01-sh160).
+    - "Date 1 is standing: he jumped up off the couch in fright in sc01-sh175 (1.17b, D-0019) and starts here where that shot ends, just right of the floor lamp in front of the front door, hunched, hands empty, looking screen right toward the closet. The cream pillow is back on the couch."
   acceptance:
     - id: AC1
       criterion: Kathy holds Date 1's shirt collar and pulls him.

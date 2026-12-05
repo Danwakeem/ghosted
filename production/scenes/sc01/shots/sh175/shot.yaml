@@ -1,0 +1,71 @@
+schema: animation-studio/shot@1
+id: sc01-sh175
+scene: sc01
+spec_version: 1
+spec:
+  title: "Date 1 leaps up in fright"
+  purpose: "One more rattle from the closet breaks him: Date 1 jumps up off the couch, so he is standing when Kathy catches his collar in 1.18 (D-0019). (script shot 1.17b)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: date-1, version: 1}
+  environment: {asset: apartment, version: 2}
+  props: []
+  actions:
+    - order: 1
+      who: "date-1"
+      action: "Date 1 sits frozen and pale at the couch's lamp end (center-right), clutching the cream pillow; the closet rattles off screen and he flinches."
+      start_s: 0
+      end_s: 1
+    - order: 2
+      who: "date-1"
+      action: "He leaps up off the couch in fright, arms flung up; the pillow flies out of his hands."
+      start_s: 1
+      end_s: 2.5
+    - order: 3
+      who: "date-1"
+      action: "He lands on his feet beside the floor lamp, just right of it in front of the closed front door, hunched and staring screen right toward the closet; the pillow drops onto the couch seat."
+      start_s: 2.5
+      end_s: 4
+  camera:
+    framing: "MS, the couch setup at the lamp end: the couch's right end with the cream pillow at left, the lit floor lamp center, the closed front door at right; wide enough to hold him seated and then standing, head to knees"
+    angle: "eye level, straight-on"
+    movement: "locked off"
+  lighting: "SNAP-BACK / DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. No blue: Greg is shut in the closet and unseen."
+  keyframes: []
+  references: []
+  continuity:
+    - "Out of sc01-sh170 (1.17 close-up): same seated pose at the couch's lamp end (center-right, D-0018), same pale replacement-face tone, eyes wide, both hands on the cream pillow."
+    - "Position (D-0018 as amended by D-0019): seated center-right through 1.17, standing from this shot on."
+    - "End pose matches sc01-sh180's first frame (keyframes/first-frame-v1.png): Date 1 standing just right of the floor lamp, in front of the closed front door (hinged on the right, D-0015), hunched, hands empty, looking screen right toward the closet. Kathy is not in this frame; she enters 1.18 already at his left."
+    - "The pillow ends on the couch seat (1.18's first frame shows the cream pillow on the couch)."
+    - "The closet is off screen at right; only its rattle is heard (the eyeline screen right sells it)."
+    - "Placement after 1.17 is the director's (D-0019); the owner may move the shot to the slam in 1.16."
+  acceptance:
+    - id: AC1
+      criterion: "At the start Date 1 sits at the right (lamp) end of the mustard couch, pale, clutching the cream pillow."
+    - id: AC2
+      criterion: "He jumps up off the couch; the pillow leaves his hands in mid-air."
+    - id: AC3
+      criterion: "In the last frame he stands just right of the floor lamp in front of the closed front door, hunched, hands empty, looking screen right, matching sc01-sh180's first frame."
+    - id: AC4
+      criterion: "The pillow is on the couch seat (or at rest, not in the air) in the last frame."
+    - id: AC5
+      criterion: "Warm lamp light throughout; no blue light and no Greg in frame; the camera does not move."
+  strategy:
+    capability: first-last-frame
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009); no dialogue. FIRST + LAST FRAME: the start pose continues 1.17 seated, and the end pose must land exactly on 1.18's first frame (D-0016: Seedance lands very close to the last frame, so it must show the exact standing instant; avoid hold instructions, make holds in the edit). Cinematographer makes both frames from the couch setup and sh180's first frame. Capability is a first guess; the animator decides."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Closet rattle (off screen, at the start); a high yelp from Date 1 as he jumps; the soft thump of the pillow landing.
+    COVERAGE (agreed, D-0012 item 13): about 2 s on screen: generate 4 s (Seedance's minimum) and trim to about 2 s in the edit (the jump and the landing), about $0.32 extra per attempt on seedance-2.5-flash.
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []

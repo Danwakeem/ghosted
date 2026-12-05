@@ -71,8 +71,8 @@ spec:
     max_attempts: 3
     budget_usd: 3
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0058
   approved_take: null
   blocked_reason: null
   revision_note: "D-0018: Kathy rises from the left end (under him); Date 1 ends center-right"
@@ -112,3 +112,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0058
+    - at: 2026-12-05T12:18:14Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0058 approved
