@@ -6,9 +6,9 @@ target:
   shot: sc01-sh180
   dir: scenes/sc01/shots/sh180
 attempt: 1
-status: completed
+status: approved
 created_at: 2026-12-05T20:06:37Z
-updated_at: 2026-12-05T20:07:54Z
+updated_at: 2026-12-05T23:15:35Z
 spec_version: 4
 spec_sha256: a0803771017135c098ebb80a795357ad7e35cb3f0d5c48be8de802723f68fd98
 spec_approval: R-0097
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: approved
+  by: Dan Jarvis
+  at: 2026-12-05T23:15:35Z
+  reason: null
+  approval: R-0100

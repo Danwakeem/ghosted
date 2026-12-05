@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0098
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T20:08:56Z
 reason: "1.5a: the double pupil you spotted was in our end frame and Seedance copied it; the frame is fixed now (one pupil per eye). Same prompt. The cap includes $3.05 already spent."
 amount_usd: 5
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T21:29:30Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh050 \"She stands, a little flirty: 'Don't get scared'\" (spec v5): up to 2 take(s), at most $5.00"
 subject:

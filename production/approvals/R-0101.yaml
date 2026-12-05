@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0101
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T20:33:15Z
 reason: "1.15b: you caught that our end frame gave Kathy three arms, and every take copied it. The frame is redrawn and checked: two arms, the right arm from her shoulder pinching Greg's ear, the left hand on her hip. Prompt prompts/t005.md. The cap includes $3.05 already spent."
 amount_usd: 5
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T23:15:43Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh155 \"She drags Greg, flailing, to the closet\" (spec v4): up to 2 take(s), at most $5.00"
 subject:
