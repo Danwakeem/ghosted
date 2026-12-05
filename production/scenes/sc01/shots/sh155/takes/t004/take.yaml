@@ -6,9 +6,9 @@ target:
   shot: sc01-sh155
   dir: scenes/sc01/shots/sh155
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T13:50:40Z
-updated_at: 2026-12-05T13:52:03Z
+updated_at: 2026-12-05T14:32:01Z
 spec_version: 2
 spec_sha256: 50d2adcd3621142a6d5f6bab1ff00f1cd5491e3cdecff99432ce04b56f353137
 spec_approval: R-0083
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T14:32:01Z
+  reason: "Review: Greg sweeps over her head and the pinch ends on a hair tendril; the end frame has the same error"
+  approval: null

@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t005
+target:
+  kind: shot
+  shot: sc01-sh155
+  dir: scenes/sc01/shots/sh155
+attempt: 2
+status: dry-run
+created_at: 2026-12-05T14:27:31Z
+updated_at: 2026-12-05T14:27:31Z
+spec_version: 2
+spec_sha256: 50d2adcd3621142a6d5f6bab1ff00f1cd5491e3cdecff99432ce04b56f353137
+spec_approval: R-0083
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman, pinching the black shadow creature by its single pointed ear with her raised right hand, drags it away from the couch toward screen right, walking briskly past the front door, and stops at the closed louvered closet doors, ending exactly as in the final image. She keeps the SAME right hand pinching the SAME pointed ear the whole time: she never lets go, never switches hands, never grabs its hair or a tendril. The creature starts shrinking from the very first frame and shrinks steadily and evenly the whole way to the closet, a little smaller in every frame: it never grows, never swells, never rises up the wall or over her head. By about 3 seconds it stands beside her about her height, an upright, slouched, sulking figure on its feet, head drooping toward the pinch, red eyes dim, its arms flailing weakly; it never melts, pools or spreads into a puddle. Her face stays deadpan, no smile, eyes open with at most a slow, deadpan blink. The closet stays closed. The man stays frozen on the couch. The couch, lamp, coffee table, kitchen table, chairs, front door, closet doors and sticky notes all stay perfectly still. DEADPAN light: warm, even lamp light; the creature keeps its own cold blue glow, never warm. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh155/keyframes/first-frame-v1.png
+      sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
+    - role: last_frame
+      path: scenes/sc01/shots/sh155/keyframes/last-frame-v2.png
+      sha256: 328ba0e5c0541e19d7fcca00e80e60da204c8b8c3f7abc96002b6793c23798cb
+idempotency_key: 9a5427c235f5a7d3073b82c794c7075b1b227c63a815d85f5b2715a5940587fb
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"
