@@ -11,13 +11,15 @@ output:
   pix_fmt: yuv420p
   audio_codec: aac
   audio_rate: 48000
-# SCENE 1 DRAFT CUT (picture only), editor, 2026-12-05. Script order sc01 1.1-1.19; all hard cuts.
+# SCENE 1 ROUGH CUT (picture only), editor, 2026-12-05. Script order sc01 1.1-1.19; all hard cuts.
+# Contains UNAPPROVED and REJECTED takes as tagged file clips (see notes): DRAFT only.
 # Frame-exact trims: 24 fps, source frames from 0, out exclusive. in_s sits just under the
 # frame time so the accurate seek keeps that frame; out_s = in_s + the clip length rounded down
 # to the millisecond, because the renderer rounds clip lengths to ms.
 # Shots with an approved take use it via `shot:` (approval-checked at render). The schema has no
-# speed change, so retimed or spliced shots (1.5b, 1.6, 1.15a) and the PLACEHOLDER stills are
-# conformed files built by edits/conform/sc01/conform.sh and pinned here by sha256.
+# speed change, so retimed or spliced shots (1.5b, 1.6, 1.15a) are conformed files built by
+# edits/conform/sc01/conform.sh, and the unapproved rough clips (with their corner tag) are built
+# by edits/conform/sc01/rough.sh; all pinned here by sha256.
 video:
   # 1.1 sc01-sh010
   - shot: sc01-sh010
@@ -44,11 +46,11 @@ video:
     out_s: 2.3332
     note: "Review t002-r1: source frames 8-55 incl., 48 frames (2 s). Guide audio muted. Review escalated the cut out to sh050 (couple's positions swap); judge it here."
   # 1.5a sc01-sh050
-  - path: edits/conform/sc01/sh050-placeholder.mp4
-    sha256: 87861fa569f9a1d32361bd11e6c3574f1f0b65f598cf0301b63af838c92c59df
+  - path: edits/conform/sc01/sh050-t006-rough.mp4
+    sha256: 50e7164382f67f4cdf4a79149b7eca99225c26ed64db3161611b3c387ebb58f9
     in_s: 0
     out_s: 3
-    note: "PLACEHOLDER: no approved take (revision, spec v3). First keyframe first-frame-v3.png held 3 s (script)."
+    note: "ROUGH, NOT FINAL: rejected take t006 (eyes close during the rise; superseded by spec v3). No review; source frames 0-71 (0-3 s: rise, then the look back). Corner tag. Built by conform/sc01/rough.sh."
   # 1.5b sc01-sh055
   - path: edits/conform/sc01/sh055-t004-retime.mp4
     sha256: 2139d17bc965cd06999cf2f0d05589f5bda9cbc4fe01d55e0d9d5384f630ba3d
@@ -74,11 +76,11 @@ video:
     out_s: 2.1249
     note: "Review t002-r1 splice, part 2: source frames 39-50 (12 frames); drops the n36-38 fade frames. 48 frames (2 s) in total."
   # 1.8 sc01-sh080
-  - path: edits/conform/sc01/sh080-placeholder.mp4
-    sha256: c116ae3321bc294fb4ba49ae146d76cf91576f9700e2dba58d5b38f089913cd8
+  - path: edits/conform/sc01/sh080-t006-rough.mp4
+    sha256: c97661620ce59bdb34488f2e9222f2a6b39efcbc22079c58293444ae9234cafd
     in_s: 0
     out_s: 4
-    note: "PLACEHOLDER: no approved take (generating). First keyframe first-frame-v2.png held 4 s (script)."
+    note: "ROUGH, NOT FINAL: unapproved take t006 (review t006-r1: approve, pending owner). Source [0,4) s, frames 0-95. Corner tag. Built by conform/sc01/rough.sh."
   # 1.9 sc01-sh090
   - shot: sc01-sh090
     take: approved   # t004
@@ -104,17 +106,17 @@ video:
     out_s: 4.0416
     note: "Review t002-r1 tail trim: source frames 25-96, 72 frames (3 s); the tail matches sh130's doorway."
   # 1.13 sc01-sh130
-  - path: edits/conform/sc01/sh130-placeholder.mp4
-    sha256: 320ee508c888b02f3a3ca73436aa4dbc1beabc3862a490ab69044bb802d4edc6
+  - path: edits/conform/sc01/sh130-t006-rough.mp4
+    sha256: 269b61d4fcc6a9f3f4cc1c2144a38b056b75cb10a430f1bab9528f859d7d9f0c
     in_s: 0
     out_s: 3
-    note: "PLACEHOLDER: no approved take (revision). First keyframe first-frame-v1.png held 3 s (script)."
+    note: "ROUGH, NOT FINAL: unapproved take t006 (review t006-r1: revise, door wobble). Source [0,3) s, frames 0-71. Corner tag. Built by conform/sc01/rough.sh."
   # 1.14 sc01-sh140
-  - path: edits/conform/sc01/sh140-placeholder.mp4
-    sha256: c14c1859ec0c37c19a646c503f2d325943c26fbc60dc85b37c4969e84352109e
+  - path: edits/conform/sc01/sh140-t004-rough.mp4
+    sha256: 732564865acb45b4a417c8071b90a6433dd445377115ad5168aed2d8b0adfd33
     in_s: 0
-    out_s: 2
-    note: "PLACEHOLDER: no approved take (in review). First keyframe first-frame-v1.png held 2 s (script)."
+    out_s: 2.75
+    note: "ROUGH, NOT FINAL: unapproved take t004 (lip-sync base; review t004-r1: revise). Source [0,2.75) s, frames 0-65: 0.75 s over the script's 2 s. Corner tag. Built by conform/sc01/rough.sh."
   # 1.15a sc01-sh150
   - path: edits/conform/sc01/sh150-t002-retime.mp4
     sha256: 6326ae8ff0dd9d3a452d141cba14a2bf5a74c89a55efc2f32f1a406e19321ea0
@@ -122,17 +124,17 @@ video:
     out_s: 3
     note: "CONFORMED from approved t002 (review t002-r1): the whole take, 97 frames retimed to 72 (4.042 s to 3 s, ~1.35x) by frame drops. Built by conform/sc01/conform.sh."
   # 1.15b sc01-sh155
-  - path: edits/conform/sc01/sh155-placeholder.mp4
-    sha256: db1b484716de06dce0dc9eee5e3c90decd39ee019e27c1c7ee36ce0c260f7c18
+  - path: edits/conform/sc01/sh155-t006-rough.mp4
+    sha256: 8c170bb9e5e887476bfbfd0c2c776c1e5ec32715484a837950c7d7d66c4472cd
     in_s: 0
     out_s: 3
-    note: "PLACEHOLDER: no approved take (spec awaiting approval). First keyframe first-frame-v1.png held 3 s (script)."
+    note: "ROUGH, NOT FINAL: rejected take t006 (review t006-r1: revise). Review's fallback trim [0,3) s, frames 0-71. Corner tag. Built by conform/sc01/rough.sh."
   # 1.16 sc01-sh160
-  - path: edits/conform/sc01/sh160-placeholder.mp4
-    sha256: 14228c595a2e9d04192871ee8ce9596ddc0ce8223b4dd709dffd7ca9c82d19b2
+  - path: edits/conform/sc01/sh160-t004-rough.mp4
+    sha256: 9d95d87a36a8ca3d273937d201326ed79e4bec3a8c17a6e27deb8d6777f109eb
     in_s: 0
     out_s: 4
-    note: "PLACEHOLDER: no approved take (in review). First keyframe first-frame-v1.png held 4 s (script)."
+    note: "ROUGH, NOT FINAL: unapproved take t004 (lip-sync base; review t004-r1: revise). Source [0,4) s, frames 0-95. Corner tag. Built by conform/sc01/rough.sh."
   # 1.17 sc01-sh170
   - shot: sc01-sh170
     take: approved   # t002
@@ -140,17 +142,17 @@ video:
     out_s: 3.0
     note: "Review t002-r1: source 0.00-3.00 s, frames 0-71 (3 s). Guide audio muted."
   # 1.17b sc01-sh175
-  - path: edits/conform/sc01/sh175-placeholder.mp4
-    sha256: 6fa07167a350edf614f8139e6ee507f53ad95622fdff77986a8a8fa2a44789c1
+  - path: edits/conform/sc01/sh175-t002-rough.mp4
+    sha256: 8e3a1369e495e8b1a4375e20c79b9d7134781c8294fba5efde05a87a02cb9b10
     in_s: 0
     out_s: 2
-    note: "PLACEHOLDER: no approved take (revision, not generated). First keyframe first-frame-v1.png held 2 s (script, D-0019)."
+    note: "ROUGH, NOT FINAL: unapproved take t002 (review t002-r1: escalate). Source [1,3) s, frames 24-71. Corner tag. Built by conform/sc01/rough.sh."
   # 1.18 sc01-sh180
-  - path: edits/conform/sc01/sh180-placeholder.mp4
-    sha256: 77f4dee8f585e99ba46ede5d566e06b5b00039567d4a8d153b2fec21be43cf3a
+  - path: edits/conform/sc01/sh180-t006-rough.mp4
+    sha256: ceac1ebf373ef66820870b6e892129f3bbcf2960d570d7ded5457a30c8ae2e04
     in_s: 0
     out_s: 4
-    note: "PLACEHOLDER: no approved take (revision, spec v2). First keyframe first-frame-v2.png held 4 s (script)."
+    note: "ROUGH, NOT FINAL: unapproved take t006 (review t006-r1: revise). Source [0,4) s, frames 0-95. Corner tag. Built by conform/sc01/rough.sh."
   # 1.19 sc01-sh190
   - shot: sc01-sh190
     take: approved   # t002
@@ -160,14 +162,18 @@ video:
 audio: []
 subtitles: null
 notes: |-
-  Scene 1 draft cut, editor, 2026-12-05: 1689 frames = 70.375 s (script target 73 s; 1.1-1.2
-  run 6.375 s at the owner's cut, D-0016, against 9 s in the script). Picture only: guide audio
-  on 1.3, 1.4 and 1.17 is muted (use_clip_audio off; D-0017, D-0020); no music or effects yet.
-  PLACEHOLDERS (no approved take; spec first keyframe held for the script time, red banner):
-  1.5a sh050, 1.8 sh080, 1.13 sh130, 1.14 sh140, 1.15b sh155, 1.16 sh160, 1.17b sh175, 1.18 sh180.
+  Scene 1 ROUGH CUT, editor, 2026-12-05 (export main-DRAFT-v3; v2 had still placeholders):
+  1707 frames = 71.125 s (script target 73 s; 1.1-1.2 run 6.375 s at the owner's cut, D-0016,
+  against 9 s in the script; 1.14 runs 2.75 s against 2 s). Picture only: guide audio on 1.3,
+  1.4 and 1.17 is muted (use_clip_audio off; D-0017, D-0020); no music or effects yet.
+  ROUGH, NOT FINAL (owner asked to see every clip so far; each has a small corner tag; built by
+  edits/conform/sc01/rough.sh from the named take, sha256 checked against take.yaml):
+  1.5a sh050 t006 (REJECTED), 1.8 sh080 t006, 1.13 sh130 t006, 1.14 sh140 t004, 1.15b sh155
+  t006 (REJECTED), 1.16 sh160 t004, 1.17b sh175 t002, 1.18 sh180 t006. As file clips they bypass
+  the render's approval check, so this timeline is not lockable until each goes back to
+  `shot: ... take: approved`. The still placeholders (conform.sh) stay on disk, unused.
   CONFORMED (retime/splice of approved takes): 1.5b sh055 t004, 1.6 sh060 t006, 1.15a sh150 t002.
   The 1.7 sh070 three-frame cut-out is two clips of the same approved take.
-  Not a lockable cut while placeholders remain.
 
   SOUND PLAN for 1.1-1.2 (from the shots' editor sound notes; nothing sourced yet, every file gets its
   source and license in its audio entry's note):
