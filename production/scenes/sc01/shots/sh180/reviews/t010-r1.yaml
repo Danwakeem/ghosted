@@ -12,45 +12,75 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T20:08:42Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review of the studio 4 fps overview and FFmpeg consecutive 24 fps crops f0–96 for faces and collar; full frame strip through the sit. Zero-based frames, row-major sheets, time = frame/24."
+  - "Take record and ffprobe agree: 1280×720, 24 fps, 97 frames, 4.042 s, silent. Assessed [0,4) s (f0–95). Compared pinned v4 keys, sh175 and sh190 approved t002 and their boundary keys, Kathy red-look v1, Date 1 v1 and apartment night v2."
+evidence:
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/contact-sheet.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/grip-f000.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/collar-faces-early-01.png
+    note: "f0–19."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/collar-faces-early-02.png
+    note: "f20–39."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/tug-faces-01.png
+    note: "f40–59."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/tug-faces-02.png
+    note: "f60–79."
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/kathy-native-f048-065.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/date-native-f053-079.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/seated-faces-f080-096.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/seat-native-f044-063.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/source-boundaries.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/sh175-t002-end.png
+  - path: scenes/sc01/shots/sh180/reviews/evidence/t010/sh190-t002-start.png
 criteria:
   - id: AC1
     criterion: Kathy holds Date 1's shirt collar and pulls him.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "At f0 her curled right fingers visibly hook bunched green collar fabric at the shoulder, below and clear of the jaw. The grip stays with the collar into the f37–52 pull and lowers toward the pillow after he sits."
   - id: AC2
     criterion: Date 1 turns his head toward the closet once.
     result: uncertain
-    evidence: ""
+    evidence: "He starts turned screen right. The small right/up shifts on the way down (e.g. f45–53) do not read distinctly past Kathy toward the closet. After the landing his clear look-away is screen left (f63–71), then he turns up toward Kathy (f78 onward). No unambiguous single closet look established."
   - id: AC3
     criterion: Both move toward the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Both travel screen left toward the couch, then he drops onto the right seat just left of the cream pillow at f53–54 while she remains standing. Both stay in view head to shoes."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Kathy's red slip, hoops and sculpted waves and Date 1's swept hair, green shirt and tan pants match their v1 assets. Kathy departs from the acting reference, not the costume/model."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Collar-to-seat action works; the requested glance is not established and Kathy mimes broad speech instead of keeping a deadpan lip-sync plate."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte clay texture and warm lamp/city-dot lighting match the warm couch setup."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked straight-on full-figure two-shot, couch left/center, lamp right of center and front door edge at frame right."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Couch, lamp, throw and cream pillow persist; no visible discontinuity in the exposed set. Closet is outside the crop."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Tug in earnest around f37–39 (1.54–1.63 s); lands f53–54 (2.21–2.25 s). Later than the requested within-one-second sit in the generation brief, but within the versioned contract's 1.5–4 s action window. A 4 s trim keeps the full sit and hold."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: pass
+    note: "Opening matches sh175 t002's hunched stance just left of the lamp and set framing, with Kathy now at his side. f95 matches the seated target key; sh190 t002 deliberately jumps ahead to the room-wide night setup with him still seated and Kathy in bed."
+findings:
+  - severity: blocking
+    at_s: 0.625
+    description: "D-0020/D-0022 breach: mouth rounds open at f15–21, then opens with raised corners and visible upper teeth at f22–24; her eyes are fully shut around f17–24 and only easing open at f25–26. A single slow blink alone would pass; the combined toothy speaking expression does not."
+  - severity: blocking
+    at_s: 2.0
+    description: "Wide mouth and visible upper teeth recur during the moving tug and landing (multiple frames f39–63, notably f48–51 and f56–61). At f48–54 Kathy's eyes are half-lidded, not shut. The fully shut eyes at f56–61 belong to Date 1. A 4 s trim or simple still overlay will not remove the expressive mouth motion during the indispensable moving beat."
+  - severity: major
+    at_s: 2.625
+    description: "Most readable look away after the sit points screen left, opposite the offscreen closet. The earlier rightward shifts are too close to his existing eyeline toward Kathy to count confidently."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-capable review model or full-speed cut available. Offscreen closet target cannot be verified directly; grip is judged by visible finger/fabric overlap, not force or hidden fingertips."
+  - "Silent source; sync and whether a later lip-sync pass could also repair the large expressions were not verified. No demonstrated no-cost splice or patch preserves both the pull and the facial rule."
+confidence: high
+recommendation: revise
+summary: "Keep the v4 opening collar grip and seated end position. Revise Kathy's performance to a relaxed closed mouth with no teeth through the pull, and stage one clean turn past her toward screen right before he settles and looks up at her. If the eventual conform uses this take, the 4.000 s window is f0–95 inclusive; the trim alone does not cure the blockers."

@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0100
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T20:12:11Z
+reason: "Kathy grabs his collar and pulls him down onto the couch. Good take, except her mouth opens wide and shows teeth during the tug. That mouth gets redrawn anyway when we lip-sync your voice (same as 1.14 and 1.16, which you kept as lip-sync bases). Approve = keep it as the lip-sync base."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh180 take t010 (continuity: revise, confidence high)"
+subject:
+  shot: sc01-sh180
+  take: t010
+  spec_version: 4
+  spec_sha256: a0803771017135c098ebb80a795357ad7e35cb3f0d5c48be8de802723f68fd98
+  media:
+    - path: scenes/sc01/shots/sh180/takes/t010/output-1.mp4
+      sha256: c32afc2e602fd5a518d17ff6ad9e26161f08a1b98531c6d65d90a13880ea7400
+  review: scenes/sc01/shots/sh180/reviews/t010-r1.yaml
+  recommendation: revise
+  blocking_findings: 2

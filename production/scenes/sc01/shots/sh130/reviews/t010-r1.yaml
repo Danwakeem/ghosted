@@ -12,49 +12,70 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T20:08:41Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review of the studio 4 fps overview, every native 24 fps frame f0–30 in fixed door crops, and native face crops f18–71. Zero-based frame numbers, row-major sheets; time = frame/24."
+  - "FFmpeg luma edge measurements checked against the visible door contour and stationary jamb; ffprobe and take record agree: 1280×720, 24 fps, 97 frames, 4.042 s, silent."
+  - "Compared pinned keys, approved sh120 t002 end, sh140 key and provisional t004 opening, Kathy red-look v1 and apartment scare v2."
+evidence:
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/contact-sheet.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/door-bottom-f000-030.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/door-free-edge-f000-030.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/door-profile-reference.png
+    note: "f0, 18, 19, 21, 23, 26, 30, 33, 40, 71."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/door-floor-f018-069-step3.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/face-native-01.png
+    note: "f18–47."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/face-native-02.png
+    note: "f48–71."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/source-boundaries.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/sh120-t002-end.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t010/sh140-t004-provisional-start.png
 criteria:
   - id: AC1
     criterion: Kathy wears the red slip dress with thin straps and small gold hoops, hair down.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f21 and f37–71 show thin red straps, fitted red slip, gold hoops and loose dark waves."
   - id: AC2
     criterion: She steps out of the bathroom doorway and stops.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Empty at f0; she crosses the threshold at f18–30, brings her feet together around f36–40, then holds."
   - id: AC3
     criterion: Her face stays still with half-lowered eyelids.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Half-lowered lids and a closed, level mouth on the step and through the f40–71 hold; no grimace, teeth or prolonged eye closure."
   - id: AC4
     criterion: She looks toward screen left.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Her eyes are initially angled screen right as she emerges (clearly visible f18–31); they turn screen left at about f33–36 and hold through f71. This meets the contract's ordered post-step look, not the prompt's stronger no-right-look direction."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Rose cheeks, sculpted waves and costume match the Kathy red-look v1 sheet."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Clear entrance, stop and leftward deadpan look in order."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Cold kitchenette and hard shadows with a localized warm bathroom pool and rim agree with the scare setup."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Jamb, counter, chair and fridge confirm fixed straight-on framing across the door jump."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Unpatched door fails: lower free edge jumps left before Kathy's legs cover the area, and the upper exposed edge nudges a few pixels. Patch required."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "The left look is established around 1.5 s; the [0,3) s cut keeps the complete reveal and hold."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: pass
+    note: "f0 matches sh120 t002's empty ajar doorway. The ending pose and sh140's warm close-up support the intended snap cut; final outgoing media is not approved."
+findings:
+  - severity: major
+    at_s: 0.792
+    description: "Door is steady through f18. At y=590 its lower free edge moves from about x1042 (f18) to x1012 (f19–20) and x998 (f21–22), with the floor corner rising and moving left. The upper visible sliver shifts about 5 px. The lower corner still reads too far left on f23–30 wherever her legs leave it clear; afterward the silhouette and gaps complicate the read. This is not just occlusion."
+limitations:
+  - "Frame-based review, no video-capable review model available and no full-speed playback. Offscreen Greg is inferred from screen direction; small set text was not reviewed."
+  - "Door-edge coordinates are approximate measurements where exposed. Patch is specified, not applied or verified; inspect the matte and shadow seam at full size in the edit. Outgoing sh140 t004 is provisional only."
+confidence: high
+recommendation: approve
+summary: "Approve with edit fix (D-0023), not as-is. Keep source f0–71 inclusive ([0,3.000) s) and leave f0–18 untouched. On f19–71 use source f0 as a static door plate inside native x856–1055, y0–651 inclusive (top-left origin). Mask to the f0 panel, free edge and knob plus a narrow strip below the bottom edge to restore the corner/contact seam; feather only the background seam 2–3 px. Roto Kathy in front of the patch, including hair, dress, legs and shoes, and preserve her live cast shadow on the floor. Keep the patch active on exposed slivers and through gaps between the legs to the cut; do not paste the entire rectangle over her or cut the plate off when she first overlaps it."

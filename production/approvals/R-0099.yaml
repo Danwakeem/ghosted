@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0099
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T20:12:10Z
+reason: "Kathy steps out and stares at Greg. Good take. The bottom of the bathroom door jumps a little at about 0.8 s; the editor hides it by freezing the door from the first frame (free). Approve = keep this take with that fix."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh130 take t010 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh130
+  take: t010
+  spec_version: 3
+  spec_sha256: 3d385ab6d422e56ec2c1b5510b5f214eb8582f6ff2450cf0ac937095a314d16b
+  media:
+    - path: scenes/sc01/shots/sh130/takes/t010/output-1.mp4
+      sha256: 82396e12a86750b96197e57d23977d7c749bb6b5ae67c3ca73f73b76cea2dd5a
+  review: scenes/sc01/shots/sh130/reviews/t010-r1.yaml
+  recommendation: approve
+  blocking_findings: 0

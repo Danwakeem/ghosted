@@ -74,7 +74,7 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: revision
+  status: in-review
   spec_approval: R-0093
   approved_take: null
   blocked_reason: null
@@ -160,3 +160,13 @@ state:
       to: revision
       by: agent
       note: "Owner approved t008 but noted 'Kathy has 3 arms'; one retake on the remaining attempt, t008 stays the fallback"
+    - at: 2026-12-05T20:08:57Z
+      from: revision
+      to: generating
+      by: studio
+      note: retake under the approved spec
+    - at: 2026-12-05T20:10:19Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t010 is ready for review
