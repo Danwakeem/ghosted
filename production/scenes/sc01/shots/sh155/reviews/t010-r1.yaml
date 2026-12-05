@@ -12,53 +12,84 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-05T20:11:38Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review: studio contact sheet at 4 fps, FFmpeg full-wide comparison poses, and consecutive native 24 fps arm/ear crops across all 97 source frames. Extra torso-height crops inspected through the turn, including every frame at 0.7–1.5 s (n17–36). Frames are zero-based; the requested [0,3) s edit contains n0–71."
+  - "Read spec v3 before the take record. FFprobe agrees with that record: 1280x720, 24 fps, 97 frames (4.042 s), silent. Compared t008 at matching native frames, v3's pinned first/last images, sh150's approved t002 tail, sh160's first keyframe and provisional t004 opening, the style guide, and canonical Kathy red v1, Greg scare/sulk v1, Date 1 v1, and apartment night v2."
+evidence:
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/contact-sheet.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/arm-torso-n9-20.png
+    note: "Consecutive native frames left to right then down, four columns. Shows the earlier repeat of the arm blend."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/arm-torso-n21-32.png
+    note: "Watch the screen-right edge of the dress for the thin hanging duplicate, particularly n24 and n27–32."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/arm-torso-n33-44.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/arms-ear-n36-47.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/arms-ear-n48-59.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/arms-ear-n60-71.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/t008-compare-n17-36.png
+    note: "Owner-approved fallback; the first conspicuous branch is at n24–25 in this sheet."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/t010-cut-poses.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/t008-cut-poses.png
+    note: "Both pose sheets show n0,18,24,30,36,42,48,54,60,66,71,96 in that order."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/splice-and-stop.png
+    note: "Same crop origin for n10,17,24,25,71,76,84,96; two columns."
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/sh150-approved-tail.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t010/sh160-t004-provisional-start.png
 criteria:
   - id: AC1
     criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "Target is the pointed side ear below the bun, not a hair tendril (n0, n36–71 and n96); no clear release at the ear. The arm connection is not continuous: n11–12 the reaching forearm separates from the morphing near upper arm while the opposite hand is still at her waist; n13–16 show a reaching arm, a new near-side hip arm and a separate far arm hanging beside the dress. The far-side remnant is visible again as a thin arm/hand edge at n24 and n27–32. The same anatomically continuous gripping arm cannot be traced through the turn."
   - id: AC2
     criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "From n0 to n71 Kathy leads right and Greg's head/torso consistently trail on her screen left, without crossing her or going over her. The broad airborne silhouette contracts and descends (n36–66); at n71 he is upright, a little taller at the bun but roughly her height, behind her by the entry. Kathy has planted in front of the closed louvers by n71; Greg is still settling his arms at the cut."
   - id: AC3
     criterion: Greg's limbs flail.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Raised claws sweep and fold downward at n24–38; alternating outward and downward swings continue through n40–71 as Greg is pulled along."
   - id: AC4
     criterion: "Room lit warm; Greg keeps his own blue light."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Amber practicals stay warm and even at n0, n36 and n71; Greg's blue rim persists from the large scare shape to the compact form. Initial blue spill at the window is local to Greg."
   - id: AC5
     criterion: Date 1 remains on the couch.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Date 1 remains seated at the lamp end hugging the pillow at n0, n24, n48 and n71; no change of seat or action."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Kathy's dark waves, gold hoops, red slip and pumps; Date 1's hair, green shirt and tan trousers; Greg's bun, pointed side ear, cold rim and red eyes all read against the canonical designs. Limb topology is a separate failure."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Trail, ear target, flail, shrink and destination work. The turn reproduces the extra-arm fault, earlier than t008 and with a residual far-side arm edge."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Matte clay and warm/cold palette hold. The arm blend breaks anatomy. One neutral slow blink at n6–14 is fine under D-0022; the second near n79–86 is outside the 3 s trim."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Straight-on locked wide; front door, closet, kitchen and set borders stay registered. No cut or push-in."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Closed closet, pillow and furniture persist. Minor couch-end lamp/edge drift and changing window pattern as Greg clears the corner; consistent with the known last-keyframe discrepancy, not a camera move."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "The 72-frame cut contains the walk and Kathy's stop. Greg arrives roughly her height by n71, but his arms and slouch finish settling after the cut (compare n71, n76 and n84); t008 lands that hold earlier."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: fail
+    note: "Opening matches the approved sh150 ear-grab composition. Internal arm continuity fails. Outgoing geography agrees with the sh160 first keyframe, but the provisional medium starts with the doors already open and Greg on the other side of Kathy; that cut skips the door opening and repositioning, rather than matching poses."
+findings:
+  - severity: blocking
+    at_s: 0.542
+    description: "Exactly-two-arms requirement fails. The fork starts around n11–12 (0.46–0.50 s); n13–16 (0.54–0.67 s) clearly show the raised gripping arm, a bent arm on the near hip and another arm dropping at screen right. Native n17–36 still contains arm-shaped remnants along the far dress edge (notably n24 and n27–32, about 1.00–1.33 s). t008's clearest fork is n24–25, so t010 changes the timing, not the underlying problem."
+  - severity: note
+    at_s: 2.958
+    description: "Keep the 0–3 s conform for a usable version. No verified D-0023 free fix for t010: a tail trim leaves the defect; a head trim sacrifices the matched grab and early action; an internal skip across the turn jumps Kathy's stance and the ear-grab staging and does not clear the later remnant. A still patch would cover moving character anatomy, not a static prop."
+  - severity: minor
+    at_s: 1.5
+    description: "Couch-end lamp/edge register shifts slightly; the window resolves to a darker city pattern as the blue spill clears. The main set holds and the minor drift does not justify a separate retake."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-analysis model or real-time playback available. Native stills show the visible silhouettes, not the exact finger mechanics, occluded shoulder attachments or grip pressure. Relative height is screen-space."
+  - "No audio/whine to assess. sh160 lacks an approved take; outgoing continuity is provisional. Splice assessed from frame comparisons only, not rendered."
+confidence: high
+recommendation: revise
+summary: "Do not replace the owner-approved t008 fallback with t010: the retake still sprouts an extra arm and settles Greg later. If revised, carry one continuous gripping arm through the turn, with just one free arm and no residual limb along the far dress edge; preserve the ear target, screen-left trail and closet stop within n0–71."

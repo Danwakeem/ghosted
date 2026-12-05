@@ -6,9 +6,9 @@ target:
   shot: sc01-sh155
   dir: scenes/sc01/shots/sh155
 attempt: 2
-status: completed
+status: rejected
 created_at: 2026-12-05T20:08:57Z
-updated_at: 2026-12-05T20:10:19Z
+updated_at: 2026-12-05T20:19:38Z
 spec_version: 3
 spec_sha256: 3b144e867305cb8336aa2af5232d050038ad4d50d6f634bf8ff963ed506cc3c2
 spec_approval: R-0093
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T20:19:38Z
+  reason: "Review t010-r1: three arms at frames 13-16; the edit fix leaves a ghost. The owner-approved t008 with a 3-frame hold is cleaner"
+  approval: null
