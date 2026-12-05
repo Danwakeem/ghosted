@@ -55,16 +55,16 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME, because her reveal pose and eyeline are the point. First: the same file as sc01-sh120's last frame (the door a third open, warm-lit bathroom, nobody yet). Last (end instant): Kathy one step out in front of the open door, standing still, red slip dress, gold hoops, hair down, dark low heels, body three-quarter to camera, head and eyes turned to screen LEFT toward the couch (storyboard fix: not at the camera), canonical deadpan, mouth closed; warm bathroom rim on her hair and shoulders, cold blue room light on her front. Composited onto the first frame through a difference mask so the room doesn't drift. COVERAGE: for the combined sh120+sh130 clip, use sc01-sh120's first frame and this last frame. Frames: codex-still job sc01-sh130-last-b3v1 (prompt keyframes/prompt-last-frame.md). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Generated separately from sc01-sh120 (see its notes); this first frame is sh120's last frame. Deadpan face, no surprise. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME, because her reveal pose and eyeline are the point. First: the same file as sc01-sh120's last frame (the door a third open, warm-lit bathroom, nobody yet). Last (end instant): Kathy one step out in front of the open door, standing still, red slip dress, gold hoops, hair down, dark low heels, body three-quarter to camera, head and eyes turned to screen LEFT toward the couch (storyboard fix: not at the camera), canonical deadpan, mouth closed; warm bathroom rim on her hair and shoulders, cold blue room light on her front. Composited onto the first frame through a difference mask so the room doesn't drift. COVERAGE: for the combined sh120+sh130 clip, use sc01-sh120's first frame and this last frame. Frames: codex-still job sc01-sh130-last-b3v1 (prompt keyframes/prompt-last-frame.md). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Generated separately from sc01-sh120 (see its notes); this first frame is sh120's last frame. Deadpan face, no surprise. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2. Animator, spec v2 (2026-12-05; same frames, new attempts): prompt prompts/t004.md, t003.md plus a stronger door: the bathroom door, including its BOTTOM edge, is fixed and does not move at all; only Kathy moves (t006 kept the eyeline and the knob; the door's bottom edge still moved). Run: --resolution 720p (4 s), silent. Per take $0.64; 2 x $0.64 = $1.28, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Silence.
     COVERAGE (agreed, D-0012 item 13): generated together with sc01-sh120 as one continuous clip (same setup, continuous action) and cut apart in the edit (3 s on screen); fallback only if the pair fails: generate 4 s and trim to 3 s, about $0.16 extra per attempt on seedance-2.5-flash.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh130-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
-    max_attempts: 3
+    max_attempts: 2
     budget_usd: 2
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -105,3 +105,8 @@ state:
       to: revision
       by: agent
       note: "spec v2: Owner chose new attempts: door edge still jumps at 0.9 s in t006"
+    - at: 2026-12-05T13:28:54Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0087
