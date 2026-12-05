@@ -5,7 +5,7 @@ spec_version: 1
 spec:
   title: "She pulls back: 'my apartment's haunted'"
   purpose: Kathy delivers the warning flatly, setting up the rule and her deadpan. (script shot 1.3)
-  duration_s: 3
+  duration_s: 4
   aspect_ratio: "16:9"
   characters:
     - asset: kathy-date1-arrival
@@ -48,16 +48,16 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line so the mouth forms it; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video). A last frame would fix the mouth shape and fight the lip motion; the beat (pull back, say the line) ends where it starts. First frame: centered CU, Kathy semi-reclined against the rust throw on the couch's left arm, head just pulled back from the kiss, looking up toward screen right at Date 1 (a soft sliver of his shoulder and hair at frame right), deadpan, half-lowered lids, mouth closed."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line so the mouth forms it; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video). A last frame would fix the mouth shape and fight the lip motion; the beat (pull back, say the line) ends where it starts. First frame: centered CU, Kathy semi-reclined against the rust throw on the couch's left arm, head just pulled back from the kiss, looking up toward screen right at Date 1 (a soft sliver of his shoulder and hair at frame right), deadpan, half-lowered lids, mouth closed. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4 --param generate_audio=true. Spec duration_s stays the screen time (3 s); the take is 4 s (model minimum 4) and the edit trims. Audio ON (D-0017, dialogue): --param generate_audio=true overrides the registry's fixed false; the voice is a guide track for mouth timing only and is muted in the edit. OpenRouter lists the same Flash price with or without audio (video_tokens = video_tokens_without_audio, checked 2026-12-04). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted."
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh030-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 2
 state:
-  status: storyboarded
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -68,3 +68,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T02:48:02Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0040

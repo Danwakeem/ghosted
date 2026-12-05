@@ -5,7 +5,7 @@ spec_version: 1
 spec:
   title: "She stands, a little flirty: 'Don't get scared'"
   purpose: Kathy leaves him alone with the warning, setting up the scare and her later entrance. (script shot 1.5a)
-  duration_s: 3
+  duration_s: 5
   aspect_ratio: "16:9"
   characters:
     - asset: kathy-date1-arrival
@@ -57,7 +57,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line; guide track only. Cinematographer: FIRST + LAST FRAME, because where she ends up matters (standing at the couch's right end, ready to exit screen right in sc01-sh055). First: Date 1 seated left-center, smiling up at her; Kathy at the couch's right end, mid-rise, looking back at him, mouth closed. Last (the end instant, D-0016): Kathy standing between the couch and the lamp, body three-quarter to screen right, hand on hip, looking back down at him, half-smile, mouth closed; Date 1 identical. Both frames are composites onto the empty couch plate (inbox/sc01-plate-couch-warm), and the last frame changes only Kathy. If the lips fight the fixed last frame, fall back to first-frame-only."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line; guide track only. Cinematographer: FIRST + LAST FRAME, because where she ends up matters (standing at the couch's right end, ready to exit screen right in sc01-sh055). First: Date 1 seated left-center, smiling up at her; Kathy at the couch's right end, mid-rise, looking back at him, mouth closed. Last (the end instant, D-0016): Kathy standing between the couch and the lamp, body three-quarter to screen right, hand on hip, looking back down at him, half-smile, mouth closed; Date 1 identical. Both frames are composites onto the empty couch plate (inbox/sc01-plate-couch-warm), and the last frame changes only Kathy. If the lips fight the fixed last frame, fall back to first-frame-only. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 5 --param generate_audio=true. Spec duration_s stays the screen time (3 s); the take is 5 s (model minimum 4) and the edit trims. 5 s, not 4: she rises and speaks two sentences and her mouth must be closed at the end frame; Seedance rushes crowded timing (D-0016). Audio ON (D-0017, dialogue): --param generate_audio=true overrides the registry's fixed false; the voice is a guide track for mouth timing only and is muted in the edit. OpenRouter lists the same Flash price with or without audio (video_tokens = video_tokens_without_audio, checked 2026-12-04). Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (a little flirty): "Gonna slip into something. Don't get scared of anything."
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
@@ -65,9 +65,9 @@ spec:
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh050-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 3
 state:
-  status: storyboarded
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -78,3 +78,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T02:48:02Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0042

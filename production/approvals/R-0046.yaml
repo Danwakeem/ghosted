@@ -1,0 +1,88 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0046
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T02:48:04Z
+reason: "Batch 2 (D-0017): Flash, 720p; the generated clip is trimmed to script screen time in the edit. "
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh080 \"Greg rises on the wall behind him\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh080
+  spec_version: 1
+  spec_sha256: 2091e17d31c2551ad53acf4ae7e06e4dc9563a4bd6564f2152223d82d4891324
+  max_attempts: 3
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: Greg rises on the wall behind him
+    purpose: Reveal Greg, the demon, looming while Date 1 is still unaware. (script shot 1.8)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+      - asset: greg
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: greg
+        action: A black shadow rises on the wall behind the couch, too tall and shifting shape.
+        start_s: 0
+        end_s: 3
+      - order: 2
+        who: greg
+        action: Two red eyes open in it.
+        start_s: 3
+        end_s: 4
+      - order: 3
+        who: date-1
+        action: Date 1, on the couch, does not notice.
+        start_s: 0
+        end_s: 4
+    camera:
+      framing: "MS couch setup (the sc01-sh020 framing: couch, window, lamp, front-door edge), so Greg towers past the top of the frame. The scare canonical wide carries later dressing (an open drawer, cereal, the bathroom door open), so it doesn't fit 1.8."
+      angle: eye level, straight-on (the couch setup)
+      movement: locked off
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh080/keyframes/first-frame-v1.png
+        sha256: a5e439d5fcf803b937dca628285c38864507db58f653f30bf2aa1b0a4fc2317c
+      - role: last_frame
+        path: scenes/sc01/shots/sh080/keyframes/last-frame-v1.png
+        sha256: aec006aa79313637f198d1531e8fcd8b78cc8869e86d35a6ebcca1c1825e3078
+    references: []
+    continuity:
+      - "Lamp is dead and dark (from sc01-sh070); all cold blue light comes from Greg. Couch, throw, pillow, window and lamp positions are the sc01-sh020/sh060 couch setup; Date 1 sits left-center as in sc01-sh060."
+      - Date 1 still on the couch, facing away from the wall.
+    acceptance:
+      - id: AC1
+        criterion: Greg is matte ink black with smeared, shifting edges and rises on the wall behind the couch, taller than Date 1.
+      - id: AC2
+        criterion: Two glowing red eyes open by the end.
+      - id: AC3
+        criterion: Date 1 stays facing away and does not react.
+      - id: AC4
+        criterion: "Cold blue light; no warm lamp light."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME: Greg's look must be on model at the reveal, and the video model can't invent him from words. First: the couch setup in scare light (lamp dead, cold blue from low behind the couch), Date 1 alone at left-center looking down at his phone, the wall behind empty. Last (end instant): the same frame with Greg risen on the wall behind the couch, taller than the frame, clawed arms spread, bun and ear, red eyes open and looking down, mouth closed, his own blue glow; Date 1 unchanged and unaware. Prompt: Greg rises from behind the couch back up the wall, his shape shifting as he goes; the eyes open last. The set frames are codex edits of the scare plate (inbox/sc01-plate-couch-scare); difference-mask compositing failed in the dark, so they are used directly. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4. Spec duration_s stays the screen time (4 s); the take is 4 s (model minimum 4) and the edit trims. Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Low hum starts.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh080-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

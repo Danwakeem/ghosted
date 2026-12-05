@@ -1,0 +1,77 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0040
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T02:48:02Z
+reason: "Batch 2 (D-0017): Flash, 720p; the generated clip is trimmed to script screen time in the edit. Dialogue: Seedance speaks the line as a guide track only."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh030 \"She pulls back: 'my apartment's haunted'\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh030
+  spec_version: 1
+  spec_sha256: 95240848c299e65e2c29e5b3fc97488df80aa0ef9bf657cad7ad24281b14e92e
+  max_attempts: 3
+  budget_usd: 2
+  capability: image-to-video
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "She pulls back: 'my apartment's haunted'"
+    purpose: Kathy delivers the warning flatly, setting up the rule and her deadpan. (script shot 1.3)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-arrival
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: She pulls back from the kiss.
+        start_s: 0
+        end_s: 1
+      - order: 2
+        who: kathy
+        action: "Flat, half-lowered eyelids, she says one short line; her face does not change."
+        start_s: 1
+        end_s: 3
+    camera:
+      framing: CU, Kathy, centered
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh030/keyframes/first-frame-v1.png
+        sha256: 649465f404afb3f87d3fb76986ef37fdd1a13ca2fe64a19eb0ee615f843b6609
+    references: []
+    continuity:
+      - "Continues from sc01-sh020: on the couch, Date 1 just off-frame."
+      - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
+    acceptance:
+      - id: AC1
+        criterion: Kathy's face is centered in a close-up on the couch.
+      - id: AC2
+        criterion: She moves her head back as if breaking off a kiss.
+      - id: AC3
+        criterion: "Her mouth moves for one short line; eyelids stay half-lowered and she does not smile."
+    strategy:
+      capability: image-to-video
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line so the mouth forms it; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video). A last frame would fix the mouth shape and fight the lip motion; the beat (pull back, say the line) ends where it starts. First frame: centered CU, Kathy semi-reclined against the rust throw on the couch's left arm, head just pulled back from the kiss, looking up toward screen right at Date 1 (a soft sliver of his shoulder and hair at frame right), deadpan, half-lowered lids, mouth closed. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4 --param generate_audio=true. Spec duration_s stays the screen time (3 s); the take is 4 s (model minimum 4) and the edit trims. Audio ON (D-0017, dialogue): --param generate_audio=true overrides the registry's fixed false; the voice is a guide track for mouth timing only and is muted in the edit. OpenRouter lists the same Flash price with or without audio (video_tokens = video_tokens_without_audio, checked 2026-12-04). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted."
+      COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh030-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

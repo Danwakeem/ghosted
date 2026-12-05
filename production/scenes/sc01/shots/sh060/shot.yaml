@@ -46,15 +46,15 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Cinematographer: FIRST FRAME ONLY (image-to-video): the shot starts and ends in the same state (warm lamp, Date 1 primping), so a last frame adds nothing and could suppress the flicker. First frame: composite onto the empty couch plate (inbox/sc01-plate-couch-warm), Date 1 alone at left-center holding his phone up as a mirror in his left hand, patting his hair with his right, lamp ON and warm. Prompt the single stepped flicker explicitly (on-off-on, warm, about 2 s in) and that he does not react."
+    notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST FRAME ONLY (image-to-video): the shot starts and ends in the same state (warm lamp, Date 1 primping), so a last frame adds nothing and could suppress the flicker. First frame: composite onto the empty couch plate (inbox/sc01-plate-couch-warm), Date 1 alone at left-center holding his phone up as a mirror in his left hand, patting his hair with his right, lamp ON and warm. Prompt the single stepped flicker explicitly (on-off-on, warm, about 2 s in) and that he does not react. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4. Spec duration_s stays the screen time (4 s); the take is 4 s (model minimum 4) and the edit trims. Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Lamp buzz.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh060-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 2
 state:
-  status: storyboarded
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -65,3 +65,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T02:48:03Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0044

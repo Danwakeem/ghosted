@@ -1,0 +1,74 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0048
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T02:48:05Z
+reason: "Batch 2 (D-0017): Flash, 720p; the generated clip is trimmed to script screen time in the edit. "
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh100 \"Date 1 sees the drawer and swallows\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh100
+  spec_version: 1
+  spec_sha256: 9b2a25c790932574da5aadb26b2f1beed3edb189962c8c28efaf8a80fd0179cc
+  max_attempts: 3
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: Date 1 sees the drawer and swallows
+    purpose: "Date 1 finally notices something is wrong; his fear starts. (script shot 1.10)"
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: date-1
+        action: He turns his head toward the dresser, sees the open drawer and swallows.
+        start_s: 0
+        end_s: 2
+    camera:
+      framing: CU, Date 1
+      angle: slightly low
+      movement: locked off
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh100/keyframes/first-frame-v1.png
+        sha256: fe0accc73c023de67d48496c43887df3caf518f8081b16bc4b3f97e8e3a493ce
+      - role: last_frame
+        path: scenes/sc01/shots/sh100/keyframes/last-frame-v1.png
+        sha256: 618a1ae3258e198c3e1dcae2d6b0f6da4d792857b85e27adf6245f8f4221dc5a
+    references: []
+    continuity:
+      - Eyeline toward the dresser, screen left (the dresser is left of the couch).
+    acceptance:
+      - id: AC1
+        criterion: Date 1 turns his head toward screen left.
+      - id: AC2
+        criterion: His face or throat shows a visible gulp.
+      - id: AC3
+        criterion: Cold blue light on his face.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME, to lock the turn direction (screen left, toward the dresser) and the end expression. First: CU Date 1 in scare light, slightly left of center, head down toward his phone, mild smile, mouth closed. Last (end instant): head turned to screen left, three-quarter profile, eyes wide on the off-frame dresser, smile gone, lips pressed, mid-swallow. Prompt the gulp explicitly (throat bob); key moment early for the 2 s trim. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4. Spec duration_s stays the screen time (2 s); the take is 4 s (model minimum 4) and the edit trims. Prompt puts the turn early for the 2 s trim. Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Gulp.
+      COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh100-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). Mirrored left-right after generation so his eyeline goes screen left toward the dresser. It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

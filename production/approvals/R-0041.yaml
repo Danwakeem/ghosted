@@ -1,0 +1,70 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0041
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T02:48:02Z
+reason: "Batch 2 (D-0017): Flash, 720p; the generated clip is trimmed to script screen time in the edit. Dialogue: Seedance speaks the line as a guide track only."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh040 \"Date 1 grins: 'Sure it is'\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh040
+  spec_version: 1
+  spec_sha256: 2fda371f341aa770c48f006a62f7724efa1c3f95d1904cbe23932094316356e0
+  max_attempts: 3
+  budget_usd: 2
+  capability: image-to-video
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "Date 1 grins: 'Sure it is'"
+    purpose: Date 1 takes it as a joke, so the later scare lands. (script shot 1.4)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: date-1
+        action: He grins, amused, and says one short line.
+        start_s: 0
+        end_s: 2
+    camera:
+      framing: CU, Date 1
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh040/keyframes/first-frame-v1.png
+        sha256: 1edec9360203ce10793074d245ec63b57248ab9db64e31c7c61c22dceb3e9bf8
+    references: []
+    continuity: ["On the couch; Kathy just off-frame (eyeline opposite to sc01-sh030)."]
+    acceptance:
+      - id: AC1
+        criterion: "Date 1's face fills a close-up; he is grinning."
+      - id: AC2
+        criterion: His mouth moves for one short line.
+      - id: AC3
+        criterion: Warm lamp light, no blue.
+    strategy:
+      capability: image-to-video
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video), for free lip motion. First frame: CU Date 1 on the couch, head resting on his hand on the couch back, face three-quarter, eyes toward screen left (Kathy off-frame left, the reverse of sc01-sh030), confident closed-mouth grin, mouth closed; window, curtain and lamp warm and soft behind him. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4 --param generate_audio=true. Spec duration_s stays the screen time (2 s); the take is 4 s (model minimum 4) and the edit trims. Audio ON (D-0017, dialogue): --param generate_audio=true overrides the registry's fixed false; the voice is a guide track for mouth timing only and is muted in the edit. OpenRouter lists the same Flash price with or without audio (video_tokens = video_tokens_without_audio, checked 2026-12-04). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1 (grinning): "Ha. Sure it is."
+      COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh040-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

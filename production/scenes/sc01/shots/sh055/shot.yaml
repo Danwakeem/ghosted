@@ -5,7 +5,7 @@ spec_version: 1
 spec:
   title: "She slips into the bathroom; the door shuts"
   purpose: "Kathy leaves the room so Date 1 is alone for the scare; the closed door sets up her entrance. (script shot 1.5b)"
-  duration_s: 3
+  duration_s: 5
   aspect_ratio: "16:9"
   characters:
     - asset: kathy-date1-arrival
@@ -61,7 +61,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Last frame: the closed bathroom door with Date 1 alone on the couch (it can seed sc01-sh060). Cinematographer: FIRST + LAST FRAME, both composited onto the canonical anchor (apartment v2 night) so the set cannot drift (D-0016). First: matched to sc01-sh050's last frame (Kathy standing at the couch's right end by the lamp, hand on hip, looking back at Date 1, who sits left-center smiling up at her). Last: the exact anchor with only Date 1 (the same pixels as in the first frame), the bathroom door closed and Kathy gone. The prompt must say she walks screen right past the front door, closet and kitchen table, opens the bathroom door, goes in and it shuts; the door is closed in both frames."
+    notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. Last frame: the closed bathroom door with Date 1 alone on the couch (it can seed sc01-sh060). Cinematographer: FIRST + LAST FRAME, both composited onto the canonical anchor (apartment v2 night) so the set cannot drift (D-0016). First: matched to sc01-sh050's last frame (Kathy standing at the couch's right end by the lamp, hand on hip, looking back at Date 1, who sits left-center smiling up at her). Last: the exact anchor with only Date 1 (the same pixels as in the first frame), the bathroom door closed and Kathy gone. The prompt must say she walks screen right past the front door, closet and kitchen table, opens the bathroom door, goes in and it shuts; the door is closed in both frames. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 5. Spec duration_s stays the screen time (3 s); the take is 5 s (model minimum 4) and the edit trims. 5 s, not 4: she crosses the whole wide and goes through a door; Seedance rushes crowded timing (D-0016). Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Door click (her line from sc01-sh050 may finish over the start).
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
@@ -69,9 +69,9 @@ spec:
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh055-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 3
 state:
-  status: storyboarded
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -82,3 +82,8 @@ state:
       to: storyboarded
       by: agent
       note: Board references/storyboard-v1.png (D-0016)
+    - at: 2026-12-05T02:48:03Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0043

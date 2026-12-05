@@ -1,0 +1,71 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0045
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T02:48:04Z
+reason: "Batch 2 (D-0017): Flash, 720p; the generated clip is trimmed to script screen time in the edit. "
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh070 \"The lamp stutters to cold blue\" (spec v1): up to 3 take(s), at most $2.00"
+subject:
+  shot: sc01-sh070
+  spec_version: 1
+  spec_sha256: 9bdfa6a3ea9d160f95f704f5bc1491170599e36e85b97c3792231c6a89b2a337
+  max_attempts: 3
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: The lamp stutters to cold blue
+    purpose: Mark the switch from warm normal life to the demon's cold light. (script shot 1.7)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters: []
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: null
+        action: The lamp stutters in steps, then its warm light switches to cold blue.
+        start_s: 0
+        end_s: 2
+    camera:
+      framing: CU, the floor lamp's shade
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "Transition DEADPAN to SCARE: the warm bulb stutters in steps and dies (the lamp goes dark, director's note); the only light left is cold blue (#7FB8C9) from Greg, off-frame low left, raking the wall. Hard switch, no fade."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh070/keyframes/first-frame-v1.png
+        sha256: 027b184faaa3d3ec551bcf729264fb37c76b068394f2ebd2d09fcd78d7c9f91d
+      - role: last_frame
+        path: scenes/sc01/shots/sh070/keyframes/last-frame-v1.png
+        sha256: c7678de607f80ceb44d87310243fe09a27e24ba1f5060a17cc0efaa933700e2d
+    references: []
+    continuity: [Same floor lamp as sc01-sh060 (mustard fabric shade).]
+    acceptance:
+      - id: AC1
+        criterion: The fabric lampshade fills the frame.
+      - id: AC2
+        criterion: The light flickers in steps, then is cold blue in the last frame.
+      - id: AC3
+        criterion: No people in frame.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME: the change of light IS the shot. First: CU of the glowing warm shade (the same scalloped shade as the couch setup). Last (end instant): the same shade DEAD and dark; the wall lit cold blue from low left, off-frame (Greg's light, not the lamp's); a hard shadow of the shade thrown up the wall to the right. Prompt: stepped stutter (on-off-on-off), then dead, hard switch, no fade; key moment early, since the 4 s take is trimmed to 2 s. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4. Spec duration_s stays the screen time (2 s); the take is 4 s (model minimum 4) and the edit trims. Prompt puts the stutter in the first 1.5 s for the 2 s trim. Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Buzz, click.
+      COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh070-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 2

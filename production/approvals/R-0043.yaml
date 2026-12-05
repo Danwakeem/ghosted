@@ -1,0 +1,91 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0043
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T02:48:03Z
+reason: "Batch 2 (D-0017): Flash, 720p; the generated clip is trimmed to script screen time in the edit. "
+amount_usd: 3
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh055 \"She slips into the bathroom; the door shuts\" (spec v1): up to 3 take(s), at most $3.00"
+subject:
+  shot: sc01-sh055
+  spec_version: 1
+  spec_sha256: daad521a7e400d860b449f79e99009a8e63af5562e27d2bc0f04c2c56febf825
+  max_attempts: 3
+  budget_usd: 3
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.8
+  spec:
+    title: "She slips into the bathroom; the door shuts"
+    purpose: "Kathy leaves the room so Date 1 is alone for the scare; the closed door sets up her entrance. (script shot 1.5b)"
+    duration_s: 5
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-arrival
+        version: 1
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: Kathy walks from the couch to the bathroom door, screen right.
+        start_s: 0
+        end_s: 2
+      - order: 2
+        who: kathy
+        action: She goes into the bathroom and the door shuts behind her.
+        start_s: 2
+        end_s: 3
+      - order: 3
+        who: date-1
+        action: Date 1 stays seated on the couch, watching her go.
+        start_s: 0
+        end_s: 3
+    camera:
+      framing: WS, the room from the couch to the bathroom door (far right)
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh055/keyframes/first-frame-v1.png
+        sha256: 1a7a5521c737b9e19cc65189d64d3e977ee7a9d9542047d6ca25141cccc39301
+      - role: last_frame
+        path: scenes/sc01/shots/sh055/keyframes/last-frame-v1.png
+        sha256: b5e17659060d5e0884f89f47c78b741ee9532e02b2a5730d2e8586d795dc0b6a
+    references: []
+    continuity:
+      - "Continues sc01-sh050: same outfit, she moves screen right."
+      - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
+      - "Ends with the bathroom door closed; it reopens in sc01-sh120."
+    acceptance:
+      - id: AC1
+        criterion: Kathy walks screen right from the couch to the bathroom door.
+      - id: AC2
+        criterion: She goes through the bathroom door and it is closed in the last frame.
+      - id: AC3
+        criterion: Date 1 remains seated on the couch.
+      - id: AC4
+        criterion: Warm lamp light only, no blue.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. Last frame: the closed bathroom door with Date 1 alone on the couch (it can seed sc01-sh060). Cinematographer: FIRST + LAST FRAME, both composited onto the canonical anchor (apartment v2 night) so the set cannot drift (D-0016). First: matched to sc01-sh050's last frame (Kathy standing at the couch's right end by the lamp, hand on hip, looking back at Date 1, who sits left-center smiling up at her). Last: the exact anchor with only Date 1 (the same pixels as in the first frame), the bathroom door closed and Kathy gone. The prompt must say she walks screen right past the front door, closet and kitchen table, opens the bathroom door, goes in and it shuts; the door is closed in both frames. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 5. Spec duration_s stays the screen time (3 s); the take is 5 s (model minimum 4) and the edit trims. 5 s, not 4: she crosses the whole wide and goes through a door; Seedance rushes crowded timing (D-0016). Silent via the registry's fixed generate_audio=false (D-0009); no --param needed. Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Door click (her line from sc01-sh050 may finish over the start).
+      COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
+      RE-PACED (D-0012 item 4): second half of the old 1.5.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh055-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 3
+      budget_usd: 3
