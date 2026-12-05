@@ -11,7 +11,7 @@ import { execFile } from 'node:child_process';
 import { createReadStream, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { extname, join } from 'node:path';
 import { createHash } from 'node:crypto';
-import { findRoot, prod, inside, listRequests, readYamlFile } from './studio-lib/project.mjs';
+import { findRoot, prod, inside, listRequests, readYamlFile, listTakes, loadTake } from './studio-lib/project.mjs';
 import { loadCatalog } from './studio-lib/assets.mjs';
 
 const root = findRoot();
@@ -141,14 +141,58 @@ function thumb(r) {
 
 const row = (href, img, title, sub) => `<a class="row" href="${href}">${img}<span><b>${esc(title)}</b><br><small>${esc(sub)}</small></span><span class="chev">›</span></a>`;
 
+// Generated takes (newest first), with their latest continuity review, for browsing clips.
+function allTakes() {
+  return listTakes(root).flatMap((dir) => {
+    let t;
+    try {
+      t = loadTake(root, dir);
+    } catch {
+      return [];
+    }
+    if (t.target?.kind !== 'shot' || !(t.outputs ?? []).length) return [];
+    const shotDir = prod(root, t.target.dir);
+    const rdir = join(shotDir, 'reviews');
+    const rfile = existsSync(rdir) ? readdirSync(rdir).filter((f) => new RegExp(`^${t.id}-r\\d+\\.yaml$`).test(f)).sort().at(-1) : null;
+    let review = null;
+    try {
+      if (rfile) review = readYamlFile(join(rdir, rfile));
+    } catch {
+      /* unreadable review */
+    }
+    const sheet = `${t.target.dir}/reviews/evidence/${t.id}/contact-sheet.png`;
+    return [{ t, review, sheet: existsSync(prod(root, sheet)) ? sheet : null }];
+  }).sort((a, b) => (a.t.created_at < b.t.created_at ? 1 : -1));
+}
+
+function takePage(shot, id) {
+  const { prodYaml } = inbox();
+  const x = allTakes().find(({ t }) => t.target.shot === shot && t.id === id);
+  if (!x) return null;
+  const { t, review, sheet } = x;
+  const rv = review ? `<p><b>Continuity: ${esc(review.recommendation)}</b> (confidence ${esc(review.confidence)})</p><p>${esc(review.summary)}</p>
+${(review.findings ?? []).length ? `<ul>${review.findings.map((f) => `<li><b>${esc(f.severity)}</b> ${esc(f.description ?? f.finding ?? f.summary ?? JSON.stringify(f))}</li>`).join('')}</ul>` : ''}` : '<p class="meta">No continuity review yet.</p>';
+  return shell(prodYaml, null, `<p><a href="/">‹ All items</a></p><div class="card"><h3>${esc(shot)} · ${esc(t.id)} · ${esc(t.status)}</h3>
+<p class="meta">${esc(t.model)} · spec v${esc(t.spec_version)} · attempt ${esc(t.attempt)} · ${t.cost?.usd != null ? `$${Number(t.cost.usd).toFixed(2)}` : `est. $${Number(t.estimate_usd ?? 0).toFixed(2)}`} · ${esc(t.created_at)}</p>
+${t.outputs.map((o) => mediaTag(o.path)).join('')}
+${t.decision?.reason ? `<p class="meta">Decision: ${esc(t.decision.state)}, ${esc(t.decision.reason)}</p>` : ''}
+${rv}${sheet ? `<p><b>Contact sheet</b></p>${mediaTag(sheet)}` : ''}
+<details><summary>Prompt</summary><pre class="diff" style="white-space:pre-wrap">${esc(t.request?.prompt ?? '')}</pre></details>
+${actions({ take: `${shot}-${t.id}` }, { canDecide: false })}</div>`);
+}
+
 function listPage(flash) {
   const { pending, decided, prodYaml, candidates } = inbox();
+  const takes = allTakes();
   const fb = existsSync(FEEDBACK) ? readdirSync(FEEDBACK).filter((f) => f.endsWith('.md')).sort().reverse().slice(0, 5) : [];
   return shell(prodYaml, flash, `
 <h2>Waiting for you (${pending.length})</h2>
 ${pending.length ? `<div class="card list">${pending.map((r) => row(`/r/${r.id}`, thumb(r), r.summary, `${r.id} · ${r.kind}`)).join('')}</div>` : '<div class="card">Nothing pending.</div>'}
 ${candidates.length ? `<h2>Candidate designs (${candidates.length})</h2><div class="card list">${candidates.map(({ id, a, v }) => row(`/a/${id}`,
     `<img class="thumb" src="${preview(v.files[0].path, 160)}" loading="lazy" alt="">`, a.name, `${id} v${v.version} · ${a.type}`)).join('')}</div>` : ''}
+${takes.length ? `<h2>Takes (${takes.length})</h2><div class="card list">${takes.map(({ t, review, sheet }) => row(`/t/${t.target.shot}/${t.id}`,
+    sheet ? `<img class="thumb" src="${preview(sheet, 160)}" loading="lazy" alt="">` : '<span class="thumb icon">▶</span>',
+    `${t.target.shot} ${t.id} · ${t.status}`, `${t.model}${t.cost?.usd != null ? ` · $${Number(t.cost.usd).toFixed(2)}` : ''}${review ? ` · review: ${review.recommendation}` : ''}`)).join('')}</div>` : ''}
 ${fb.length ? `<h2>Your recent feedback</h2><div class="card"><ul>${fb.map((f) => `<li><a href="${media(`feedback/${f}`)}">${esc(f)}</a></li>`).join('')}</ul></div>` : ''}
 ${decided.length ? `<h2>Recently decided</h2><div class="card"><ul>${decided.map((r) => `<li><b class="state-${esc(r.state)}">${esc(r.id)} ${esc(r.state)}</b> ${esc(r.summary.slice(0, 90))}${r.note ? ` · <i>${esc(r.note)}</i>` : ''}</li>`).join('')}</ul></div>` : ''}`);
 }
@@ -224,6 +268,7 @@ async function act(f) {
     if (!note) return { ok: false, msg: 'Feedback needs some text.' };
     if (idOk) return { ok: true, msg: writeFeedback(f.id, note) };
     if (assetOk) return { ok: true, msg: writeFeedback(`${f.asset}-v${f.version}`, note) };
+    if (/^sc\d{2,3}-sh\d{3}[a-z]?-[tia]\d{3}$/.test(f.take ?? '')) return { ok: true, msg: writeFeedback(f.take, note) };
   }
   if (f.action === 'approve' && idOk) return studio(['approve', f.id, '--yes', '--note', note || 'Approved on the review desk']);
   if (f.action === 'deny' && idOk) {
@@ -287,6 +332,7 @@ createServer((req, res) => {
   let m;
   if (req.method === 'GET' && (m = /^\/r\/(R-\d{4})$/.exec(url.pathname))) return html(() => requestPage(m[1]));
   if (req.method === 'GET' && (m = /^\/a\/([a-z0-9-]+)$/.exec(url.pathname))) return html(() => assetPage(m[1]));
+  if (req.method === 'GET' && (m = /^\/t\/(sc\d{2,3}-sh\d{3}[a-z]?)\/([tia]\d{3})$/.exec(url.pathname))) return html(() => takePage(m[1], m[2]));
   if (req.method === 'GET' && url.pathname === '/media') return serveFile(req, res, url.searchParams.get('p') ?? '');
   if (req.method === 'GET' && url.pathname === '/img') {
     const p = url.searchParams.get('p') ?? '';
