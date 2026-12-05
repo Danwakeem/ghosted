@@ -1,0 +1,98 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh055
+take: t002
+spec_version: 2
+spec_sha256: a8d6f4944b3f3f916b778283eddb7597b5548888c57f5e5e118da776031e7f13
+media:
+  - path: scenes/sc01/shots/sh055/takes/t002/output-1.mp4
+    sha256: 6dfbb8fca9aa0e10159630911707f0dd6a4ea4ed1947593d47d4970cc09e1911
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:24:17Z
+methods:
+  - "GPT-6.2 Sol visual inspection of studio contact sheet, full-resolution stills and targeted FFmpeg frame strips; no video-understanding model available."
+  - "Studio extraction at 8 fps; FFmpeg native 24 fps crops for feet and bathroom action; FFprobe and immutable take record. Native frame numbers below are zero-based."
+  - "Compared with sh010 anchor, sh055 v2 endpoints, apartment v2 night, Kathy arrival v1 design sheet, Date 1 v1 hero, and sh050/sh060 v2 adjacent keyframes."
+evidence:
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/contact-sheet.png
+    note: "Full-shot overview."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/landmark-01.png
+    note: "f000, source opening and front-door hardware."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/landmark-02.png
+    note: "f048 / 2.000 s, Kathy past the coffee table and in front of the front door."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/landmark-03.png
+    note: "f072 / 3.000 s, Kathy still walking past the dining table."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/landmark-04.png
+    note: "f120 / 5.000 s, actual final frame."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/stride-f015-f090-step3.png
+    note: "Route and alternating strides, every third native frame."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/feet-native-f009-f029.png
+    note: "First step and foreground coffee-table overlap."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/feet-native-f045-f062.png
+    note: "Mid-walk contact and foot drift against floorboards."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/door-native-f093-f120.png
+    note: "Door opening, Kathy crossing the threshold, cool doorway, closing and closed hold."
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t002/date-native-f098-f120.png
+    note: "Date 1's seat and eyeline during the bathroom closure."
+criteria:
+  - id: AC1
+    criterion: Kathy walks screen right from the couch to the bathroom door.
+    result: pass
+    evidence: "f000: Kathy is beside the couch's left arm. f024–033: her legs occlude the coffee table on the camera side. She continues right past the front door (f048), closet and dining set (f072), to the far-right bathroom (f093). Alternating lift and swing read as walking, with no teleport or sustained glide; some foot plants skate briefly."
+  - id: AC2
+    criterion: She goes through the bathroom door and it is closed in the last frame.
+    result: pass
+    evidence: "f093–099 (~3.88–4.13 s): Kathy reaches the knob and the far-right leaf swings open. f100–110 (~4.17–4.58 s): she steps behind the jamb, with her trailing arm visible. f111–115: the leaf closes; f115–120 (~4.79–5.00 s) is shut with Kathy gone."
+  - id: AC3
+    criterion: Date 1 remains seated on the couch.
+    result: pass
+    evidence: "f000, f048, f072 and f098–120: Date 1 stays on the same center-right cushion nearest the lamp (D-0018), hands low. His gaze turns right mid-crossing, then returns left before the door finishes closing."
+  - id: AC4
+    criterion: Warm lamp light only, no blue.
+    result: fail
+    evidence: "Amber room and warm city dots hold, but the open bathroom reveals a distinct blue-violet interior/door-face cast at f095–114 (~3.96–4.75 s). It is localized, not a wide blue relight, but it violates the no-blue clause."
+checks:
+  identity:
+    result: pass
+    note: "At f000 Kathy's long sculpted waves, half-lidded face, red ribbed top and charcoal trousers match the arrival design and sh050 end; the silhouette and outfit hold through f093. Date 1's swept hair, green shirt and tan trousers match the v1 hero."
+  action:
+    result: pass
+    note: "The full source delivers the ordered beats in the correct places. The route is a walk, not a jump, though the visible support shoe shifts along the floorboards in f052–056 (2.17–2.33 s)."
+  visual_consistency:
+    result: fail
+    note: "Clay miniature textures and warm apartment hold, except for the cool bathroom reveal (AC4)."
+  camera:
+    result: pass
+    note: "Locked straight-on 16:9 anchor wide. Frame edges, wall/window lines and door jambs align across opening, mid-walk and end; no visible push or pan."
+  object_permanence:
+    result: pass
+    note: "Bed, couch, coffee-table books/mug/plant, closet, dining furniture, fridge and practicals stay in their anchor positions; ordinary occlusion and subtle texture/grade drift, no material prop substitution seen. The center front door stays shut, with three brass hinges screen-right and latch/knob screen-left where unobscured (D-0015). Actual front-door swing is not exercised."
+  timing:
+    result: fail
+    note: "Take is 121 frames / 5.042 s, 1280x720 at 24 fps, silent. The spec puts arrival by 2 s and closure by 3 s; Kathy is still at the front door at 2 s and at the dining table at 3 s. No contiguous 3.000 s trim keeps both the couch departure and the shut door. Tail-only 3.000 s trim is source [2.041667, 5.041667) (f049–120), diagnostic only; it loses the foreground couch/table crossing. If testing an editorial salvage, use source [0.250000, 5.041667) (f006–120) at 115/72 speed (~159.7%) for exactly 3.000 s, with closure around edit 2.84 s; recheck cadence and color on that version."
+  continuity:
+    result: uncertain
+    note: "Opening matches sh050's v2 end keyframe in pose, outfit and seating; final matches sh060's v2 first keyframe in seat and warm set, with the tighter next shot already on the phone/hair beat. Neither immediate neighbor has an approved take, so live cuts are unverified. sh120's reopening keyframe also shows a warm bathroom interior against its cold apartment, not the cool interior seen here."
+findings:
+  - severity: blocking
+    at_s: 3.96
+    description: "AC4: blue-violet bathroom reveal before the scare. Keep the visible bathroom and door face warm or neutral under the practicals."
+  - severity: blocking
+    at_s: 4.79
+    description: "Door closure is too late for the intended 3 s coverage. Preserve the full left-to-right route, bring the threshold beat forward and hold the closed door with Date 1 alone. A straight trim cannot solve this."
+  - severity: minor
+    at_s: 2.17
+    description: "Brief support-foot skating during an otherwise readable alternating walk. Lock the planted foot to the boards and preserve the stride rhythm if revising or retiming."
+  - severity: minor
+    at_s: 4.08
+    description: "Date 1 returns his gaze left before the latch closes; the seat does not change. Hold the rightward reaction a little longer if revising."
+limitations:
+  - "Frame-based only: no continuous playback judgment. Native-rate strips cover selected windows, not every frame of the walk; cadence, subtle skating elsewhere and fine prop boil are not fully established."
+  - "Wide framing and occlusion limit fingertip contact, exact gaze and small text. No audio to verify a door click; that is an edit cue."
+  - "No approved sh050 or sh060 take to verify cut-to-cut motion or phone pickup. Proposed retime was calculated, not rendered or viewed."
+confidence: high
+recommendation: revise
+summary: "Good anchor-wide geography and staging, including the right-hinged front door and Date 1 center-right. Revise for the cool bathroom reveal and the late closure. Preserve the foreground walk; a 3 s straight trim drops required action, while the documented retime is a test, not a validated cut."

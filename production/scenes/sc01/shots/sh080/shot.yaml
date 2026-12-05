@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh080
 scene: sc01
-spec_version: 2
+spec_version: 3
 spec:
   title: Greg rises on the wall behind him
   purpose: Reveal Greg, the demon, looming while Date 1 is still unaware. (script shot 1.8)
@@ -68,11 +68,11 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: generating
-  spec_approval: R-0060
+  status: revision
+  spec_approval: null
   approved_take: null
   blocked_reason: null
-  revision_note: "D-0018: Date 1 center-right on the couch"
+  revision_note: "Review t004-r1: rebuild last frame on the first frame so the lamp can't move"
   history:
     - at: 2026-12-05T02:01:14Z
       from: planned
@@ -109,3 +109,13 @@ state:
       to: generating
       by: Dan Jarvis
       note: R-0060 approved
+    - at: 2026-12-05T12:21:22Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t004 is ready for review
+    - at: 2026-12-05T12:26:20Z
+      from: in-review
+      to: revision
+      by: agent
+      note: "spec v3: Review t004-r1: rebuild last frame on the first frame so the lamp can't move"

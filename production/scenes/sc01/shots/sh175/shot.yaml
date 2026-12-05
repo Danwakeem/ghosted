@@ -64,15 +64,15 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009); no dialogue. FIRST + LAST FRAME: the start pose continues 1.17 seated, and the end pose must land exactly on 1.18's first frame (D-0016: Seedance lands very close to the last frame, so it must show the exact standing instant; avoid hold instructions, make holds in the edit). Cinematographer makes both frames from the couch setup and sh180's first frame. Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, as planned: the seated start continues 1.17 and the standing end must land on 1.18. Both frames are codex edits of the warm couch clean plate (inbox/sc01-plate-couch-warm, the base of sh060 v2), composited back onto that plate through a difference mask, so the couch, lamp, window and door are pixel-identical in both frames and the camera is the same as sh060's. First: Date 1 seated at the couch's lamp end (D-0018), the pale replacement-face tone of sc01-sh170, both hands clutching the cream pillow to his chest, shoulders up mid-flinch, eyes glancing hard to screen right. Last (end instant): the pillow at rest on the couch seat near the right end; Date 1 standing just right of the lamp's pole and base, in front of the front door's edge at frame right, hunched, knees bent, arms hanging, hands empty, head and eyes to screen right, mouth closed, the same pose as sc01-sh180's first frame. Prompt: a rattle startles him, he jumps up with arms flung up, the pillow flies out of his hands and drops onto the seat, he lands beside the lamp. The lamp and furniture stay still. Frames: codex-still jobs sc01-sh175-first-v1 and sc01-sh175-last-v1 (prompts keyframes/prompt-first-frame.md and prompt-last-frame.md; prompts/ is not writable for the cinematographer)."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009); no dialogue. FIRST + LAST FRAME: the start pose continues 1.17 seated, and the end pose must land exactly on 1.18's first frame (D-0016: Seedance lands very close to the last frame, so it must show the exact standing instant; avoid hold instructions, make holds in the edit). Cinematographer makes both frames from the couch setup and sh180's first frame. Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, as planned: the seated start continues 1.17 and the standing end must land on 1.18. Both frames are codex edits of the warm couch clean plate (inbox/sc01-plate-couch-warm, the base of sh060 v2), composited back onto that plate through a difference mask, so the couch, lamp, window and door are pixel-identical in both frames and the camera is the same as sh060's. First: Date 1 seated at the couch's lamp end (D-0018), the pale replacement-face tone of sc01-sh170, both hands clutching the cream pillow to his chest, shoulders up mid-flinch, eyes glancing hard to screen right. Last (end instant): the pillow at rest on the couch seat near the right end; Date 1 standing just right of the lamp's pole and base, in front of the front door's edge at frame right, hunched, knees bent, arms hanging, hands empty, head and eyes to screen right, mouth closed, the same pose as sc01-sh180's first frame. Prompt: a rattle startles him, he jumps up with arms flung up, the pillow flies out of his hands and drops onto the seat, he lands beside the lamp. The lamp and furniture stay still. Frames: codex-still jobs sc01-sh175-first-v1 and sc01-sh175-last-v1 (prompts keyframes/prompt-first-frame.md and prompt-last-frame.md; prompts/ is not writable for the cinematographer). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons: flinch in the first 0.5 s, the leap by 1 s, the pillow onto the seat, the landing just right of the lamp as the exact end instant; he passes in front of the lamp without touching it (it stands between his seat and his landing spot); furniture still; DEADPAN warm light, no blue. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009); the rattle is an editor sound note. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Closet rattle (off screen, at the start); a high yelp from Date 1 as he jumps; the soft thump of the pillow landing.
     COVERAGE (agreed, D-0012 item 13): about 2 s on screen: generate 4 s (Seedance's minimum) and trim to about 2 s in the edit (the jump and the landing), about $0.32 extra per attempt on seedance-2.5-flash.
   limits:
     max_attempts: 3
-    budget_usd: 0
+    budget_usd: 2
 state:
-  status: storyboarded
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -83,3 +83,8 @@ state:
       to: storyboarded
       by: agent
       note: Keyframes serve as the board
+    - at: 2026-12-05T12:26:20Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0072

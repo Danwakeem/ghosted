@@ -1,0 +1,47 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh180
+  dir: scenes/sc01/shots/sh180
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:22:49Z
+updated_at: 2026-12-05T12:22:49Z
+spec_version: 1
+spec_sha256: 7c42bc1620d6d34c57a6e6d529ce6cc716d1ad240240926e26554a704e996b65
+spec_approval: R-0070
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman, her hand on the back of the man's shirt collar, says breezily, with clear mouth movements: \"I told you. Come on, let's just ignore it.\" As she speaks she tugs him by the collar toward screen left, toward the couch, and he shuffles along reluctantly, glancing back once over his shoulder toward screen right at the closet. Her face stays deadpan and unbothered, no smile. The lamp, couch, front door and sticky note stay still. DEADPAN light: warm, even lamp light, no blue. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers. Sound: only her voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh180/keyframes/first-frame-v1.png
+      sha256: f0e4f310ca18f87ff2c553c2aaaa2e45a41f0520b9711333a26efaf07f81c26f
+idempotency_key: aa92c5fb5cbfdd59874016a5994bbfd61cbc351503b044ec6e61a8fedc4f3186
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

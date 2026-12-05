@@ -1,0 +1,47 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh170
+  dir: scenes/sc01/shots/sh170
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:22:49Z
+updated_at: 2026-12-05T12:22:49Z
+spec_version: 1
+spec_sha256: 79baf44f3f47f03d21ffee4a1b2b405def5c90fa72ad1c0c49a32f87a4233350
+spec_approval: R-0069
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off close-up, static frame. Right away, within the first half second, the pale, frozen man says in a small, shaky voice, with clear mouth movements: \"I had no idea you were serious.\" Only his mouth moves: his wide eyes stay fixed and staring, and his eyebrows, head and hands on the pillow stay frozen. He finishes by 3 seconds and his mouth closes. The couch, window, curtain and lamp behind him stay still. DEADPAN light: warm, even lamp light, no blue. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints. Sound: only his voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh170/keyframes/first-frame-v1.png
+      sha256: 528389eb0bf2962e670cf323ab8b0cbcf07f4081855a2e4fe4695771f4744295
+idempotency_key: 4e286e21c9b98f70a6aa17952a55ad70c8477323f7a71ce5664215999fdc67ae
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

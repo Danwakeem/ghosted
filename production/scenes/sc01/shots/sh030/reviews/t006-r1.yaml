@@ -1,0 +1,88 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t006-r1
+shot: sc01-sh030
+take: t006
+spec_version: 2
+spec_sha256: 9c5b0fa7bbd3b4a3fea4373a3c141c6fcf62934b19efdfc8374c320c40c8821c
+media:
+  - path: scenes/sc01/shots/sh030/takes/t006/output-1.mp4
+    sha256: bd7d81c21f92d9093609e83d7b90510115952b0746da55761a5572094fe89008
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:24:09Z
+methods:
+  - "GPT-6.2 Sol vision: studio extraction at 8 fps plus FFmpeg face tiles at native 24 fps, with source boundary and adjacent-take stills. Times refer to the untrimmed take unless specified; native frame indices are zero-based."
+  - "Compared shot v2 first and last keyframes, Kathy v001 expression and arrival v001 costume sheets, Date 1 v001 hero, Apartment v002 night, and both adjacent approved take endpoints and keyframes."
+  - "Take record and FFprobe stream facts; FFmpeg spectrogram and silence detection; Apple SFSpeechRecognizer (en-US, on-device only) on the full guide and exact 3 s PCM excerpt."
+evidence:
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/contact-sheet.png
+    note: "Full-frame overview from the 8 fps extraction."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/face-24fps-01.png
+    note: "Source frames 0–47, face detail, in row-major order."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/face-24fps-02.png
+    note: "Source frames 48–95, face detail, in row-major order."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/trim-boundaries.png
+    note: "Full frame: indices 12–23, then 82–85, in row-major order. Proposed in is index 14; proposed last retained frame is index 85."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/trim-last-vs-source-last.png
+    note: "Proposed last retained frame at left; source last frame at right."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/guide-spectrum.png
+    note: "Speech energy in two phrases from about 1.27 to 3.47 s; earlier nonverbal transient near 0.62 s."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/guide-asr-source.txt
+    note: "Automatic full-source transcript supports the requested words and their approximate timing."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/guide-asr-trim-72f.txt
+    note: "Automatic transcript of the exact 3 s guide excerpt independently retains all words; ASR word endpoints are approximate."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/sh020-approved-end.png
+    note: "Actual last frame of approved sh020 t002, still in contact."
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t006/sh040-approved-start.png
+    note: "Actual first frame of approved sh040 t002, screen-left reverse eyeline."
+criteria:
+  - id: AC1
+    criterion: Kathy's face is centered in a close-up on the couch.
+    result: pass
+    evidence: "At 0.00 s Kathy is the near-center close-up subject despite Date 1 partly occluding her from the right. By 1.00 s her face is clear and centered on the mustard couch against the rust throw; that framing holds through the closed-mouth end."
+  - id: AC2
+    criterion: She moves her head back as if breaking off a kiss.
+    result: pass
+    evidence: "Source frames 14–16 (0.58–0.67 s) still read as a kiss, with both eyes closed. At frames 17–20 (~0.71–0.83 s) her lips separate and her face recoils left/back toward the throw, then her lids lift halfway while he retreats right. Clear change from lip contact to separation, not just his exit."
+  - id: AC3
+    criterion: "Her mouth moves for one short line; eyelids stay half-lowered and she does not smile."
+    result: pass
+    evidence: "Frames 29–46 (~1.21–1.92 s) open, round and narrow, then pause closed; 55–82 (~2.29–3.42 s) reopen with a second run of rounded and narrowed/teeth-visible shapes and settle closed at 83 (~3.46 s). The sequence broadly follows the two audible guide phrases; local ASR recognizes 'By the way my apartments haunted' on both source and trim. Lids remain half-lowered and gaze screen right; the wider speech shapes show teeth without a sustained corner lift, cheek rise, or smile. Neutral closed mouth before, between, and after the phrases matches the canonical deadpan."
+checks:
+  identity:
+    result: pass
+    note: "Kathy's matte rosy rounded face, heavy lids and flat resting mouth match the base design's deadpan. Loose sculpted dark waves, gold hoops and ribbed red V-neck match arrival v001 (which is the costume reference, not the expression reference). Date 1's visible swept hair, profile and green collar match his hero."
+  action:
+    result: pass
+    note: "Lip contact, Kathy's retreat and settling gaze, then one line and a neutral hold; Date 1 recedes to the soft right edge, not a second speaker."
+  visual_consistency:
+    result: pass
+    note: "Warm even practical light, matte clay faces and sculpted hair/knit stay coherent. The window is cropped out, as in the supplied CU keys; no visible cold lighting shift."
+  camera:
+    result: pass
+    note: "Locked eye-level CU; the lamp glow, curtain and couch landmarks stay registered while the faces move. No visible cut or zoom."
+  object_permanence:
+    result: pass
+    note: "The throw, couch upholstery, available set detail and visible hoop earrings remain consistent. Date 1's soft right-edge presence follows his retreat rather than popping out."
+  timing:
+    result: pass
+    note: "Take record: 4.064 s container, 1280×720 at 24 fps with guide audio; FFprobe: 97 picture frames. Use source [00:00:00:14, 00:00:03:14) at 24 fps (0.583333–3.583333 s), frames 14–85 inclusive, exactly 72 frames. This starts in contact, keeps the pull-back and both phrases, and ends after ~0.11 s of closed-mouth hold. FFmpeg measured the last guide signal above −48 dB at about 3.468 s source; the excerpt still transcribes the entire line. Mute guide for delivery per D-0017."
+  continuity:
+    result: pass
+    note: "Approved sh020 t002 ends on a kiss with Kathy left against rust throw and Date 1 right/over her; t006 and its proposed in retain the contact, wardrobe, screen direction and warm couch palette seen in sh020's last key. t006's final rightward gaze, with Date 1 out of focus at the edge, meets the screen-left gaze of approved sh040 t002 and its first key. His hand-supported pose is revealed on the reverse and cannot be tracked from this crop."
+findings:
+  - severity: minor
+    at_s: 3
+    description: "Do not trim the unshifted head at 3.00 s: it loses the final word and mouth settle. Raw line closes later than the source timing target; the documented head trim preserves both required beats at speed."
+  - severity: note
+    at_s: 0.583333
+    description: "Only about three source frames of lip contact remain at the recommended in; the preceding approved mid-kiss shot supplies the lead-in. Do not slip the in farther right."
+limitations:
+  - "Visual review by GPT-6.2 Sol was frame-based: no video-capable review model or real-time audiovisual judgment available. Native-rate face tiles resolve encoded mouth changes but do not fully convey playback cadence."
+  - "Guide words and approximate alignment are supported by local ASR, spectrogram and visible mouth shapes; no direct listening or frame-exact phoneme validation. Final recorded voice and its lip sync were not available to judge."
+  - "Hands, lower bodies and the room outside the tight crop cannot be tracked through sh030."
+confidence: high
+recommendation: approve
+summary: "Approve t006 for the 72-frame trim specified above. The kiss breaks on screen, Kathy stays canonically deadpan without a smile, and the complete guide line has corresponding mouth motion. No blocking findings."

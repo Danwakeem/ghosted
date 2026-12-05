@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh050
+  dir: scenes/sc01/shots/sh050
+attempt: 1
+status: completed
+created_at: 2026-12-05T12:20:17Z
+updated_at: 2026-12-05T12:21:46Z
+spec_version: 2
+spec_sha256: 53a4aa9f3db8ca8600eef9f602e76ccc96b486dd98e1abbe8c2b7da999972ab2
+spec_approval: R-0057
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman pushes up from the couch's left end and stands just in front of the left armrest, one hand settling on her hip, glancing back at the seated man. Starting within the first second, as she rises, she says flat and dry, with clear mouth movements: \"Gonna slip into something.\" Then: \"Don't get scared of anything.\" Her face stays deadpan throughout: heavy half-lowered eyelids, no smile. She finishes speaking by 4 seconds and her mouth closes flat, ending exactly as in the final image. The man stays seated at center-right, smiling up at her; the couch, pillow, throw and lamp stay still. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers. Sound: only her voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 5
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh050/keyframes/first-frame-v2.png
+      sha256: cf2f6f9f14d4ba788b6d0981c2182f35687c1179b0ebeea63bc6ce9034fc0bef
+    - role: last_frame
+      path: scenes/sc01/shots/sh050/keyframes/last-frame-v2.png
+      sha256: 928593bc88ac5d5b0cf1b43cfc11fef5adc459297fa344cec448c9237f1837a0
+idempotency_key: 8158852eb05d3705d6ab977b840255b42f2ad207be750ecb83bfbbff7bc2829b
+estimate_usd: 0.8
+estimate_source: registry
+job:
+  id: gen-vid-1796473217-9mG9BefTq9Gbt8mj72GU
+  submitted_at: 2026-12-05T12:20:36Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796473217-9mG9BefTq9Gbt8mj72GU
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.7623
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh050/takes/t002/output-1.mp4
+    sha256: b6c59028388ee3780af449e496784881bcf0b859d6db43041a076a2854bac3e8
+    bytes: 3116877
+    media_type: video/mp4
+    duration_s: 5.056
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
+decision: null

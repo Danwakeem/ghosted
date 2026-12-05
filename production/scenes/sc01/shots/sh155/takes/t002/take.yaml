@@ -1,0 +1,55 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh155
+  dir: scenes/sc01/shots/sh155
+attempt: 1
+status: completed
+created_at: 2026-12-05T12:24:15Z
+updated_at: 2026-12-05T12:25:58Z
+spec_version: 1
+spec_sha256: f5c0855be4f70aedda7ea740d7fbe69c465da4a54876ad7144aadaf05a44eefc
+spec_approval: R-0067
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman, still pinching the black shadow creature by its single pointed ear, drags it away from the couch toward screen right, marching past the front door to the closed louvered closet. As it is dragged the creature flails its long arms and shrinks steadily until it is about her height, slumped and sulking, its red eyes dim, still held by the ear. Her face stays deadpan, no smile, and her grip never lets go. The man stays frozen on the couch. All furniture, doors and sticky notes stay perfectly still. DEADPAN light: warm, even lamp light; the creature keeps its own cold blue glow, never warm. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh155/keyframes/first-frame-v1.png
+      sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
+idempotency_key: 397d60f9f9b2b2b083d8114e88400115a8cb8bde3905235c741e866ce98dd04e
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796473455-YHz3Dmxw6oGG0b7dCHZY
+  submitted_at: 2026-12-05T12:24:24Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796473455-YHz3Dmxw6oGG0b7dCHZY
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh155/takes/t002/output-1.mp4
+    sha256: 72de2c1809d44f9cfa18745a0822cc1122c5208192e57ad0c9a87ca6f971605d
+    bytes: 2996036
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

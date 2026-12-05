@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh190
+  dir: scenes/sc01/shots/sh190
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:22:46Z
+updated_at: 2026-12-05T12:22:46Z
+spec_version: 1
+spec_sha256: 6bb0cd70c846667cccb836353fa195a080511d4e870a7c78adb508c778b6a2ff
+spec_approval: R-0071
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame: a fast-motion time-lapse of one night. Right away the dark room ticks by; the window's city lights blink out one by one, and the closed closet doors rattle in short, sharp bursts again and again, a faint blue glow pulsing through their slats. The woman lies asleep in the bed, barely moving; the man sits bolt upright on the couch clutching the pillow, wide awake all night. From about 4 seconds sunrise floods in: warm sunbeams and shadows sweep fast across the floor, rug and walls, and the closet glow fades, ending in morning light exactly as in the final image. All furniture stays perfectly still. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 6
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh190/keyframes/first-frame-v1.png
+      sha256: f25d4f5f80e2539da9b59301ffe6e96d001507495c0efb2d260424320b65f9b7
+    - role: last_frame
+      path: scenes/sc01/shots/sh190/keyframes/last-frame-v1.png
+      sha256: 5f177da7e0f1a9cf687a539ff7242012c9e7ae0574b713d62bd09600ae2aeba9
+idempotency_key: 86d4e642b414d423d94bae64d65627abe9e08218460f89ce600482fab1fc34a9
+estimate_usd: 0.96
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

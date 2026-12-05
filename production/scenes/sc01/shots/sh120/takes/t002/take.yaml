@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh120
+  dir: scenes/sc01/shots/sh120
+attempt: 1
+status: completed
+created_at: 2026-12-05T12:23:29Z
+updated_at: 2026-12-05T12:25:42Z
+spec_version: 1
+spec_sha256: 612a22d6e657b552eb61e56949b26af3da195d7a5790fa1e041c5d004d94679d
+spec_approval: R-0063
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Slow, steady push-in toward the pink bathroom door. Right away the door creaks open slowly on its own, swinging into the room toward the camera, until it stands about a third open exactly as in the final image. Warm vanity light spills through the widening gap and a warm wedge of light grows across the floor. The doorway stays empty: nobody steps out or appears. The table, chairs, fridge and kitchenette stay perfectly still. SCARE light: the room stays dark and cold blue, low fill, long hard shadows; the only warm light comes from inside the bathroom. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte clay with tool marks."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh120/keyframes/first-frame-v1.png
+      sha256: 0020f13726d5657516d8079eec956f780e7de64588f9f5d3a78c3d67d402d6ef
+    - role: last_frame
+      path: scenes/sc01/shots/sh120/keyframes/last-frame-v1.png
+      sha256: 4f24563f729b82e9eebbf82c47041fb7982647c071c9eca5bb7d7084337956a8
+idempotency_key: efe032e9408788a07d3a0722cb4a121e2a20a5aea65595906bdb2e27d2cb6bdb
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796473409-Na8MtaqO8gAxL6XfnrY4
+  submitted_at: 2026-12-05T12:23:43Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796473409-Na8MtaqO8gAxL6XfnrY4
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh120/takes/t002/output-1.mp4
+    sha256: 17fdc019193d6b401a077489a14d6f0eb62220496411501c9e2d737f9a718c09
+    bytes: 3775740
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

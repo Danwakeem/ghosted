@@ -1,0 +1,97 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh050
+take: t002
+spec_version: 2
+spec_sha256: 53a4aa9f3db8ca8600eef9f602e76ccc96b486dd98e1abbe8c2b7da999972ab2
+media:
+  - path: scenes/sc01/shots/sh050/takes/t002/output-1.mp4
+    sha256: b6c59028388ee3780af449e496784881bcf0b859d6db43041a076a2854bac3e8
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:24:15Z
+methods:
+  - "Spec v2 read before consulting the take prompt; D-0017/D-0018 checked for dialogue and staging. Take record and FFprobe corroborate 1280x720 at 24 fps with audio; FFprobe identifies 121 H.264 picture frames (5.042 s) and AAC guide through 5.056 s."
+  - "GPT-6.2 Sol vision: 8 fps full-shot samples and contact sheet; FFmpeg native 24 fps facial crop sheets, with tile 1 at the whole second indicated by each filename and subsequent tiles +1/24 s."
+  - "FFmpeg guide spectrogram and silence detection (-32 dB, 90 ms minimum); visual comparison to canonical Kathy face, arrival wardrobe, Date 1 hero, apartment v2 night and both v2 shot keyframes."
+  - "Compared preceding approved sh040 t002 endpoint and first keyframe; compared following sh055 v2 keyframes and unapproved t002 opening sample separately."
+evidence:
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/contact-sheet.png
+    note: "Whole-shot blocking, set and color overview."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/opening-24fps.png
+    note: "First 24 native picture frames, left to right then down; first image has the correct glance, followed by full eyelid closure through most of the rise."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/face-second-1.png
+    note: "First speech beat and return to a flat mouth."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/face-second-2.png
+    note: "Deadpan pause, then restart and pulled mouth corners."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/face-second-3.png
+    note: "Second speech beat and return to the neutral mouth at 3.875 s."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/face-second-4.png
+    note: "Final deadpan hold."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/trim-and-end.png
+    note: "Zero-based source frames 0, 10, 71, 93 and 120: opening, rise, 3 s trim's last included frame, first clearly flat post-line mouth, and take endpoint."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/guide-spectrum.png
+    note: "Two speech-like energy groups, roughly 0.57–1.74 s and 2.63–3.82 s, not a transcription."
+  - path: scenes/sc01/shots/sh050/reviews/evidence/t002/sh040-t002-end-approved.png
+    note: "Preceding approved take's last decoded picture."
+criteria:
+  - id: AC1
+    criterion: Kathy stands up from the couch in her arrival look.
+    result: pass
+    evidence: "Native frames 0 and 10, and 8 fps frame 0005: Kathy pushes off the LEFT cushion by the red throw and is upright hand-on-hip by about 0.5 s. Red knit V-neck, dark belted trousers, loose sculpted waves and hoops match the arrival variant; her free hand is empty."
+  - id: AC2
+    criterion: Her mouth moves for one line while she looks down at Date 1.
+    result: pass
+    evidence: "Visible dialogue action: once upright, Kathy works through two phrase-like mouth sequences with a screen-right/downward side glance toward Date 1 (most evident in the second beat). Native face sheets and guide energy agree broadly on the two beats. This passes the visible mouth/eyeline criterion, not the separate deadpan requirement or verbatim guide-audio verification."
+  - id: AC3
+    criterion: Date 1 stays seated on the couch.
+    result: pass
+    evidence: "Contact sheet and native frames 0, 10, 71, 93 and 120: Date 1 stays seated just left of the cream pillow at couch center-right; small face/head movements do not displace him."
+  - id: AC4
+    criterion: Warm lamp light only, no blue.
+    result: pass
+    evidence: "Across the samples, warm amber illumination from the floor and dresser practicals, warm city dots and no blue spill or scare-light cue; consistent with the apartment v2 night reference."
+checks:
+  identity:
+    result: fail
+    note: "Both characters are recognizable and on wardrobe. Kathy's canonical round rosy face, visible pupils under heavy half-lowered lids and flat rest mouth are present at 0.000 s, in the pause and on the final hold. She loses the look through the opening eye closure and the repeated strained mouth shapes during dialogue."
+  action:
+    result: pass
+    note: "Left-end push-up, hand on hip, glance and speaking gesture read; Date 1 stays put. Mouth motion starts as the rise finishes rather than waiting for the nominal 1 s beat."
+  visual_consistency:
+    result: pass
+    note: "Matte sculpted hair and clothes, warm palette and miniature set are consistent in sampled frames, apart from the facial performance flagged under identity."
+  camera:
+    result: pass
+    note: "Locked straight-on couch framing; window, door edge and floor lamp hold their positions through native frames 0–120; no observed cut or push."
+  object_permanence:
+    result: pass
+    note: "Throw, cream pillow, both lamps and foreground plant/cup persist in the sampled frames; Kathy clears the throw without taking a bag or other object."
+  timing:
+    result: fail
+    note: "Rise is comfortably within the first second. The second mouth beat runs past the nominal 3 s picture beat; flat again at about 3.875 s. The line may bridge the cut under v2, but no single contiguous 3 s source trim retains both the full rise and all visible articulation."
+  continuity:
+    result: uncertain
+    note: "Approved sh040 t002 ends on Date 1 reclined with hand at temple, looking toward Kathy's side; sh050 opens with him upright, hands on knees. Posture change is unshown but the reverse eyeline, pillow, warm lamp, and D-0018 center-right reset read. The sh050 endpoint matches sh055 v2's wide opening in blocking, pose and warm light; the 3 s cut instead lands on an open mouth, so test it with the ADR bridge. sh055 is in review, not approved; its candidate opening sample supports staging only."
+findings:
+  - severity: blocking
+    at_s: 0.042
+    description: "The actual first source frame has the approved half-lidded glance, but frames 1–10 (0.042–0.417 s, zero-based) have both eyes shut through most of the rise. This suppresses the authored deadpan look and glancing action at the entrance to the shot. Preserve visible pupils under the heavy lids during the rise; if she blinks, keep it brief."
+  - severity: blocking
+    at_s: 0.75
+    description: "Not a sustained smile, and teeth alone are not the issue. Around 0.71–0.83 s and again around 2.88–3.00 s, the mouth stretches sideways with tight, offset corners and a broad tooth bar, reading as a clenched grimace rather than dry articulation. Neighboring rounded and small open mouth shapes read as speech and are fine. Keep jaw and lip movement small, corners relaxed and brows/lids steady; rest flat between phrases. Let the hip and glance carry the flirtiness."
+  - severity: major
+    at_s: 2.958
+    description: "A 3.000 s straight trim retains the rise but ends mid-articulation just before sh055's closed-mouth opening. Tighten the inter-phrase pause in a revision if possible; otherwise test the final warning over the angle change, using only the owner's recorded dialogue in the edit."
+  - severity: minor
+    at_s: 0
+    description: "The incoming sh040 close-up to sh050 medium reveals a posture jump for Date 1 (head on hand to seated upright). His assigned seat and reciprocal eyeline hold; check the rhythm in sequence."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-capable playback/review model or direct audio listening available. Native-rate face sheets establish individual poses, not how they read at full-speed playback."
+  - "AAC and speech-like timing were verified by FFprobe/FFmpeg only; exact words, vocal delivery, and phoneme-level sync are unverified. Fine finger shapes, fast hand transitions and brief full-frame set artifacts may be missed by the 8 fps overview."
+  - "No approved sh055 take: outgoing continuity is provisional, and the final ADR bridge was not auditioned."
+confidence: high
+recommendation: revise
+summary: "Keep the left rise, hand-on-hip blocking and Date 1's seat. Revise Kathy's opening lids and strained speaking mouth, and aim to settle back to flat by the cut. For an editorial test only: source IN 00:00:00:00, OUT 00:00:03:00 exclusive (72 frames at 24 fps). This retains the rise but cuts during the warning; mute the guide and bridge the owner's ADR into sh055. It does not cure the facial blockers."

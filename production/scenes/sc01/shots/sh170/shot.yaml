@@ -52,8 +52,8 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: in-review
+  spec_approval: R-0069
   approved_take: null
   blocked_reason: null
   revision_note: null
@@ -78,3 +78,13 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0069
+    - at: 2026-12-05T12:21:49Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0069 approved
+    - at: 2026-12-05T12:26:19Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t002 is ready for review

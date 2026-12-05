@@ -1,0 +1,85 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh060
+take: t004
+spec_version: 2
+spec_sha256: 274c3a3a0dd71c852a9b3c0499ef85374181bd227e161f0311a3bd871802af95
+media:
+  - path: scenes/sc01/shots/sh060/takes/t004/output-1.mp4
+    sha256: 1bba4280cde1d719be54b64e49cefbb3eb32d0d0351dcce45ed3c6b70acb909c
+reviewer:
+  agent: agent
+  model: GPT-6.2 Sol (openai/gpt-6.2-sol)
+created_at: 2026-12-05T12:24:20Z
+methods:
+  - "Reviewed spec v2 before the take record; cross-checked the media facts and D-0018 couch positions."
+  - "Still-image inspection with GPT-6.2 Sol: studio 8 fps samples, selected original-size stills, native-frame FFmpeg beat sheet, and consecutive face/hand/phone crops across the lighting events."
+  - "FFmpeg grayscale decode at native 24 fps; measured mean gray levels for the shade, wall beside it, separate dresser light, and entire frame on all 97 frames."
+  - "Compared against the shot's v2 first frame, canonical Date 1 v1 hero and apartment v2 night stills, sh050/sh055 keyframes, provisional sh055 t002, and approved sh070 t002 and its keyframes."
+evidence:
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/contact-sheet.png
+    note: "Overview from the studio 8 fps extraction; the sheet shows a subset."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/frames/frame-0018.png
+    note: "Dark floor lamp, dresser light still on, phone held up and grooming hand raised."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/frames/frame-0026.png
+    note: "Dark floor lamp during a later dip; fingertips at hair and eyes still on the phone."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/native-beats.png
+    note: "Zero-based native frames, row-major: 0, 41, 45, 58, 62, 68, 70, 75, 78, 81, 88, 95."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/native-reaction.png
+    note: "Consecutive zero-based native frames 40–89, row-major; face/hand/phone crops."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/luma-24fps.csv
+    note: "Native frame index, time and 8-bit mean gray levels. Shade, near wall and left practical ROIs (x,y,w,h) are (970,55,70,55), (1110,200,65,120), (143,138,42,50)."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/sh055-t002-unapproved.png
+    note: "Provisional incoming wide, native frames 0, 48, 72, 96, 119, 120."
+  - path: scenes/sc01/shots/sh060/reviews/evidence/t004/sh070-t002-boundary.png
+    note: "Approved outgoing lamp insert, native frames 0, 12, 24, 36, 47, 60, 72, 96."
+criteria:
+  - id: AC1
+    criterion: Date 1 sits alone on the couch holding a phone up like a mirror and touching his hair.
+    result: pass
+    evidence: "At native frames 0, 41, 75 and 95 he is the only person on the couch, seated center-right on the cushions just left of the cream pillow. His left hand holds the vertical phone at eye level, eyes on the display, and his right hand repeatedly lifts and returns to his side-parted hair (face/hand strip, frames 40–89)."
+  - id: AC2
+    criterion: The floor lamp behind him dims and comes back once.
+    result: fail
+    evidence: "The shade starts dropping at 1.750 s, looks off at 1.875–2.417 s, then relights from 2.458 s. Three distinct subsequent dark dips (2.792–2.833, 3.083–3.167, 3.375–3.417 s) precede the full warm recovery by 3.625–3.667 s. Shade mean gray is about 193 before the beat and 51–60 in the first off hold; the adjacent wall and room dim in sync, while the little dresser light and warm city dots stay lit. This is visibly a lamp flicker, but not one dim-and-return."
+  - id: AC3
+    criterion: He does not react to the flicker.
+    result: pass
+    evidence: "Consecutive face/hand crops at native frames 40–89 (1.667–3.708 s) show the same mild smile, gaze toward the phone and ongoing hair pats through the first dropout and each relight. Small head tilts stay in the grooming action; no lamp look, flinch, or interruption is visible."
+checks:
+  identity:
+    result: pass
+    note: "Matches the canonical v1 hero's carved brown side part, thick brows, broad ears, face proportions, forest-green rolled-cuff button-up, belt, khakis and brown shoes. Those cues hold from opening to warm tail."
+  action:
+    result: fail
+    note: "Phone-mirror grooming and lack of a reaction read clearly; the lamp delivers an extended stutter instead of one interruption."
+  visual_consistency:
+    result: pass
+    note: "Matte clay, carved hair, textured furnishings and the canonical night layout of the visible couch bay hold. Warm ambient detail survives the large exposure swings; no blue scare wash before the cut. Some returns span several transitional frames instead of a clean hard step."
+  camera:
+    result: pass
+    note: "Locked, straight-on couch framing matches the v2 first-frame composition (a roomy medium with feet visible); window, door edge and lamp stand hold position across the native beat sheet. Center-right placement is on the couch, just left of the pillow."
+  object_permanence:
+    result: pass
+    note: "The same phone stays in his left hand. Shade and stand remain visible even when unlit; couch, pillow, throw and background furnishings persist without visible swaps."
+  timing:
+    result: fail
+    note: "Media is 4.042 s, 1280x720, 24 fps, silent. The excursion runs about 1.75–3.67 s rather than one beat around 2–3 s, leaving only about a third of a second at full warmth. The usable 4 s review trim is [0.000, 4.000) s, native frames 0–95 inclusive; it ends warm but cannot remove the repeated dips."
+  continuity:
+    result: uncertain
+    note: "Incoming: the spec cites sh050, but sh055 is the intervening bathroom exit. Neither has an approved take. The sh050 last keyframe and sh055 last keyframe/provisional t002 support the warm lamp, seating near the cream pillow and Kathy gone before sh060; final incoming cut not verified. Outgoing: sh060 frame 95 matches the warm scalloped shade at approved sh070 t002 frame 0; sh070 reaches an unlit shade and cold blue wall by frame 47 (~1.96 s). Physical/light-state handoff works, but sh060's repeated strong blackouts make the two beats feel less distinct."
+findings:
+  - severity: blocking
+    at_s: 1.75
+    description: "AC2 fails. An initial apparent outage followed by three more dips gives 1.6 its own sustained lamp stutter. It reads as an eerie practical-light fault, not as Greg's cold-blue takeover, but it spends too much of the effect before 1.7. Revise to one brief stepped warm dip and return within about 2–3 s, with residual warm fill and a longer steady warm tail. Keep the same staging and oblivious grooming; save the repeated stutter and cold-blue death for 1.7."
+  - severity: note
+    at_s: 0
+    description: "Four-second trim for comparison only: IN 0.000 s, OUT 4.000 s exclusive. No four-second trim of this source can isolate one dip."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no video-capable review model or real-time sequence playback used. Native grayscale and consecutive face crops cover the beat, but perceived rhythm is inferred from frame timing."
+  - "Can judge visible hair contact and gross gaze/body changes; fine finger separation, phone UI/reflection and subtle eye movement are not verified. Some of the hand is occluded by the hair or phone."
+  - "Silent take; lamp buzz and sound-led pacing not judged. No approved incoming sh055 or sh050 take or locked cut to check against; bathroom door is outside sh060's frame."
+confidence: high
+recommendation: revise
+summary: "AC1 and AC3 pass; AC2 fails. A readable warm outage-and-stutter, not the specified single eerie flicker. Revise the lighting beat. The 0.000–4.000 s trim preserves the warm match to 1.7 but also preserves all four dips."

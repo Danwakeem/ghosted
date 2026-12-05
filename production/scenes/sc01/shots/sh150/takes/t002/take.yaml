@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh150
+  dir: scenes/sc01/shots/sh150
+attempt: 1
+status: completed
+created_at: 2026-12-05T12:23:59Z
+updated_at: 2026-12-05T12:25:51Z
+spec_version: 1
+spec_sha256: 4bc849b4bd18af5e97941535c355a50deaa0598b50ad7bccd546a3f981d0b3b2
+spec_approval: R-0066
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman in the red dress marches briskly from the bathroom door across the room toward screen left, past the kitchen table, the closet and the front door, to the couch's right end beside the lamp. She reaches up and pinches the black shadow creature's single pointed ear between her fingers, her other hand on her hip; its head is pulled down and its eyes squeeze shut, ending exactly as in the final image. Her face stays deadpan, no smile. The seated man stays frozen on the couch. All furniture stays perfectly still. DEADPAN light: warm, even lamp light on the room; the creature keeps its own cold blue glow. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh150/keyframes/first-frame-v1.png
+      sha256: b32f6768996a9c4a06cd30695fc12aabccaa3f4f7e0e6a68e37027d81520bbb9
+    - role: last_frame
+      path: scenes/sc01/shots/sh150/keyframes/last-frame-v1.png
+      sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
+idempotency_key: da5e67ae49cc21bbf3da422ad968fc3824cbbee2e807c0640b0d7bdb2ad69c12
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796473439-raHRV0TL2wcZVrVCJrfi
+  submitted_at: 2026-12-05T12:24:15Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796473439-raHRV0TL2wcZVrVCJrfi
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh150/takes/t002/output-1.mp4
+    sha256: e553d5e06bbd700c22ad3eaa016b181ca8a55bc9f41e22fca4ecce8ea66b548c
+    bytes: 2135945
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

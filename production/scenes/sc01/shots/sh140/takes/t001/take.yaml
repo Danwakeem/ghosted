@@ -1,0 +1,47 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh140
+  dir: scenes/sc01/shots/sh140
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:22:48Z
+updated_at: 2026-12-05T12:22:48Z
+spec_version: 1
+spec_sha256: b989abeacaa588c03e554b09f043a051f9b9717ed8027e758e2242667d825cb2
+spec_approval: R-0065
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off centered close-up, static frame. Right away, within the first second, the woman rolls her eyes in a slow, exasperated arc up and back, then says flat and annoyed, with clear mouth movements, leaning on \"now\": \"Oh my god. Not now.\" Otherwise her face stays her deadpan: heavy half-lowered eyelids, no smile. She finishes by 3 seconds and her mouth closes flat. Only her eyes, lids and mouth move; the wall, lamp and door frame behind her stay still. SNAP-BACK light: warm, even lamp light, no blue. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints. Sound: only her voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh140/keyframes/first-frame-v1.png
+      sha256: 906debc27bd7ba4dd4d114ee616b83dd9f81f0ec185c2988d6d127987ab8e27e
+idempotency_key: 069dd0a47d8543b11e3bef0575dd67dfbb30e1ff792f42ad1377c12195598fbb
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

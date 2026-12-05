@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh110
+  dir: scenes/sc01/shots/sh110
+attempt: 1
+status: dry-run
+created_at: 2026-12-05T12:22:44Z
+updated_at: 2026-12-05T12:22:44Z
+spec_version: 1
+spec_sha256: bb476628a0df05211ece31a15896146ec30b6d5794846bf7892ea576f06ab5e0
+spec_approval: R-0062
+provider: openrouter
+model: seedance-2.5
+endpoint: bytedance/seedance-2.5
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Very slow, steady push-in toward the frightened man frozen on the couch, clutching the pillow. From the start he trembles, swallows hard and his eyes dart sideways; the dark wall behind his left shoulder stays empty. From about 2.5 seconds, two small glowing red eyes open in that dark and a black clay shadow creature slowly peeks out over his left shoulder: matte ink-black plasticine, smeared wispy edges, one pointed ear, no features but the eyes. By 4 seconds its long black clay fingers curl over his shoulder and upper arm, ending exactly as in the final image. He freezes completely and never turns around. SCARE light: the lamp stays dead, one cold blue key from low left, deep blacks, no warm light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; the creature moves smoother and stranger than the rest."
+  negative_prompt: null
+  params:
+    duration_s: 5
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh110/keyframes/first-frame-v1.png
+      sha256: 08c725e557e0138e41fc52a007afb1d471105fae0d880d522be65b96dbd47de3
+    - role: last_frame
+      path: scenes/sc01/shots/sh110/keyframes/last-frame-v1.png
+      sha256: 82c6ee5a0912288a09661dd791db6573b8eab0b1c359e0a43ded52ef04a2cbba
+idempotency_key: a186d068b58fda0784bccebe7934169f89975ab74e2e3df43b9cb9d38b813487
+estimate_usd: 1.2
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

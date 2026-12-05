@@ -1,0 +1,55 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh170
+  dir: scenes/sc01/shots/sh170
+attempt: 1
+status: completed
+created_at: 2026-12-05T12:25:02Z
+updated_at: 2026-12-05T12:26:19Z
+spec_version: 1
+spec_sha256: 79baf44f3f47f03d21ffee4a1b2b405def5c90fa72ad1c0c49a32f87a4233350
+spec_approval: R-0069
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off close-up, static frame. Right away, within the first half second, the pale, frozen man says in a small, shaky voice, with clear mouth movements: \"I had no idea you were serious.\" Only his mouth moves: his wide eyes stay fixed and staring, and his eyebrows, head and hands on the pillow stay frozen. He finishes by 3 seconds and his mouth closes. The couch, window, curtain and lamp behind him stay still. DEADPAN light: warm, even lamp light, no blue. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints. Sound: only his voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh170/keyframes/first-frame-v1.png
+      sha256: 528389eb0bf2962e670cf323ab8b0cbcf07f4081855a2e4fe4695771f4744295
+idempotency_key: 4e286e21c9b98f70a6aa17952a55ad70c8477323f7a71ce5664215999fdc67ae
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796473502-gYyiAOf2Ym6FERigT79K
+  submitted_at: 2026-12-05T12:25:11Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796473502-gYyiAOf2Ym6FERigT79K
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh170/takes/t002/output-1.mp4
+    sha256: ce452b5f8b3e6aa185b2da6bc90fd2396aebaf2de8703c14efc4c4e6dbaac293
+    bytes: 2373772
+    media_type: video/mp4
+    duration_s: 4.064
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
+decision: null

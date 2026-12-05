@@ -1,0 +1,84 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh080
+take: t004
+spec_version: 2
+spec_sha256: 64b55a473a57dc2db90a1499940600f38f1df07903eb52e85ec66715dd694377
+media:
+  - path: scenes/sc01/shots/sh080/takes/t004/output-1.mp4
+    sha256: c9955fc824c0ef0abf7dc7bcd5d03775e346c884b44dfec2f954f71783d77b17
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:24:23Z
+methods:
+  - "GPT-6.2 Sol visual review of the studio FFmpeg contact sheet and selected full-resolution stills at 8 samples/s (sample 0001 = 0 s)."
+  - "FFmpeg native 24 fps eye-onset crop, fixed-coordinate lamp comparisons, proposed trim endpoint and incoming approved-take comparisons; ffprobe frame count and take-record media facts."
+  - "Compared with sh080 v2 endpoint keyframes, canonical Greg rest/scare, Date 1 hero and apartment v2 scare, sh020/sh060 couch keyframes, approved sh070 t002 and its exit keyframe, and sh090 v2 contract keyframes."
+evidence:
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t004/contact-sheet.png
+    note: "Overall rise, eyes, camera, lighting and Date 1's pose."
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t004/frames/frame-0014.png
+    note: "1.625 s sample: spread claws, crown cropped at top, pointed ear, eyes still dark."
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t004/eye-onset-native.png
+    note: "Zero-based source frames 48–63 in row-major order at 24 fps."
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t004/lamp-lock-check.png
+    note: "Identical crop at 0, 1, 2, 3 and 3.958 s; door edge serves as fixed reference."
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t004/lamp-drift-native.png
+    note: "Identical shade crop at 1.250, 1.375, 1.500, 1.625, 1.750 and 1.875 s, row-major."
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t004/sh070-t002-out-points.png
+    note: "Incoming approved lamp insert at 1.958 s (last frame of a 2 s trim), 3.958 s and 4.000 s."
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t004/trim-last-frame.png
+    note: "Source frame 95 (zero-based, 3.958 s), last included frame of the proposed 4 s trim."
+criteria:
+  - id: AC1
+    criterion: Greg is matte ink black with smeared, shifting edges and rises on the wall behind the couch, taller than Date 1.
+    result: pass
+    evidence: "Empty wall at 0 s; by 0.50 s the bun and shoulder mass crest the couch back. At 1.125–1.625 s the matte black form reaches the top edge above Date 1, stretches both arms into claws and changes its smeared, blue-rimmed outline and lower wisps."
+  - id: AC2
+    criterion: Two glowing red eyes open by the end.
+    result: pass
+    evidence: "Native frame 52 (2.167 s) is dark; two red points appear at frame 53 (2.208 s) and are bright at frame 54 (2.250 s). Both read clearly at the 2.375 s sample and remain lit through the last retained frame at 3.958 s."
+  - id: AC3
+    criterion: Date 1 stays facing away and does not react.
+    result: pass
+    evidence: "From frame 0001 through the trim endpoint, Date 1 sits center-right on the couch, just left of the cream pillow, holding the phone in both hands and looking down, facing away from the wall. No turn, recoil or visible response at the rise or eye cue."
+  - id: AC4
+    criterion: "Cold blue light; no warm lamp light."
+    result: pass
+    evidence: "The room has a hard cold-blue rake and deep shadows from the first frame through the trim endpoint. The shade never glows from within; blue on it reads as spill. Greg has a cold rim, and the distant warm window dots do not visibly light the room."
+checks:
+  identity:
+    result: pass
+    note: "Greg's sculpted bun, one pointed ear at screen right, matte wispy clay, red-eye pair and long claws match the canonical rest/scare traits; mouth stays unlit for this setup. Date 1 matches the side-parted hair, forest green shirt and khakis of his hero design."
+  action:
+    result: pass
+    note: "Greg rises behind the couch, his silhouette spreads and changes, then the eyes appear. Date 1 remains absorbed in the phone. The unrequested floor-lamp slide is scored separately below."
+  visual_consistency:
+    result: pass
+    note: "Matte sculpted figures, tactile set surfaces and cold high-contrast lighting hold across the sampled frames. Color and rim are consistent with Greg as the intended blue source."
+  camera:
+    result: pass
+    note: "Straight-on eye-level couch setup with the window, lamp and door edge in frame; fixed door edge and foreground support locked framing. The lamp travels relative to the door rather than with the camera."
+  object_permanence:
+    result: fail
+    note: "The dead floor lamp stays present but slides right by about 100 px (pole near x1020 to x1120 at 1280 px width), while the door edge holds near x1225. The shade and base move together. Phone, couch, pillow and throw remain recognizable in place."
+  timing:
+    result: pass
+    note: "Pass against the requested reveal timing and AC2: eyes read before ~2.4 s and hold, after the rise. The older 3–4 s action field disagrees with the v2 strategy (~2.5 s) and this brief. Source is 1280x720, 24 fps, silent, 97 frames / 4.042 s. For a 4.000 s evaluation trim use [0.000, 4.000), source frames 0–95 inclusive; omit the extra final source frame."
+  continuity:
+    result: fail
+    note: "The opening carries sh070 t002's dead shade and blue wall rake and matches sh020/sh060 couch geography and sh060's lamp-side seat. The lamp then breaks that geography. The visible dresser is still shut at the proposed cut, matching sh090's cold closed-drawer opening keyframe; sh090 has no approved take, so the outgoing cut is provisional."
+findings:
+  - severity: blocking
+    at_s: 1.5
+    description: "The floor lamp slides sideways toward the door during Greg's reach, mostly between ~1.375 and 1.875 s, with the lockplate stationary. This adds an unscripted moving-prop beat just before the drawer is supposed to move on its own. The sh080 end keyframe already places the lamp too far right. Align the shade, pole and base to the opening couch plate at both endpoints and hold their geometry while leaving Greg's claw and blue spill free to move. Keep the eye reveal and Date 1's performance."
+limitations:
+  - "Frame-based GPT-6.2 Sol review; no direct video-capable review path available. 8 Hz samples outside the native eye-onset check can miss brief finger, eye or edge changes; exact stop-motion cadence was not judged."
+  - "Greg's base is hidden by the couch; his scale is judged from the visible rise and top-edge overlap. Fine finger articulation and phone content are not verifiable."
+  - "The rendered blue rim, cast shadows and dead shade support the intended source; sampled pixels cannot establish that Greg is literally the only light source. The silent take contains no hum or other audio to judge."
+  - "The outgoing cut was checked against sh090's keyframes, not an approved take or assembled playback."
+confidence: high
+recommendation: revise
+summary: "All four written acceptance criteria pass. Revise the lamp continuity before approval; the 4 s trim [0.000, 4.000) preserves the full reveal but cannot remove the slide."
