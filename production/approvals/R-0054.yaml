@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0054
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T03:44:13Z
+reason: "Review t004-r1: approve; trim 1.9167-3.9167 s (frames 46-93): the turn plus a cartoon cheek-puff gulp."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh100 take t004 (continuity: approve, confidence medium)"
+subject:
+  shot: sc01-sh100
+  take: t004
+  spec_version: 1
+  spec_sha256: 9b2a25c790932574da5aadb26b2f1beed3edb189962c8c28efaf8a80fd0179cc
+  media:
+    - path: scenes/sc01/shots/sh100/takes/t004/output-1.mp4
+      sha256: 3a17f1580b80ecc5685fffa18cd72df551f76a4db44c1865be035c1feffd97b2
+  review: scenes/sc01/shots/sh100/reviews/t004-r1.yaml
+  recommendation: approve
+  blocking_findings: 0

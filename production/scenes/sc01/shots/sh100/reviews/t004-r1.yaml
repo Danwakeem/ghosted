@@ -12,45 +12,65 @@ reviewer:
   agent: agent
   model: gpt-6.2-sol
 created_at: 2026-12-05T03:42:40Z
-methods: [pending]
-evidence: []
+methods:
+  - "Read bound shot spec v1 before the take record. Inspected the 8 fps studio extraction and full-take contact sheet with GPT-6.2 Sol image vision."
+  - "FFmpeg native 24 fps facial crops around the trim-in and gulp, plus full-frame trim landmarks. Frame indices cited below are zero-based source indices; source time is index/24."
+  - "ffprobe and immutable take record agree: 97 frames at 24 fps, 1280x720, approximately 4.042 s, video only."
+  - "Compared sh100 first/last keyframes, Date 1 v1 hero, apartment v2 scare, and neighboring shot materials."
+evidence:
+  - path: scenes/sc01/shots/sh100/reviews/evidence/t004/contact-sheet.png
+    note: Whole source overview.
+  - path: scenes/sc01/shots/sh100/reviews/evidence/t004/turn-f000-f057-step3.png
+    note: Every third source frame, row-major.
+  - path: scenes/sc01/shots/sh100/reviews/evidence/t004/trim-turn-native-f044-f061.png
+    note: Consecutive source frames 44–61, row-major, face crop.
+  - path: scenes/sc01/shots/sh100/reviews/evidence/t004/gulp-native-f060-f095.png
+    note: Consecutive source frames 60–95, row-major, face and throat crop.
+  - path: scenes/sc01/shots/sh100/reviews/evidence/t004/proposed-cut-f046-f093.png
+    note: "Full-frame landmarks: f46, f60, f84, f93 in reading order."
 criteria:
   - id: AC1
     criterion: Date 1 turns his head toward screen left.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "He starts looking down; the eyes lead screen left around f39–45 (1.63–1.88 s). At f46 (1.92 s) the face is still near frontal. By f60 (2.50 s) the nose and jaw have rotated left and the right-facing side of the image shows more cheek and ear. The head keeps that eyeline through f93; this is not just a pupil move."
   - id: AC2
     criterion: His face or throat shows a visible gulp.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "After the turn, the closed lips compress and both cheeks push out around f78–82 (3.25–3.42 s), are visibly rounded at f84 (3.50 s), and collapse back by f92–93 (3.83–3.88 s). The puff-and-release reads as a stylized nervous gulp in the frame sequence; a separate throat bob is not clear."
   - id: AC3
     criterion: Cold blue light on his face.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Cyan-blue highlights on the screen-left cheek, jaw and underside of the chin at f46, f60, f84 and f93; the far side stays in deep shade. Hair and couch catch the same cold edge, without visible warm spill or a lighting change."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matches canonical Date 1 v1 hero in the visible crop: swept sculpted side part, heavy brows, rounded ears and nose, forest-green collared shirt with pale buttons and chest pocket. Cheek distortion is confined to the gulp and resets."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Leftward head turn, wide-eyed dresser eyeline, then one cheek-puff gulp. The dresser itself is correctly offscreen in the close-up."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte sculpted face, grooved hair and textured upholstery hold their look; hard cold edge light and deep blacks are consistent with the keyframes and scare palette."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Close-up with a slight under-chin view, matching the keyframe setup. Couch top, seams and buttons stay registered in the samples; no visible camera move or internal cut."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "The visible tufted couch and shirt collar, pocket and buttons persist. Phone, hands and drawer are outside the crop."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Use source [f46, f94) at 24 fps (1.9167–3.9167 s, 48 frames). The head turn remains visible in roughly the first 0.6 s of the edit, the gulp peaks about 1.58 s in, and the cheek release is visible before the out. The 0–2 s source head trim misses the gulp."
   continuity:
     result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    note: "The cold look and leftward eyeline fit the open drawer in the sh090 last keyframe and unapproved t002 tail, and the canonical dresser-left-of-couch layout. sh110's storyboard/spec maintain the cold couch setup but do not establish its actual entrance pose or cut. Neither neighbor has an approved take; sh110 has no keyframes."
+findings:
+  - severity: minor
+    at_s: 1.9167
+    description: "The proposed 2 s cut enters after the eyes have started left and drops the down-at-phone setup. It retains the visible head rotation and full cheek-puff beat, with only a few frames after release. Verify the pacing in context before locking the edit."
+limitations:
+  - "Frame-based review with GPT-6.2 Sol; no native-video review model or real-time playback used. Native-frame inspection establishes the facial shape change but not its perceived cadence in playback or a distinct throat bob."
+  - "Hands, phone, lower wardrobe, and actual drawer position are out of frame. ffprobe confirms silence; no sound cue contributed to interpreting the gulp."
+  - "No approved neighboring media or sh110 entrance keyframe; final shot-to-shot cut continuity remains unverified."
+confidence: medium
+recommendation: approve
+summary: "All three acceptance criteria pass; no blocking findings. Use the 48-frame source trim [f46, f94), not the first two seconds."

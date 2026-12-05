@@ -6,9 +6,9 @@ target:
   shot: sc01-sh100
   dir: scenes/sc01/shots/sh100
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T03:35:10Z
-updated_at: 2026-12-05T03:36:09Z
+updated_at: 2026-12-05T03:44:13Z
 spec_version: 1
 spec_sha256: 9b2a25c790932574da5aadb26b2f1beed3edb189962c8c28efaf8a80fd0179cc
 spec_approval: R-0048
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T03:44:13Z
+  reason: "No visible gulp; superseded by t004"
+  approval: null
