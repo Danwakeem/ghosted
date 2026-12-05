@@ -1,0 +1,94 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh020
+take: t002
+spec_version: 1
+spec_sha256: c29071ee70043042de2fce6794d1706ad18b3b9b55d203aa89e476ecfbdfcf67
+media:
+  - path: scenes/sc01/shots/sh020/takes/t002/output-1.mp4
+    sha256: f27f3610beb6cec82e713b30d5608b679f9162d7b00fa09c8f08d6741852d039
+reviewer:
+  agent: continuity-supervisor
+  model: gpt-6.2-sol
+created_at: 2026-12-05T00:45:21Z
+methods:
+  - "GPT-6.2 Sol (openai/gpt-6.2-sol), direct visual review of decoded stills; no video-review model available in this session."
+  - "Read the v1 contract before the take record. Compared the registered wide/medium keyframes, wide t004, apartment v2 night, Kathy arrival v1 design sheet, Date 1 v1 hero and D-0010. Read sh030's contract for the outgoing handoff."
+  - "Studio frames at 8/s and ffmpeg native frame inspection of the landing (n0–31) and full-size endpoints. Medium source: Seedance 2.5 Flash, 1280x720, silent, 97 frames at 24 fps, 4.042 s. Zero-based n denotes source frame at n/24 s."
+  - "Visually compared frame strips at the two supplied joins; checked both cuts against downscaled decoded source frames."
+evidence:
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/contact-sheet.png
+    note: "Studio full-take overview."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/medium-01.png
+    note: "Native n0; knees, shoes, seat clearance and floor toe."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/medium-02.png
+    note: "Native n96; settled together."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/landing-01.png
+    note: "Native n0–11 row-major; shallow early descent."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/landing-02.png
+    note: "Native n12–23; clear seat contact at n17, legs swing up."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/landing-03.png
+    note: "Native n24–31; shoes settle on the seat."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/boots-and-lamp.png
+    note: "Native n16, 17, 19, 21, 25, 31, 36, 48. Brief boot/base overlap and persistent change at right couch edge."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/cut-options.png
+    note: "Native n0, 4, 8, 10, 12, 14, 16, 17; proposed in n10, still airborne above seat."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/wide-03.png
+    note: "Outgoing wide n144."
+criteria:
+  - id: AC1
+    criterion: First frame shows Kathy and Date 1 in the same mid-fall poses as the last frame of sc01-sh010.
+    result: pass
+    evidence: "Compare medium n0 to wide t004 n144: Kathy tips left/back, kissing with her arm around his neck, bent knees and heels up; Date 1 leans over her, holds her waist, near toe down and far shoe kicked up. A gap remains above the mustard seat. The tighter, lower camera changes the projection and the match is not pixel-identical, but the pose and screen direction read as the same beat. Medium n10 still preserves that pose and clear seat gap."
+  - id: AC2
+    criterion: They land on the mustard couch by about 2 s.
+    result: pass
+    evidence: "Native n15–16 (0.625–0.667 s): tipped and still above the seat, hair approaching the throw. By n17 (0.708 s) Kathy’s hip and head/throw are down and Date 1 follows onto the cushion; his two boots swing up and settle by n31–32 (1.292–1.333 s), under 2 s."
+  - id: AC3
+    criterion: At the end both are on the couch, kissing.
+    result: pass
+    evidence: "At n48 and n96 (2.000 and 4.000 s), both are lying together and kissing. Kathy’s head rests on the rust throw at left, knees up, both heels on the cushion. Date 1 is partly over/alongside her in front of the couch back, khaki knees flexing naturally, both shoes at the right end by the cream pillow and neither on the floor."
+  - id: AC4
+    criterion: The floor lamp beside the couch is lit warm.
+    result: pass
+    evidence: "n0, the landing strip and n96: lit amber floor lamp and wall wash at frame right, matching the wide. Dresser lamp and window dots also remain warm; no cool cast."
+checks:
+  identity:
+    result: pass
+    note: "Canonical hair/face profiles and wardrobe hold: Kathy’s waves, gold hoop, ribbed dark red top and charcoal trousers; Date 1’s side part, green button-up and khakis. Warm light, not wardrobe hue, sets the overall color."
+  action:
+    result: pass
+    note: "Clear fall, drop, legs-up settle, then sustained kiss. Limbs read naturally in final pose: two heels and two boots, no extra limb or definite backwards knee. The fast crossing boots briefly smear and one overlaps the lamp base at n17–18; no movement/reaction from the lamp. Date 1’s far supporting arm is largely occluded."
+  visual_consistency:
+    result: pass
+    note: "Consistent matte clay, carved hair and knits, warm macro lighting. Leg motion is less crisp around impact than the held poses but resolves quickly."
+  camera:
+    result: pass
+    note: "Locked medium with the lamp right, table soft at lower left, door closed at right edge. No pan, zoom, axis reversal or internal cut; lamp, wall and dresser remain registered."
+  object_permanence:
+    result: fail
+    note: "Lamp, table/mug/plant, dresser and door hold. The mustard sofa deforms beyond vertical cushion squash: its right seat/base edge extends from about x810 at n0 to x884 at n96 while the lamp stays put; the two registered stills already encode the different footprints. The visible change rides the impact but persists in the settled pose. Nothing visibly vanishes or duplicates."
+  timing:
+    result: pass
+    note: "Clear contact at about 0.708 s and settled by about 1.33 s. The first ~0.6 s is a slow descent, not a literal freeze; shortening it makes the match feel more continuous. At proposed n10 in, contact is 7 frames (0.292 s) into the medium."
+  continuity:
+    result: pass
+    note: "No approved sh010 or sh030 footage, and sh030 has no keyframe. Checked against the candidate wide and both planned handoffs. Both cut tests use the same pose match, wide n144 to medium n0; the shorter test only takes 70 frames off the wide head. Medium endpoint supplies a kiss and position for Kathy’s planned sh030 pullback."
+findings:
+  - severity: major
+    at_s: 1.292
+    description: "Couch extends to the right as they settle (about 74 px by the end); this is not a camera move, and it is more than cushion compression. Not blocking for this landing insert; hold the couch footprint fixed if refining this pair or making the repeat couch setup."
+  - severity: minor
+    at_s: 0.708
+    description: "Fast boot/lamp-base overlap and some momentary leg contour smear at impact. Lamp does not shift; no persistent extra limb, inverted joint or shoe on the floor."
+  - severity: note
+    at_s: 0.417
+    description: "Preferred cut: remove zero frames from the wide tail and ten from the medium head, entering on medium n10. This keeps Kathy’s hip clear of the seat and avoids much of the suspended pickup without cutting to the impact. Both existing tests enter medium n0; the match reads but hangs before the drop."
+limitations:
+  - "Visual frame-based review only, not real-time playback. Beat and anatomy checked at native cadence through the drop and initial settle, on samples thereafter. Cannot certify exact on-twos cadence or sub-frame motion."
+  - "Overlapping hands and far elbow cannot all be counted or followed; exact boot/base contact and the first brush of hair against the throw cannot be resolved in screen space. The supported landing is clear."
+  - "Silent media; no couch squeak or audio continuity to assess. No approved neighboring takes or sh030 keyframe for an authoritative downstream cut check."
+confidence: high
+recommendation: approve
+summary: "Approve the landing with the preferred editorial head trim, at 24 fps source [10,97): in 00:00:00:10 (0.416667 s), last included 00:00:04:00 (4.000 s), exclusive out 00:00:04:01 (4.041667 s). All four ACs pass; no blocking finding. The join reads with the wide’s final frame intact, and the couple clearly lands here and stays together. Note the persistent couch change for reuse."

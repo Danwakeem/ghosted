@@ -1,0 +1,112 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh010
+take: t004
+spec_version: 2
+spec_sha256: c0386a88922ac38f91720efd6f9b7e8932d85188dfd6cda2fe45bff0126ca309
+media:
+  - path: scenes/sc01/shots/sh010/takes/t004/output-1.mp4
+    sha256: 3b15871af5248594801cd7a3f2929a041ee4fe7cc9361bf977a320cdaec27db4
+reviewer:
+  agent: continuity-supervisor
+  model: gpt-6.2-sol
+created_at: 2026-12-05T00:45:21Z
+methods:
+  - "GPT-6.2 Sol (openai/gpt-6.2-sol), direct visual review of decoded stills; no video-review model available in this session."
+  - "Read the v2 contract before the take record and earlier review. Compared both keyframe pairs, apartment v2 night, Kathy arrival v1 design sheet, Date 1 v1 hero, the style guide and D-0010."
+  - "Studio frames at 8/s; ffmpeg native-frame strips around the door and fall plus full-size endpoints and faucet crops. Wide source: Seedance 2.5, 1280x720, silent, 145 frames at 24 fps, 6.042 s. Zero-based n denotes source frame at n/24 s."
+  - "Used ffmpeg freezedetect and decoded frame hashes to distinguish a perceptual hold from exact duplicates. Visually compared frame strips at both supplied joins and checked the cut frame mappings against downscaled source frames."
+evidence:
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/contact-sheet.png
+    note: "Studio overview."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/wide-01.png
+    note: "Full-size opening (n0)."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/wide-02.png
+    note: "Full-size proposed edit in (n70)."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/wide-03.png
+    note: "Full-size n144, proposed last picture."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/action-01.png
+    note: "Native n102–113, row-major; opening and entry."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/action-02.png
+    note: "Native n114–125; kissing and crossing."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/action-03.png
+    note: "Native n126–137; door closes and topple begins."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/action-04.png
+    note: "Every native frame n138–144; topline of seat remains below Kathy’s descending hips. Date 1's floor toe is allowed by the pose spec."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/heel-01.png
+    note: "Native n124–132, shoe and door crop."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/heel-02.png
+    note: "Native n133–141, shoe and door crop."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/faucet.png
+    note: "Sink crops at n0, 1, 4, 24, 70, 85, 105, 106."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/sc01-cut-test-01.png
+    note: "As-generated cut, timeline n136–147; cut at n145."
+  - path: scenes/sc01/shots/sh010/reviews/evidence/t004/sc01-cut-test-trimmed-01.png
+    note: "Trimmed cut, timeline n66–77; cut at n75. Same source join as untrimmed."
+  - path: scenes/sc01/shots/sh020/reviews/evidence/t002/cut-options.png
+    note: "Incoming native frames n0, 4, 8, 10, 12, 14, 16, 17; compare to wide n144."
+criteria:
+  - id: AC1
+    criterion: "Wide, straight-on dollhouse view with the layout left to right: bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right; camera does not move."
+    result: pass
+    evidence: "n0, n70, door/fall strips and n144: straight-on open fourth wall, beam/slab and ordered bed/dresser, couch/lamp, centered entry, closet, kitchenette and far-right bathroom. Jambs, window and frame edges stay registered."
+  - id: AC2
+    criterion: A neon-yellow sticky note is on the wall beside the front door (its text 'Please stop' legible, or fixed in the keyframe or the edit).
+    result: pass
+    evidence: "'Please stop' is readable on the top neon-yellow note in the registered opening still, at source n0, at trimmed in n70 and again at n144. The open leaf briefly masks it."
+  - id: AC6
+    criterion: Kathy wears her arrival look (kathy-date1-arrival), not the red slip dress.
+    result: pass
+    evidence: "n107–144: separate ribbed dark red top, charcoal trousers and dark heels with loose carved waves, consistent with arrival v1, not the slip dress. The tighter incoming shot confirms the hoop and belt."
+  - id: AC3
+    criterion: Kathy and Date 1 enter through the front door, kissing.
+    result: pass
+    evidence: "n107–116 (4.458–4.833 s): Date 1 carries Kathy across the sill with lips together, her arm around his neck and his arm around her waist. He has the canonical side part, green shirt and khakis."
+  - id: AC4
+    criterion: "They are still airborne through the last frame: mid-fall above the couch, no contact with the seat at any point (the landing belongs to sc01-sh020)."
+    result: pass
+    evidence: "n102–137: the couple remains clear of the seat on entry and approach. n138–144 (5.750–6.000 s) are the descent: Kathy’s hips remain above the seat, her shoes project beyond it, and neither puppet braces on a cushion. Hair overlaps the backrest/throw in projection, not the seat; no weight transfers to the couch. At n144 his near toe is at floor level and his rear leg is raised, as called for by the matched pose, not a couch landing."
+  - id: AC5
+    criterion: "Warm night lamp light only; no blue or green light anywhere."
+    result: pass
+    evidence: "The opening/threshold at n106–139 (4.417–5.792 s) is warm amber, including the interior floor spill. Room practicals and city dots stay warm. No blue or green illumination seen; green shirt is wardrobe."
+checks:
+  identity:
+    result: pass
+    note: "Both silhouettes, carved hair and wardrobe track the canonical puppets; fine face and hand details are less readable at this scale."
+  action:
+    result: pass
+    note: "Kissing entry, leftward cross and unsupported topple read. Door opens inward toward screen-right/closet on the right hinge, with the brass latch at the left when closed. The trailing heel flick/leaf overlap around n124–127 suggests a kick but physical contact is not cleanly demonstrated; the leaf closes by about n140. No readable faucet drip in the inspected opening crops."
+  visual_consistency:
+    result: pass
+    note: "Matte sculpted clay, warm miniature practicals, stable anchor composition. No repeat of the old cool doorway."
+  camera:
+    result: pass
+    note: "Locked-off framing; no pan, zoom or internal cut seen. Same visible opening layout as the canonical apartment and registered anchor."
+  object_permanence:
+    result: pass
+    note: "The coffee table stays level and registered to the rug during n102–144; books, mug and plant stay on it. No obvious movement of couch, bed, lamp or other furniture beyond slight texture changes and character occlusion."
+  timing:
+    result: fail
+    note: "As generated, a near-still occupies over four seconds; the first visible door crack is n106 (4.417 s), then only 39 frames/1.625 s including the last frame remain. The n70 in shifts the crack to 1.500 s and the first clearly open reveal to 1.542 s; the action remains compressed but reads as a burst. This is a 3.125 s editorial use, not a way to obtain a paced 6 s cut."
+  continuity:
+    result: pass
+    note: "Scene opener: no preceding shot. No approved sh020 take; its keyframes and submitted t002 match the dress, closed door, couch/lamp side, Kathy tipped back and Date leaning over her with one leg up. The supplied hard cut reads as a matched pose with the landing only in the medium. The medium lingers on a near-suspended pose; enter it at n10 for a shorter pickup."
+findings:
+  - severity: major
+    at_s: 4.417
+    description: "Opening is perceptually frozen until the door crack: no sustained recognizable action from about n1 (0.042 s) to n106 (4.417 s). At -48 dB, freezedetect flags 0.167–4.417 s; hashes are not exact duplicates. The full-length cut spends the energy on the wrong part of the shot. Trim 70 from the head, zero from the tail."
+  - severity: minor
+    at_s: 5.25
+    description: "Door direction and closed end are correct. The backward shoe flick implies but does not clearly sell a heel strike; the quick action does not give the kick a distinct beat. No visual drip established; drip and a motivated door-close sound would help the silent editorial test without proving visible contact."
+  - severity: note
+    at_s: 6
+    description: "Retain n144 for D-0010: it is the closest pose to the medium and still pre-seat-contact. The existing trimmed test only removes n0–69 of the wide; it does not take frames off either side of the join. Preferred join keeps all outgoing tail frames and drops 10 from the incoming medium head."
+limitations:
+  - "Frame-based review, not continuous playback. Door and fall inspected at native cadence; full-shot motion feel, subtle clay boil and exact on-twos cadence are not certified."
+  - "Wide resolution and occlusion limit fine hand and foot contact, finger counts and depth separation from the backrest; the no-seat-contact judgment is from the visible gap and absence of a brace or supported pose."
+  - "No audible cues in the take. The opening crops do not establish a visible drip. Neither adjoining cut nor sh020 t002 is approved."
+confidence: high
+recommendation: approve
+summary: "Approve only for the trimmed anchor use: at 24 fps use source [70,145), in 00:00:02:22 (2.916667 s), last included 00:00:06:00 (6.000 s), exclusive out 00:00:06:01 (6.041667 s). This gives 1.500 s of quiet geography before an energetic, compressed entry and clean suspended endpoint. None of AC1–AC6 blocks that use. If editorial must deliver the planned 6 s with all beats distinctly staged, revise the action timing rather than use the untrimmed hold."
