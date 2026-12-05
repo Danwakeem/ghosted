@@ -6,9 +6,9 @@ target:
   shot: sc01-sh050
   dir: scenes/sc01/shots/sh050
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T12:20:17Z
-updated_at: 2026-12-05T12:21:46Z
+updated_at: 2026-12-05T12:26:33Z
 spec_version: 2
 spec_sha256: 53a4aa9f3db8ca8600eef9f602e76ccc96b486dd98e1abbe8c2b7da999972ab2
 spec_approval: R-0057
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: true
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T12:26:33Z
+  reason: "Review t002-r1: eyes shut through the rise; grimace on the line"
+  approval: null

@@ -6,9 +6,9 @@ target:
   shot: sc01-sh180
   dir: scenes/sc01/shots/sh180
 attempt: 1
-status: running
+status: completed
 created_at: 2026-12-05T12:25:11Z
-updated_at: 2026-12-05T12:26:20Z
+updated_at: 2026-12-05T12:26:32Z
 spec_version: 1
 spec_sha256: 7c42bc1620d6d34c57a6e6d529ce6cc716d1ad240240926e26554a704e996b65
 spec_approval: R-0070
@@ -39,8 +39,17 @@ job:
   cancel_url: null
   provider_status: completed
 cost:
-  usd: null
-  source: none
-outputs: []
-error: "download failed (the job finished at the provider; rerun `scripts/studio jobs poll` to retry): download https://openrouter.ai/api/v1/videos/media/_yqIb-JCC1H4t5vHY61pU10UnNIsoiFP3iqDCNnhZBM: HTTP 302"
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh180/takes/t002/output-1.mp4
+    sha256: cd9b6192212cc4f3c3e8fa3540e0bbf4e9f1ae119ca6da4af01a47cd0bb8cc01
+    bytes: 3645404
+    media_type: video/mp4
+    duration_s: 4.064
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
 decision: null

@@ -1,0 +1,25 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0073
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T12:26:32Z
+reason: "Review t006-r1: approve, high confidence. Trim 00:00:00:14-00:00:03:14; mute the guide track (owner's voice goes in)."
+amount_usd: null
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: take
+summary: "Approve sc01-sh030 take t006 (continuity: approve, confidence high)"
+subject:
+  shot: sc01-sh030
+  take: t006
+  spec_version: 2
+  spec_sha256: 9c5b0fa7bbd3b4a3fea4373a3c141c6fcf62934b19efdfc8374c320c40c8821c
+  media:
+    - path: scenes/sc01/shots/sh030/takes/t006/output-1.mp4
+      sha256: bd7d81c21f92d9093609e83d7b90510115952b0746da55761a5572094fe89008
+  review: scenes/sc01/shots/sh030/reviews/t006-r1.yaml
+  recommendation: approve
+  blocking_findings: 0

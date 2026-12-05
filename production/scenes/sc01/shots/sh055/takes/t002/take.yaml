@@ -6,9 +6,9 @@ target:
   shot: sc01-sh055
   dir: scenes/sc01/shots/sh055
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T12:20:36Z
-updated_at: 2026-12-05T12:21:47Z
+updated_at: 2026-12-05T12:26:33Z
 spec_version: 2
 spec_sha256: a8d6f4944b3f3f916b778283eddb7597b5548888c57f5e5e118da776031e7f13
 spec_approval: R-0058
@@ -55,4 +55,9 @@ outputs:
     fps: 24
     has_audio: false
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T12:26:33Z
+  reason: "Review t002-r1: bathroom reads blue-violet; door shuts too late (4.79 s)"
+  approval: null
