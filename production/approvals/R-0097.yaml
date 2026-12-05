@@ -1,0 +1,88 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0097
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T20:00:16Z
+reason: "1.18 v4: the first frame now has Kathy's fingers hooked in his collar (two takes started at his jaw because the frame put her hand there); the cutout halo is cleaned. Prompt prompts/t004.md. The cap includes $2.44 already spent."
+amount_usd: 4
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh180 \"'Let's just ignore it': she tugs him back to the couch\" (spec v4): up to 2 take(s), at most $4.00"
+subject:
+  shot: sc01-sh180
+  spec_version: 4
+  spec_sha256: a0803771017135c098ebb80a795357ad7e35cb3f0d5c48be8de802723f68fd98
+  max_attempts: 2
+  budget_usd: 4
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "'Let's just ignore it': she tugs him back to the couch"
+    purpose: "Kathy tries to rescue the date; he goes along, uneasy. (script shot 1.18)"
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: She says one line and takes Date 1 by the collar.
+        start_s: 0
+        end_s: 1.5
+      - order: 2
+        who: kathy
+        action: She tugs him toward the couch.
+        start_s: 1.5
+        end_s: 4
+      - order: 3
+        who: date-1
+        action: He glances back at the closet once and reluctantly goes along.
+        start_s: 2
+        end_s: 3
+    camera:
+      framing: "MS two-shot on the warm couch setup, the same camera as sc01-sh175 and sh060 v2 (the warm couch clean plate): couch at left and center, the lit floor lamp right of center, the front door's edge at the right frame edge; both characters head to shoes, fully in frame"
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: last_frame
+        path: scenes/sc01/shots/sh180/keyframes/last-frame-v2.png
+        sha256: e9443b9ef040b1905b83302297f08a1fb1ab59ae3b52938e4fe236ed8d2ca41b
+      - role: first_frame
+        path: scenes/sc01/shots/sh180/keyframes/first-frame-v4-2.png
+        sha256: 7f81bddd5370d05b2b791e5c78aceb4ac4335a27e55dbb6fe8d923e084cb9da0
+    references: []
+    continuity:
+      - Closet shut and still (from sc01-sh160).
+      - "Date 1 is standing (D-0019, D-0021): he starts exactly where sc01-sh175 ends, the same pixels from the same camera: in front of the couch's right end, LEFT of the floor lamp, hunched, hands empty, looking screen right toward the closet. The cream pillow sits upright at the couch's right end."
+      - "Kathy (red dress, heels, deadpan, eyes open) has come over from the closet side (screen right): at the first instant she stands at his right, in front of the lamp's pole, her right hand hooked into the side and back of his shirt collar where it meets his shoulder, the collar bunched in her grip, her hand below his jaw and never on his face (spec v4), left hand on hip."
+      - "End (D-0021): she has tugged him back down onto the couch. Date 1 sits center-right just left of the cream pillow (D-0018's seat), pale, glancing up at her; Kathy stands in front of the couch's right end, her hand just off his collar resting by the pillow, left hand on hip, deadpan, mouth closed. He glances back toward the closet (screen right) once on the way."
+    acceptance:
+      - id: AC1
+        criterion: Kathy holds Date 1's shirt collar and pulls him.
+      - id: AC2
+        criterion: Date 1 turns his head toward the closet once.
+      - id: AC3
+        criterion: Both move toward the couch.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer, spec v4 cleanup: the first frame is now keyframes/first-frame-v4-2.png, which is first-frame-v4 with the dark cut-out outline removed. The outline ran around Kathy's torso, between her body and the lamp pole and around the gap between her arm and hip; the v2 cut-out had included a black fringe from the codex source. Fixed with codex-still job sc01-sh180-halo-v4c, an edit of a 5x crop (x 980-1236, y 230-374; prompt keyframes/prompt-first-frame-v4-halo.md), pasted back only inside the outline zone (about 4,500 px, x 1013-1204, y 286-371). Pixel-only fills couldn't tell the outline from her hair and inner-arm shading. Compared with first-frame-v2, everything outside x 935-1205, y 208-373 is untouched (13,197 px changed in all, the collar fix included). The last frame has no outline and is unchanged. Earlier spec v4 note: new first frame keyframes/first-frame-v4.png. Only Kathy's right arm and hand changed (about 7,600 px, x 935-1064, y 208-309). The rest is first-frame-v2's pixels. Two takes opened with her hand at his jaw because the v2 frame put it there. Now her fingers hook the side and back of his green shirt collar where it meets his shoulder, the fabric bunched by her grip, her hand below his jaw and clear of his face. Made with codex-still job sc01-sh180-collar-v4b, an edit of a 4x crop (x 840-1160, y 130-310; prompt keyframes/prompt-first-frame-v4-collar.md); variant v4a was rejected because its hand sat higher, near the chin. Pasted back through a difference mask limited to the arm and hand. The last frame is unchanged. Prompt: she keeps her grip on the collar (not his jaw or neck) while she tugs. DIALOGUE, spec v2: generated SILENT per D-0020 (amends D-0017 for Kathy): no generate_audio param, no quoted line; small closed-lip mouth movement only, lip-synced to the owner's recording later. Animator, spec v2 (2026-12-05): prompt prompts/t003.md: within the first second she tugs him by the collar back down to sit center-right; he glances once toward the closet (screen right); both stay fully in frame; Kathy deadpan, eyes open, no blink; furniture still. Run: --resolution 720p (4 s), silent. Per take 4 s x $0.16 = $0.64; 2 x $0.64 = $1.28, cap $2. Cinematographer, spec v2 (D-0021): FIRST + LAST FRAME, because the end state is now a story point (he ends back on the couch) and his start must match 1.17b exactly. Camera: the same as sc01-sh175 (the warm couch plate). A tighter crop would cut off standing heads, and Kathy's entrance breaks the repeat of the frame. First (keyframes/first-frame-v2.png): sc01-sh175's last frame with only Kathy pasted in: codex-still job sc01-sh180-first-v2, aligned (scale 1.02) and cut out with an Apple Vision foreground mask. Last (last-frame-v2.png): codex-still job sc01-sh180-last-v2 composited onto the plate through a difference mask; Date 1 seated center-right, Kathy standing at the couch's right end. Prompts keyframes/prompt-first-frame-v2.md and prompt-last-frame-v2.md. Prompt: she says the line and tugs him by the collar screen left, down onto the couch; he glances back screen right at the closet once; furniture still; mouths closed at the end. Earlier v1 notes follow. Cinematographer: FIRST FRAME ONLY: the tug back to the couch is loose movement and the end pose isn't a story point; a last frame would add risk to her lips and the walk. First: MS two-shot, left to right the couch's lamp end with the cream pillow, the lit floor lamp, Kathy, Date 1, the closed front door, the 'Please stop' note and the closet edge at right. Date 1 has got up from his spot at the lamp end (D-0018) and edged toward the front door, hunched, nervous; Kathy beside him, face clearly to camera, deadpan, mouth closed, her hand already on his shirt collar at the back of his neck (the 'takes him by the collar' beat is the first instant). Prompt: she says the line, tugs him screen left toward the couch, he glances back screen right at the closet once and goes along. Frame: codex-still job sc01-sh180-first-b3v1 (prompt keyframes/prompt-first-frame.md). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Line and tug start together right away; he glances back at the closet once. Run: --resolution 720p --param generate_audio=true (duration_s is the take length, 4 s). Audio ON (D-0017): quotes the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit; same Flash price with or without audio. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: "I told you. Come on, let's just ignore it."
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh180-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 2
+      budget_usd: 2
