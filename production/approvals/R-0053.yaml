@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0053
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T03:42:57Z
 reason: "Review t002-r1: usable with an edit cut. Keep source frames 0-35 and 39-50 (2.000 s), dropping 3 in-between lighting frames. No retake needed."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T03:45:41Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh070 take t002 (continuity: revise, confidence high)"
 subject:
