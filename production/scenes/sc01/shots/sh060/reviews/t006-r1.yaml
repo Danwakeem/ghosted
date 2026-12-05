@@ -1,0 +1,56 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t006-r1
+shot: sc01-sh060
+take: t006
+spec_version: 2
+spec_sha256: 274c3a3a0dd71c852a9b3c0499ef85374181bd227e161f0311a3bd871802af95
+media:
+  - path: scenes/sc01/shots/sh060/takes/t006/output-1.mp4
+    sha256: 4dba4cd8a13a092d543ce880f59611c4317c6ec56d671ae6567d10a3e6fcc8f1
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T12:31:36Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Date 1 sits alone on the couch holding a phone up like a mirror and touching his hair.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: The floor lamp behind him dims and comes back once.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: He does not react to the flicker.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

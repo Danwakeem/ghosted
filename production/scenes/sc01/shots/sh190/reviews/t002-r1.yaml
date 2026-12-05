@@ -1,0 +1,68 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh190
+take: t002
+spec_version: 1
+spec_sha256: 6bb0cd70c846667cccb836353fa195a080511d4e870a7c78adb508c778b6a2ff
+media:
+  - path: scenes/sc01/shots/sh190/takes/t002/output-1.mp4
+    sha256: 19801fe6b25bbc9cd137daa617cd83cf4b109751b5b09a88bf50396ad85335a2
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T12:31:36Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: "Framing matches sc01-sh010's anchor frame: same camera position, same layout left to right (bed and dresser, couch and floor lamp, front door centered, closet, kitchenette, bathroom door at far right), camera does not move."
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: The room starts dark at night and ends in morning light.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: The closet door visibly shakes more than once.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: Date 1 sits upright on the couch the whole shot (a silhouette in the dark, clearer as morning comes).
+    result: uncertain
+    evidence: ""
+  - id: AC6
+    criterion: Kathy lies still, asleep in the bed, the whole shot.
+    result: uncertain
+    evidence: ""
+  - id: AC5
+    criterion: Light and shadows move across the room in fast motion.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

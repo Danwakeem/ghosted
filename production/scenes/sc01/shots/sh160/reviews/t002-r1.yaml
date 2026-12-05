@@ -1,0 +1,56 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh160
+take: t002
+spec_version: 1
+spec_sha256: 02d8f979af210051f73238b8ded894f230156d8191a49325c3cb5e22c077b4a0
+media:
+  - path: scenes/sc01/shots/sh160/takes/t002/output-1.mp4
+    sha256: 7ec7db241fb6d2d7c9b1a78bdcccc523b8ae99c425141a440b513f678ffaeea1
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:31:31Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Greg ends fully inside the closet.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: Kathy closes the closet door.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: The door shakes once, then is still in the last frame.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

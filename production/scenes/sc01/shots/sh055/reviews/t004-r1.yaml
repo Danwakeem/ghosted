@@ -1,0 +1,60 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh055
+take: t004
+spec_version: 2
+spec_sha256: a8d6f4944b3f3f916b778283eddb7597b5548888c57f5e5e118da776031e7f13
+media:
+  - path: scenes/sc01/shots/sh055/takes/t004/output-1.mp4
+    sha256: eb03018a2936f42cd74a71fe559924a8240bf77513633580449b71789a15b97a
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-05T12:31:40Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: Kathy walks screen right from the couch to the bathroom door.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: She goes through the bathroom door and it is closed in the last frame.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Date 1 remains seated on the couch.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: Warm lamp light only, no blue.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""
