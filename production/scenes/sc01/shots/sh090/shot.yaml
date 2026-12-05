@@ -23,7 +23,13 @@ spec:
     angle: slightly low
     movement: locked off
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh090/keyframes/first-frame-v1.png
+      sha256: c51ea6d4cdb8d9074e0d2086a3e506fcaec8f4b9065cad84fb49796e0f791abb
+    - role: last_frame
+      path: scenes/sc01/shots/sh090/keyframes/last-frame-v1.png
+      sha256: bac8edc6a692563f47f00eb053ebe1cb241820689023346323c8a7a2fb9b41c5
   references: []
   continuity:
     - "The dresser is beside the bed at the left of the set; the drawer stays open for the rest of sc01."
@@ -35,9 +41,9 @@ spec:
     - id: AC3
       criterion: Cold blue light, long hard shadows.
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Cinematographer: FIRST + LAST FRAME, so the drawer that moves and how far it ends are explicit. First: CU of the walnut dresser (three drawers, brass knobs, books, plant, dead candle jar), slightly low, cold blue key from low right, all drawers closed. Last (end instant): the TOP drawer slid straight out, level, dark inside; nothing else changes. Prompt: it slides slowly and steadily on its own, with no hands; the edit trims the 4 s take to 3 s."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Wood scrape.
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.

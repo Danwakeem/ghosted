@@ -22,8 +22,14 @@ spec:
     framing: CU, the floor lamp's shade
     angle: eye level, straight-on
     movement: locked off
-  lighting: "Transition DEADPAN to SCARE: the warm bulb stutters in steps, then the light turns cold blue (#7FB8C9). Hard switch, no fade."
-  keyframes: []
+  lighting: "Transition DEADPAN to SCARE: the warm bulb stutters in steps and dies (the lamp goes dark, director's note); the only light left is cold blue (#7FB8C9) from Greg, off-frame low left, raking the wall. Hard switch, no fade."
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh070/keyframes/first-frame-v1.png
+      sha256: 027b184faaa3d3ec551bcf729264fb37c76b068394f2ebd2d09fcd78d7c9f91d
+    - role: last_frame
+      path: scenes/sc01/shots/sh070/keyframes/last-frame-v1.png
+      sha256: c7678de607f80ceb44d87310243fe09a27e24ba1f5060a17cc0efaa933700e2d
   references: []
   continuity: [Same floor lamp as sc01-sh060 (mustard fabric shade).]
   acceptance:
@@ -36,7 +42,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Cinematographer: FIRST + LAST FRAME: the change of light IS the shot. First: CU of the glowing warm shade (the same scalloped shade as the couch setup). Last (end instant): the same shade DEAD and dark; the wall lit cold blue from low left, off-frame (Greg's light, not the lamp's); a hard shadow of the shade thrown up the wall to the right. Prompt: stepped stutter (on-off-on-off), then dead, hard switch, no fade; key moment early, since the 4 s take is trimmed to 2 s."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Buzz, click.
     COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.

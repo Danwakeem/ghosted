@@ -86,3 +86,20 @@ models:
     limits: {min_duration_s: 4, max_duration_s: 30, resolutions: [480p, 720p]}
     pricing: {per: second, usd: 0.16, source: "derived: OpenRouter SKU video_tokens $0.000007 x 21,600 tokens/s at 720p = $0.151/s"}
     verified: "2026-12-04 OpenRouter /api/v1/videos/models (frame images first_frame, last_frame; durations 4-30; 480p/720p; generate_audio and seed supported)"
+  # Lip-sync pass for dialogue shots (D-0017): reshapes mouths in an approved silent take to the
+  # owner's recorded line. Checked 2026-12-04: GET https://api.fal.ai/v1/models?q=lipsync and the
+  # model page (https://fal.ai/models/fal-ai/sync-lipsync/v3): "$8 per minute" of output video.
+  # Pass --duration <clip seconds> so the estimate is right (the duration is not sent to fal).
+  sync-lipsync:
+    provider: fal
+    endpoint: fal-ai/sync-lipsync/v3
+    kind: video
+    capabilities: [lip-sync]
+    inputs:
+      source_video: {field: video_url}
+      audio: {field: audio_url}
+    params: {}
+    fixed: {sync_mode: cut_off}
+    output_paths: [video.url]
+    pricing: {per: second, usd: 0.14, source: "fal model page 2026-12-04: $8 per minute = $0.133/s, rounded up"}
+    verified: "2026-12-04 fal model list and model page (video_url and audio_url required; sync_mode cut_off|loop|bounce|silence|remap)"

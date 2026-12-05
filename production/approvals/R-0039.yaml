@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0039
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T02:29:08Z
 reason: "D-0017: allow fal (lip-sync). Works once FAL_KEY is in .env. Each lip-sync pass still needs its own shot approval with a cap."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T02:33:50Z
+via: flag
+note: Approved on the review desk
 kind: config
 summary: "Change production.yaml: generation.allowed_providers: [\"mock\",\"openrouter\"] -> [\"mock\",\"openrouter\",\"fal\"]"
 subject:

@@ -1,0 +1,7 @@
+Edit, 16:9 landscape claymation still. First frame of GHOSTED shot 1.6 (sc01-sh060): add one character to an empty set.
+
+Image 1 is the frame to edit: the empty couch setup from a locked-off camera. ADD Date 1 and change NOTHING else: every object stays exactly where it is (couch, throw, cream pillow, dresser, plant, candle jar, window, curtains, the floor lamp glowing warm, cream wall, the edge of the closed front door at the right, the blurred coffee table, mug and succulent in the foreground, rug, floor). Same warm lamp light; the lamp is ON and glowing.
+
+DATE 1 (image 2), alone, sits on the LEFT-CENTER of the couch seat, just right of the rust throw, leaning back comfortably, knees bent, both feet flat on the floor. He holds his phone up at face height in his left hand (on the screen-right side), screen facing him, using it as a mirror, and with his right hand he pats the side of his neat side-parted brown hair, admiring himself with a pleased little smile. His face is in three-quarter view toward screen right, clearly visible. Forest green button-up tucked in, brown belt, khakis, brown shoes. True scale with the couch; every limb anatomically natural, two arms and two legs, five fingers per hand at most.
+
+Handmade matte claymation, visible thumbprints and tool marks, sculpted clay hair and clothes, miniature tabletop set, shallow macro depth of field. Warm lamp light only. No text, nothing on the phone screen but a soft glow.

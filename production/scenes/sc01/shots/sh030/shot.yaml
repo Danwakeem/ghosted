@@ -30,7 +30,10 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh030/keyframes/first-frame-v1.png
+      sha256: 649465f404afb3f87d3fb76986ef37fdd1a13ca2fe64a19eb0ee615f843b6609
   references: []
   continuity:
     - "Continues from sc01-sh020: on the couch, Date 1 just off-frame."
@@ -45,7 +48,7 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line so the mouth forms it; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video). A last frame would fix the mouth shape and fight the lip motion; the beat (pull back, say the line) ends where it starts. First frame: centered CU, Kathy semi-reclined against the rust throw on the couch's left arm, head just pulled back from the kiss, looking up toward screen right at Date 1 (a soft sliver of his shoulder and hair at frame right), deadpan, half-lowered lids, mouth closed."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted."
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.

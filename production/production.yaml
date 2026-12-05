@@ -11,7 +11,7 @@ budget:
   currency: USD
   # The ceiling the director proposes. It does not authorize spending: only budget requests
   # the owner approves (scripts/studio approve) add money to the ledger.
-  planned_usd: 10
+  planned_usd: 110
   # Largest estimate for one image or audio job outside a shot spec (designs, keyframes, voice).
   loose_job_limit_usd: 0.25
   # Reserved per job when a model has no price in providers.yaml; null refuses unpriced models.
@@ -23,7 +23,7 @@ generation:
   # dry-run records takes without contacting any provider. The owner switches to live.
   mode: live
   # Providers agents may use. The owner adds paid providers here.
-  allowed_providers: [mock, openrouter]
+  allowed_providers: [mock, openrouter, fal]
 review:
   # Optional: run the continuity review in another harness or model family, e.g.
   # "opencode run --agent continuity-supervisor".

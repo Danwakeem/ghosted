@@ -1,0 +1,7 @@
+Edit, 16:9 landscape claymation still. Last frame of GHOSTED shot 1.5a (sc01-sh050), about three seconds after image 1.
+
+Image 1 is the frame to edit. Keep EVERYTHING exactly as it is, including Date 1 (same seated pose, same smile, looking toward screen right), the couch, throw, cream pillow, dresser, window, glowing floor lamp, wall, the edge of the front door, foreground coffee table and rug. Same warm light.
+
+ONLY KATHY CHANGES: she has stood up and finished her line. She now stands on the floor just in front of the RIGHT end of the couch, between the couch's right end and the floor lamp, full height, her body turned three-quarters toward screen right (the way she is about to walk), one hand on her hip, looking back over her shoulder and down at Date 1 with a flirty half-smile, MOUTH CLOSED, heavy half-lowered eyelids. Her face is clearly visible. The couch seat where she was sitting is now empty (the cushion and the cream pillow as before). Same outfit: long dark sculpted wavy hair down, gold hoop earrings, fitted dark red ribbed V-neck top with pushed-up sleeves, thin brown belt, high-waisted charcoal wide-leg trousers, small dark heels. Standing, her head is level with the bottom of the window curtains. True scale; natural anatomy. PG.
+
+Handmade matte claymation, visible thumbprints and tool marks, miniature tabletop set, shallow macro depth of field. Warm lamp light only. No text.

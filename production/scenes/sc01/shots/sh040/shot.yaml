@@ -25,7 +25,10 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh040/keyframes/first-frame-v1.png
+      sha256: 1edec9360203ce10793074d245ec63b57248ab9db64e31c7c61c22dceb3e9bf8
   references: []
   continuity: ["On the couch; Kathy just off-frame (eyeline opposite to sc01-sh030)."]
   acceptance:
@@ -38,7 +41,7 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video), for free lip motion. First frame: CU Date 1 on the couch, head resting on his hand on the couch back, face three-quarter, eyes toward screen left (Kathy off-frame left, the reverse of sc01-sh030), confident closed-mouth grin, mouth closed; window, curtain and lamp warm and soft behind him."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1 (grinning): "Ha. Sure it is."
     COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.

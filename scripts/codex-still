@@ -32,6 +32,14 @@ cp $prompt $dir/prompt.md
 refs=()
 for r in "$@"; do cp $r $dir/refs/; refs+=(-i "$dir/refs/${r:t}"); done
 
+# One codex-still at a time: the fallback below picks the newest image Codex saved, so parallel
+# runs could swap results. Wait up to 15 minutes for another run to finish.
+lock=$root/.studio-cache/codex-still.lock
+mkdir -p $root/.studio-cache
+for i in {1..900}; do mkdir $lock 2>/dev/null && break; sleep 1; done
+[[ -d $lock && $i -lt 900 ]] || die "another codex-still run is still going (lock: .studio-cache/codex-still.lock)"
+trap 'rmdir $lock 2>/dev/null' EXIT
+
 marker=$dir/.started
 touch $marker
 instructions="Use your image generation tool to create exactly one image from the brief in prompt.md \

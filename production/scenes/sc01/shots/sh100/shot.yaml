@@ -25,7 +25,13 @@ spec:
     angle: slightly low
     movement: locked off
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh100/keyframes/first-frame-v1.png
+      sha256: fe0accc73c023de67d48496c43887df3caf518f8081b16bc4b3f97e8e3a493ce
+    - role: last_frame
+      path: scenes/sc01/shots/sh100/keyframes/last-frame-v1.png
+      sha256: 618a1ae3258e198c3e1dcae2d6b0f6da4d792857b85e27adf6245f8f4221dc5a
   references: []
   continuity:
     - Eyeline toward the dresser, screen left (the dresser is left of the couch).
@@ -37,9 +43,9 @@ spec:
     - id: AC3
       criterion: Cold blue light on his face.
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Cinematographer: FIRST + LAST FRAME, to lock the turn direction (screen left, toward the dresser) and the end expression. First: CU Date 1 in scare light, slightly left of center, head down toward his phone, mild smile, mouth closed. Last (end instant): head turned to screen left, three-quarter profile, eyes wide on the off-frame dresser, smile gone, lips pressed, mid-swallow. Prompt the gulp explicitly (throat bob); key moment early for the 2 s trim."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Gulp.
     COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.

@@ -11,3 +11,4 @@
 {"seq":11,"at":"2026-12-05T00:41:32Z","take":"scenes/sc01/shots/sh020/takes/t002","shot":"sc01-sh020","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
 {"seq":12,"at":"2026-12-05T00:42:43Z","take":"scenes/sc01/shots/sh020/takes/t002","shot":"sc01-sh020","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
 {"seq":13,"at":"2026-12-05T00:44:02Z","take":"scenes/sc01/shots/sh010/takes/t004","shot":"sc01-sh010","approval":null,"note":null,"type":"charge","usd":1.39635,"source":"provider","by":"studio"}
+{"seq":14,"at":"2026-12-05T02:21:09Z","take":null,"shot":null,"approval":"R-0036","note":"Add $100.00 to the production budget","type":"grant","usd":100,"source":"approval","by":"Dan Jarvis"}

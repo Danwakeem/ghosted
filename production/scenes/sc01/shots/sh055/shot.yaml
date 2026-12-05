@@ -37,7 +37,13 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh055/keyframes/first-frame-v1.png
+      sha256: 1a7a5521c737b9e19cc65189d64d3e977ee7a9d9542047d6ca25141cccc39301
+    - role: last_frame
+      path: scenes/sc01/shots/sh055/keyframes/last-frame-v1.png
+      sha256: b5e17659060d5e0884f89f47c78b741ee9532e02b2a5730d2e8586d795dc0b6a
   references: []
   continuity:
     - "Continues sc01-sh050: same outfit, she moves screen right."
@@ -55,7 +61,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Last frame: the closed bathroom door with Date 1 alone on the couch (it can seed sc01-sh060)."
+    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Last frame: the closed bathroom door with Date 1 alone on the couch (it can seed sc01-sh060). Cinematographer: FIRST + LAST FRAME, both composited onto the canonical anchor (apartment v2 night) so the set cannot drift (D-0016). First: matched to sc01-sh050's last frame (Kathy standing at the couch's right end by the lamp, hand on hip, looking back at Date 1, who sits left-center smiling up at her). Last: the exact anchor with only Date 1 (the same pixels as in the first frame), the bathroom door closed and Kathy gone. The prompt must say she walks screen right past the front door, closet and kitchen table, opens the bathroom door, goes in and it shuts; the door is closed in both frames."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Door click (her line from sc01-sh050 may finish over the start).
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
