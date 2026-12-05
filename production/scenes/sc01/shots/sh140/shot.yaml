@@ -25,7 +25,10 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "SNAP-BACK: hard cut (no fade) to DEADPAN warm, even light on Kathy; centered, locked-off close-up held a beat long."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh140/keyframes/first-frame-v1.png
+      sha256: 906debc27bd7ba4dd4d114ee616b83dd9f81f0ec185c2988d6d127987ab8e27e
   references: []
   continuity:
     - "Hard cut from SCARE to warm light: the snap back is part of the joke; never fade."
@@ -39,7 +42,7 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST FRAME ONLY. The eye roll and the line are the whole shot and both start and end on her neutral face; a fixed last frame would fight the lips and tends to freeze the action (D-0016). First: SNAP-BACK, centered locked-off close-up, warm even light, Kathy's canonical deadpan (heavy half-lowered lids, flat closed mouth), looking straight past the lens, soft cream wall with the lamp at left and the pink bathroom door frame at right. Prompt the eye roll first, then the line, mouth closed at the end. Frame: codex-still job sc01-sh140-first-b3v1 (prompt keyframes/prompt-first-frame.md)."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (annoyed): "Oh my god. Not *now*."
     COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.

@@ -37,7 +37,10 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh180/keyframes/first-frame-v1.png
+      sha256: f0e4f310ca18f87ff2c553c2aaaa2e45a41f0520b9711333a26efaf07f81c26f
   references: []
   continuity: [Closet shut and still (from sc01-sh160).]
   acceptance:
@@ -50,7 +53,7 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST FRAME ONLY: the tug back to the couch is loose movement and the end pose isn't a story point; a last frame would add risk to her lips and the walk. First: MS two-shot, left to right the couch's lamp end with the cream pillow, the lit floor lamp, Kathy, Date 1, the closed front door, the 'Please stop' note and the closet edge at right. Date 1 has got up from his spot at the lamp end (D-0018) and edged toward the front door, hunched, nervous; Kathy beside him, face clearly to camera, deadpan, mouth closed, her hand already on his shirt collar at the back of his neck (the 'takes him by the collar' beat is the first instant). Prompt: she says the line, tugs him screen left toward the couch, he glances back screen right at the closet once and goes along. Frame: codex-still job sc01-sh180-first-b3v1 (prompt keyframes/prompt-first-frame.md)."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: "I told you. Come on, let's just ignore it."
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh180-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.

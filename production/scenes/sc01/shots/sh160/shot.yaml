@@ -37,7 +37,13 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh160/keyframes/first-frame-v1.png
+      sha256: 43fd5cf0a6394a6426d687934bff1d2306f8d240a1314e16b7d3fe367a553f1c
+    - role: last_frame
+      path: scenes/sc01/shots/sh160/keyframes/last-frame-v1.png
+      sha256: 8a36399521f782cdf7addb27763ff8f033d3e572b48fa5e507a58a4578a20e6c
   references: []
   continuity:
     - "Continues sc01-sh155's drag; the closet stays shut through sc01-sh180 and rattles in sc01-sh190."
@@ -51,7 +57,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST + LAST FRAME, because the end state matters (Greg fully inside, the doors shut and still). First: MS straight-on at the closet, front door at left (hinges on its right edge, D-0015), sticky notes, louvered bifold doors folded open; Kathy (red dress, heels, deadpan, mouth closed) shoving the shrunken sulking Greg in with both palms. Last (end instant, after the single rattle): doors closed and still, a faint blue glow leaking through the slats and under the doors (it carries into sc01-sh190), Kathy beside them, right palm flat on the door, left hand on hip, deadpan, mouth closed. Prompt: shove, she says the line, she swings the doors shut, one rattle, still. Frames: codex-still jobs sc01-sh160-first-b3v1 and sc01-sh160-last-b3v1 (prompts in keyframes/)."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY: "Just stay in this closet for *one* evening, Greg!" Slam, rattle.
     STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh160-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.

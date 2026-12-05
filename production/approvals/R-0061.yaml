@@ -1,0 +1,72 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0061
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T03:52:44Z
+reason: "Spec v2 after owner notes/reviews (D-0018 positions; sh030 mid-kiss start; sh090 clean end frame). Flash 720p; prompt in prompts/."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh090 \"A dresser drawer slides open by itself\" (spec v2): up to 2 take(s), at most $2.00"
+subject:
+  shot: sc01-sh090
+  spec_version: 2
+  spec_sha256: fe04c67cc5566e5e885a1b9bf0b0b609dabcdd10f8eba0219bb34217f26b7389
+  max_attempts: 2
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: A dresser drawer slides open by itself
+    purpose: Escalate the haunting with a classic practical effect. (script shot 1.9)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters: []
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: null
+        action: A dresser drawer slides open slowly on its own.
+        start_s: 0
+        end_s: 3
+    camera:
+      framing: CU, dresser
+      angle: slightly low
+      movement: locked off
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh090/keyframes/first-frame-v1.png
+        sha256: c51ea6d4cdb8d9074e0d2086a3e506fcaec8f4b9065cad84fb49796e0f791abb
+      - role: last_frame
+        path: scenes/sc01/shots/sh090/keyframes/last-frame-v2.png
+        sha256: 9b6571664c43529ae7de9f19bd2dc4a83372c145807a4e46f83a48b95d2089ce
+    references: []
+    continuity:
+      - "The dresser is beside the bed at the left of the set; the drawer stays open for the rest of sc01."
+    acceptance:
+      - id: AC1
+        criterion: A dresser drawer moves outward slowly.
+      - id: AC2
+        criterion: No hands or people are visible.
+      - id: AC3
+        criterion: Cold blue light, long hard shadows.
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME, so the drawer that moves and how far it ends are explicit. First: CU of the walnut dresser (three drawers, brass knobs, books, plant, dead candle jar), slightly low, cold blue key from low right, all drawers closed. Last (end instant, v2): the TOP drawer pulled straight out about half its depth, level, its front well forward of the dresser, side walls and dark inside visible, a hard shadow across the middle drawer; nothing else changes. Spec v2 (review t002-r1: the middle knob sat about 32 px lower in the old last frame, so Seedance dropped it): the last frame is now the first frame with only the opened top drawer composited in (a box mask over the drawer, x 425-1252, y 322-558 at 1672 px). A difference check shows zero change over the middle and bottom drawers, their knobs and everything outside the box. No cast shadow was added below the drawer: the key light is low right, so its shadow would fall up and away. Prompt: only the top drawer moves; the other drawers and knobs stay perfectly still. Prompt: it slides slowly and steadily on its own, with no hands; the edit trims the 4 s take to 3 s. Animator, spec v2 (2026-12-04): prompt prompts/t002.md. The slide worked in t002 (about 1.3-2.3 s); v2 starts it in the first 0.5 s and says only the top drawer moves, the middle and bottom drawers and knobs stay still (the v2 last frame changes only the top drawer). 2 attempts: the action already worked once. Run: --resolution 720p --duration 4. Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 2 x $0.64 = $1.28, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Wood scrape.
+      COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh090-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 2
+      budget_usd: 2

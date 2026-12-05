@@ -38,7 +38,13 @@ spec:
     movement: very slow, steady push-in
     notes: "Owner's revised staging (D-0012 item 5; style guide 'Test shot: 1.11'). The cinematographer finalizes lens and light."
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Shallow depth of field: the room behind him softly blurred but recognizable."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh110/keyframes/first-frame-v1.png
+      sha256: 08c725e557e0138e41fc52a007afb1d471105fae0d880d522be65b96dbd47de3
+    - role: last_frame
+      path: scenes/sc01/shots/sh110/keyframes/last-frame-v1.png
+      sha256: 82c6ee5a0912288a09661dd791db6573b8eab0b1c359e0a43ded52ef04a2cbba
   references: []
   continuity:
     - Drawer from sc01-sh090 stays open (if it is in frame).
@@ -59,9 +65,9 @@ spec:
     - id: AC6
       criterion: "Cold blue light; no warm lamp light."
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5
-    notes: "Hero shot: the film's signature scare and the style guide's worked test shot; Greg must stay on model as he appears. Start frame without Greg (style guide frame prompt). Fingers curling onto the arm is a hands risk: a last-frame keyframe with the fingers in place may help. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Hero shot: the film's signature scare and the style guide's worked test shot; Greg must stay on model as he appears. Start frame without Greg (style guide frame prompt). Fingers curling onto the arm is a hands risk: a last-frame keyframe with the fingers in place may help. Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides. Cinematographer: FIRST + LAST FRAME, because Greg must arrive on model and the fingers on the arm are a hands risk the model should land on, not invent. First: low, close MCU beside Date 1 at the couch's lamp end (D-0018), his left shoulder nearest camera, clutching the cream pillow, eyes darted to screen right, mouth closed; dead lamp soft in the background; cold blue key from low left; the dark wall behind his left shoulder empty (no creature, no shadow). Last (end instant, D-0016): the same frame cropped about 8 percent tighter (the push-in's end), Greg's head with bun, one pointed ear and red eyes peeking over that shoulder, one long black hand curled over the shoulder and upper arm; Date 1 unchanged. Prompt: steady slow push-in throughout; nothing happens for the first half; the eyes open in the dark, the head rises, then the fingers curl; Date 1 does not turn. Frames: codex-still jobs sc01-sh110-first-b3v1 and sc01-sh110-last-b3v1 (prompts in keyframes/)."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence, shaky breathing, a nervous gulp, then a low hum rising as the eyes open and a faint wet clay squelch as the fingers curl.
     STAGING (D-0012 item 5): the owner's revised test staging replaces the earlier 'Greg leans over him and grows'; the style guide's 'Test shot: 1.11' section has the frame and motion prompts.

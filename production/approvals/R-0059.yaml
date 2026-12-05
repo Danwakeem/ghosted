@@ -1,0 +1,74 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0059
+state: pending
+requested_by: agent
+requested_at: 2026-12-05T03:52:44Z
+reason: "Spec v2 after owner notes/reviews (D-0018 positions; sh030 mid-kiss start; sh090 clean end frame). Flash 720p; prompt in prompts/."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh060 \"Alone, Date 1 checks his hair; the lamp flickers\" (spec v2): up to 2 take(s), at most $2.00"
+subject:
+  shot: sc01-sh060
+  spec_version: 2
+  spec_sha256: 274c3a3a0dd71c852a9b3c0499ef85374181bd227e161f0311a3bd871802af95
+  max_attempts: 2
+  budget_usd: 2
+  capability: image-to-video
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "Alone, Date 1 checks his hair; the lamp flickers"
+    purpose: Show Date 1 relaxed and unaware while the first sign of Greg appears behind him. (script shot 1.6)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: date-1
+        action: Alone on the couch, he holds up his phone as a mirror and fixes his hair.
+        start_s: 0
+        end_s: 4
+      - order: 2
+        who: null
+        action: "Behind him, the floor lamp flickers once in steps, then steadies; he does not notice."
+        start_s: 2
+        end_s: 3
+    camera:
+      framing: MS, Date 1 on the couch, floor lamp behind him
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. The lamp flickers once in steps, not smoothly."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh060/keyframes/first-frame-v2.png
+        sha256: cabd3aa31dd659c2f7a6c29c3f44cb7c88dfb89a281a441ce8a875aaa6dc3829
+    references: []
+    continuity: ["Continues from sc01-sh050: Kathy is in the bathroom, door shut."]
+    acceptance:
+      - id: AC1
+        criterion: Date 1 sits alone on the couch holding a phone up like a mirror and touching his hair.
+      - id: AC2
+        criterion: The floor lamp behind him dims and comes back once.
+      - id: AC3
+        criterion: He does not react to the flicker.
+    strategy:
+      capability: image-to-video
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST FRAME ONLY (image-to-video): the shot starts and ends in the same state (warm lamp, Date 1 primping), so a last frame adds nothing and could suppress the flicker. First frame: composite onto the empty couch plate (inbox/sc01-plate-couch-warm), (spec v2, D-0018) Date 1 alone at CENTER-RIGHT, just left of the cream pillow, the glowing lamp just behind his shoulder on the screen-right side, holding his phone up as a mirror in his left hand, patting his hair with his right, lamp ON and warm. Prompt the single stepped flicker explicitly (on-off-on, warm, about 2 s in) and that he does not react. Animator, spec v2 (2026-12-04): prompt prompts/t002.md. The stepped flicker worked in t002 (warm, about 2.2-2.8 s), so its wording is kept; only the D-0018 position changes (center-right, lamp behind him on the right). 2 attempts: the action already worked once. Run: --resolution 720p --duration 4. Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 2 x $0.64 = $1.28, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Lamp buzz.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh060-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 2
+      budget_usd: 2

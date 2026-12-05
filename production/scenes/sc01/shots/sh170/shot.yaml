@@ -25,7 +25,10 @@ spec:
     angle: eye level, straight-on
     movement: locked off
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh170/keyframes/first-frame-v1.png
+      sha256: 528389eb0bf2962e670cf323ab8b0cbcf07f4081855a2e4fe4695771f4744295
   references: []
   continuity:
     - Still on the couch.
@@ -40,7 +43,7 @@ spec:
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Generate silent: --param generate_audio=false (D-0009). Capability is a first guess; the animator decides."
+    notes: "Default model per D-0008 (Flash first). Capability is a first guess; the animator decides. DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST FRAME ONLY: a locked-off close-up that starts and ends in the same frozen state; only the mouth moves, so a last frame adds nothing and could stiffen the lips. First: CU straight-on, Date 1 at the couch's lamp end (D-0018), window and rust curtain soft at left, glowing lamp at right, his face a pale chalky replacement-face tone, eyes wide, mouth closed, hands clutching the cream pillow. Frame: codex-still job sc01-sh170-first-b3v1 (prompt keyframes/prompt-first-frame.md)."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1: "I had no idea you were serious."
     COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
