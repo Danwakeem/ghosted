@@ -6,9 +6,9 @@ target:
   shot: sc01-sh030
   dir: scenes/sc01/shots/sh030
 attempt: 1
-status: completed
+status: rejected
 created_at: 2026-12-05T03:31:58Z
-updated_at: 2026-12-05T03:33:11Z
+updated_at: 2026-12-05T03:42:27Z
 spec_version: 1
 spec_sha256: 95240848c299e65e2c29e5b3fc97488df80aa0ef9bf657cad7ad24281b14e92e
 spec_approval: R-0040
@@ -52,4 +52,9 @@ outputs:
     fps: 24
     has_audio: true
 error: null
-decision: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T03:42:27Z
+  reason: "Review t002-r1: kiss break doesn't read; line late"
+  approval: null

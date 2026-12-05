@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t003
+target:
+  kind: shot
+  shot: sc01-sh100
+  dir: scenes/sc01/shots/sh100
+attempt: 2
+status: dry-run
+created_at: 2026-12-05T03:40:11Z
+updated_at: 2026-12-05T03:40:11Z
+spec_version: 1
+spec_sha256: 9b2a25c790932574da5aadb26b2f1beed3edb189962c8c28efaf8a80fd0179cc
+spec_approval: R-0048
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the man on the couch in cold blue light, smiling down at his phone. From about half a second in, his smile fades and he turns his head slowly and smoothly toward screen left, toward the dresser off-frame, his eyes widening as he turns; no jumps. Then, around 2.5 to 3 seconds, a clear, exaggerated cartoon gulp: his cheeks puff slightly, his lips press together and his throat bobs down and up. He ends exactly as in the final image. Only his head and face move; the couch behind him stays still. Cold blue light from low and to the side, long hard shadows, no warm light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh100/keyframes/first-frame-v1.png
+      sha256: fe0accc73c023de67d48496c43887df3caf518f8081b16bc4b3f97e8e3a493ce
+    - role: last_frame
+      path: scenes/sc01/shots/sh100/keyframes/last-frame-v1.png
+      sha256: 618a1ae3258e198c3e1dcae2d6b0f6da4d792857b85e27adf6245f8f4221dc5a
+idempotency_key: 399aa49997362eede87336ef1ed52ebe2ae4a5af8b8dd88203a2f3b562dc365f
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

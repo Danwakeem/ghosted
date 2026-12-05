@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0052
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T03:40:57Z
 reason: "Owner: run many things at once. Allow 10 generation jobs in flight (was 4). Per-shot caps and the ledger lock still apply."
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-05T03:41:28Z
+via: flag
+note: Approved on the review desk
 kind: config
 summary: "Change production.yaml: defaults.max_parallel_jobs: 4 -> 10"
 subject:

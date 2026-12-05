@@ -18,7 +18,7 @@ budget:
   unknown_cost_reserve_usd: null
 defaults:
   max_attempts: 3
-  max_parallel_jobs: 2
+  max_parallel_jobs: 10
 generation:
   # dry-run records takes without contacting any provider. The owner switches to live.
   mode: live

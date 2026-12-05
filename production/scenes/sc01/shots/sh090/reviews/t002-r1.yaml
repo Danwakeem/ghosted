@@ -1,0 +1,56 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh090
+take: t002
+spec_version: 1
+spec_sha256: 2ffffabe8a6f71e6d85bf06567e1b1656f5ffd5a1a7fc5e5eceb030c8c054159
+media:
+  - path: scenes/sc01/shots/sh090/takes/t002/output-1.mp4
+    sha256: 9f5ca80fd0f7b5745112b73b75f05da31d9b0ac762ce1021c6ee3f73f9fc5b14
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T03:40:11Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: A dresser drawer moves outward slowly.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: No hands or people are visible.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: Cold blue light, long hard shadows.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

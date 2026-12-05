@@ -1,0 +1,56 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh070
+take: t002
+spec_version: 1
+spec_sha256: 9bdfa6a3ea9d160f95f704f5bc1491170599e36e85b97c3792231c6a89b2a337
+media:
+  - path: scenes/sc01/shots/sh070/takes/t002/output-1.mp4
+    sha256: 012e65fc461ff18e91c09330aea810986c2bd92fd44863e5be5931738e8c29d8
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-05T03:40:11Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: The fabric lampshade fills the frame.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: The light flickers in steps, then is cold blue in the last frame.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: No people in frame.
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

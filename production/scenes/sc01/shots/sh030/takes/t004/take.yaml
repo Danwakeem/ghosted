@@ -1,0 +1,60 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh030
+  dir: scenes/sc01/shots/sh030
+attempt: 2
+status: rejected
+created_at: 2026-12-05T03:40:15Z
+updated_at: 2026-12-05T03:42:27Z
+spec_version: 1
+spec_sha256: 95240848c299e65e2c29e5b3fc97488df80aa0ef9bf657cad7ad24281b14e92e
+spec_approval: R-0040
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the woman on the couch, just breaking off a kiss. In the first half second she clearly pulls her head back and away from the man's face, and his cheek and shoulder at the right edge slide out of frame to the right. Straight away, starting by 0.6 seconds, she says flatly, with clear mouth movements: \"By the way, my apartment's haunted.\" Deadpan, not a joke to her: heavy eyelids half-lowered, no smile, eyes still toward frame right. Her mouth is closed again by 3 seconds. The couch, cushions and throw stay locked in place. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints. Sound: only her voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh030/keyframes/first-frame-v1.png
+      sha256: 649465f404afb3f87d3fb76986ef37fdd1a13ca2fe64a19eb0ee615f843b6609
+idempotency_key: 146f4f0d06e349102dc75c88dc15025f6f2d9258e6a9254b6aa97a31ba059175
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796442016-T4BMFIpE6RAHxMtoRiGr
+  submitted_at: 2026-12-05T03:40:26Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796442016-T4BMFIpE6RAHxMtoRiGr
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh030/takes/t004/output-1.mp4
+    sha256: c996fd414d84c281fe62df1f084ac202bfc373804942819e675b658fa0776e1f
+    bytes: 2923529
+    media_type: video/mp4
+    duration_s: 4.064
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
+decision:
+  state: rejected
+  by: agent
+  at: 2026-12-05T03:42:27Z
+  reason: "Kiss break still weak from an already-apart first frame; spec v2 redraws it mid-kiss"
+  approval: null

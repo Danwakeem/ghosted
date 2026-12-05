@@ -1,0 +1,9 @@
+Edit, 16:9 landscape claymation still. First frame of GHOSTED shot 1.5a (sc01-sh050), spec v2 (owner decision D-0018: Kathy gets up from the LEFT end; Date 1 sits center-right).
+
+Image 1 is the frame to edit: the empty couch setup from a locked-off camera. ADD the two characters and change NOTHING else: every object stays exactly where it is (couch, rust throw on the left arm, cream pillow at the right end, dresser, plant, candle jar, window, curtains, glowing floor lamp, cream wall, the edge of the closed front door at the right, the blurred coffee table, mug and succulent in the foreground, rug, floor). Same warm lamp light.
+
+- DATE 1 (image 4) sits upright on the RIGHT half of the couch seat, center-right, just left of the cream pillow (the end nearest the lamp), relaxed, knees bent, both feet flat on the floor, hands resting on his thighs, his head turned toward screen LEFT looking at Kathy with a happy, smitten smile.
+- KATHY (images 2 and 3) is getting up from the LEFT end of the couch, in front of the rust throw by the left armrest: half risen, leaning forward, one hand pushing off the seat cushion, feet under her, about to stand. Her head is turned back toward Date 1 (screen right), glancing at him. HER FACE IS HER CANONICAL DEADPAN, exactly as in image 2: heavy half-lowered eyelids, a small flat closed straight mouth (NO smile), a round smooth face with a light rosy blush, no eyelashes or eyeliner. Long dark sculpted wavy hair down, small gold hoop earrings, fitted dark red ribbed V-neck top with pushed-up sleeves, thin brown belt, high-waisted charcoal wide-leg trousers, small dark heels.
+- Both at true scale with the couch. Natural anatomy: two arms and two legs each, knees bending only the natural way. Fully clothed, PG.
+
+Handmade matte claymation, visible thumbprints and tool marks, sculpted clay hair and clothes, miniature tabletop set, shallow macro depth of field. Warm lamp light only. No text.

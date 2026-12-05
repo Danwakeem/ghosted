@@ -40,3 +40,11 @@
 {"seq":40,"at":"2026-12-05T03:36:09Z","take":"scenes/sc01/shots/sh060/takes/t001","shot":"sc01-sh060","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
 {"seq":41,"at":"2026-12-05T03:36:11Z","take":"scenes/sc01/shots/sh060/takes/t002","shot":"sc01-sh060","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
 {"seq":42,"at":"2026-12-05T03:37:21Z","take":"scenes/sc01/shots/sh060/takes/t002","shot":"sc01-sh060","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
+{"seq":43,"at":"2026-12-05T03:40:11Z","take":"scenes/sc01/shots/sh030/takes/t003","shot":"sc01-sh030","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":44,"at":"2026-12-05T03:40:11Z","take":"scenes/sc01/shots/sh030/takes/t003","shot":"sc01-sh030","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":45,"at":"2026-12-05T03:40:11Z","take":"scenes/sc01/shots/sh100/takes/t003","shot":"sc01-sh100","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":46,"at":"2026-12-05T03:40:11Z","take":"scenes/sc01/shots/sh100/takes/t003","shot":"sc01-sh100","approval":null,"note":"dry run","type":"release","usd":0,"source":"none","by":"studio"}
+{"seq":47,"at":"2026-12-05T03:40:15Z","take":"scenes/sc01/shots/sh030/takes/t004","shot":"sc01-sh030","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":48,"at":"2026-12-05T03:40:26Z","take":"scenes/sc01/shots/sh100/takes/t004","shot":"sc01-sh100","approval":null,"note":null,"type":"reserve","usd":0.64,"source":"registry","by":"studio"}
+{"seq":49,"at":"2026-12-05T03:41:13Z","take":"scenes/sc01/shots/sh030/takes/t004","shot":"sc01-sh030","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
+{"seq":50,"at":"2026-12-05T03:41:47Z","take":"scenes/sc01/shots/sh100/takes/t004","shot":"sc01-sh100","approval":null,"note":null,"type":"charge","usd":0.6111,"source":"provider","by":"studio"}
