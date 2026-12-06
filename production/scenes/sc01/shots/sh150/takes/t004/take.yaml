@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh150
+  dir: scenes/sc01/shots/sh150
+attempt: 1
+status: completed
+created_at: 2026-12-06T20:55:15Z
+updated_at: 2026-12-06T20:56:40Z
+spec_version: 2
+spec_sha256: 55ea27d934391e47c3b4ef06d2a5933952131a8d01812881342be8328b4043e7
+spec_approval: R-0112
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Right away the woman in the red dress marches briskly from the bathroom door across the room toward screen left, in front of the kitchen table, the closet and the front door, and stops on the door mat beside the lamp by 2 seconds. She reaches up over the lampshade with her right hand and pinches the tip of the black creature's single pointed ear; her left hand goes to her hip. Only then is its head pulled toward her and its red eyes narrow, ending exactly as in the final image. She has exactly two arms. Her face stays deadpan, no smile. The man stays frozen, standing in front of the couch, hands empty. The lamp, phone on the rug and all furniture stay perfectly still. Warm, even lamp light; the creature keeps its own cold blue glow. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh150/keyframes/first-frame-v2-2.png
+      sha256: 3f5e65327cc511c825099487ef785534da1b4b2cea611cc78f020ecc482f7884
+    - role: last_frame
+      path: scenes/sc01/shots/sh150/keyframes/last-frame-v2-2.png
+      sha256: 7cca1e57a3920b8d50b85a9b098e50eaa97afdc8a839188665760b0545934549
+idempotency_key: 85c25ca21e15466c8718ccf371d920e67c5802234ab92952e2933478313f7400
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796590516-9M7qETmNHyzMY8oDacr3
+  submitted_at: 2026-12-06T20:55:30Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796590516-9M7qETmNHyzMY8oDacr3
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh150/takes/t004/output-1.mp4
+    sha256: 9ca8895009da3e2e6b0b4390d5f19fa3d3b00baad7f68ef101cc0c71cdf66037
+    bytes: 1944552
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

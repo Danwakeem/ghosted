@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t008
+target:
+  kind: shot
+  shot: sc01-sh030
+  dir: scenes/sc01/shots/sh030
+attempt: 1
+status: completed
+created_at: 2026-12-06T20:54:01Z
+updated_at: 2026-12-06T20:56:16Z
+spec_version: 3
+spec_sha256: 3303aebfb02a005378a727b3ddfb8df310f24e0d4bef240afdbbbfb57f355315
+spec_approval: R-0105
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the woman on the couch, kissing the man, her hand on the back of his neck. Right away, in the first half second, she pulls her head back from his face, eyes opening half-lidded, and her hand slips off his neck and out of frame. He sits back, his head and shoulder leaving completely through the right edge by 1.5 seconds. Straight after the kiss breaks, by about 0.8 seconds, she says flatly, with clear mouth movements: \"By the way, my apartment's haunted.\" Deadpan, no smile, eyes on him off-frame right. She finishes by 3 seconds and her mouth closes, ending exactly as in the final image. The couch and throw stay locked in place. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints. Sound: only her voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh030/keyframes/first-frame-v3-2.png
+      sha256: 751b30ff8a635ba7ffc5b601ccf08093665858ba04e056dce96f5d6dbaf11dde
+    - role: last_frame
+      path: scenes/sc01/shots/sh030/keyframes/last-frame-v3-2.png
+      sha256: c8d5a2a39241828caa5c8080c1a20fe7e437fae31f7a3216de3c22cbf64a65f0
+idempotency_key: 1bf06b0f5f1ff36282d3c5bbd05cc8b73eee40299b030905ebea35882354f5b4
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796590442-Fkhwhc4WhrwEROwoPKtd
+  submitted_at: 2026-12-06T20:54:19Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796590442-Fkhwhc4WhrwEROwoPKtd
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh030/takes/t008/output-1.mp4
+    sha256: 5a80f45e757cf848345df21bf3018bd271324b70c72931c1d861c3b67d4a8178
+    bytes: 3760646
+    media_type: video/mp4
+    duration_s: 4.064
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
+decision: null

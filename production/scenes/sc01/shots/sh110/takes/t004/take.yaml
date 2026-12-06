@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh110
+  dir: scenes/sc01/shots/sh110
+attempt: 1
+status: completed
+created_at: 2026-12-06T20:53:46Z
+updated_at: 2026-12-06T20:56:33Z
+spec_version: 2
+spec_sha256: 30b32c8187cd6e67e1bf2de4671896c815e1d2be0864dff1df3fc492abbf0f8a
+spec_approval: R-0109
+provider: openrouter
+model: seedance-2.5
+endpoint: bytedance/seedance-2.5
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. The man on the couch stares off to screen left, quite still, phone low in both hands. Right away a matte ink-black clay creature with wispy edges rises silently from behind the couch back at screen right: messy bun, one pointed ear, two glowing red eyes opening as its head clears the couch, fully up by 2 seconds. Its one long, thin arm snakes over the couch back and its hand comes down on his shoulder, ending exactly as in the final image, at the instant of contact. He never reacts: his head, eyes, body, two hands and phone don't move. The couch, pillow, throw, curtains and dead lamp stay perfectly still. The only light is cold blue. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints; the creature moves smoother and stranger."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh110/keyframes/first-frame-v2-2.png
+      sha256: 57397136edf15bd69f6c6c6c7eb62dfc2dd0f1cee8082f726a1804186750731d
+    - role: last_frame
+      path: scenes/sc01/shots/sh110/keyframes/last-frame-v2-3.png
+      sha256: 12a7f581f238706201294c2061d3cebab7972dead3a9828bf3915f693d8d1ffe
+idempotency_key: 12662906b3f793a1d8ba2e744469150d9077730dfdc593de3722dcb2393d92cd
+estimate_usd: 0.96
+estimate_source: registry
+job:
+  id: gen-vid-1796590427-ok62IKhe4MFfBL6L096e
+  submitted_at: 2026-12-06T20:54:01Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796590427-ok62IKhe4MFfBL6L096e
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.93411
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh110/takes/t004/output-1.mp4
+    sha256: b2208ee526c628136fa63fafc36ec4558cfe77e5dbd3b22c972d1b1a1067f799
+    bytes: 1642667
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

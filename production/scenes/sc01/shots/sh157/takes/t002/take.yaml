@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t002
+target:
+  kind: shot
+  shot: sc01-sh157
+  dir: scenes/sc01/shots/sh157
+attempt: 1
+status: completed
+created_at: 2026-12-06T20:55:46Z
+updated_at: 2026-12-06T20:56:55Z
+spec_version: 1
+spec_sha256: 042c66fffa9d4367340051b8c14362364959882d1e26b473a07f8b6d0145c8ff
+spec_approval: R-0114
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Extreme close-up of a louvered closet door. Instantly, within the first half second, the hand closes on the round knob, yanks the door open to screen left in one snap and lets go. The door swings once, rigid, and stays open on a dim, dark blue closet with hanging clothes. As it opens, thick black clay wisps with a thin cold blue rim whip in from screen left, close to the lens, across the opening toward screen right, all by 1 second, ending exactly as in the final image. Exactly one hand, on one bare forearm from the bottom edge, with four fingers and a thumb. The wisps stay smooth, tapering ribbons: they never turn into fingers, a hand or a face, and never touch her arm. Warm lamp light on the door and hand. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh157/keyframes/first-frame-v1-2.png
+      sha256: 41f951c74360fe272d8d23a3dc9184a957f8a5ffd0da6c94e5d086c2e3541234
+    - role: last_frame
+      path: scenes/sc01/shots/sh157/keyframes/last-frame-v1-2.png
+      sha256: e611076f6a29410e078ff86357b85ab3b07a409a4826c13d1409d2f20554e2cd
+idempotency_key: f76666d76bffd88e866fe3e403d993ec36877dc244f0dd02509b607d0bfc159a
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796590547-8kXlo8fR101bFh3N7Pjv
+  submitted_at: 2026-12-06T20:55:58Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796590547-8kXlo8fR101bFh3N7Pjv
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh157/takes/t002/output-1.mp4
+    sha256: bf62431025e31081dcb1a3e90bd695982421718945f00b74df3675a6d18ca2ea
+    bytes: 3178308
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

@@ -90,7 +90,7 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: generating
+  status: in-review
   spec_approval: R-0112
   approved_take: null
   blocked_reason: null
@@ -146,3 +146,8 @@ state:
       to: generating
       by: Dan Jarvis
       note: R-0112 approved
+    - at: 2026-12-06T20:56:40Z
+      from: generating
+      to: in-review
+      by: studio
+      note: take t004 is ready for review

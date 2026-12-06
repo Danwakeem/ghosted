@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t008
+target:
+  kind: shot
+  shot: sc01-sh080
+  dir: scenes/sc01/shots/sh080
+attempt: 1
+status: completed
+created_at: 2026-12-06T20:54:45Z
+updated_at: 2026-12-06T20:56:26Z
+spec_version: 4
+spec_sha256: 653e8beed23c9b4996f0e324cf4db96b49ccde0e615eac9821e46f7439dd9929
+spec_approval: R-0108
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. A man sits alone on the couch in a dark room, smiling down at his phone. Right away, within the first second, his head comes up and turns to screen left, his eyes going to the dresser. As he looks, his smile fades to a worried, closed mouth, gone by 2 seconds, ending exactly as in the final image. Only his head and face move. His body, two arms, two hands and the one phone held low in them stay exactly where they are. Nothing else appears, and the wall and its shadows never change. The couch, throw, pillow, curtains, floor lamp and shut drawers stay perfectly still. The lamp stays dead; the only light is cold blue and steady. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh080/keyframes/first-frame-v2.png
+      sha256: c7a6d3a5881e39f43991c1ee75a63a1b23478cc74b6207d34e784822c982b695
+    - role: last_frame
+      path: scenes/sc01/shots/sh080/keyframes/last-frame-v4-2.png
+      sha256: 034796a5b9cd03a0ac0b515d85a75dcc77a26c53d350909feb218f91f3b08422
+idempotency_key: 9bc09bb5a11a289372bcf0671927a30a89f2c0a21c155386b7b521d04a44a131
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796590485-D2E8EGJaCz0yNnveDMmc
+  submitted_at: 2026-12-06T20:55:00Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796590485-D2E8EGJaCz0yNnveDMmc
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh080/takes/t008/output-1.mp4
+    sha256: 10e4afa2601e8accff1f12f3818e8fda5af3f7b8fc96f21d931bee0679cd86e3
+    bytes: 2028202
+    media_type: video/mp4
+    duration_s: 4.042
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: false
+error: null
+decision: null

@@ -1,0 +1,58 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh170
+  dir: scenes/sc01/shots/sh170
+attempt: 1
+status: completed
+created_at: 2026-12-06T20:55:58Z
+updated_at: 2026-12-06T20:57:06Z
+spec_version: 2
+spec_sha256: 78837bbb49080f77058a8d3191aa18e191cb041b24821296e76f073c279feafe
+spec_approval: R-0115
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off close-up, static frame. Right away, within the first half second, the pale, frozen man, standing, says in a small, shaky voice, with clear mouth movements: \"I had no idea you were serious.\" Only his mouth moves: his wide eyes stay fixed toward screen right, and his eyebrows, head and shoulders stay frozen. He is alone in frame for the whole line. He finishes by 2.5 seconds and his mouth closes and stays closed. Only then, from about 3 seconds, one bare hand and forearm come in from the right edge and hook his collar at the shoulder, bunching the cloth, ending exactly as in the final image. Exactly one hand; it never touches his face, and he doesn't react. The curtain, window and lamp stay perfectly still. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints. Sound: only his voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 5
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh170/keyframes/first-frame-v2.png
+      sha256: 85b85e2c06ab0f37c6e805b35a444fe008aad9d38f467d47d72e104fb5aa355c
+    - role: last_frame
+      path: scenes/sc01/shots/sh170/keyframes/last-frame-v2.png
+      sha256: 6e995a9b3247014c3c238749a48e96bb1697ebb223028ed8349763b6c82e1f99
+idempotency_key: 8c0cace0388d12a87372485cafd7aead6c6c7e72953a243b7ea72f588e76d53c
+estimate_usd: 0.8
+estimate_source: registry
+job:
+  id: gen-vid-1796590559-SzcOfl6IbWD3dh6m2lzv
+  submitted_at: 2026-12-06T20:56:13Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796590559-SzcOfl6IbWD3dh6m2lzv
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.7623
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh170/takes/t004/output-1.mp4
+    sha256: 56fa453a79317fb58aa9a6463a0870aca20b887e916a697d1468806721ac7d10
+    bytes: 2711939
+    media_type: video/mp4
+    duration_s: 5.056
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
+decision: null

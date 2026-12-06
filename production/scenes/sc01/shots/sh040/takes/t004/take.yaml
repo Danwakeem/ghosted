@@ -1,0 +1,55 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t004
+target:
+  kind: shot
+  shot: sc01-sh040
+  dir: scenes/sc01/shots/sh040
+attempt: 1
+status: completed
+created_at: 2026-12-06T20:54:20Z
+updated_at: 2026-12-06T20:56:17Z
+spec_version: 2
+spec_sha256: 9a56b32ccef235a505cb739867941b8b77229bb2c18addcc0a5155f8f84a6679
+spec_approval: R-0106
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: image-to-video
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the man sitting upright on the couch, looking off toward screen left. Right away his grin widens, amused and sure she is kidding, and he says with clear mouth movements: \"Ha. Sure it is.\" One short laugh on \"Ha\", then straight into the three words, finished by 2 seconds, no extra chuckle. His mouth settles into an open, happy grin, upper teeth showing, and the shot ends on it, eyes still toward screen left. Only his head and face move. Both arms hang down at his sides throughout; his hands stay below the frame and never come up into it. The couch, pillow, curtain and window stay perfectly still. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints. Sound: only his voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh040/keyframes/first-frame-v2.png
+      sha256: 7f187143f8b224560be8837b7f1401cefb0c554eecee9db6dea9530996fde55a
+idempotency_key: 28567c3bc8f94d5c8eebb29e11e42f624649de29dac2f7dd9d56bb8dc69e33da
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: gen-vid-1796590460-axA1psc62K8lHLkOI1ps
+  submitted_at: 2026-12-06T20:54:29Z
+  status_url: https://openrouter.ai/api/v1/videos/gen-vid-1796590460-axA1psc62K8lHLkOI1ps
+  response_url: null
+  cancel_url: null
+  provider_status: completed
+cost:
+  usd: 0.6111
+  source: provider
+outputs:
+  - path: scenes/sc01/shots/sh040/takes/t004/output-1.mp4
+    sha256: 26e8c022b3505d2cfb3e6bef04fe064b8b0b6277f8979bd8cd4dfb2dafb14799
+    bytes: 2639527
+    media_type: video/mp4
+    duration_s: 4.064
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
+decision: null
