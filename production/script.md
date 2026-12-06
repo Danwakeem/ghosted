@@ -58,6 +58,7 @@ The total was 252 s (4:12) before D-0012. Splitting the crowded shots 1.5, 1.15,
 8 s, and the 5.6 phone insert added 2 s. The scene 1 continuity pass (D-0025) cut 1.10, 1.12 and 1.17b and
 re-timed 1.5b, 1.8, 1.11, 1.13 and 1.17, which took scene 1 from 73 s to 63 s. The other shot numbers are
 unchanged. The closet insert 1.15c (D-0026) added 1 s.
+1.11a and 1.11b are one continuous shot on screen, split only to generate it.
 
 ## sc01: The first date (64 sec)
 
@@ -75,7 +76,8 @@ She warns him, his fear feeds the demon, and she deals with Greg like a pest. Da
 | 1.7 | CU, lamp | The lamp stutters, and the warm light swaps to the cold demon light. | Buzz, click | 2 |
 | 1.8 | MS, couch | The room is already dark and cold blue. He's on his phone, then looks up toward the dresser. No Greg yet. | Low hum, a scrape begins | 2 |
 | 1.9 | CU, dresser | A drawer slides open on its own, slowly. | Wood scrape | 3 |
-| 1.11 | Medium close, couch, locked off | Phone in hand, he stares at the open drawer. Behind him, over his other shoulder, Greg rises: all black, two red eyes. It's her demon, and the first time we see him. A black clay hand comes down on his shoulder. He leaps straight up out of the frame, dropping the phone. The camera stays on the couch, and on Greg. | Hum rises, squelch, yelp, phone thud | 4.5 |
+| 1.11a | Medium close, couch, locked off | Phone in hand, he stares at the open drawer. Behind him, over his other shoulder, Greg rises: all black, two red eyes. It's her demon, and the first time we see him. A black clay hand comes down on his shoulder. | Hum rises, squelch | 2.5 |
+| 1.11b | Same shot, continuous | He leaps straight up out of the frame, dropping the phone. The camera stays on the couch, and on Greg, his hand still in the air. | Yelp, phone thud | 2 |
 | 1.13 | MS | She heard the commotion: the bathroom door flies open and she comes out fast in the red slip dress (kept PG), stops, and sees Greg. Her face doesn't move. | Door bang, quick steps, silence | 2 |
 | 1.14 | CU, her | She rolls her eyes. "Oh my god. Not *now*." | Line | 2 |
 | 1.15a | WS | She marches across the room and grabs Greg, now towering over the couch, by the ear (the demon puppet needs a pinchable ear). Date 1 stands frozen in front of the couch, hands empty. | Footsteps | 3 |
