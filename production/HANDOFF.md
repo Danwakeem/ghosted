@@ -27,6 +27,7 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
 ## Pending owner actions
 
 - Watch the v5 labeled copy and give notes (pacing of 1.2, 1.6 and 1.9; sound of the 1.16 recording).
+- Choose 1.17's wording (`production/decisions/OPEN.md`) and re-record it if it stays as scripted.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
 
@@ -34,8 +35,9 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
 
 1. The owner picked the mouths for 1.14 (D-0028). The editor is putting them in the working timeline and
    measuring 1.5a, 1.3 and 1.17 for theirs (`production/edits/conform/sc01/mouths-plan.md`). Then, have the 1.14 result reviewed, then file sh140
-   t004 for approval (the mouths are an edit on top of it). Next by the same method: 1.5a, 1.3, 1.17; each
-   needs its own mouths. 1.4 may be fine as it is. 1.16 and 1.18 move too much: looser sync, fal or a calmer
+   t004 for approval (the mouths are an edit on top of it). Next: 1.5a needs two drawings (AH, N) on
+   `production/inbox/mouths-sh050/base-4x.png`, after the ChatGPT reset. 1.3 gets a free sound slip first;
+   1.17 waits for its wording. 1.4 may be fine as it is. 1.16 and 1.18 move too much: looser sync, fal or a calmer
    take. Both lip-sync attempts on R-0104 are used, so more fal work on 1.14 needs a new approval.
 2. After the owner's notes on v5, file take requests in plain words for the takes they accept. 1.11b uses
    sh115 t002 only from frame 34; the leap before it is four stills in `production/edits/conform/sc01/leap/`.
