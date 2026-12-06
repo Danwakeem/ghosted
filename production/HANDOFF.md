@@ -6,42 +6,36 @@ resumes from it with skill `animation-studio-resume`, after checking it against
 
 ## Current focus
 
-Scene 1 continuity pass (D-0025, D-0026). All 11 retakes are generated ($7.67) and in a new cut with the
-owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labeled copy
-`production/edits/review/sc01-review-v5.mp4` (62.6 s). The owner has been sent it and hasn't answered yet.
+Scene 1 picture. Cut v6 has all the owner's notes (D-0028 to D-0030) and went to the owner on 2026-12-06:
+`production/edits/review/sc01-review-v6.mp4`, from `production/exports/main/main-DRAFT-v6b/` (61.83 s).
 
 ## In flight
 
-- No generation jobs. The fal upload fix (D-0027) is installed from ai-marketplace `main` (721767c).
-- All 11 retakes are reviewed. 1.11a, 1.11b and 1.13 are approve-with-edit-fix. sh115 t002's review file says
-  revise for the raw take, because its own leap is replaced by the stills; say so plainly in its take request.
-- The owner's v5 notes (D-0029) are in `production/edits/main.yaml` (61.83 s, not rendered):
-  1.2 is 24 frames shorter; 1.14 has the bathroom door, the swapped mouths and the lights coming on at frame 38
-  with a scratch click. Earlier changes there: 1.5a's line starts later, 1.3's second phrase is 3 frames earlier.
-- 1.16: the owner picked A, the current timing (D-0030). Art-director: free mouths at several head angles
-  (`production/inbox/mouths-sh160/`). Editor: 1.5a's mouths and a trouser patch, the 1.16 door shake, then the
-  chart for 1.16 A in `mouths-plan.md`. If the fast frames don't hold, propose fal or a new take with a price.
+- No generation jobs and no agents running.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
+- Watch v6 and say whether scene 1's picture is done, or give notes.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
 
 ## Next actions, in order
 
-1. The owner picked the mouths for 1.14 (D-0028). The editor is putting them in the working timeline and
-   measuring 1.5a, 1.3 and 1.17 for theirs (`production/edits/conform/sc01/mouths-plan.md`). Then, have the 1.14 result reviewed, then file sh140
-   t004 for approval (the mouths are an edit on top of it). Next: 1.5a needs two drawings (AH, N) on
-   `production/inbox/mouths-sh050/base-4x.png`, after the ChatGPT reset. 1.3 gets a free sound slip first;
-   1.17 stays as it is (D-0030). 1.4 may be fine as it is. 1.16 and 1.18 move too much: looser sync, fal or a calmer
-   take. Both lip-sync attempts on R-0104 are used, so more fal work on 1.14 needs a new approval.
-2. After the owner's notes on v5, file take requests in plain words for the takes they accept. 1.11b uses
-   sh115 t002 only from frame 34; the leap before it is four stills in `production/edits/conform/sc01/leap/`.
-3. The blind cut review (`sc01/shots/sh010/reviews/sequence-review-v5.md`) was of v5c, before the leap
-   stills. Only 1.11 changed after it. Rerun the review on the next cut.
-4. Then the other dialogue shots, the sound pass (couch squeak under 1.4, the yell in 1.11), and scene 2.
+1. When the owner is happy with v6, file take requests in plain words: sh030 t008, sh040 t004, sh055 t006,
+   sh080 t008, sh110 t004, sh115 t002, sh130 t012, sh140 t004, sh150 t004, sh155 t014, sh157 t002, sh160 t004 and
+   sh170 t004. Check first that each has a finished review; the sh140 and sh160 reviews must cover the version with
+   the new mouths. sh115's review says revise for the raw take (its leap is replaced by stills) and sh155's says
+   escalate (Greg's far arm; the director looked and it only passes behind his head). sh050 t010 is already approved
+   and now has edits on top.
+2. The blind review of v6 (`sc01/shots/sh010/reviews/sequence-review-v6.md`) found no stray limbs or visible patches
+   and no mouth worse than acceptable. Its two blocking findings are the owner's choices: the lights in 1.14
+   (D-0029) and the jump in 1.11 (D-0029). The closet insert was settled in D-0026. Left as minor: she is already
+   walking at the start of 1.15a. Pacing ideas not taken: shorter 1.6, 1.9 and 1.19.
+3. The sound pass: real effects (scream in 1.11, slam, rattle, switch, couch squeak under 1.4, door, steps), room tone
+   and any music. Ask the owner how to source them before anything paid. 1.17's wording and mouth stay (D-0030).
+4. Plan scene 2 with cut reviews at the board, keyframe and draft-cut stages.
 
 ## Lessons and rules (keep)
 
@@ -58,6 +52,8 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
   A denial makes the take permanently rejected.
 
 - Seedance floats fast physical moves (the 1.11 leap). Build them from a few posed stills, 2 frames each.
+- Swapped mouths work for free, even in moving shots: reuse the 1.14 shapes, resized and tilted per pose
+  (`production/edits/conform/sc01/mouths-plan.md`). Try them before any paid lip-sync.
 - fal lip-sync kept Kathy deadpan in 1.14 but mumbled, and softened the clay across her whole body.
 
 ## Known tooling gaps

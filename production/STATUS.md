@@ -101,9 +101,6 @@ none
 - warning: scenes/sc01: sh100 is not listed in scene.yaml shots
 - warning: scenes/sc01: sh120 is not listed in scene.yaml shots
 - warning: scenes/sc01: sh175 is not listed in scene.yaml shots
-- warning: scenes/sc01/shots/sh110/reviews/t004-r1.yaml: review not finished
-- warning: scenes/sc01/shots/sh115/reviews/t002-r1.yaml: review not finished
-- warning: scenes/sc01/shots/sh130/reviews/t012-r1.yaml: review not finished
 - warning: scenes/sc01/shots/sh140/takes/t008: completed and not reviewed yet
 
 ## Next actions (from the records)
