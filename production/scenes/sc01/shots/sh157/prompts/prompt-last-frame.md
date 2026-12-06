@@ -1,0 +1,8 @@
+Edit, 16:9 landscape claymation still. Last frame of GHOSTED shot 1.15c (sc01-sh157), an extreme close-up insert: the closet door has just been yanked open and the creature is whipping in.
+
+Image 1 is the shot's first frame: a hand on the knob of a shut louvered closet door. Same camera, same lens, same warm light. CHANGE:
+1. The LEFT door leaf (the one with the gripped knob) has been yanked OPEN toward the camera and to the LEFT: we now see it at a steep angle, foreshortened, filling only about the left quarter of the frame, its slats converging. The same hand still grips the same knob, now at the left part of the frame, the bare forearm coming in from the BOTTOM edge. Exactly ONE hand (four fingers and a thumb) and ONE forearm.
+2. The right leaf is open too, out of frame at the right. Where the doors were, the rest of the frame is the inside of the closet: plain, deep, empty BLACK darkness. No clothes, no shelf, no light inside.
+3. The very last of GREG is going in: a few long, tapering, smeared WISPS of matte ink-black clay streak across the dark from the middle of the frame to the RIGHT edge, curving, thick at the right and trailing off to thin torn tips at the left, with a thin cold blue rim light (#7FB8C9) along their edges so they read against the black. They are moving left to RIGHT and are mostly gone already. They are just clay wisps like the tips of thick smoke: NO face, NO eyes, NO ear, NO hand, NO fingers, NO claws. They do not touch the woman's hand or arm.
+
+Warm light only on the door leaf, hand and forearm; blue only on the wisps. No face, no body, no dress, no front door, no notes, no floor. Handmade matte claymation, visible thumbprints, shallow macro depth of field. No text.

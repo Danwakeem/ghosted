@@ -1,0 +1,7 @@
+Edit, 16:9 landscape claymation still. First frame of GHOSTED shot 1.17 (sc01-sh170), D-0025: a close-up of Date 1 STANDING, white as a sheet.
+
+Image 1 is the exact composition: an enlarged, soft detail of the next shot's frame. Re-render it as a SHARP, finely detailed close-up photograph of the same clay puppet in the same instant. Keep the composition, pose and every position EXACTLY: the size and place of his head in frame, his hunched shoulders, the tilt of his head, his hair, ears, wide eyes with both pupils looking to screen RIGHT, raised worried brows, and his tight CLOSED mouth with no teeth. Same pale, chalky off-white face, forest green button-up with its collar lying flat, warm lamp light. Image 2 is his design and image 3 an earlier close-up of the same puppet, for the clay detail of the face only (ignore its pose, its pillow and its couch).
+
+Background as in image 1, a little out of focus: the rust curtain and a piece of the night window at the left, the warm cream plaster wall, the glowing floor-lamp shade and its pole at the RIGHT. He is on his feet, so there is NO couch back behind his head or shoulders. NO pillow, NO hands, NO phone in frame; both upper arms hang down from his shoulders out of the bottom of the frame.
+
+Two eyes with one pupil each, two ears at most, two shoulders. Nobody else in frame. Handmade matte claymation with visible thumbprints and tool marks, shallow macro depth of field. No text.

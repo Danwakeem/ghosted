@@ -4,49 +4,62 @@ scene: sc01
 spec_version: 1
 spec:
   title: "Insert: the closet door is yanked open"
-  purpose: "Cover the closet opening and the side swap between the drag (1.15b) and the shove (1.16) with one fast, very tight beat (D-0026). (script shot 1.15c)"
+  purpose: Cover the closet opening and the side swap between the drag (1.15b) and the shove (1.16) with one fast, very tight beat (D-0026). (script shot 1.15c)
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
-    - {asset: kathy-date1-red, version: 1}
-    - {asset: greg, version: 1}
-  environment: {asset: apartment, version: 2}
+    - asset: kathy-date1-red
+      version: 1
+    - asset: greg
+      version: 1
+  environment:
+    asset: apartment
+    version: 2
   props: []
   actions:
     - order: 1
-      who: "kathy"
-      action: "Kathy's hand grabs the round knob of the closed louvered closet door and yanks the door open onto darkness."
+      who: kathy
+      action: Kathy's hand grabs the round knob of the closed louvered closet door and yanks the door open onto darkness.
       start_s: 0
       end_s: 0.5
     - order: 2
-      who: "greg"
-      action: "Greg's black wisps whip past, close to the lens, from screen LEFT to screen RIGHT and vanish into the dark closet."
+      who: greg
+      action: Greg's black wisps whip past, close to the lens, from screen LEFT to screen RIGHT and vanish into the dark closet.
       start_s: 0.4
       end_s: 1
   camera:
     framing: "ECU, the closet's louvered slats and one round knob filling the frame; only a hand and forearm, then the dark opening and black wisps"
-    angle: "knob height, straight-on"
-    movement: "locked off"
+    angle: knob height, straight-on
+    movement: locked off
     notes: "Too tight to show where anyone stands: no front door, sticky notes, fridge or floor in frame."
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A) on the door, the hand and the forearm; the closet inside is deep black. Greg always carries his own cold blue rim light (#7FB8C9); he is never lit warm, and the blue is only on his wisps."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh157/keyframes/first-frame-v1.png
+      sha256: 8e5dc35c871e610297f7b122b3784e8c136de65c78aaeabb5dd81013af612be7
+    - role: last_frame
+      path: scenes/sc01/shots/sh157/keyframes/last-frame-v1.png
+      sha256: 3d32b9b613b61bdaf2204dc194b95025222da0a645f29610e201bbab5a7c64d2
   references: []
   continuity:
     - "ENTRY (from sc01-sh155's end): the louvered doors are SHUT. In that wide Kathy stands at the closet on the right, holding Greg's ear, with Greg on the left. This shot opens on the shut slats and the knob, with no Greg in frame."
     - "EXIT (into sc01-sh160's first frame, keyframes/first-frame-v1.png, unchanged): the closet is OPEN and dark inside, Greg has gone into it, and the next frame has Kathy on the left shoving him, half inside, on the right. The last usable instant is the open dark gap with the tail of the wisps leaving to screen right."
-    - "The left-to-right whip of the wisps is what carries Greg across to the right-hand side for 1.16, so its direction must not flip."
+    - The left-to-right whip of the wisps is what carries Greg across to the right-hand side for 1.16, so its direction must not flip.
     - "Doors and knob as in sc01-sh160: cream-pink louvered bifold doors with round wooden clay knobs. No clothes or hangers need to show; the opening reads as plain darkness."
     - "Kathy is in the red slip dress: bare hand and bare forearm, no sleeve, no bracelet or ring, the same skin tone as in sc01-sh155."
     - "Greg shows only as matte ink-black smeared clay wisps: no face, eyes, ear, hand or whole body."
+    - "ENTRY STATE (first-frame-v1): both leaves shut, no light behind the slats, Kathy's bare LEFT hand on the left leaf's knob, forearm from the bottom edge. In sc01-sh155's end her right hand holds the ear and her left is the free one."
+    - "EXIT STATE (last-frame-v1): the left leaf yanked open to screen left with the same left hand still on its knob; the opening plain black; the tails of three wisps leaving at screen RIGHT. The right leaf is open out of frame. In sc01-sh160 both leaves are open, Greg is inside on the right, and both her palms are on him: she lets go of the knob on the cut."
+    - "Anatomy check, both frames: exactly 1 hand (left: thumb on the right of the knob, up to 4 fingers over its top and left) on 1 forearm. No face, eye, ear, claw or second hand; the wisps do not touch her arm."
   acceptance:
     - id: AC1
-      criterion: "The first frame shows the shut louvered door and its knob, filling the frame."
+      criterion: The first frame shows the shut louvered door and its knob, filling the frame.
     - id: AC2
-      criterion: "A bare hand grips the knob and pulls the door open onto darkness within about the first half second."
+      criterion: A bare hand grips the knob and pulls the door open onto darkness within about the first half second.
     - id: AC3
-      criterion: "Black wisps with a thin cold blue rim cross close to the lens from screen left to screen right and go into the dark opening, by about 1 s."
+      criterion: Black wisps with a thin cold blue rim cross close to the lens from screen left to screen right and go into the dark opening, by about 1 s.
     - id: AC4
-      criterion: "No face, eyes or whole figure is visible, and nothing in frame shows which side Kathy or Greg is standing on."
+      criterion: No face, eyes or whole figure is visible, and nothing in frame shows which side Kathy or Greg is standing on.
     - id: AC5
       criterion: "The door is open and the closet dark at the end of the action; the door does not swing shut again."
     - id: AC6
@@ -54,9 +67,9 @@ spec:
     - id: AC7
       criterion: "Anatomy: exactly 1 hand with 4 or 5 fingers (thumb included) on 1 forearm that enters from the frame edge; no second hand or arm; Greg's wisps never read as fingers or join Kathy's arm."
   strategy:
-    capability: image-to-video
+    capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Silent: the registry's fixed generate_audio=false (D-0009). The cinematographer picks the frames (first only, or first and last); the capability is a first guess and the animator decides. Put the whole action in the first second or so, with no holds (D-0016)."
+    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v1 (D-0026): FIRST + LAST FRAME, so the door ends open, the wisps go left to RIGHT and the model can't invent a face. First: an enlarged detail of sc01-sh160's own closet re-rendered sharp (codex-still sc01-b-sh157-first-b), then the hand redrawn as her left (sc01-b-sh157-first-c). Last: sc01-b-sh157-last-a, then the left hand (sc01-b-sh157-last-b). Both graded toward sc01-sh160's paler door. Prompt: at once the hand yanks the door open to screen left; black, blue-rimmed wisps whip past the lens from screen LEFT to RIGHT into the dark; all within the first second; no holds. Prompts in keyframes/. Run: --resolution 720p (duration_s is the take length, 4 s); silent via the registry's fixed generate_audio=false (D-0009). Earlier versions' notes are in git history; their staging is superseded."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): A hard door yank (latch and rattling slats) and a whoosh left to right, running into the shove in 1.16.
     COVERAGE (D-0012 item 13): about 1 s on screen: generate 4 s (Seedance's minimum) and trim to the yank and the whip.
@@ -64,9 +77,14 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-06T20:15:24Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Keyframes serve as the board
