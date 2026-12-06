@@ -10,12 +10,12 @@
 # Label: "<row>  <shot>  FINAL|NEW (under review)" plus running scene timecode mm:ss:ff, white / amber, on
 # a semi-transparent dark box (label-track.swift). The picture is otherwise untouched; frames map
 # 1:1 to the render. The render's sound, if any, is copied unchanged and the label says SCRATCH MIX.
-# Usage: sc01-review.sh [render name, default main-DRAFT-v5c] [version in the output name, default v5]
+# Usage: sc01-review.sh [render name, default main-DRAFT-v5d] [version in the output name, default v5]
 # Output (git-ignored): production/edits/review/sc01-review-<version>.mp4; an existing file is kept.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 P=production
-NAME=${1:-main-DRAFT-v5c}
+NAME=${1:-main-DRAFT-v5d}
 VER=${2:-v5}
 SRC=$P/exports/main/$NAME/$NAME.mp4
 JSON=$P/exports/main/$NAME/render.json

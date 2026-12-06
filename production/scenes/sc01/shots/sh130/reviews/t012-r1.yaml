@@ -1,0 +1,72 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t012-r1
+shot: sc01-sh130
+take: t012
+spec_version: 4
+spec_sha256: 3f2e6d692852b34519410a83d70fe118897331c7d96c6ffaebde4a0cd6d9e8e1
+media:
+  - path: scenes/sc01/shots/sh130/takes/t012/output-1.mp4
+    sha256: 7e93b20b62a2c4d20b899aefefb1c1b726970b1aea9fa8e35c061f91e2ea9a32
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-06T21:27:53Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: The bathroom door is closed in the first frame and is flung open within about the first half second.
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: Kathy comes out fast, is clear of the doorway by about 1 s, and stops.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: She wears the red slip dress with thin straps and small gold hoops, hair down.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: Her face stays deadpan, eyelids half-lowered, with no fear or surprise.
+    result: uncertain
+    evidence: ""
+  - id: AC5
+    criterion: She ends looking screen left, not at the camera.
+    result: uncertain
+    evidence: ""
+  - id: AC6
+    criterion: "The door stays open once it is open; the door frame and kitchenette do not move."
+    result: uncertain
+    evidence: ""
+  - id: AC7
+    criterion: "Anatomy: Kathy has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs with 2 shoes, all joined to her body, including while she moves."
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

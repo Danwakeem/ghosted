@@ -1,0 +1,76 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh110
+take: t004
+spec_version: 2
+spec_sha256: 30b32c8187cd6e67e1bf2de4671896c815e1d2be0864dff1df3fc492abbf0f8a
+media:
+  - path: scenes/sc01/shots/sh110/takes/t004/output-1.mp4
+    sha256: b2208ee526c628136fa63fafc36ec4558cfe77e5dbd3b22c972d1b1a1067f799
+reviewer:
+  agent: agent
+  model: openai/gpt-6.2-sol
+created_at: 2026-12-06T21:27:53Z
+methods: [pending]
+evidence: []
+criteria:
+  - id: AC1
+    criterion: "The first frame has no Greg; Greg then rises behind Date 1's left shoulder (screen right), matte black with two red eyes, the bun lump and one pointed ear."
+    result: uncertain
+    evidence: ""
+  - id: AC2
+    criterion: Date 1 looks screen left for the whole shot and never turns toward Greg.
+    result: uncertain
+    evidence: ""
+  - id: AC3
+    criterion: He holds a phone and no pillow from first frame to last.
+    result: uncertain
+    evidence: ""
+  - id: AC4
+    criterion: Greg's black hand comes down on Date 1's left shoulder and is resting on it in the last frame, which matches the touch frame.
+    result: uncertain
+    evidence: ""
+  - id: AC5
+    criterion: "Date 1 stays in his seat: no jolt, jump or dropped phone in this half."
+    result: uncertain
+    evidence: ""
+  - id: AC6
+    criterion: The camera, couch, pillow, throw, window and lamp do not move, and the light does not change.
+    result: uncertain
+    evidence: ""
+  - id: AC7
+    criterion: "Cold blue light; no warm lamp light."
+    result: uncertain
+    evidence: ""
+  - id: AC8
+    criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs. Greg has 1 head, 2 red eyes, 1 pointed ear and at most 2 arms; the hand on the shoulder has 4 or 5 fingers (the thumb may be hidden) and joins Greg's arm, not Date 1's body. There is exactly 1 phone."
+    result: uncertain
+    evidence: ""
+checks:
+  identity:
+    result: uncertain
+    note: ""
+  action:
+    result: uncertain
+    note: ""
+  visual_consistency:
+    result: uncertain
+    note: ""
+  camera:
+    result: uncertain
+    note: ""
+  object_permanence:
+    result: uncertain
+    note: ""
+  timing:
+    result: uncertain
+    note: ""
+  continuity:
+    result: uncertain
+    note: ""
+findings: []
+limitations: [review not started]
+confidence: low
+recommendation: pending
+summary: ""

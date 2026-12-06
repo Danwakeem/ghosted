@@ -18,7 +18,8 @@ output:
 # accurate seek keeps that frame; clip lengths are rounded down to the millisecond, because the
 # renderer rounds clip lengths to ms.
 # Shots with an approved take use it via `shot:` (approval-checked at render), except 1.6, a splice
-# built by edits/conform/sc01/conform.sh. Unapproved clips are built by edits/conform/sc01/v5.sh.
+# built by edits/conform/sc01/conform.sh. Unapproved clips are built by edits/conform/sc01/v5.sh,
+# and 1.11a/b by edits/conform/sc01/v5d.sh.
 # All file clips are pinned here by sha256.
 video:
   # 1.1 sc01-sh010
@@ -100,17 +101,17 @@ video:
     out_s: 3.6249
     note: "Approved t004, review t004-r1: frames 15-86."
   # 1.11a sc01-sh110
-  - path: edits/conform/sc01/sh110-t004-creep.mp4
-    sha256: 2114635cdc98db2125de2f267466211320086b9d3dce9fc9616746e7bb52f1cd
+  - path: edits/conform/sc01/sh110-t004-creepE.mp4
+    sha256: 1f96e0de1f88de43885dcea17d2a79fe3e4e476e350fe81c1bfe17b060ede5af
     in_s: 0
-    out_s: 2.958
-    note: "NEW, under review: unapproved take t004: frames 0-47 at 1.5x, 48-86 at normal speed. Ends just after the fingers land (84)."
+    out_s: 3.5
+    note: "NEW, under review: unapproved take t004 (conform/sc01/v5d.sh): the couch empty behind him for 16 frames (source 1-2 held), Greg's rise 3-47 at 1.5x, 48-83 at normal speed, the hand on his shoulder for 2 frames (86-87)."
   # 1.11b sc01-sh115
-  - path: edits/conform/sc01/sh115-t002-leapB.mp4
-    sha256: d1e01c3c685a9bf193151c6b5bf5c03fd921b6871f100ce439df56c6731787c5
+  - path: edits/conform/sc01/sh115-t002-leapE5.mp4
+    sha256: ab9a9b3c1d3162ae915cb88716c43f44bdd0edaaa49a3e169b334e99aad2f984
     in_s: 0
-    out_s: 1.166
-    note: "NEW, under review: unapproved take t002, version B: frames 5, 8, 14, 23 (he is gone in 4 frames), then 30-53, Greg alone. The frame shared with 1.11a is dropped. Alternatives in conform/sc01/preview/."
+    out_s: 1.458
+    note: "NEW, under review: the leap as four drawn stop-motion poses (conform/sc01/leap/, pinned in v5d.sh): pose 1, the yell, 5 frames; poses 2, 3 and 4, 2 frames each; then unapproved take t002 frames 34-57, Greg alone, 1 s. Other holds in conform/sc01/preview/sc01-1.11-leap-*."
   # 1.13 sc01-sh130
   - path: edits/conform/sc01/sh130-t012-v5.mp4
     sha256: 6ca8e983b5aa4ec44e1b775f9d0ef7a52954cf88a4935ea43558798c896d02ca
@@ -167,11 +168,11 @@ video:
     note: "Approved t002, frames 0-143."
 audio:
   # whole scene
-  - path: audio/scratch/silence-62s.wav
-    sha256: d96646becb4bf2f56a4089b84b40123c714261198dc27c4a6dc6c9d4d9740559
+  - path: audio/scratch/silence-90s.wav
+    sha256: fd967467076ec933370ff8a661819ee7b6390dc2d5975c71f1e2d3d72743400b
     start_s: 0
-    duration_s: 61.75
-    note: "SCRATCH. Digital silence made with ffmpeg (conform/sc01/v5.sh), so the sound stream runs from the first frame to the last. Without it the stream starts at the first line (7.3 s) and relies on the player honouring a start offset."
+    duration_s: 62.583
+    note: "SCRATCH. Digital silence made with ffmpeg (conform/sc01/v5d.sh), so the sound stream runs from the first frame to the last. Without it the stream starts at the first line (7.3 s) and relies on the player honouring a start offset."
   # 1.3
   - path: audio/dialogue/recordings/sc01-sh030-kathy-20261206T002200Z.m4a
     sha256: fa454e3c48001b54fafaff3a3ff9ea0185696fa27444d8d08c2677f88cfce050
@@ -215,7 +216,7 @@ audio:
   # 1.14
   - path: scenes/sc01/shots/sh140/references/audio-v2.wav
     sha256: 6b9ebcce206f3b10f1ea8696a26565d6f628bba2fdcf49a0270d469d93e68135
-    start_s: 34.5000
+    start_s: 35.3333
     in_s: 0.0000
     duration_s: 2.7500
     gain_db: -1.5
@@ -225,7 +226,7 @@ audio:
   # 1.16
   - path: audio/dialogue/recordings/sc01-sh160-kathy-20261206T002418Z.m4a
     sha256: e67d24a70c78a1efa9aa5829833a1d9426f399af88c3aec57bf6a751762492f7
-    start_s: 44.2917
+    start_s: 45.1250
     in_s: 0.4583
     duration_s: 2.6667
     gain_db: -5
@@ -235,7 +236,7 @@ audio:
   # 1.17
   - path: audio/dialogue/recordings/sc01-sh170-date1-20261206T002404Z.m4a
     sha256: c1ef9bf6fc2b906b5a1f8c439cf69373174955855d14cd1369fd8efb9d933524
-    start_s: 48.5000
+    start_s: 49.3333
     in_s: 0.4167
     duration_s: 2.0000
     gain_db: -4.5
@@ -245,7 +246,7 @@ audio:
   # 1.18
   - path: audio/dialogue/recordings/sc01-sh180-kathy-20261206T002347Z.m4a
     sha256: c046f214adb185389472624d56384b0d207453d6e8eff02bf3ff9ba9a97e69b0
-    start_s: 52.2083
+    start_s: 53.0417
     in_s: 0.4167
     duration_s: 0.9792
     gain_db: 0.5
@@ -255,7 +256,7 @@ audio:
   # 1.18
   - path: audio/dialogue/recordings/sc01-sh180-kathy-20261206T002347Z.m4a
     sha256: c046f214adb185389472624d56384b0d207453d6e8eff02bf3ff9ba9a97e69b0
-    start_s: 53.3542
+    start_s: 54.1875
     in_s: 1.3958
     duration_s: 1.3333
     gain_db: 0.5
@@ -264,9 +265,9 @@ audio:
     note: "SCRATCH. Owner's own recording. 'Come on, let's just ignore it.' 4 frames later than recorded, on the tug."
 subtitles: null
 notes: |-
-  Scene 1 ROUGH CUT v5, SCRATCH MIX, editor, 2026-12-06 (export main-DRAFT-v5c): 1482 frames =
-  61.750 s (script target 64 s). Superseded, do not use: main-DRAFT-v5 (its
-  sound stream starts late) and main-DRAFT-v5b (before the reviewers' trims).
+  Scene 1 ROUGH CUT v5, SCRATCH MIX, editor, 2026-12-06 (export main-DRAFT-v5d): 1502 frames =
+  62.583 s (script target 64 s). Superseded, do not use: main-DRAFT-v5 (its
+  sound stream starts late), v5b (before the reviewers' trims) and v5c (before the drawn leap).
   SOUND: scratch only. The owner's recorded lines, placed to judge rhythm: no effects, music, room
   tone, noise reduction or limiting. Seedance guide audio is never used. Lines are the owner's own
   recordings (no license needed), newest take of each, except 1.14 (the lip-sync input).
@@ -274,7 +275,7 @@ notes: |-
   clips that bypass the render's approval check (render.json lists them as approved; they are
   not). Not lockable until each is `shot: ... take: approved` or conformed from an approved take.
   1.6/1.7: one warning flicker in 1.6, then the failure in 1.7; 24 frames (1 s) shorter than v4.
-  OPEN: the 1.11b leap has no recoil in the take; the edit hides the float, it can't add fright.
+  1.11b: drawn poses replace the take's floating leap; only Greg alone at the end is from the take.
   Earlier conform files, placeholders and rough clips stay on disk, unused.
   For later (D-0026): a couch squeak under 1.4, covering Kathy sitting up off screen.
 
