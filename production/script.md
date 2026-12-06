@@ -67,7 +67,7 @@ She warns him, his fear feeds the demon, and she deals with Greg like a pest. Da
 | # | Frame | What we see | Sound / line | Sec |
 |---|---|---|---|---|
 | 1.1 | WS, locked off | Night. The studio apartment: front door, couch with a side lamp, dresser, closet, kitchenette table, bathroom door. The faucet drips. A sticky note on the wall reads "Please stop." The door bursts open and she and Date 1 stumble in, kissing, and topple toward the couch; cut mid-fall (D-0010). | Drip, keys, giggling | 5 |
-| 1.2 | MS, couch | Picks up the fall from 1.1, closer to the couch: they land on it, making out (D-0010). | Couch squeak | 4 |
+| 1.2 | MS, couch | Picks up the fall from 1.1, closer to the couch: they land on it, making out (D-0010). | Couch squeak | 2.5 |
 | 1.3 | CU, her | She pulls back mid-kiss. He moves back too, out of the corner of the frame, toward his end of the couch. Flat: "By the way, my apartment's haunted." | Line | 3 |
 | 1.4 | CU, Date 1 | Sitting up, arms down, he grins, sure it's a joke. "Ha. Sure it is." | Line | 2 |
 | 1.5a | MS, couch | She stands, a little flirty, and looks back at him. "Gonna slip into something. Don't get scared of anything." | Line | 3 |
@@ -79,7 +79,7 @@ She warns him, his fear feeds the demon, and she deals with Greg like a pest. Da
 | 1.11a | Medium close, couch, locked off | Phone in hand, he stares at the open drawer. Behind him, over his other shoulder, Greg rises: all black, two red eyes. It's her demon, and the first time we see him. A black clay hand comes down on his shoulder. | Hum rises, squelch | 2.5 |
 | 1.11b | Same shot, continuous | He leaps straight up out of the frame, dropping the phone. The camera stays on the couch, and on Greg, his hand still in the air. | Yelp, phone thud | 2 |
 | 1.13 | MS | She heard the commotion: the bathroom door flies open and she comes out fast in the red slip dress (kept PG), stops, and sees Greg. Her face doesn't move. | Door bang, quick steps, silence | 2 |
-| 1.14 | CU, her | She rolls her eyes. "Oh my god. Not *now*." | Line | 2 |
+| 1.14 | CU, her | Still dark, the open bathroom door behind her. She rolls her eyes. "Oh my god." The room lights come on, as if she hit the switch. "Not *now*." (D-0029) | Line, light switch click | 2.75 |
 | 1.15a | WS | She marches across the room and grabs Greg, now towering over the couch, by the ear (the demon puppet needs a pinchable ear). Date 1 stands frozen in front of the couch, hands empty. | Footsteps | 3 |
 | 1.15b | WS | She drags him toward the closet. Greg flails and shrinks. Date 1 hasn't moved. | Squeaky demon whine | 3 |
 | 1.15c | ECU, closet door | Her hand grabs the knob and yanks the closet open onto darkness. Greg's black wisps whip past, left to right, into the dark. | Door yank, whoosh | 1 |

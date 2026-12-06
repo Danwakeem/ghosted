@@ -18,15 +18,16 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
   pending; the review files are empty shells. The limit resets 2026-12-06 at 6:34 PM Central. Resume that
   session then, on the model in D-0005; another model needs the owner's OK. Don't file take requests for
   these three before that. `scripts/codex-still` stops at the same limit.
-- Nothing is running. `production/edits/main.yaml` is ahead of the owner's v5 copy: 1.14 has the swapped mouths,
-  1.5a's line starts later (shot 6 frames longer), 1.3's second phrase is 3 frames earlier (62.83 s). Not
-  rendered; batch it with the owner's notes. Charts and head tracking: `production/edits/conform/sc01/mouths-plan.md`.
+- The owner's notes on v5 are in D-0029. Cinematographer `ses_dbbb3dc4dffeiX84cbANDlW5TT`: dark and warm
+  background plates for 1.14 (`production/inbox/sc01-1-14-lights/`). Editor `ses_dbc190bd6ffeinvWDuflH8Kuy7`: shorter
+  1.2, a matte of Kathy for 1.14, and free timing tests for 1.16.
+- `production/edits/main.yaml` is ahead of the owner's v5 copy: 1.14 has the swapped mouths, 1.5a's line starts
+  later, 1.3's second phrase is 3 frames earlier. Charts: `production/edits/conform/sc01/mouths-plan.md`.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
-- Watch the v5 labeled copy and give notes (pacing of 1.2, 1.6 and 1.9; sound of the 1.16 recording).
 - Choose 1.17's wording (`production/decisions/OPEN.md`) and re-record it if it stays as scripted.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
