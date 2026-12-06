@@ -1,0 +1,100 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0104
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:01:50Z
+reason: "First lip-sync test: 1.14, 'Oh my god. Not now.' Approving sends this short clip and your recorded line to fal, which redraws Kathy's mouth to match your voice. About $0.39 a try, up to 2 tries. The $2 cap includes $1.22 already spent on this shot. It uses your second recording, because the newest has a siren-like tone under 'Not now'."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh140 \"Snap-back: 'Oh my god. Not now.'\" (spec v2): up to 2 take(s), at most $2.00"
+subject:
+  shot: sc01-sh140
+  spec_version: 2
+  spec_sha256: f67e092bcc276c714fec30f18867e2133806b6a9e0a9e0bd754ee77976609f96
+  max_attempts: 2
+  budget_usd: 2
+  capability: lip-sync
+  model: sync-lipsync
+  estimate_per_take_usd: 0.385
+  spec:
+    title: "Snap-back: 'Oh my god. Not now.'"
+    purpose: "The joke: she isn't scared, just annoyed. (script shot 1.14)"
+    duration_s: 2.75
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: She rolls her eyes up and back, already in the base picture.
+        start_s: 0.38
+        end_s: 1.88
+      - order: 2
+        who: kathy
+        action: "Over the roll she says \"Oh my god.\" (0.86-1.57 s), then \"Not now.\" (1.66-2.47 s), flat and annoyed, with \"now\" on the settled stare."
+        start_s: 0.86
+        end_s: 2.47
+      - order: 3
+        who: kathy
+        action: Her mouth rests closed and flat.
+        start_s: 2.5
+        end_s: 2.75
+    camera:
+      framing: CU, Kathy, centered
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "SNAP-BACK: hard cut (no fade) to DEADPAN warm, even light on Kathy; centered, locked-off close-up held a beat long."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh140/keyframes/first-frame-v1.png
+        sha256: 906debc27bd7ba4dd4d114ee616b83dd9f81f0ec185c2988d6d127987ab8e27e
+    references:
+      - role: source_video
+        path: scenes/sc01/shots/sh140/references/source-video-v2.mp4
+        sha256: 961d297f92b17dde6736bd111d87e3e690be50ef87c4226fa8231ce466f1ffcf
+        note: Take t004, frames 0-65 (0-2.75 s), 1280x720, 24 fps, silent, H.264 CRF 8
+      - role: audio
+        path: scenes/sc01/shots/sh140/references/audio-v2.wav
+        sha256: 6b9ebcce206f3b10f1ea8696a26565d6f628bba2fdcf49a0270d469d93e68135
+        note: "Owner's recording T002253Z, 0.70-2.40 s, placed 0.10 s later and padded with silence to 2.75 s; 48 kHz mono WAV, no speed or pitch change"
+    continuity:
+      - "Hard cut from SCARE to warm light: the snap back is part of the joke; never fade."
+      - "Anatomy of the source video (frames 0, 24, 41 and 65 at full resolution): 2 upper arms, both joined at the shoulder and cropped by the frame; hands, fingers and legs out of frame; 2 eyes, 1 pupil each; 2 ears, 1 hoop each; 1 mouth."
+    acceptance:
+      - id: AC1
+        criterion: Kathy's face is centered in a close-up in warm light.
+      - id: AC2
+        criterion: She rolls her eyes.
+      - id: AC3
+        criterion: "Her mouth forms \"Oh my god. Not now.\" in sync with the voice, and is closed and at rest from about 2.5 s to the end."
+      - id: AC4
+        criterion: "Everything but the mouth area is unchanged from t004 frames 0-65: eyes and eye roll, brows, hair, hoops, dress, set, light and framing."
+      - id: AC5
+        criterion: "No smile, no grimace, and no bared teeth beyond what speech needs; she stays deadpan."
+      - id: AC6
+        criterion: The clay texture around the mouth holds, with no smooth, blurred or photoreal patch.
+      - id: AC7
+        criterion: No seam, flicker or color shift at the edge of the edited area, checked frame by frame.
+      - id: AC8
+        criterion: "Anatomy count at full resolution matches the source: 2 upper arms joined at the shoulders, no hands in frame, 2 eyes with 1 pupil each, 2 ears, 1 mouth with one plausible set of teeth."
+    strategy:
+      capability: lip-sync
+      model: sync-lipsync
+      notes: "LIP-SYNC PASS (D-0017, D-0020), spec v2. sync-lipsync takes two inputs: source_video (take t004, frames 0-65, 2.75 s, silent) and audio (the owner's recording sc01-sh140-kathy-20261206T002253Z.m4a, 70 Hz high-pass, -0.3 dB, no noise reduction, padded with silence to exactly 2.75 s so sync_mode cut_off trims nothing). Recording choice: the newest one (T002304Z) has a siren-like tone at about 1.7 kHz, as loud as the voice, under all of 'Not now'; T002240Z clips on 'Oh'; T002253Z is clean. The voice in the final mix must be this recording at this timing. The v1 first_frame keyframe stays on record but must not be sent: run with --ignore-role first_frame. The model takes no text prompt; prompts/t005.md exists because the tooling requires one. Known risk: t004 opens its mouth and shows teeth on frames 33-48 (review t004-r1, blocking); this pass should replace that mouth, so check those frames first. Cost: 2.75 s x $0.14 = $0.385 per attempt; cap $2.00 = $1.22 already spent + 2 x $0.385 (D-0022)."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (annoyed): "Oh my god. Not *now*."
+      COVERAGE (spec v2): the lip-synced clip is the 2.75 s cut length (66 frames); no extra coverage. v1 generated 4 s on Seedance.
+      STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh140-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    limits:
+      max_attempts: 2
+      budget_usd: 2
