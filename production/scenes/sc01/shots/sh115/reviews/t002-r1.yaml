@@ -12,61 +12,80 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-06T21:27:53Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review: studio 4 fps full-field sweep, native 24 fps Greg crops for f34–96, source endpoints and discarded leap samples, FFprobe and take record."
+  - "Viewed the four 1280×720 pose PNGs individually; SHA-256 matches the conform copies. Compared pinned keys, canonical Greg/Date 1 v001 and decoded actual cuts. Source frame indices are zero-based."
+evidence:
+  - path: scenes/sc01/shots/sh115/reviews/evidence/t002/contact-sheet.png
+  - path: scenes/sc01/shots/sh115/reviews/evidence/t002/original-to-34.png
+    note: "Original f0, 6, 12, 18, 24, 33, 34; not the posed replacement."
+  - path: scenes/sc01/shots/sh115/reviews/evidence/t002/source34.png
+  - path: scenes/sc01/shots/sh115/reviews/evidence/t002/native-34.png
+    note: "f34–45, 1:1 crop in reading order; subsequent sheets continue through f96."
+  - path: scenes/sc01/shots/sh115/reviews/evidence/t002/source96.png
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-b.png
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-c.png
+    note: "Conform f0, 5, 7, 9, 10, 11, 34; f10→11 is pose 4→t002 f34."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-d.png
 criteria:
   - id: AC1
     criterion: "The first frame matches the touch frame: Greg's hand on Date 1's left shoulder, Date 1 seated and looking screen left with the phone in his hands."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Raw f0 matches the visual touch pose: fingers on his left shoulder, Date 1 seated with phone and eyes left. In the conform the touch is supplied by the last two 1.11a frames, not by this take's f0."
   - id: AC2
     criterion: "Date 1 jolts and leaps straight up, and his whole body leaves through the top of the frame; he does not fade, dissolve or leave by a side."
-    result: uncertain
-    evidence: ""
+    result: fail
+    evidence: "Raw f6–24 shows mostly upright translation with arms hanging and legs extended; top exit occurs, but the initiating fright jolt does not read. This is the discarded motion, not a verdict on the owner-kept poses."
   - id: AC3
     criterion: "The phone leaves his hands and falls out of the bottom of the frame; it never lies on the couch."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Raw f12, 18 and 24 show one falling phone below the hands, descending to the lower edge; f33 onward shows neither phone nor Date 1. There is no settled phone on the seat in the inspected samples. In poses 1–4 the single phone descends into the bottom crop and is absent by the f34 handoff."
   - id: AC4
     criterion: In the last frame the couch seat is empty and Greg is still behind the couch, his hand hovering where the shoulder was.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f34: Greg alone, hand still upright; f46–57: the connected arm lowers toward shoulder height on the empty side. Actual conform out and raw f96 both leave the hand hanging over the vacant seat."
   - id: AC5
     criterion: "The camera does not follow him; the camera, couch, pillow, throw, window and lamp do not move, and the light does not change."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Full-field sweep, poses and conform boundary retain the window specks, sill and folds, blue wall shadow, dead lamp shade/stem, couch seams/buttons, left throw and right pillow. No perceptible follow or plate jump at pose 4→f34; small local changes belong to the hand silhouette."
   - id: AC6
     criterion: "Cold blue light; no warm lamp light."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Stable blue room and rim under the red eyes; no warm lamp spill."
   - id: AC7
     criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs with 2 shoes, including during the leap. Greg has 1 head, 2 red eyes, 1 pointed ear and at most 2 arms; his hand has 4 or 5 fingers (the thumb may be hidden while it is on the shoulder) and joins his own arm. There is exactly 1 phone."
     result: uncertain
-    evidence: ""
+    evidence: "Raw tail f34–96: 1 head, 2 red eyes, 1 pointed ear, 1 connected visible arm and hand, 4–5 visible digit tips as the wrist turns (five clear in f34 and at the endpoint); no spare limbs. Raw f0 has 2 eyes/one pupil each, 2 connected arms/hands and 2 thighs on Date 1; discarded original f1–33 did not receive a native-rate digit audit. Poses 1 and 2: Date 1 has 1 head, 2 eyes/one pupil each, 2 joined arms, 2 hands with 5 digits each, 2 legs and 2 shoes (pose 1 soles cropped). Pose 3 shows 2 legs joined at the hips and 2 shoes; pose 4 shows 2 shoes trailing out the top, one visible cuff, other attachments beyond the frame. All poses: 1 phone, 1 Greg head/2 red eyes/1 pointed ear and one arm/hand with 4–5 readable tips depending on overlap. No visible anatomy fault in the replacement or retained tail."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Greg's ink-black clay, bun wisps, pointed ear and paired red eyes match canonical rest v001; no tail drift. Date 1's swept hair (splayed in pose 2), nose, brows, green shirt, tan trousers and brown shoes retain his v001 likeness across all visible pose parts."
   action:
-    result: uncertain
-    note: ""
+    result: fail
+    note: "Raw upward travel lacks the recoil. Retained tail alone does its job; f34 starts with the same upright hand as pose 4 and progresses to an empty reach."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Cold clay set and Greg rim are consistent across both conform joins."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Same locked camera as 1.11a; no tracking up with Date 1."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Pillow/throw and set hold across four poses into the empty-seat tail. No phone reappears in the tail; its landing is off-frame."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "1280×720, 97 frames at 24 fps, 4.042 s, silent. For the edit, 11 pose frames plus 24 source frames = 35 frames (1.458 s)."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: pass
+    note: "Actual 1.11a touch cuts straight to the first reaction with the same set; pose 4's hand registers closely to f34 while the shoes and phone clear opposite borders. Actual f57→sh130 f2 is a motivated hard cut from the empty couch to the still-closed bathroom across the same cold apartment."
+findings:
+  - severity: blocking
+    at_s: 0.25
+    description: "Raw AC2 fails: accelerating the near-upright translation would not supply a recoil. The defect is entirely outside the retained source window."
+  - severity: note
+    description: "In poses 1–2 his eyes swing screen right toward the hand/Greg side, rather than maintaining the original continuity note's leftward attention through the leap. D-0029 keeps the posed leap; no change to its staging recommended."
+limitations:
+  - "Still-based; no video-capable review model or evaluation of sound/real-time cadence. Cropped or overlapping fingers and offscreen limb attachments cannot be counted independently; discarded leap was sampled, not audited at native rate."
+confidence: high
+recommendation: revise
+summary: "Approve with edit fix for the conformed use only: omit raw f0–33; retain the 1.11a touch once as a beat, then pose 1 for 5 frames and poses 2, 3 and 4 for 2 each, then t002 f34–57 inclusive at 1x. No retake for this use. The schema verdict is revise for the raw take because AC2 fails, not a request to change the D-0029 edit."

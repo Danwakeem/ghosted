@@ -12,61 +12,85 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-06T21:27:53Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review: studio overview and late-hold full-field sweep; FFmpeg consecutive native 24 fps door/actor crops through the entry, landing and settling; enlarged f21–26 feet cross-check. Zero-based source indices."
+  - "Read take metadata and FFprobe; compared current keys, canonical Kathy red look v001/apartment scare v002, actual conform cuts and D-0029 lights preview."
+evidence:
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/contact-sheet.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/door-swing.png
+    note: "Consecutive f2–12, row-major."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/actor-16.png
+    note: "Native crops, f16–23."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/actor-24.png
+    note: "Native crops, f24–31."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/feet-21-26.png
+    note: "f21–26, reading order, nearest-neighbor enlargement of native crops."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/hold-sweep.png
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/source49.png
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-c.png
+    note: "Final nonblank image is outgoing sh115 f57."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-d.png
+    note: "Actual sh130 conform boundaries, f2 and f49."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/sh140-conform-start.png
+    note: "Current sh140 conform f0, f37, f38."
+  - path: scenes/sc01/shots/sh130/reviews/evidence/t012/sh140-preview-sequence.png
 criteria:
   - id: AC1
     criterion: The bathroom door is closed in the first frame and is flung open within about the first half second.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f0–2 is closed except a hairline of light; opening starts at f3 (0.125 s), substantially open by f8 and wide by f11–12 (~0.5 s). The brass knob travels with the leaf; both sides are briefly visible near profile."
   - id: AC2
     criterion: Kathy comes out fast, is clear of the doorway by about 1 s, and stops.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "She crosses on the run from roughly f14; chest/lead foot are outside by f20–24, rear foot follows and both shoes are planted by f27 (~1.13 s). Hair and hem settle after the plant."
   - id: AC3
     criterion: She wears the red slip dress with thin straps and small gold hoops, hair down.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f16–49 shows a thin-strapped red slip, small gold hoops, loose sculpted waves and dark pumps. Matches the canonical date-1 red sheet."
   - id: AC4
     criterion: Her face stays deadpan, eyelids half-lowered, with no fear or surprise.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Flat closed mouth and heavy lids through the dash and hold; single blink in f25–28 is allowed (D-0022), not a fear or surprise beat."
   - id: AC5
     criterion: She ends looking screen left, not at the camera.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "At actual out f49 and raw f96, both pupils and head angle favor screen left, not the lens."
   - id: AC6
     criterion: "The door stays open once it is open; the door frame and kitchenette do not move."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Minor contour softness during the fastest sweep around f5–7, but the leaf reads as one rotating panel and holds wide; no sustained bow, lower-edge collapse or reopening after the stop. Jamb and kitchen anchors are fixed; floor spill extends with the door."
   - id: AC7
     criterion: "Anatomy: Kathy has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs with 2 shoes, all joined to her body, including while she moves."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Counted 1 head, 2 eyes with 1 pupil each when open, 2 shoulder-connected arms and 2 hands (4 distinguishable digits each in the open hold, with overlap), 2 leg and shoe tracks. Native f21–22 smear the moving lead shin/shoe while the other shoe remains distinct; f23 has two intact shoes, with the downward dark spur on the front pump connected to its heel. f25–26 smear the trailing shoe along its swing path; f27 onward has two planted legs/shoes. No third foot or isolated limb track. Fingers in fists and limbs behind the jamb/under the dress are not individually resolved."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Kathy's rose cheeks, small nose, heavy lids and waves agree with her design and red wardrobe."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Fast door and feet against a notably unmoved expression. Clean stop and leftward target."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Cool kitchenette and controlled warm bathroom spill/rim; consistent clay finish."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Locked setup. Full sweep: left louvers, fridge magnets/cards and plant, cabinets, sink/faucet and towel, table, chairs, cup, flowers, floor seams, right jamb, bathroom towel and fixture stay put."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "One panel; knob persists, back knob only briefly visible as the leaf swings past profile. Door holds open and no unrelated set piece pops or changes shape."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "1280×720, 97 frames, 24 fps, 4.042 s, silent; current f2–49 is a 48-frame trim with a readable hold after f27. The suggested two-frame picture splice preserves 48 frames."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: pass
+    note: "sh115 actual out f57 (Greg/empty couch) to sh130 f2 (closed bathroom, nobody exposed) reads as a cut across the same cold apartment. Actual sh130 f49→revised sh140 f0 retains the dark room, open pink-purple door with brass knob to her left in frame, warm opening/towel at right, red straps, hoops and deadpan expression. Eyes are less lateral in the frontal close-up, a small eyeline relaxation across the angle change. Light switches at sh140 f38, not at the cut, as in D-0029."
+findings:
+  - severity: minor
+    at_s: 0.875
+    description: "f21–22 briefly soften the lead leg enough that the shoe is hard to read. f25–26 have milder trailing-foot smear; neither shows a sustained extra leg. If cleaning the conspicuous lead-foot smear, omit f21–22 rather than retake."
+limitations:
+  - "Frame-based only; no video-capable playback to judge cadence or sound. Proposed splice has not been rendered; check f20→23 at speed. Fine fingers in blur/fists, hips under the dress, small set text and the offscreen target cannot be independently verified."
+confidence: medium
+recommendation: approve
+summary: "Approve with edit fix: use source f2–20 then f23–51 inclusive at 1x (48 frames, 2.000 s), replacing the two smeary lead-foot frames with two more frames of the settled hold. Keep the blink. No door patch or retake indicated. The decoded active f2–49 cut to the revised dark 1.14 matches the door and light state."

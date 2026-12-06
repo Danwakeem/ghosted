@@ -12,65 +12,82 @@ reviewer:
   agent: agent
   model: openai/gpt-6.2-sol
 created_at: 2026-12-06T21:27:53Z
-methods: [pending]
-evidence: []
+methods:
+  - "GPT-6.2 Sol visual review: studio 4 fps full-frame sweep, FFmpeg native 24 fps crops of f56–95 reach/contact and f0–96 phone grip, full-size endpoints; zero-based source frames."
+  - "FFprobe and take metadata; compared pinned touch key, canonical Greg rest and Date 1 hero v001 and apartment scare v002; decoded active conform boundaries and approved sh090 t004 f86."
+evidence:
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/contact-sheet.png
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/source0.png
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/source96.png
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/native-80.png
+    note: "f80–87 in reading order, 1:1 crops."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-a.png
+    note: "sh090 t004 f86, actual outgoing frame."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-b.png
+    note: "Actual first and last frames of 1.11a conform."
+  - path: scenes/sc01/shots/sh110/reviews/evidence/t004/cut-c.png
+    note: "Actual 1.11b conform: poses, Greg handoff, outgoing frame."
 criteria:
   - id: AC1
     criterion: "The first frame has no Greg; Greg then rises behind Date 1's left shoulder (screen right), matte black with two red eyes, the bun lump and one pointed ear."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f0 is clear behind him; silhouette rises on screen right, bun first (visible by roughly f6), then by f48 the red pair is plainly visible. One right-pointing ear, bun wisps and ink-black clay with blue rim agree with Greg v001 rest."
   - id: AC2
     criterion: Date 1 looks screen left for the whole shot and never turns toward Greg.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "f0, rise samples and native f56–95 retain both pupils/frame-left head orientation; f96 still looks left."
   - id: AC3
     criterion: He holds a phone and no pillow from first frame to last.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "One dark phone remains low between the two hands throughout the native grip sequence. The cream pillow stays on screen right, with a gap from his elbow."
   - id: AC4
     criterion: Greg's black hand comes down on Date 1's left shoulder and is resting on it in the last frame, which matches the touch frame.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "One connected arm clears the back around f61–64; fingers reach then lower onto screen-right shoulder by f84–87. f96 matches the touch key in pose and registration (not a pixel-identical export)."
   - id: AC5
     criterion: "Date 1 stays in his seat: no jolt, jump or dropped phone in this half."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Seat, thigh and phone positions hold from f0 to f96; no anticipation jolt or turn at contact."
   - id: AC6
     criterion: The camera, couch, pillow, throw, window and lamp do not move, and the light does not change.
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Full-field sheet and endpoints: curtains, window/sill, lamp shade and post, angled wall shadow, couch button grid and seams, pillow outline and left throw all hold. Greg occludes the wall locally; no global push, pan or lighting step."
   - id: AC7
     criterion: "Cold blue light; no warm lamp light."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Cold raking blue holds from f0 to f96; right practical is dark. Warm distant window specks do not light the room."
   - id: AC8
     criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs. Greg has 1 head, 2 red eyes, 1 pointed ear and at most 2 arms; the hand on the shoulder has 4 or 5 fingers (the thumb may be hidden) and joins Greg's arm, not Date 1's body. There is exactly 1 phone."
-    result: uncertain
-    evidence: ""
+    result: pass
+    evidence: "Visible count: Date 1 has 1 head, 2 eyes/1 pupil each, 2 connected arms/hands, 4 readable digits per gripping hand at full-size endpoints, 2 thighs, 1 phone. Greg has 1 head, 2 luminous eyes, 1 pointed ear and 1 connected visible arm/hand, with 4 fingers resting on the shoulder in f86–96 (thumb hidden). No extra limb in the 24 fps reach."
 checks:
   identity:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Swept hair, brows, nose and green shirt match Date 1 v001; Greg's head silhouette and red eyes are recognizably canonical for his first appearance."
   action:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Leftward stare, silent rise, then shoulder contact; no visible reaction before the join."
   visual_consistency:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Matte clay and cold scare palette hold; the eyes supply the local red accent."
   camera:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "Fixed low couch view leaves negative space for Greg, with clear lap/phone coverage."
   object_permanence:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "One phone stays in hand; pillow, throw, couch, curtains and lamp remain intact."
   timing:
-    result: uncertain
-    note: ""
+    result: pass
+    note: "1280×720, 97 frames at 24 fps, 4.042 s, silent. Active edit: f1/f2 repeated as 1x4, 2x4, 1x4, 2x4; f3–47 at 1.5x; f48–83 and f86–87 at 1x (84 output frames). Preserves a clear hold, red eyes and two contact frames."
   continuity:
-    result: uncertain
-    note: ""
-findings: []
-limitations: [review not started]
-confidence: low
-recommendation: pending
-summary: ""
+    result: pass
+    note: "Approved sh090 f86 open top drawer cuts to Date 1 looking toward it under the same blue; dresser is offscreen in this reverse. Actual 1.11a last frame to 1.11b pose 1 retains the set; the first pose is already the reaction, not another touch frame."
+findings:
+  - severity: note
+    at_s: 3.625
+    description: "Current two-part conform is 119 frames (4.958 s). If 4.5 s is the target, keep only five opening frames of the 16-frame clear hold (source f1 held 4 and f2 once); retain the other ranges and 1.11b intact for 108 output frames."
+limitations:
+  - "Still-based review, no video-capable inspection or real-time audio/motion evaluation. Below-knee anatomy is outside frame; digits behind the phone, Greg's thumb/hidden side and fine dark texture cannot be independently counted."
+confidence: high
+recommendation: approve
+summary: "Approve with edit fix: keep the conformed empty-space hold, 1.5x rise and normal-speed reach, ending on source f86–87 before the posed reaction. No picture retake indicated."
