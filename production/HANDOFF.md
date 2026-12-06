@@ -18,24 +18,25 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
   pending; the review files are empty shells. The limit resets 2026-12-06 at 6:34 PM Central. Resume that
   session then, on the model in D-0005; another model needs the owner's OK. Don't file take requests for
   these three before that. `scripts/codex-still` stops at the same limit.
-- Replacement mouths for 1.14: six shapes are drawn (`production/inbox/kathy-mouths-cu/`, offsets in
-  `drift.txt`). The editor (`ses_dbc190bd6ffeinvWDuflH8Kuy7`) is timing them to the voice; results go to
-  `production/edits/conform/sc01/preview/sc01-1.14-*`. AH and OO may need a better sculpt after the reset.
+- Replacement mouths for 1.14: built over sh140 t004 (`production/edits/conform/sc01/mouths-sh140.sh`, frame
+  by frame chart inside). Not in the cut yet. Comparison with fal's t008:
+  `production/edits/conform/sc01/preview/sc01-1.14-compare.mp4`. The director and the editor prefer the mouths.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
 - Watch the v5 labeled copy and give notes (pacing of 1.2, 1.6 and 1.9; sound of the 1.16 recording).
-- Judge the fal lip-sync of 1.14 (sh140 t008, `production/inbox/sh140-lipsync-preview.mp4`).
+- Choose 1.14: A (fal, t008) or B (swapped mouths), from the comparison clip. Record it as a decision.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
 
 ## Next actions, in order
 
-1. When the editor's test is ready, send the owner the fal and swapped-mouth versions side by side.
-   Both lip-sync attempts on R-0104 are used. Hold lip-sync on the
-   other lines until the owner chooses; t008 still needs a formal review if it is chosen.
+1. If the owner picks the mouths: put them in the next cut, have the 1.14 result reviewed, then file sh140
+   t004 for approval (the mouths are an edit on top of it). Next by the same method: 1.5a, 1.3, 1.17; each
+   needs its own mouths. 1.4 may be fine as it is. 1.16 and 1.18 move too much: looser sync, fal or a calmer
+   take. Both lip-sync attempts on R-0104 are used, so more fal work on 1.14 needs a new approval.
 2. After the owner's notes on v5, file take requests in plain words for the takes they accept. 1.11b uses
    sh115 t002 only from frame 34; the leap before it is four stills in `production/edits/conform/sc01/leap/`.
 3. The blind cut review (`sc01/shots/sh010/reviews/sequence-review-v5.md`) was of v5c, before the leap
