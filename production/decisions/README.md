@@ -31,3 +31,4 @@ and cuts are not decisions files: they are approval requests in production/appro
 | [D-0023](D-0023-accept-with-edit-fixes.md) | Accept 1.5a, 1.13, 1.15b with edit fixes (splice, door patch); edit fixes before retakes | 2026-12-05 |
 | [D-0024](D-0024-anatomy-audit-calls.md) | Anatomy audit calls: hide 1.17b face double; keep the three-finger hand and Greg's legs | 2026-12-05 |
 | [D-0025](D-0025-scene1-continuity-restage.md) | Scene 1 continuity pass: he jumps up in 1.11; 1.10, 1.12, 1.17b cut; nine shots redone | 2026-12-06 |
+| [D-0026](D-0026-closet-insert.md) | New insert 1.15c (closet yanked open) bridges 1.15b and 1.16; cut-by-cut reviews before spending | 2026-12-06 |
