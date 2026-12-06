@@ -11,7 +11,7 @@ output:
   pix_fmt: yuv420p
   audio_codec: aac
   audio_rate: 48000
-# SCENE 1 ROUGH CUT v5 with a SCRATCH MIX (dialogue only), editor, 2026-12-06. Order from D-0025 and
+# SCENE 1 ROUGH CUT v6 with a SCRATCH MIX (dialogue, three effects), editor, 2026-12-06. Order from D-0025 and
 # D-0026 (1.10, 1.12 and 1.17b cut; 1.11 is 1.11a + 1.11b; 1.15c new); all hard cuts. DRAFT only:
 # most new takes are unapproved, as file clips (see notes).
 # Frame-exact trims: 24 fps, source frames from 0. in_s sits just under the frame time so the
@@ -19,7 +19,7 @@ output:
 # renderer rounds clip lengths to ms.
 # Shots with an approved take use it via `shot:` (approval-checked at render), except 1.6, a splice
 # built by edits/conform/sc01/conform.sh. Unapproved clips are built by edits/conform/sc01/v5.sh,
-# and 1.11a/b by edits/conform/sc01/v5d.sh.
+# 1.11a/b by v5d.sh, 1.14 by sh140-lights/composite.sh, and 1.5a and 1.16 by sh050-fix.sh and sh160-fix.sh.
 # All file clips are pinned here by sha256.
 video:
   # 1.1 sc01-sh010
@@ -47,11 +47,11 @@ video:
     out_s: 2
     note: "NEW, under review: unapproved take t004, frames 5-52 (reviewer's trim): ends on the closed grin. Guide audio stripped."
   # 1.5a sc01-sh050
-  - shot: sc01-sh050
-    take: approved   # t010
+  - path: edits/conform/sc01/sh050-t010-fix.mp4
+    sha256: 15c39bfd6c8ddf13e76899b329c0cbcea8301d5d0bb11f86206cb187037e506e
     in_s: 0
     out_s: 3.25
-    note: "Approved t010, frames 0-77: 6 more than review t010-r1's 0-71, so the line can start once she is nearly up. 72-77 checked clean, same poses as 1.5b's first frame; the second blink starts at 79."
+    note: "NEW, under review: an edit over the APPROVED take t010, frames 0-77 at normal speed. Swapped mouths for the line, the marks on her trousers painted out, the smudge on the wall removed (conform/sc01/sh050-fix.sh). Outside those patches it is the take."
   # 1.5b sc01-sh055
   - path: edits/conform/sc01/sh055-t006-v5c.mp4
     sha256: 62985172278d7281cbe80635a458b090d16478259441f306ecdc3e13cf0b758d
@@ -117,7 +117,7 @@ video:
     sha256: 6ca8e983b5aa4ec44e1b775f9d0ef7a52954cf88a4935ea43558798c896d02ca
     in_s: 0
     out_s: 2
-    note: "NEW, under review: unapproved take t012, frames 2-49."
+    note: "NEW, under review: unapproved take t012, frames 2-49. Review t012-r1 suggests dropping 21-22 (smeared leg): tested, not used, because 20 to 23 is one 54 px step among steps of 14-22 px and hitches."
   # 1.14 sc01-sh140
   - path: edits/conform/sc01/sh140-t004-lights.mp4
     sha256: 268f5c3ea4eb37b1fcbcce678759814b29d1a6a968913d8ca0b27c0dd5e7f0db
@@ -143,11 +143,11 @@ video:
     out_s: 1
     note: "NEW, under review: unapproved take t002 (reviewer's trim): every 2nd frame of 6-30, every 3rd of 33-63 (1 s, D-0026)."
   # 1.16 sc01-sh160
-  - path: edits/conform/sc01/sh160-t004-v5.mp4
-    sha256: e1121c02eac06ecb7655404b456d3556afe19d0a6448541ed7721eaedbbfe630
+  - path: edits/conform/sc01/sh160-t004-fix.mp4
+    sha256: c263794bf510c6bf41fb288802b69b8dfa9b8030a0d4b041623f1cc0b23f13b9
     in_s: 0
     out_s: 4
-    note: "NEW, under review: unapproved take t004, lip-sync base, frames 0-95 as in v4."
+    note: "NEW, under review: an edit over the unapproved take t004, frames 0-95, timing A (D-0030). Replacement mouths for the whole line, and the screen-right closet door shakes under the rattle, 74-83 (conform/sc01/sh160-fix.sh)."
   # 1.17 sc01-sh170
   - path: edits/conform/sc01/sh170-t004-v5c.mp4
     sha256: e1d1f65acfa55af078bdf3d34605225622c49af69d252dc955bb84557cdeba25
@@ -259,7 +259,21 @@ audio:
     gain_db: -5
     fade_in_s: 0.01
     fade_out_s: 0.02
-    note: "SCRATCH. Owner's own recording. Just stay in this closet for one evening, Greg! Starts 5 frames before her mouth so that 'Greg!' is done as the door shuts. Recording touches full scale in places."
+    note: "SCRATCH. Owner's own recording (stays, D-0029). Sounds like 'Just stay in the closet for one evening, Greg!'. Voice on shot frames 3-61; the mouths are timed to exactly this placement, so move them together. Recording touches full scale in places."
+  # 1.16
+  - path: audio/effects/scratch-door-slam.wav
+    sha256: a6ede67927d1b504c562bc5f1cedb70b85653456035f24ee12378a6f8d9dcd02
+    start_s: 46.7917
+    duration_s: 0.5000
+    gain_db: -4
+    note: "SCRATCH EFFECT. Closet doors slam, on the frame they shut (shot frame 59). Noise and tones made with ffmpeg (conform/sc01/scratch-effects.sh); no license needed."
+  # 1.16
+  - path: audio/effects/scratch-door-rattle.wav
+    sha256: 8c53491fe666b22ba44d6cba727fe460e338eb9dab156eec6a0c3ff74f6179e0
+    start_s: 47.4167
+    duration_s: 0.5000
+    gain_db: -3
+    note: "SCRATCH EFFECT. Closet door rattles, under the picture shake (shot frames 74-83). Noise and tones made with ffmpeg (conform/sc01/scratch-effects.sh); no license needed."
   # 1.17
   - path: audio/dialogue/recordings/sc01-sh170-date1-20261206T002404Z.m4a
     sha256: c1ef9bf6fc2b906b5a1f8c439cf69373174955855d14cd1369fd8efb9d933524
@@ -269,7 +283,7 @@ audio:
     gain_db: -4.5
     fade_in_s: 0.01
     fade_out_s: 0.02
-    note: "SCRATCH. Owner's own recording. WORDING WITH THE OWNER: this recording says 'I didn't know you were actually serious.'; the script and the take's mouth say 'I had no idea you were serious.' Placed by loudness against the guide; runs about 5 frames past the mouth. One peak touches full scale."
+    note: "SCRATCH. Owner's own recording: 'I didn't know you were actually serious.' The owner keeps this wording and the take's own mouth for now (D-0030). Placed by loudness against the guide; runs about 5 frames past the mouth. One peak touches full scale."
   # 1.18
   - path: audio/dialogue/recordings/sc01-sh180-kathy-20261206T002347Z.m4a
     sha256: c046f214adb185389472624d56384b0d207453d6e8eff02bf3ff9ba9a97e69b0
@@ -292,16 +306,17 @@ audio:
     note: "SCRATCH. Owner's own recording. 'Come on, let's just ignore it.' 4 frames later than recorded, on the tug."
 subtitles: null
 notes: |-
-  Scene 1 ROUGH CUT v5, SCRATCH MIX, editor, 2026-12-06, after the export main-DRAFT-v5d: 1484 frames
-  = 61.833 s (script target 64 s). Changes not in any export yet: 1.2 is 24 frames shorter (D-0029); 1.14 has
-  swapped mouths (D-0028), the bathroom door behind her and the lights coming on, with a scratch click (D-0029);
-  the line in 1.5a starts 11 frames later with a shorter pause and the shot is 6 frames longer; 'my apartment's
-  haunted' in 1.3 is 3 frames earlier. Superseded, do not use: main-DRAFT-v5 (its
-  sound stream starts late), v5b (before the reviewers' trims) and v5c (before the drawn leap).
-  SOUND: scratch only. The owner's recorded lines, placed to judge rhythm: one effect (1.14), no music, room
+  Scene 1 ROUGH CUT v6, SCRATCH MIX, editor, 2026-12-06 (export main-DRAFT-v6b): 1484 frames = 61.833 s
+  (script target 64 s). New since v5d: 1.2 is 24 frames shorter (D-0029); 'my apartment's haunted' in 1.3 is
+  3 frames earlier; 1.5a is 6 frames longer, its line starts later, and it has swapped mouths and repaired
+  trousers; 1.14 has swapped mouths (D-0028) and the lights coming on (D-0029); 1.16 has replacement mouths, a
+  slam and a door rattle (timing A, D-0030). Superseded: every older
+  export, and main-DRAFT-v6 (the repaired trousers in 1.5a shimmer there).
+  SOUND: scratch only. The owner's recorded lines, placed to judge rhythm: three scratch effects (1.14, 1.16), no music, room
   tone, noise reduction or limiting. Seedance guide audio is never used. Lines are the owner's own
   recordings (no license needed), newest take of each, except 1.14 (the lip-sync input).
-  APPROVED: 1.1, 1.2, 1.5a, 1.6, 1.7, 1.9, 1.18, 1.19. UNDER REVIEW: every other shot, as file
+  APPROVED: 1.1, 1.2, 1.6, 1.7, 1.9, 1.18, 1.19. UNDER REVIEW: 1.5a (new edits over its approved
+  take) and every other shot, as file
   clips that bypass the render's approval check (render.json lists them as approved; they are
   not). Not lockable until each is `shot: ... take: approved` or conformed from an approved take.
   1.6/1.7: one warning flicker in 1.6, then the failure in 1.7; 24 frames (1 s) shorter than v4.

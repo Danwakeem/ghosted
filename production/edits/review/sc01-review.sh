@@ -4,19 +4,20 @@
 #   production/exports/main/<render>/<render>.mp4 and its render.json (the clean render), and
 #   production/edits/main.yaml (the clip list: the "# <row> <shot>" comment above each clip, its
 #   in_s/out_s; "FINAL" if the clip is the shot's approved take, as `shot:` or as a conform file
-#   named shNNN-tNNN-... of the take in shot.yaml's approved_take; otherwise "NEW (under review)"),
+#   named shNNN-tNNN-... of the take in shot.yaml's approved_take, unless its note starts with NEW (new
+#   edits over an approved take, not seen by the owner yet); otherwise "NEW (under review)"),
 # and refuses to build if main.yaml has changed since that render (timeline sha256 in render.json)
 # or if the clip frames do not add up to the render's frame count.
 # Label: "<row>  <shot>  FINAL|NEW (under review)" plus running scene timecode mm:ss:ff, white / amber, on
 # a semi-transparent dark box (label-track.swift). The picture is otherwise untouched; frames map
 # 1:1 to the render. The render's sound, if any, is copied unchanged and the label says SCRATCH MIX.
-# Usage: sc01-review.sh [render name, default main-DRAFT-v5d] [version in the output name, default v5]
+# Usage: sc01-review.sh [render name, default main-DRAFT-v6b] [version in the output name, default v6]
 # Output (git-ignored): production/edits/review/sc01-review-<version>.mp4; an existing file is kept.
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 P=production
-NAME=${1:-main-DRAFT-v5d}
-VER=${2:-v5}
+NAME=${1:-main-DRAFT-v6b}
+VER=${2:-v6}
 SRC=$P/exports/main/$NAME/$NAME.mp4
 JSON=$P/exports/main/$NAME/render.json
 OUTDIR=$P/edits/review
@@ -42,7 +43,7 @@ for m in re.finditer(r'  # (\S+) (\S+)\n  - (shot|path): (\S+)\n(.*?)(?=\n  # |\
         m2 = re.search(r'/(sh\d+[a-z]?)-(t\d{3})-', ref)
         doc = open(f'production/scenes/{shot[:4]}/shots/{shot[5:]}/shot.yaml').read()
         final = bool(m2) and m2.group(1) == shot[5:] and \
-            re.search(r'^  approved_take: (\S+)', doc, re.M).group(1) == m2.group(2)
+            re.search(r'^  approved_take: (\S+)', doc, re.M).group(1) == m2.group(2) and 'note: "NEW' not in body
     clips.append((row, shot, final, round((o - i) * 24)))
 if sum(c[3] for c in clips) != frames:
     sys.exit(f'clip frames {sum(c[3] for c in clips)} != render frames {frames}')
@@ -51,7 +52,7 @@ for row, shot, final, n in clips:
 EOF
 
 FOOTER=()
-[ -n "$(ffprobe -v error -select_streams a -show_entries stream=codec_name -of csv=p=0 "$SRC")" ] && FOOTER=("$VER: SCRATCH MIX, dialogue only")
+[ -n "$(ffprobe -v error -select_streams a -show_entries stream=codec_name -of csv=p=0 "$SRC")" ] && FOOTER=("$VER: SCRATCH MIX, 3 effects, no music")
 SIZE=$(swift "$OUTDIR/label-track.swift" "$TMP/labels.raw" 24 ${FOOTER[@]+"${FOOTER[@]}"} < "$TMP/clips.txt")
 ffmpeg -nostdin -y -v error -i "$SRC" -f rawvideo -pix_fmt rgba -s "$SIZE" -r 24 -i "$TMP/labels.raw" \
   -filter_complex "[0:v]setpts=N/(24*TB)[b];[1:v]setpts=N/(24*TB)[l];[b][l]overlay=x=W-w-18:y=H-h-18:alpha=premultiplied:eof_action=pass,format=yuv420p[v]" \

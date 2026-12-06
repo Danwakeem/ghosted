@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# NOT CHOSEN: the owner picked timing A (D-0030; sh160-fix.sh). Kept for reference.
 # TEST for 1.16 (sc01-sh160 t004, unapproved), D-0029: the line split round the slam. Editor, 2026-12-06.
 # Not in main.yaml: the owner chooses. No new mouths yet (mouths-plan.md has the chart).
 #   preview/sc01-1.16-A-current.mp4  1.15c, 1.16 as in main.yaml, start of 1.17

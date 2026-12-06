@@ -1,17 +1,17 @@
 # Replacement mouths: plan for 1.5a, 1.3, 1.17 and 1.16
 
-Editor, 2026-12-06. Same method as 1.14 (D-0028, `mouths-sh140.sh`). No mouths are drawn yet.
+Editor, 2026-12-06. Same method as 1.14 (D-0028, `mouths-sh140.sh`).
 
-**Agreed by the director and in `main.yaml` since (not in any export yet):** the 1.5a retiming and the 1.3 sound slip. Previews with sound: `preview/sc01-1.5-retimed.mp4`, `preview/sc01-1.3-slip.mp4`. The 1.17 wording is with the owner.
+**Status, 2026-12-06 (export `main-DRAFT-v6b`):** 1.5a and 1.16 (timing A, D-0030) are built and in `main.yaml`. 1.3 has only the sound slip. 1.17 keeps its recording and the take's own mouth (D-0030).
 
 | Shot | Verdict | Drawings | Do first |
 |---|---|---|---|
-| 1.5a sh050 t010 | **Worth doing.** Her mouth is shut for the whole line. | **2** (AH, N) | Nothing: the timing below is final |
+| 1.5a sh050 t010 | **Built** (`sh050-fix.sh`), with the trousers and the wall repaired. | 2 (AH, N), done | The owner sees it |
 | 1.3 sh030 t008 | **Not yet.** The take's own mouth nearly fits, and the second phrase is now 3 frames earlier. | 0 (3 if the slip isn't good enough) | Watch the slip |
-| 1.17 sh170 t004 | **Wait for the owner's wording.** The take's own mouth fits the scripted words; the recording in the mix has different ones. | 0 with the scripted words; about 3 if the owner keeps the new wording or the line can't be fitted | **The owner's answer on the wording** |
-| 1.16 sh160 t004 | **Worth doing with version B** (the line split round the slam), if the owner picks it. Not with the current timing. | **3** (AH, N, OO on base b; 2 more if they can't be reused on base a) | The owner's choice, A or B |
+| 1.17 sh170 t004 | **Nothing for now** (D-0030): the owner keeps "I didn't know you were actually serious." and the take's own mouth. | 0 | - |
+| 1.16 sh160 t004 | **Built** (`sh160-fix.sh`), timing A. | 0 new sculpts: the 1.14 ones, fitted to every pose by the art director | The owner sees it |
 
-Recommended total: **5 drawings** (2 for 1.5a, 3 for 1.16). Worst case: 13.
+Still to draw: **none**. Three for 1.3, only if the sound slip is not good enough.
 
 How to read this:
 - Source frames count from 0 in the take. Shot frames count from 0 in the clip as cut in `main.yaml`. 24 fps.
@@ -44,24 +44,32 @@ Cut, final: source 0-77 (shot = source), 78 frames, 3.25 s, timeline frames 249-
 2. Same length: first phrase 9 later, second 2 later. The pause is only 4-5 frames, "Gonna" starts while the head is still turning, and the line ends on the cut. Chart: the one below with its first phrase 2 frames earlier and its second phrase 4 earlier.
 3. Leave the sound alone and cover from source 19 only: "Gonna slip in" is spoken with a shut mouth. Not recommended.
 
-**Chart (FINAL, built to the timing in `main.yaml`).** AH covers 15-18, 34-36, 50-52 and 59-66 (18 frames). N covers 19-24, 27-33, 39-43, 53-58 and 67-75 (33 frames). The other 27 frames are the take. Two drawings are enough: the mouth is about 27 px wide, around 2% of the frame. A round OH/OO would barely differ from AH at that size.
+**Chart as built** (`SHEET` in `sh050-fix.py`). More AH than first planned: N is barely visible at this size, so "slip", "into", "-thing", "get" and "anything" each get a short opening, and the line no longer looks mumbled.
 
 | Source = shot | Shape | Sound |
 |---|---|---|
-| 0-14 | closed (take) | rise, silence |
+| 0-14 | take | |
 | 15-18 | AH | Gonna |
-| 19-24 | N | sli(p) |
-| 25-26 | closed (take) | (sli)p |
-| 27-33 | N | into s(omething) |
+| 19-20 | N | s(lip) |
+| 21-23 | AH | (sl)i(p) |
+| 24-26 | take | |
+| 27-28 | N | i(nto) |
+| 29-31 | AH | (in)to |
+| 32-33 | N | s(omething) |
 | 34-36 | AH | (s)o(mething) |
-| 37-38 | closed (take) | (so)m(ething) |
-| 39-43 | N | (some)thing |
-| 44-49 | closed (take) | pause, blink starts |
-| 50-52 | AH | Do(n't), during the blink |
-| 53-58 | N | (do)n't get sc(ared) |
-| 59-66 | AH, held | (sc)ared of a(nything) |
-| 67-75 | N | (a)nything |
-| 76-77 | closed (take) | silence |
+| 37-38 | take | |
+| 39-41 | AH | (some)thi(ng) |
+| 42-43 | N | (somethi)ng |
+| 44-49 | take | |
+| 50-52 | AH | Do(n't) |
+| 53-54 | N | (do)n't |
+| 55-56 | AH | ge(t) |
+| 57-58 | N | sc(ared) |
+| 59-66 | AH | (sc)ared of a(nything) |
+| 67-68 | N | (a)ny(thing) |
+| 69-71 | AH | (any)thi(ng) |
+| 72-75 | N | (anythi)ng |
+| 76-77 | take | |
 
 **Base:** source 30, `mouths-sh050/base.png`: closed, sharp, the pose she keeps from 19 to the end. One base covers the final timing. Draw on `mouths-sh050/base-4x.png`, the same frame enlarged 4x (native x 131-450, y 89-268); I'll scale the result back down. Draw both mouths on the tilt of the closed line (right end higher), soft-edged and dark inside. No teeth.
 
@@ -127,6 +135,8 @@ As placed in v5d; in `main.yaml` now, "my", "apartment's" and "haunted" are 3 fr
 
 Cut: source 6-89 (shot = source - 6), 3.5 s. Recording in the mix: `sc01-sh170-date1-20261206T002404Z.m4a`.
 
+**Settled for now (D-0030): the recording and the take's own mouth stay. The rest of this section is background, in case the owner comes back to it.**
+
 ### The recording has different words: the wording is with the owner
 
 The change may be deliberate. No sound or mouth work on this shot until the owner answers.
@@ -184,57 +194,53 @@ The scripted line, from the older recording at 1.15x with "I" at source 13, besi
 
 **Verdict: wait.** With the scripted words, use the take's own mouth and draw nothing. With the new wording, three drawings on the hardest of the three faces.
 
-## 1.16, sc01-sh160 t004, version B (NOT in `main.yaml`: the owner chooses)
+## 1.16, sc01-sh160 t004, timing A (D-0030)
 
-Previews with the take's own mouth: `preview/sc01-1.16-A-current.mp4`, `preview/sc01-1.16-B-split.mp4`. Built by `sh160-split.sh`. Recording: `sc01-sh160-kathy-20261206T002418Z.m4a` (stays, D-0029).
+Built by `sh160-fix.sh`; preview with sound `preview/sc01-1.16-mouths.mp4`. Source = shot frames, 0-95, 4 s. Version B (the line split round the slam) was not chosen; `sh160-split.sh` is kept for reference.
 
-**Cut of B:** 102 frames, 4.25 s (A is 96, 4 s). Source 0-28, 25-28 again, 33-34, 45-111. Shot frames 0-28 = source; 29-32 = source 25-28; 33-34 = source; from 35, source = shot + 10. The frames left out (29-32, 35-44) are the ones where she stands still but the take's mouth talks, so nothing has to be covered.
+**Positions:** per pose (mouth centre, tilt, size, colour) in `mouths-sh160/angles.md`, by the art director, used unchanged. `drift-a.txt` and `drift-b.txt` are my earlier tracking and are not used.
 
-**The split:** between "closet" and "for", at 1.688 s in the recording. There is no pause there, only the closure of the t, about 15-25 dB below the vowels around it, so it needs the short fades. First half 27 frames, second half 31.
+**Words, from the waveform** (recording 002418Z, from its frame 11 at shot frame 1). It sounds like "the closet". Good to about 1 frame at s, t, v and g, about 2 elsewhere.
 
-**Words.** In the recording it sounds like "the closet": there is no s before "closet" in the high band, and the transcriber agrees. Joins are good to about 2 frames.
-
-| Shot frames | Words | Picture |
+| Word | Shot frames | Seconds |
 |---|---|---|
-| 5-17 | Just stay | the shove, **on the take's own mouth** |
-| 18-32 | in the closet | standing in front of Greg |
-| 49 | SLAM (source 59) | doors shut |
-| 57-60 | for | hand on hip, still |
-| 61-66 | ONE | |
-| 67-76 | evening | |
-| 77-87 | Greg! | |
-| 91-100 | rattle (scratch sound) | hold |
+| Just | 3-9 | 0.13-0.38 |
+| stay | 9-16.5 | 0.38-0.69 |
+| in the | 16.5-21 | 0.69-0.88 |
+| closet | 21-31 | 0.88-1.29 |
+| for | 31-34 | 1.29-1.42 |
+| ONE | 34-40 | 1.42-1.67 |
+| evening | 41-50.5 | 1.71-2.10 |
+| Greg! | 50.5-61 | 2.10-2.54 |
 
-**The open mouth during the shove (source 5-16): use it.** Wide open on 5-6, teeth on 7-12, open on 13-16 is what "Ju-ss-t ay" needs, and the words fall on those frames. Starting later would lose the only shove (D-0026) and cut badly from 1.15c. Covering it with a closed mouth was tried: the jaw is dropped and tilted, and a corner of the open mouth stays visible.
+**Chart as built** (`SHEET` in `sh160-fix.py`). The half shape is the AH opening at 55% of its height, made in the script.
 
-**Chart.** AH, N and OO; every other frame is the take.
+| Source = shot | Shape | Sound |
+|---|---|---|
+| 0-2 | take | |
+| 3-4 | N | J(ust) |
+| 5-6 | AH | (J)u(st) |
+| 7-11 | N | (ju)st st(ay) |
+| 12-16 | AH | (st)ay |
+| 17-22 | N | in the c(loset) |
+| 23-26 | AH | (cl)o(set) |
+| 27-30 | N | (clo)set |
+| 31-33 | AH | for |
+| 34-35 | OO | w(one) |
+| 36-40 | AH | ONE |
+| 41-42 | half | e(vening) |
+| 43-44 | N | e(vening) |
+| 45-46 | closed | (e)v(ening) |
+| 47-51 | N | (ev)ening G(reg) |
+| 52-58 | AH | (Gr)E(g) |
+| 59-61 | N | (Gre)g |
+| 62-95 | take | |
 
-| Shot | Source | Base | Shape | Sound |
-|---|---|---|---|---|
-| 0-16 | 0-16 | - | take | shove, "Just stay" |
-| 17-24 | 17-24 | a | N | (st)ay in the c(loset) |
-| 25-28 | 25-28 | a | AH | (cl)o(set) |
-| 29-32 | 25-28 | a | N | (clo)set |
-| 33-56 | 33-34, 45-66 | - | take (closed; slightly parted on 35-36) | turn, SLAM, beat |
-| 57-59 | 67-69 | b | AH | for |
-| 60-61 | 70-71 | b | OO | (w)one |
-| 62-64 | 72-74 | b | AH | ONE |
-| 65-69 | 75-79 | b | N | (o)ne e(vening) |
-| 70-71 | 80-81 | - | closed (take) | (e)v(ening) |
-| 72-77 | 82-87 | b | N | (ev)ening G(reg) |
-| 78-84 | 88-94 | b | AH, held | (Gr)e(g) |
-| 85-87 | 95-97 | b | N | (Gre)g |
-| 88-101 | 98-111 | - | closed (take) | rattle |
+- **3-16:** replaced too, so the whole line has one style and no bared teeth. The take's own mouth is bigger and toothy, and the change at 16-17 showed.
+- **39-42:** the jaw is down there, so ONE stays open to 40 and "e-" is half open on 41-42. No nearly shut mouth on the long jaw.
+- **Sliding or splitting the line:** not needed. The mouths now follow every pose, and moving the line would pull "Greg!" off the slam.
 
-**Bases** in `mouths-sh160/`: `base-a.png` (source 24, in front of Greg) and `base-b.png` (source 84, after the slam), each with a `-4x.png` to draw on. The mouth is about 33 px wide, a little bigger than in 1.5a. **Draw on base b first.** The head angle is nearly the same in both windows (about 5 degrees of tilt and 2% in size), so AH and N should also work on base a. Only if they don't, draw those two again on base a.
-
-**Head movement:** `drift-a.txt` and `drift-b.txt`. In both windows she is as good as still: within 1 px on source 17-28 and within 0.1 px on 67-97. Trust both fully there. In `drift-a.txt`, ignore everything after 28: those frames are not used for mouths.
-
-**To cover:** nothing. **Crossing the mouth:** nothing. **Patch:** about x 544-596, y 210-242 on base a; x 504-556, y 212-244 on base b; feathered 2-3 px.
-
-**Not solved by this:** the doors don't visibly shake in the take (review t004-r1), so the rattle is only a sound. A small shake of the doors can be tried in the edit, but her hand is on one of them.
-
-**If the owner doesn't want B:** with the current timing the words run through the turn and the slam, so swapped mouths would need several more angles. The next cheapest option is fal's lip-sync on this shot alone, though on 1.14 it gave a weak mouth; after that, a calmer retake.
+**Doors:** slam sound on 59, the frame they shut. Rattle sound from 74; the screen-right door stands open 6, 5 and 3 px at its free edge on 74-75, 78-79 and 82-83 and is shut between. The other door, her hand and the frame don't move.
 
 ## Other recordings to check by ear
 
@@ -243,5 +249,5 @@ Transcribed while checking 1.17. The transcriber can be wrong on short words, so
 | Shot | Script | Transcribed |
 |---|---|---|
 | 1.18 | I told you. Come on, let's just ignore it. | I told you, **just** come on, let's ignore it. |
-| 1.16 (both recordings) | Just stay in **this** closet for one evening, Greg! | Just stay in **the** closet for one evening, Greg. |
+| 1.16 (both recordings; stays, D-0029) | Just stay in **this** closet for one evening, Greg! | Just stay in **the** closet for one evening, Greg. |
 | 1.4 | **Ha.** Sure it is. | **Oh,** sure it is. |
