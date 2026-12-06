@@ -18,9 +18,9 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
   pending; the review files are empty shells. The limit resets 2026-12-06 at 6:34 PM Central. Resume that
   session then, on the model in D-0005; another model needs the owner's OK. Don't file take requests for
   these three before that. `scripts/codex-still` stops at the same limit.
-- Replacement mouths for 1.14: built over sh140 t004 (`production/edits/conform/sc01/mouths-sh140.sh`, frame
-  by frame chart inside). Not in the cut yet. Comparison with fal's t008:
-  `production/edits/conform/sc01/preview/sc01-1.14-compare.mp4`. The director and the editor prefer the mouths.
+- Nothing is running. `production/edits/main.yaml` is ahead of the owner's v5 copy: 1.14 has the swapped mouths,
+  1.5a's line starts later (shot 6 frames longer), 1.3's second phrase is 3 frames earlier (62.83 s). Not
+  rendered; batch it with the owner's notes. Charts and head tracking: `production/edits/conform/sc01/mouths-plan.md`.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 

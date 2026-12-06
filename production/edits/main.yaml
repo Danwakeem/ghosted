@@ -50,8 +50,8 @@ video:
   - shot: sc01-sh050
     take: approved   # t010
     in_s: 0
-    out_s: 3
-    note: "Approved t010, review t010-r1: frames 0-71."
+    out_s: 3.25
+    note: "Approved t010, frames 0-77: 6 more than review t010-r1's 0-71, so the line can start once she is nearly up. 72-77 checked clean, same poses as 1.5b's first frame; the second blink starts at 79."
   # 1.5b sc01-sh055
   - path: edits/conform/sc01/sh055-t006-v5c.mp4
     sha256: 62985172278d7281cbe80635a458b090d16478259441f306ecdc3e13cf0b758d
@@ -119,11 +119,11 @@ video:
     out_s: 2
     note: "NEW, under review: unapproved take t012, frames 2-49."
   # 1.14 sc01-sh140
-  - path: edits/conform/sc01/sh140-t004-v5.mp4
-    sha256: ae2761555392096d78d5e0fed4c94e7b35b4f3cc1a37baed9173b0a0e51574f1
+  - path: edits/conform/sc01/sh140-t004-mouths.mp4
+    sha256: d01489fec47b6d9d612e6e7b750ea77cbbb1a5bdf37be186fb0a12d326ec5198
     in_s: 0
     out_s: 2.75
-    note: "NEW, under review: unapproved take t004, lip-sync base, frames 0-65 as in v4."
+    note: "NEW, under review: unapproved take t004, frames 0-65, with swapped clay mouths timed to audio-v2.wav (D-0028; conform/sc01/mouths-sh140.sh). Added after the main-DRAFT-v5d export, which has the take's own mouth."
   # 1.15a sc01-sh150
   - path: edits/conform/sc01/sh150-t004-v5c.mp4
     sha256: 005ee588ad93574e8e6e43ae7cd6cf07f5231a16c94d4703345ecc0fb3c5462f
@@ -171,18 +171,28 @@ audio:
   - path: audio/scratch/silence-90s.wav
     sha256: fd967467076ec933370ff8a661819ee7b6390dc2d5975c71f1e2d3d72743400b
     start_s: 0
-    duration_s: 62.583
+    duration_s: 62.833
     note: "SCRATCH. Digital silence made with ffmpeg (conform/sc01/v5d.sh), so the sound stream runs from the first frame to the last. Without it the stream starts at the first line (7.3 s) and relies on the player honouring a start offset."
   # 1.3
   - path: audio/dialogue/recordings/sc01-sh030-kathy-20261206T002200Z.m4a
     sha256: fa454e3c48001b54fafaff3a3ff9ea0185696fa27444d8d08c2677f88cfce050
     start_s: 7.2917
     in_s: 0.6250
-    duration_s: 1.9167
+    duration_s: 0.7708
     gain_db: -0.5
     fade_in_s: 0.01
     fade_out_s: 0.02
-    note: "SCRATCH. Owner's own recording. By the way, my apartment's haunted. On the guide's timing, frame for frame."
+    note: "SCRATCH. Owner's own recording. 'By the way,' On the guide's timing. Split from the next phrase in the pause."
+  # 1.3
+  - path: audio/dialogue/recordings/sc01-sh030-kathy-20261206T002200Z.m4a
+    sha256: fa454e3c48001b54fafaff3a3ff9ea0185696fa27444d8d08c2677f88cfce050
+    start_s: 8.0208
+    in_s: 1.4792
+    duration_s: 1.0625
+    gain_db: -0.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. 'my apartment's haunted.' 3 frames earlier than recorded, closer to the take's own mouth."
   # 1.4
   - path: audio/dialogue/recordings/sc01-sh040-date1-20261206T002211Z.m4a
     sha256: f0f81e392b2e77cd7d384216fe63827a70662f787cb53edd7494af0d36b8bba1
@@ -206,17 +216,27 @@ audio:
   # 1.5a
   - path: audio/dialogue/recordings/sc01-sh050-kathy-20261206T002225Z.m4a
     sha256: 9139682f07d91465c15b36030ceaf9f1a079dd97e4df0a6dd01d3068bd42f451
-    start_s: 11.4583
+    start_s: 11.9167
     in_s: 0.7917
-    duration_s: 2.8750
+    duration_s: 1.5000
     gain_db: 1.5
     fade_in_s: 0.01
     fade_out_s: 0.02
-    note: "SCRATCH. Owner's own recording. Gonna slip into something. Don't get scared of anything. Mouth is closed in this take (lip-sync later); starts as she rises."
+    note: "SCRATCH. Owner's own recording. 'Gonna slip into something.' Starts as she finishes standing (voice from shot frame 15). Mouth is closed in this take; swapped mouths planned (conform/sc01/mouths-plan.md)."
+  # 1.5a
+  - path: audio/dialogue/recordings/sc01-sh050-kathy-20261206T002225Z.m4a
+    sha256: 9139682f07d91465c15b36030ceaf9f1a079dd97e4df0a6dd01d3068bd42f451
+    start_s: 13.4167
+    in_s: 2.5000
+    duration_s: 1.1667
+    gain_db: 1.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. 'Don't get scared of anything.' After a 6-frame pause (11 as recorded); voice from shot frame 50."
   # 1.14
   - path: scenes/sc01/shots/sh140/references/audio-v2.wav
     sha256: 6b9ebcce206f3b10f1ea8696a26565d6f628bba2fdcf49a0270d469d93e68135
-    start_s: 35.3333
+    start_s: 35.5833
     in_s: 0.0000
     duration_s: 2.7500
     gain_db: -1.5
@@ -226,7 +246,7 @@ audio:
   # 1.16
   - path: audio/dialogue/recordings/sc01-sh160-kathy-20261206T002418Z.m4a
     sha256: e67d24a70c78a1efa9aa5829833a1d9426f399af88c3aec57bf6a751762492f7
-    start_s: 45.1250
+    start_s: 45.3750
     in_s: 0.4583
     duration_s: 2.6667
     gain_db: -5
@@ -236,17 +256,17 @@ audio:
   # 1.17
   - path: audio/dialogue/recordings/sc01-sh170-date1-20261206T002404Z.m4a
     sha256: c1ef9bf6fc2b906b5a1f8c439cf69373174955855d14cd1369fd8efb9d933524
-    start_s: 49.3333
+    start_s: 49.5833
     in_s: 0.4167
     duration_s: 2.0000
     gain_db: -4.5
     fade_in_s: 0.01
     fade_out_s: 0.02
-    note: "SCRATCH. Owner's own recording. I had no idea you were serious. On the guide's timing; runs about 5 frames past the mouth. One peak touches full scale."
+    note: "SCRATCH. Owner's own recording. WORDING WITH THE OWNER: this recording says 'I didn't know you were actually serious.'; the script and the take's mouth say 'I had no idea you were serious.' Placed by loudness against the guide; runs about 5 frames past the mouth. One peak touches full scale."
   # 1.18
   - path: audio/dialogue/recordings/sc01-sh180-kathy-20261206T002347Z.m4a
     sha256: c046f214adb185389472624d56384b0d207453d6e8eff02bf3ff9ba9a97e69b0
-    start_s: 53.0417
+    start_s: 53.2917
     in_s: 0.4167
     duration_s: 0.9792
     gain_db: 0.5
@@ -256,7 +276,7 @@ audio:
   # 1.18
   - path: audio/dialogue/recordings/sc01-sh180-kathy-20261206T002347Z.m4a
     sha256: c046f214adb185389472624d56384b0d207453d6e8eff02bf3ff9ba9a97e69b0
-    start_s: 54.1875
+    start_s: 54.4375
     in_s: 1.3958
     duration_s: 1.3333
     gain_db: 0.5
@@ -265,8 +285,10 @@ audio:
     note: "SCRATCH. Owner's own recording. 'Come on, let's just ignore it.' 4 frames later than recorded, on the tug."
 subtitles: null
 notes: |-
-  Scene 1 ROUGH CUT v5, SCRATCH MIX, editor, 2026-12-06 (export main-DRAFT-v5d): 1502 frames =
-  62.583 s (script target 64 s). Superseded, do not use: main-DRAFT-v5 (its
+  Scene 1 ROUGH CUT v5, SCRATCH MIX, editor, 2026-12-06 after the export main-DRAFT-v5d: 1508 frames
+  = 62.833 s (script target 64 s). Changes not in any export yet: swapped mouths in 1.14 (D-0028); the line in
+  1.5a starts 11 frames later with a shorter pause and the shot is 6 frames longer (all later picture and
+  sound moved with it); 'my apartment's haunted' in 1.3 is 3 frames earlier. Superseded, do not use: main-DRAFT-v5 (its
   sound stream starts late), v5b (before the reviewers' trims) and v5c (before the drawn leap).
   SOUND: scratch only. The owner's recorded lines, placed to judge rhythm: no effects, music, room
   tone, noise reduction or limiting. Seedance guide audio is never used. Lines are the owner's own
