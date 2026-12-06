@@ -1,0 +1,5 @@
+Edit, 16:9 landscape claymation still. First frame of GHOSTED shot 1.15c (sc01-sh157), v2: the hand is still REACHING for the closet knob.
+
+Image 1 is the frame to edit. Keep the door, slats, middle rail, round wooden knob, the dark seam, the light and the framing EXACTLY as they are, pixel for pixel. CHANGE ONLY THE HAND AND FOREARM: the same woman's bare LEFT hand has not touched the knob yet. It is just short of it, reaching up from below: the whole round knob is now fully visible and uncovered, and there is a clear gap of plain door between the fingertips and the knob, about half the knob's width. The hand is open and about to close: four fingers slightly curved and a little apart, pointing up toward the knob, the THUMB on the RIGHT side, back of the hand to the camera. The forearm comes up from the BOTTOM edge of the frame at the same place. The hand casts a soft shadow on the door.
+
+Exactly ONE hand with four fingers and one thumb, ONE forearm, natural anatomy, same size, skin tone and clay finish as before; no sleeve, no rings. Nothing else in frame. Handmade matte claymation, macro lens, warm lamp light. No text.
