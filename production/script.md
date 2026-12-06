@@ -46,20 +46,20 @@ The failed dates speed up from a full scene to a montage to a time-lapse, then t
 
 | Scene | Target (sec) | What it does |
 |---|---|---|
-| 1. The first date | 63 | Sets the rules; she throws Greg in the closet |
+| 1. The first date | 64 | Sets the rules; she throws Greg in the closet |
 | 2. The morning after | 25 | Date 1 dumps her, and she doesn't care |
 | 3. Date #2 tries to stick it out | 55 | Possessed on the toilet, exorcised by Reverend Miles |
 | 4. The revolving door | 25 | Exterior time-lapse: three dates run out screaming |
 | 5. The twist | 59 | She meets a date with his own demon, and the demons lose |
 | 6. Final beat | 27 | They let the demons stay |
-| **Total** | **254 (about 4:14)** | Inside the 3 to 5 minute target |
+| **Total** | **255 (about 4:15)** | Inside the 3 to 5 minute target |
 
 The total was 252 s (4:12) before D-0012. Splitting the crowded shots 1.5, 1.15, 3.13 and 3.14 added
 8 s, and the 5.6 phone insert added 2 s. The scene 1 continuity pass (D-0025) cut 1.10, 1.12 and 1.17b and
 re-timed 1.5b, 1.8, 1.11, 1.13 and 1.17, which took scene 1 from 73 s to 63 s. The other shot numbers are
-unchanged.
+unchanged. The closet insert 1.15c (D-0026) added 1 s.
 
-## sc01: The first date (63 sec)
+## sc01: The first date (64 sec)
 
 She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Kathy arrives in her arrival outfit (mildly sexy, PG) and comes out of the bathroom in the red slip dress in 1.13. Greg is first seen in 1.11 (D-0025). There is no 1.10, 1.12 or 1.17b any more.
 
@@ -80,6 +80,7 @@ She warns him, his fear feeds the demon, and she deals with Greg like a pest. Da
 | 1.14 | CU, her | She rolls her eyes. "Oh my god. Not *now*." | Line | 2 |
 | 1.15a | WS | She marches across the room and grabs Greg, now towering over the couch, by the ear (the demon puppet needs a pinchable ear). Date 1 stands frozen in front of the couch, hands empty. | Footsteps | 3 |
 | 1.15b | WS | She drags him toward the closet. Greg flails and shrinks. Date 1 hasn't moved. | Squeaky demon whine | 3 |
+| 1.15c | ECU, closet door | Her hand grabs the knob and yanks the closet open onto darkness. Greg's black wisps whip past, left to right, into the dark. | Door yank, whoosh | 1 |
 | 1.16 | MS, closet | She shoves him in. "Just stay in this closet for *one* evening, Greg!" She slams the door. It rattles once, then goes still. | Line, slam, rattle | 4 |
 | 1.17 | CU, Date 1 | Still standing, white as a sheet. "I had no idea you were serious." | Line | 2.5 |
 | 1.18 | MS, two-shot | "I told you. Come on, let's just ignore it." He's standing; she catches him by his collar and tugs him back toward the couch. He glances at the closet and reluctantly goes along. | Line | 4 |

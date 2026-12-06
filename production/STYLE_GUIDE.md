@@ -77,7 +77,7 @@ The camera behaves like a bored sitcom camera until the demon shows up.
 - **Aspect ratio**: 16:9, confirmed by Dan.
 - **Default shot**: wide, locked off, straight-on through the open fourth wall of the apartment, so it reads as a dollhouse.
 - **Lens feel**: slightly shallow depth of field, like a real macro lens on a miniature. Background props stay soft but readable.
-- **Scares**: the only moving camera in the film is a slow push-in toward the date's face.
+- **Scares**: the only moving camera in the film is a slow push-in toward the date's face. Exception: 1.11 is locked off, so he can jump out of the frame (D-0025).
 - **Comedy beats**: centered close-up on her, dead still, held one beat longer than feels comfortable.
 - **Repeat shots**: reuse the same framing for each date's version of a beat (the couch, the cereal table, the door) so the repetition reads at a glance.
 
@@ -332,7 +332,7 @@ Grok animates from one starting image, so build the opening frame in ChatGPT fir
 2. In Grok, open Imagine, upload `shot-1-11-start.png`, switch to video, paste the Grok prompt below and generate. The clip takes the shape of the image, so it stays 16:9.
 3. Make 2 or 3 versions and keep the best. Grok only sees Greg in words here, so the prompt describes him in full; regenerate if he comes out off-model. If the clay look slips, add the guardrails line to the end of the prompt.
 
-Revised 2026-12-04 after Dan's first test: the shot now starts close beside Date 1, as if the viewer is sitting next to him on the couch, with a very slow zoom and Greg peeking over his left shoulder.
+Superseded 2026-12-06 (D-0025): the steps and prompts in this section are the old 1.11 test, kept for the record. Don't reuse them. In the film, Date 1 has his phone (no pillow) and stares screen left at the open drawer. Greg rises behind his left shoulder (screen right) and puts a hand on it, and Date 1 leaps straight up out of the frame. The camera is locked off on the couch. The current staging is in `sc01-sh110`'s spec.
 
 Frame prompt (ChatGPT):
 
@@ -350,10 +350,10 @@ AUDIO: near silence, the man's shaky breathing, a nervous gulp, then a low hum r
 ### Example: Scene 1, the scare shot
 
 ```
-Shot 1.11. Slow push-in on Date 1 sitting frozen on the couch while GREG, a black clay shadow creature with glowing red eyes, rises behind him and shape-shifts taller, sprouting long claws as the man gets more scared.
-SCARE lighting: the floor lamp has switched to cold blue light, long hard shadows climb the walls, the dresser drawer hangs open.
+Shot 1.11. Locked-off medium close shot of Date 1 on the couch, phone in hand, staring screen left at the open drawer. Behind his left shoulder (screen right) GREG, a black clay shadow creature with glowing red eyes, rises silently and puts a black clay hand on his shoulder. He leaps straight up out of the top of the frame, dropping the phone. The camera stays on the couch and on Greg.
+SCARE lighting: the floor lamp is dead and the only light is Greg's cold blue, long hard shadows climb the walls, the dresser drawer hangs open.
 [STYLE BLOCK] [GUARDRAILS] [DATE 1] [GREG]
-AUDIO: a low hum rising, a faint clay squelch as Greg changes shape, the man's shaky breathing. No music.
+AUDIO: the man's breathing, a low hum rising, a soft clay squelch as the hand lands, then a yelp and the phone hitting the rug. No music.
 Starting image: Date 1 reference still on the couch. 5 seconds.
 ```
 

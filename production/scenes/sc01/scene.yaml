@@ -1,7 +1,7 @@
 schema: animation-studio/scene@1
 id: sc01
 title: The first date
-summary: "She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Target 63 s (D-0025; was 73 s)."
+summary: "She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Target 64 s (D-0025, D-0026; was 73 s)."
 environment: apartment
 characters: [kathy-date1-arrival, kathy-date1-red, date-1, greg]
 shots:
@@ -20,8 +20,9 @@ shots:
   - sh140
   - sh150
   - sh155
+  - sh157
   - sh160
   - sh170
   - sh180
   - sh190
-notes: "19 shots, 63 s on screen (script rows 1.1 to 1.19). CUT by D-0025: 1.10 sh100, 1.12 sh120 and 1.17b sh175; their records and takes stay on disk, so studio check warns that they are not listed. The other numbers are unchanged: N.M maps to scNN-shM0, and split rows take the in-between number (1.5a sh050, 1.5b sh055; 1.15a sh150, 1.15b sh155). Greg first appears in 1.11 (sh110). Date 1 sits until he jumps up in 1.11 and stands from 1.15a until Kathy sits him down in 1.18. Kathy wears kathy-date1-arrival in 1.1-1.5b and kathy-date1-red from 1.13 (D-0012)."
+notes: "20 shots, 64 s on screen (script rows 1.1 to 1.19). CUT by D-0025: 1.10 sh100, 1.12 sh120 and 1.17b sh175; their records and takes stay on disk, so studio check warns that they are not listed. The other numbers are unchanged: N.M maps to scNN-shM0, and split rows take the in-between number (1.5a sh050, 1.5b sh055; 1.15a sh150, 1.15b sh155, 1.15c sh157, the D-0026 closet insert). Greg first appears in 1.11 (sh110). Date 1 sits until he jumps up in 1.11 and stands from 1.15a until Kathy sits him down in 1.18. Kathy wears kathy-date1-arrival in 1.1-1.5b and kathy-date1-red from 1.13 (D-0012)."

@@ -1,0 +1,72 @@
+schema: animation-studio/shot@1
+id: sc01-sh157
+scene: sc01
+spec_version: 1
+spec:
+  title: "Insert: the closet door is yanked open"
+  purpose: "Cover the closet opening and the side swap between the drag (1.15b) and the shove (1.16) with one fast, very tight beat (D-0026). (script shot 1.15c)"
+  duration_s: 4
+  aspect_ratio: "16:9"
+  characters:
+    - {asset: kathy-date1-red, version: 1}
+    - {asset: greg, version: 1}
+  environment: {asset: apartment, version: 2}
+  props: []
+  actions:
+    - order: 1
+      who: "kathy"
+      action: "Kathy's hand grabs the round knob of the closed louvered closet door and yanks the door open onto darkness."
+      start_s: 0
+      end_s: 0.5
+    - order: 2
+      who: "greg"
+      action: "Greg's black wisps whip past, close to the lens, from screen LEFT to screen RIGHT and vanish into the dark closet."
+      start_s: 0.4
+      end_s: 1
+  camera:
+    framing: "ECU, the closet's louvered slats and one round knob filling the frame; only a hand and forearm, then the dark opening and black wisps"
+    angle: "knob height, straight-on"
+    movement: "locked off"
+    notes: "Too tight to show where anyone stands: no front door, sticky notes, fridge or floor in frame."
+  lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A) on the door, the hand and the forearm; the closet inside is deep black. Greg always carries his own cold blue rim light (#7FB8C9); he is never lit warm, and the blue is only on his wisps."
+  keyframes: []
+  references: []
+  continuity:
+    - "ENTRY (from sc01-sh155's end): the louvered doors are SHUT. In that wide Kathy stands at the closet on the right, holding Greg's ear, with Greg on the left. This shot opens on the shut slats and the knob, with no Greg in frame."
+    - "EXIT (into sc01-sh160's first frame, keyframes/first-frame-v1.png, unchanged): the closet is OPEN and dark inside, Greg has gone into it, and the next frame has Kathy on the left shoving him, half inside, on the right. The last usable instant is the open dark gap with the tail of the wisps leaving to screen right."
+    - "The left-to-right whip of the wisps is what carries Greg across to the right-hand side for 1.16, so its direction must not flip."
+    - "Doors and knob as in sc01-sh160: cream-pink louvered bifold doors with round wooden clay knobs. No clothes or hangers need to show; the opening reads as plain darkness."
+    - "Kathy is in the red slip dress: bare hand and bare forearm, no sleeve, no bracelet or ring, the same skin tone as in sc01-sh155."
+    - "Greg shows only as matte ink-black smeared clay wisps: no face, eyes, ear, hand or whole body."
+  acceptance:
+    - id: AC1
+      criterion: "The first frame shows the shut louvered door and its knob, filling the frame."
+    - id: AC2
+      criterion: "A bare hand grips the knob and pulls the door open onto darkness within about the first half second."
+    - id: AC3
+      criterion: "Black wisps with a thin cold blue rim cross close to the lens from screen left to screen right and go into the dark opening, by about 1 s."
+    - id: AC4
+      criterion: "No face, eyes or whole figure is visible, and nothing in frame shows which side Kathy or Greg is standing on."
+    - id: AC5
+      criterion: "The door is open and the closet dark at the end of the action; the door does not swing shut again."
+    - id: AC6
+      criterion: "Warm light on the door and hand; blue only on the wisps."
+    - id: AC7
+      criterion: "Anatomy: exactly 1 hand with 4 or 5 fingers (thumb included) on 1 forearm that enters from the frame edge; no second hand or arm; Greg's wisps never read as fingers or join Kathy's arm."
+  strategy:
+    capability: image-to-video
+    model: seedance-2.5-flash
+    notes: "Default model per D-0008 (Flash first). Silent: the registry's fixed generate_audio=false (D-0009). The cinematographer picks the frames (first only, or first and last); the capability is a first guess and the animator decides. Put the whole action in the first second or so, with no holds (D-0016)."
+  prompt_notes: |-
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): A hard door yank (latch and rattling slats) and a whoosh left to right, running into the shove in 1.16.
+    COVERAGE (D-0012 item 13): about 1 s on screen: generate 4 s (Seedance's minimum) and trim to the yank and the whip.
+  limits:
+    max_attempts: 3
+    budget_usd: 0
+state:
+  status: planned
+  spec_approval: null
+  approved_take: null
+  blocked_reason: null
+  revision_note: null
+  history: []
