@@ -1,0 +1,57 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t008
+target:
+  kind: shot
+  shot: sc01-sh140
+  dir: scenes/sc01/shots/sh140
+attempt: 2
+status: completed
+created_at: 2026-12-06T21:22:40Z
+updated_at: 2026-12-06T21:23:43Z
+spec_version: 2
+spec_sha256: f67e092bcc276c714fec30f18867e2133806b6a9e0a9e0bd754ee77976609f96
+spec_approval: R-0104
+provider: fal
+model: sync-lipsync
+endpoint: fal-ai/sync-lipsync/v3
+kind: video
+capability: lip-sync
+request:
+  prompt: ""
+  negative_prompt: null
+  params:
+    duration_s: 2.75
+    aspect_ratio: "16:9"
+  inputs:
+    - role: source_video
+      path: scenes/sc01/shots/sh140/references/source-video-v2.mp4
+      sha256: 961d297f92b17dde6736bd111d87e3e690be50ef87c4226fa8231ce466f1ffcf
+    - role: audio
+      path: scenes/sc01/shots/sh140/references/audio-v2.wav
+      sha256: 6b9ebcce206f3b10f1ea8696a26565d6f628bba2fdcf49a0270d469d93e68135
+idempotency_key: ab4e1546966c660d4c4d69c8e161345ddd282acda48de250d9acca7d76472c40
+estimate_usd: 0.385
+estimate_source: registry
+job:
+  id: 01a24d3c-d436-7a40-89b8-f72c80f56b00
+  submitted_at: 2026-12-06T21:22:41Z
+  status_url: https://queue.fal.run/fal-ai/sync-lipsync/requests/01a24d3c-d436-7a40-89b8-f72c80f56b00/status
+  response_url: https://queue.fal.run/fal-ai/sync-lipsync/requests/01a24d3c-d436-7a40-89b8-f72c80f56b00
+  cancel_url: https://queue.fal.run/fal-ai/sync-lipsync/requests/01a24d3c-d436-7a40-89b8-f72c80f56b00/cancel
+  provider_status: completed
+cost:
+  usd: 0.385
+  source: estimate
+outputs:
+  - path: scenes/sc01/shots/sh140/takes/t008/output-1.mp4
+    sha256: 760bffb4d58f9f3fffd6272f69b738556496558c1dac9b5028efd32ee741f13e
+    bytes: 2541760
+    media_type: video/mp4
+    duration_s: 2.75
+    width: 1280
+    height: 720
+    fps: 24
+    has_audio: true
+error: null
+decision: null
