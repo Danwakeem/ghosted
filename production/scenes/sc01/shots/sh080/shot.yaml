@@ -35,8 +35,8 @@ spec:
       path: scenes/sc01/shots/sh080/keyframes/first-frame-v2.png
       sha256: c7a6d3a5881e39f43991c1ee75a63a1b23478cc74b6207d34e784822c982b695
     - role: last_frame
-      path: scenes/sc01/shots/sh080/keyframes/last-frame-v4.png
-      sha256: 848922672e73a5f01a9d942b321ff2133cf5bb402de5ef5dd664b5160e3e96a9
+      path: scenes/sc01/shots/sh080/keyframes/last-frame-v4-2.png
+      sha256: 034796a5b9cd03a0ac0b515d85a75dcc77a26c53d350909feb218f91f3b08422
   references: []
   continuity:
     - "Out of sc01-sh070: the lamp is already dead and dark in the first frame, and nothing changes in the light during the shot."
@@ -45,8 +45,8 @@ spec:
     - "The dresser drawers at the left edge are still SHUT; the top one opens in sc01-sh090, the next shot, which is what he is looking at."
     - "Into sc01-sh110 (after the dresser close-up): the same seat, the head still turned to screen left, the phone still in his hands, the cream pillow untouched beside him."
     - "ENTRY STATE (first-frame-v2, after the sc01-sh070 lamp insert): room dark, lamp and candle dead; Date 1 center-right, phone low in BOTH hands, head down, mild smile. Between sc01-sh060 (phone raised in the left hand, right hand at his hair) and this frame he lowers both hands; that happens off-screen during the 2 s lamp close-up."
-    - "EXIT STATE (last-frame-v4): the same body, hands, phone and seat; head up and turned to screen LEFT, both pupils left, smile gone, mouth closed. Drawers shut, cream pillow at his left elbow, no Greg."
-    - "ANATOMY COUNT. Both frames: Date 1 1 head, 2 eyes with 1 pupil each, 2 ears (the far one a sliver in the last frame), 2 arms, 2 hands with 4 fingers each, 2 legs, 2 shoes; 1 phone. Background swept: the last frame is pixel-identical to the first everywhere except his head."
+    - "EXIT STATE (last-frame-v4-2): the same body, hands, phone and seat; head up and turned to screen LEFT, both pupils left, smile gone, mouth closed. Drawers shut, cream pillow at his left elbow, no Greg."
+    - "ANATOMY COUNT. Both frames: Date 1 1 head, 2 eyes with 1 pupil each, 2 ears (the far one a sliver in the last frame), 2 arms, 2 hands with 4 fingers each, 2 legs, 2 shoes; 1 phone. Background swept: the last frame is the first frame's own pixels everywhere outside the silhouettes of his old and new head (difference check 0 at full size and at 1280x720); the sill, wall and couch lines run straight through (keyframe cut review v1)."
   acceptance:
     - id: AC1
       criterion: The room is dark and cold blue and the lamp is off from the first frame to the last.
