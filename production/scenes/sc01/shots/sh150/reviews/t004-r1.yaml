@@ -1,0 +1,87 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh150
+take: t004
+spec_version: 2
+spec_sha256: 55ea27d934391e47c3b4ef06d2a5933952131a8d01812881342be8328b4043e7
+media:
+  - path: scenes/sc01/shots/sh150/takes/t004/output-1.mp4
+    sha256: 9ca8895009da3e2e6b0b4390d5f19fa3d3b00baad7f68ef101cc0c71cdf66037
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:40Z
+methods: [ffprobe, studio-frames-4fps, ffmpeg-native-24fps, visual-anatomy-and-background-sweep, canonical-and-keyframe-comparison, actual-trimmed-cut-comparison]
+evidence:
+  - path: scenes/sc01/shots/sh150/reviews/evidence/t004/audit-01.png
+    note: Full-width native-rate sequence, f24–47, zero-based throughout.
+  - path: scenes/sc01/shots/sh150/reviews/evidence/t004/ear-detail.png
+    note: Enlarged crops, f0, f60 and f96 in order.
+  - path: scenes/sc01/shots/sh150/reviews/evidence/t004/native/f096.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-140-150.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-150-155.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/hybrid-150-155-kept.png
+criteria:
+  - id: AC1
+    criterion: Kathy, in the red slip dress, crosses the room toward the couch.
+    result: pass
+    evidence: f0 starts at the open bath; f8–37 strides left past the dining set; by f41 she's on the mat beside the lamp, still in the red slip.
+  - id: AC2
+    criterion: In the last frame she holds Greg's single pointed ear between her fingers with one hand.
+    result: pass
+    evidence: At f96 the right thumb and forefinger close around the single pointed projection from Greg's head; left hand stays on her hip. Enlarged crops show the same ear at f0, f60 and f96.
+  - id: AC3
+    criterion: "Date 1 STANDS in front of the couch for the whole shot, hunched, both hands empty, left of the lamp; he is not sitting and has no pillow."
+    result: pass
+    evidence: f0–96, green shirt and two bent trouser legs are upright in front of the couch, left of the lamp; both empty hands down. Cream pillow stays on the couch. The coffee table hides his shoes.
+  - id: AC4
+    criterion: In the last frame Kathy neither hides Date 1 nor reaches across his face.
+    result: pass
+    evidence: f96 shows clear separation between his face and Kathy's arm; her reach crosses the top of the lampshade, not Date 1.
+  - id: AC5
+    criterion: "If the phone is visible, it lies on the rug beside the right end of the coffee table and does not move; it is not on the couch."
+    result: pass
+    evidence: Small dark rectangle stays on the same rug patch just right of the table leg in f0–96; none on couch.
+  - id: AC6
+    criterion: The room is lit warm, Greg keeps his own blue light, the dresser drawers are shut, and nothing is stuck on the kitchen cabinet.
+    result: pass
+    evidence: Wide sweep f0–96 shows amber practicals, cold cyan around Greg, shut drawers, and no face fragment on the cabinet when exposed (e.g. f0, f24 and f96).
+  - id: AC7
+    criterion: "Anatomy: Kathy has 2 arms (1 raised to the ear in the last frame), 2 hands, 2 legs and 2 eyes with 1 pupil each. Date 1 has 2 arms, 2 hands, 2 legs and 2 eyes with 1 pupil each. Greg has 2 clawed arms, 2 red eyes and 1 pointed ear, the same count from first frame to last. Every limb joins its own body."
+    result: pass
+    evidence: Native-rate walk and reach checked. Kathy f0/f16/f33/f52/f96 reads as two shoulder-connected arms, two hands, two legs, two eyes with one pupil each when turned toward camera; the far eye/hand occlude in profile. Date 1 shows two connected arms and hands, two legs and two eyes with one pupil each. Greg has two attached raised claws, two red eyes and one pointed ear (ear detail f0/f60/f96). No extra or detached limb seen. Up to five digits per exposed human hand; individual tips overlap or are too small to resolve in some poses.
+checks:
+  identity:
+    result: pass
+    note: Red slip, black heels, wavy hair and hoops match Kathy v1; side-part and green button-up/khakis match Date 1 v1; Greg's ink-black silhouette, bun, red eyes and blue rim match v1, with the two-claw silhouette called for by this contract.
+  action:
+    result: pass
+    note: Brisk march, wrist reaches over the lamp, then ear stretches and Greg tips his head and narrows his eyes; the f49–59 reach briefly reads against the nearby raised claw before the pinch becomes clear.
+  visual_consistency:
+    result: pass
+    note: Warm matte clay room, local cool rim only; compared to apartment v2 and supplied first/last keys.
+  camera:
+    result: pass
+    note: Locked anchor wide from bed to bath. No visible cut or zoom.
+  object_permanence:
+    result: pass
+    note: Swept bed/dresser, couch/window/lamp, entry/closet, dining and kitchen/bath. Phone, pillow, doors and drawers retain their states; no cabinet face.
+  timing:
+    result: pass
+    note: 97 silent 720p frames at 24 fps. Conform f0–96 inclusive to 72 frames by frame drops (about 1.35x); for output j=0–71 use source round(j*96/71), no interpolation. Mat arrival about 1.3 s in edit, clear ear pinch by about 2.2 s, final pose preserved.
+  continuity:
+    result: pass
+    note: sh140 t004 rough kept f65 to new f0 reads as warm Kathy CU to her first leftward step from the bath. New f96 matches sh155 t014 f0 (grip, lamp, Date 1, set and phone). Does not match main.yaml's kept sh155 t012 f6, which seats Date 1 with a pillow and jumps the pose/set; do not mix those versions.
+findings:
+  - severity: major
+    description: Use only with the matched new sh155 staging (or a corrected successor using its same entry); swapping just this shot into the current draft would break the cut to the old sh155.
+  - severity: minor
+    at_s: 2.1
+    description: The reach briefly overlaps Greg's screen-right wrist before the fingertip grip resolves; the tail and matched cut read clearly at the proposed pace.
+limitations:
+  - GPT-6.2 Sol reviewed decoded stills at native cadence and close crops; no separate video-capable reviewer was available. Fine finger separations, hidden soles and profile anatomy cannot all be independently seen.
+  - Outgoing continuity pass applies to the proposed new pair, not to the current timeline substitution in isolation; the incoming neighbor is a tagged rough.
+confidence: high
+recommendation: approve
+summary: "Approve with edit fix: 72 frames, endpoint-preserving frame-drop retime of source f0–96; retain the matched new sh155 entry. Do not install solo against the old sh155."

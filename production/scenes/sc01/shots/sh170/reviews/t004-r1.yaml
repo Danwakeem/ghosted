@@ -1,0 +1,92 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh170
+take: t004
+spec_version: 2
+spec_sha256: 78837bbb49080f77058a8d3191aa18e191cb041b24821296e76f073c279feafe
+media:
+  - path: scenes/sc01/shots/sh170/takes/t004/output-1.mp4
+    sha256: 56fa453a79317fb58aa9a6463a0870aca20b887e916a697d1468806721ac7d10
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:40Z
+methods: [ffprobe, studio-frames-4fps, ffmpeg-native-24fps, ffmpeg-guide-audio-silencedetect, visual-hand-and-background-sweep, canonical-and-keyframe-comparison, actual-trimmed-cut-comparison]
+evidence:
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t004/audit-00.png
+    note: Opening and speech onset, f0–23 (native-rate row-major thumbnails).
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t004/audit-02.png
+    note: Speech closes and hand appears, f48–71.
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t004/hand-01.png
+    note: Native-pixel hand/collar crop f80–94.
+  - path: scenes/sc01/shots/sh170/reviews/evidence/t004/native/f120.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-160-170.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-170-180.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/hybrid-170-175.png
+criteria:
+  - id: AC1
+    criterion: Date 1's face fills a close-up, eyes wide, expression frozen, looking toward screen right.
+    result: pass
+    evidence: f6, f24, f61 and f89 show the wide-eyed head/shoulder CU and fixed screen-right eyeline. Lower face articulates the line; no expressive turn or eyeline reversal.
+  - id: AC2
+    criterion: "He is clearly standing: the window, curtain and lampshade sit behind his head at the height they have in sc01-sh180's first frame, and no couch back is behind his head."
+    result: pass
+    evidence: f6–89, head high relative to the lampshade/curtain and window edge with no couch back behind him. Approved sh180 t010 f0 confirms hunched upright position at the couch's right end; otherwise knees and shoes are out of frame in the CU.
+  - id: AC3
+    criterion: The lit lampshade is at screen right.
+    result: pass
+    evidence: Lit amber shade is fixed upper screen right from f0 to f120.
+  - id: AC4
+    criterion: "No pillow or phone in frame, and no hand until his line is finished; then exactly one: Kathy's right hand, hooking his collar."
+    result: pass
+    evidence: No pillow or phone. Mouth closes by f51; first trace of the hand appears around f65; one bare right hand reaches from the right and closes on bunched far shoulder/collar cloth around f85–89, with no face contact or second hand.
+  - id: AC5
+    criterion: His mouth moves for one line.
+    result: pass
+    evidence: One continuous visible mouth phrase f11–50, then closed f51 onward. Generated guide has one main speech-length energy window (about 0.61–2.12 s); later short sounds have no corresponding mouth phrase. D-0017, timing only.
+  - id: AC6
+    criterion: His skin is visibly paler than normal and matches sc01-sh180.
+    result: pass
+    evidence: Chalky, low-blush face against warmer hand/room; noticeably paler than the v1 hero and close to sh180 t010 f0 after accounting for angle and scale.
+  - id: AC7
+    criterion: "Warm light; no Greg; of Kathy only the hand and forearm at the very end."
+    result: pass
+    evidence: No Greg or cold spill; warm practical wash throughout. Only Kathy's wrist/forearm and hand enter late, about f65 with the line already over.
+  - id: AC8
+    criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 ears at most, 2 shoulders and no more than 2 arms, both joined at the shoulders and hanging down."
+    result: pass
+    evidence: Native images show one head, two eyes with one pupil each, one clearly exposed ear (far side mostly hidden), two shoulders with two attached sleeve/upper-arm silhouettes pointing down out of frame; zero visible Date 1 hands. Kathy has one connected wrist/forearm and hand; at the grip three fingers and a thumb read separately, remaining edge overlapped. No doubling.
+checks:
+  identity:
+    result: pass
+    note: Side-part, brows and forest-green shirt match Date 1 v1, with planned pallor. Bare hand and warm skin read consistently with Kathy v1.
+  action:
+    result: pass
+    note: One line of mouth motion followed by the over-shoulder cloth hook. He does not visibly sit, rise or turn. Spoken wording is not independently verified by stills or amplitude.
+  visual_consistency:
+    result: pass
+    note: Matte clay detail and warm lamp/curtain from apartment v2; pallor and held stance match the supplied keys and play into sh180.
+  camera:
+    result: pass
+    note: Locked head-and-shoulders close-up. No pan, zoom or cut within it.
+  object_permanence:
+    result: pass
+    note: Swept frame edges, window/city dots, full curtain, wall, lamp and shirt; no pillow, phone, duplicate hands or stray elements. Cloth bunches at contact.
+  timing:
+    result: pass
+    note: 121 picture frames at 24 fps, 720p, guide audio present. Keep f6–89 inclusive at 1x (84 frames, 3.500 s). Guide muted; place the owner's line over the early mouth phrase and finish well before hand entry. The shorter owner recording has about 1.75 s of nonsilent material by threshold versus about 1.52 s on the guide; check actual word/viseme sync in edit, don't assume a drop-in match.
+  continuity:
+    result: pass
+    note: Kept sh160 t004 rough f95 shows Kathy beside the shut closet off to his right; new f6 looks toward that space. New f89 hooks the same far shoulder and preserves the wide-eyed stance into approved sh180 t010 f0. Remove sh175 (kept conform f0–47); its f0 is seated/pillow and would visibly undo both the standing pose and the grip.
+findings:
+  - severity: major
+    description: Installing just this take while leaving sh175 in the timeline breaks the cut. Omit the entire 48-frame sh175 conform per the current contract; go straight to sh180 t010 f0.
+  - severity: note
+    description: Guide is for timing only (D-0017); replace it with owner dialogue and verify sync before lock.
+limitations:
+  - GPT-6.2 Sol reviewed decoded stills, native-rate collar crops and audio level timings; no separate video-capable model. Exact spoken text, performance and final lip sync are not verified by amplitude or frame inspection.
+  - Full hanging arms, feet and the second ear cannot be seen through the close-up crop; standing is inferred from background and the matched approved wider shot.
+confidence: high
+recommendation: approve
+summary: "Approve picture with edit fix: keep f6–89 at 1x, mute guide, omit sh175 entirely and cut from the hooked collar directly to approved sh180 t010 f0."

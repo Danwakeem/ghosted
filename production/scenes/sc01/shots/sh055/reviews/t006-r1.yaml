@@ -1,0 +1,88 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t006-r1
+shot: sc01-sh055
+take: t006
+spec_version: 3
+spec_sha256: 33136fa27edf529a42ca044155f9bbe8317845c842a92a39898d20f79d8e8f49
+media:
+  - path: scenes/sc01/shots/sh055/takes/t006/output-1.mp4
+    sha256: 3f14704ed9ca65575370b2b3ef218413ebf44a52582d7452dc2db0800c6148a7
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:35Z
+methods:
+  - GPT-6.2 Sol image vision; FFmpeg 24 fps source PNGs and tracked walk, hand, and door crops; 8 fps contact sheet and full-background sweep. ffprobe confirms 121 frames at 24 fps, no audio.
+  - Compared keyframes, canonical Kathy arrival/Date 1 v1 and apartment night v2, and the main.yaml cut frames on both sides. Frame numbers are zero-based source frames unless labeled conform.
+evidence:
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/contact-sheet.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/walk2-06.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/walk2-08.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/pocket-detail.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/phone-05.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/door-close.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/native/f108.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/sh050-t010-f71.png
+  - path: scenes/sc01/shots/sh055/reviews/evidence/t006/sh060-conform-f000.png
+criteria:
+  - id: AC1
+    criterion: Kathy walks screen right from the couch to the bathroom door.
+    result: pass
+    evidence: "f0 at couch left; f15–32 starts across the foreground in front of couch/table, travels right past entry and kitchen; at bathroom knob around f64–70."
+  - id: AC2
+    criterion: She goes through the bathroom door and it is closed in the last frame.
+    result: pass
+    evidence: "Door opens onto amber interior around f71–75; she crosses the threshold f83–95 and is hidden beyond jamb; moving door seals the bright gap about f102 and is closed at f108/f120."
+  - id: AC3
+    criterion: "Date 1 stays seated center-right; his hands are empty at the start."
+    result: pass
+    evidence: "f0 right and left hands separately visible/empty on thighs. He stays center-right on couch through her foreground crossing and the full take."
+  - id: AC4
+    criterion: "He takes a phone out of his trouser pocket; it does not appear out of nowhere."
+    result: pass
+    evidence: "Left hand (screen right) reaches into/behind the left trouser pocket region about f75–82; the same grip brings out a dark oblique edge f84–86 and rotates it upright at f87. The pop in height/orientation is abrupt, but the pocket-to-grip chain is visible in native crops."
+  - id: AC5
+    criterion: In the last frame he holds the phone in his left hand (screen right) at chest height and is looking at it.
+    result: pass
+    evidence: "f87–120 one vertical dark phone in left hand at upper chest toward face; gaze tracks it. Empty right hand lifts from thigh f95–102 and rests at his hair by f108/f120."
+  - id: AC6
+    criterion: Warm lamp light only, no blue.
+    result: pass
+    evidence: "Lamplight, candle and kitchen practical stay warm; open bathroom is amber, not blue."
+  - id: AC7
+    criterion: "Anatomy: Kathy has 2 arms, 2 hands, 2 legs and 1 head throughout the walk; Date 1 has 2 arms, 2 hands, 2 legs, 1 head and 2 eyes with 1 pupil each; there is exactly 1 phone; every limb joins its body."
+    result: pass
+    evidence: "Native walk crops: Kathy 1 head, 2 connected arms/hands legible on frontal start and knob reach f63–70; 1 near eye/1 pupil in readable profile, 2 eyes front; 2 alternating connected trouser legs/shoes when uncrossed, far hand/leg self-occlude in profile. One hand releases the knob on entry, other at side until occluded. Date 1 has 1 head, 2 eyes with 1 pupil each when readable, 2 arms/hands, 2 thighs and 2 shoes intermittently behind table; one attached hand at hair and the other around the only phone from f87. No independently visible third limb or detached limb."
+checks:
+  identity:
+    result: pass
+    note: "Kathy's red ribbed top, hoops and charcoal trousers; his swept brown hair, green shirt and tan trousers hold against canonical v1 designs."
+  action:
+    result: pass
+    note: "Walk and warm doorway resolve in picture; raised-phone beat followed by other hand settling in hair. Kathy's brief slow eyelid dip starting the walk is on character (D-0022)."
+  visual_consistency:
+    result: pass
+    note: "Swept shelving/ceiling, bed/dresser, window/couch, both central doors, rug/floor, fridge/kitchen/table/chairs and bathroom. Warm miniature look, no stray figure; local edge smear around moving limbs/door only."
+  camera:
+    result: pass
+    note: "Locked anchor wide with bed and bathroom door both visible; furniture stays planted."
+  object_permanence:
+    result: pass
+    note: "No phone on entry; one phone comes up in one hand. Door remains in place before opening and returns to its jamb."
+  timing:
+    result: pass
+    note: "Pocket and door payoff are late (f84–108). For 96 output frames, compress source f0–82 inclusive to 70 frames by dropping frames, then play f83–108 inclusive native, preserving pocket reveal, door close, and hair contact. Exact sample mapping: output 0–69 uses floor(i*82/69); output 70–95 uses source i+13."
+  continuity:
+    result: pass
+    note: "sh050 t010 f71 → f0: she stands couch-left, right hand on hip, left hangs empty, giving a rightward side-eye; he stays centered on right cushion, looks left at her, both palms empty on corresponding thighs. f108 → sh060 conform f0: Kathy absent; he is upright at same couch end and looking right at phone in left grip, right fingertips already touching hair. Nothing switches hands. Larger grin and small wrist-angle difference on the cut-in, not a new pose."
+findings:
+  - severity: minor
+    at_s: 3.625
+    description: "Phone comes up in a one-frame lurch f86→87. Preserve all frames around the pickup rather than speeding it up further."
+limitations:
+  - "Frame-based only. Wide view, motion smear and hair/cuff occlusions limit exact finger and far-side eye counts; on clearer frames roughly 3–4 finger contours show at hair and on phone grip. Table masks the exact pocket seam and parts of his legs."
+  - "No guide or final audio. Retime specified by source frame, not played as a conformed edit."
+confidence: medium
+recommendation: approve
+summary: "Approve with an edit fix: source [0,109), drop 13 frames over [0,83) as specified, then retain [83,109) at 1:1; 96 frames/4.000 s. Keep the closed door and hand-on-hair cut."

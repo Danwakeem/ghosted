@@ -1,0 +1,96 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t014-r1
+shot: sc01-sh155
+take: t014
+spec_version: 5
+spec_sha256: ed81d52ad9396cb43bb12b67ef6ab1154fb8edbd2837a4601f043cb8e524fbc6
+media:
+  - path: scenes/sc01/shots/sh155/takes/t014/output-1.mp4
+    sha256: 91a3e98718e418f8d3b2adaf78f579e3b477e7dcb1e43ba9a93c4a0a1033780b
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:40Z
+methods: [ffprobe, studio-frames-4fps, ffmpeg-native-24fps, native-shoulder-and-cabinet-audit, canonical-and-keyframe-comparison, actual-trimmed-cut-comparison]
+evidence:
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/arms-00.png
+    note: Native-pixel crops f0–23, four columns, row-major.
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/arms-01.png
+    note: f24–47.
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/arms-02.png
+    note: f48–71.
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/arms-03.png
+    note: f72–95.
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/native/f096.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/cabinet-00.png
+    note: Cabinet f0–47, eight columns, row-major; cabinet-01 covers f48–95 and the native f96 still covers the final frame.
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/cabinet-01.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/native/f039.png
+  - path: scenes/sc01/shots/sh155/reviews/evidence/t014/native/f048.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-150-155.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-155-157.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/hybrid-150-155.png
+criteria:
+  - id: AC1
+    criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
+    result: pass
+    evidence: Native shoulder/contact crops f0–96 show the right fingertips continuously at the same pointed screen-right ear tip as it stretches; no handoff or loss of contact visible.
+  - id: AC2
+    criterion: Greg is dragged to the closed closet doors and is about Kathy's height by the end.
+    result: pass
+    evidence: f0 looms over couch; f31–65 trails right and descends; f83/f96 show Greg about Kathy's height beside the still-closed closet, to her left.
+  - id: AC3
+    criterion: Greg's limbs flail.
+    result: pass
+    evidence: Screen-left claw swings backward/down then up around f20–43. By f48 and f57 both sides swing in opposite directions; the claws settle into hanging sulk arms by f83.
+  - id: AC4
+    criterion: The room is lit warm, Greg keeps his own blue light, the dresser drawers are shut, and nothing is stuck on the kitchen cabinet.
+    result: pass
+    evidence: Warm set and blue Greg throughout, drawers shut. Inspected above-sink cabinet at native resolution on each f0–96; former face/forehead/hair fragment is absent. No Greg residue after his move (f83, f96).
+  - id: AC5
+    criterion: "Date 1 STANDS in front of the couch, left of the lamp, hunched and empty-handed, for the whole shot; he does not sit down, walk or hold a pillow."
+    result: pass
+    evidence: f0–96 Date 1 remains hunched in front of the couch left of lamp, knees bent and both hands empty. Greg passes behind/beside his silhouette without removing it. No step or sit visible; pillow stays behind his screen-right hand, on cushion.
+  - id: AC6
+    criterion: "If the phone is visible, it lies on the rug in the same spot as in sc01-sh150; it is not on the couch."
+    result: pass
+    evidence: Dark phone stays beside right end of coffee table at the same rug mark as sh150 t004 f96; no couch phone.
+  - id: AC7
+    criterion: "Anatomy: Kathy has exactly 2 arms (1 at the ear, 1 on her hip at the end), 2 hands, 2 legs and 2 eyes with 1 pupil each. Date 1 has 2 arms, 2 hands, 2 legs and 2 eyes with 1 pupil each. Greg has 2 arms, 2 hands, 2 red eyes and 1 pointed ear, and 2 legs once he is in his sulk form. Every limb joins its own body."
+    result: uncertain
+    evidence: "Kathy: inspected EACH of f0–96 at native pixel scale. f0–23, f24–47, f48–71, f72–95 and f96 all show exactly TWO arms, each traced back to her own shoulder (right to ear, left to hip). No third arm, detached arm or shoulder swap. Two hands, two legs (cross briefly in gait), two eyes with one pupil each where resolved; up to five digits visible, some tips overlap. Date 1: two shoulder-connected arms and two empty hands, two trouser legs, two eyes with one pupil each where resolved; shoes hidden. Greg: two red eyes and one pointed ear, two arms/claws at f0 and f48, two resting arms/hands and two stumpy legs once settled (f83/f96). During the flail the second claw folds behind the head/silhouette and cannot be traced independently to a shoulder around f39–43; the visible claw and black ribbon overlap. Cannot distinguish a hidden arm from a temporary melt. No third Kathy arm."
+checks:
+  identity:
+    result: pass
+    note: Kathy's slip, hoops, hair, heels and Date 1's green shirt, khakis and hair match v1; same bun, pointed ear, black clay and cyan rim as Greg v1 scare/sulk (two-arm shot variant).
+  action:
+    result: pass
+    note: Right-hand ear pull leads right; Greg trails, flails, descends and settles; Date 1 stays planted.
+  visual_consistency:
+    result: pass
+    note: Set and palette match apartment v2 anchor and the shot's first/last keys. The compact sulk silhouette resolves by f83.
+  camera:
+    result: pass
+    note: Static bed-to-bath eye-level anchor wide; no reframe.
+  object_permanence:
+    result: pass
+    note: Full wide sweep f0–96 (world sheets) and native cabinet crops. Bed, dresser, couch, window, lamp, notes, doors, dining and kitchenette stay put; Greg temporarily masks much of the lampshade, which returns on the same mark.
+  timing:
+    result: pass
+    note: 97 silent 720p frames at 24 fps. If cleared, conform to exactly 72 frames using source round(j*96/71) for j=0–71, no interpolation. This retains the shared f0 grip and f96 exit; sulk settles by about 2.6 s.
+  continuity:
+    result: pass
+    note: Proposed sh150 t004 f96 matches f0 closely; old kept sh150 t002 conformed f71 instead shows a seated Date 1 holding a pillow and mismatches. f96 to sh157 t002 f6 matches closed slats/starting reach and hides geography; the current direct cut (kept sh155 t012 f77 to sh160 rough f0) jumps door state and sides.
+findings:
+  - severity: major
+    at_s: 1.625
+    description: Greg's far arm cannot be traced independently around f39–43, despite clean Kathy anatomy. No demonstrated invisible splice through the flail; omitting these frames would skip part of the movement. Director should check for acceptable intentional occlusion in playback or require a version with two readable arm silhouettes.
+  - severity: note
+    description: "Historic defects cleared: Kathy has exactly two connected arms on every source frame; above-sink cabinet is clean."
+limitations:
+  - GPT-6.2 Sol used decoded stills at 24 fps, with each Kathy shoulder and cabinet panel examined in native-pixel crops. No separate video-capable model; a dark overlapping silhouette cannot prove anatomy on the hidden side.
+  - Finger tips, pupils and Date 1's soles are not fully resolvable in every wide. The proposed clean entry depends on changing sh150 too; the insert is not yet in main.yaml.
+confidence: medium
+recommendation: escalate
+summary: "Kathy's two shoulder-connected arms and the clean cabinet are verified on all 97 frames. Escalate only the unresolved Greg far arm during the flail; no confirmed blocking defect and no proven free fix. If cleared, use the documented 72-frame conform as a pair with sh150 t004."

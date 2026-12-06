@@ -1,0 +1,80 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t004-r1
+shot: sc01-sh040
+take: t004
+spec_version: 2
+spec_sha256: 9a56b32ccef235a505cb739867941b8b77229bb2c18addcc0a5155f8f84a6679
+media:
+  - path: scenes/sc01/shots/sh040/takes/t004/output-1.mp4
+    sha256: 26e8c022b3505d2cfb3e6bef04fe064b8b0b6277f8979bd8cd4dfb2dafb14799
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:34Z
+methods:
+  - GPT-6.2 Sol image vision; FFmpeg 24 fps PNGs and native-cadence speech strip, 8 fps contact sheet and full-frame sweep; ffprobe and guide-only silence timing.
+  - Canonical Date 1 v1 and apartment night v2; compared prompt keyframe and actual neighboring cut frames, including Kathy's last visible pose in sh030.
+evidence:
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t004/contact-sheet.png
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t004/face-03.png
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t004/native/f005.png
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t004/native/f052.png
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t004/sh050-t010-f0.png
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t008/native/f085.png
+criteria:
+  - id: AC1
+    criterion: Date 1 is in a close-up, upright, grinning, looking screen left.
+    result: pass
+    evidence: "f0/f5 upright chest-up, small grin, pupils screen left; f52 opens to an amused grin, still looking left."
+  - id: AC2
+    criterion: "Both upper arms hang down at his sides for the whole shot; no hand or forearm comes near his head."
+    result: pass
+    evidence: "f0–96 shoulders carry two downward upper arms; no arm rises toward his face and zero hands cross the bottom crop."
+  - id: AC3
+    criterion: His mouth moves for one short line.
+    result: pass
+    evidence: "f11–18 jaw opens for the short first beat, f29–45 distinct second cluster of shapes. Guide events about 0.49–0.76 and 1.24–1.89 s; weak late reopenings are not needed."
+  - id: AC4
+    criterion: His seat, posture, shirt and background agree with sc01-sh050's first frame.
+    result: pass
+    evidence: "f52 → kept sh050 t010 f0: match upright seat, green shirt, shoulders and left gaze, cream pillow on screen right and rust curtain/window behind; similar open grin, slightly wider in close-up."
+  - id: AC5
+    criterion: Warm lamp light, no blue.
+    result: pass
+    evidence: "Warm amber wall, couch and city dots throughout; no cold key."
+  - id: AC6
+    criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 ears and 2 arms, both joined at the shoulders; his hands are out of frame or exactly 2, resting low, with 4 or 5 fingers each."
+    result: pass
+    evidence: "Native speech crops f4–67 and full-frame comparisons: one head, 2 eyes/1 pupil per eye, 2 ears, 2 attached upper arms, 0 visible hands or legs; no extra face/limb during the jaw motion."
+checks:
+  identity:
+    result: pass
+    note: "Swept hair, brow, buttoned green shirt and clay treatment match canonical Date 1."
+  action:
+    result: pass
+    note: "Seated amused answer without a gesture; cut on f52's slightly open grin before the extra tail mouth motion."
+  visual_consistency:
+    result: pass
+    note: "Whole field swept, including window dots, sill, curtain, bare wall, pillow and couch; stable warm relief, no extra figure."
+  camera:
+    result: pass
+    note: "Locked eye-level CU; no cut or material framing drift."
+  object_permanence:
+    result: pass
+    note: "Pillow and set dressing hold; nothing held is visible."
+  timing:
+    result: pass
+    note: "Use source f5–52 inclusive (48 frames/2.000 s); retains both main guide beats and cuts before f53–54 jaw reopening. Mute guide."
+  continuity:
+    result: pass
+    note: "New sh030 t008 f85 → f5: Kathy reclined, gaze right/up, hands cropped; he is out at right then upright with lowered arms, no visible grip, reciprocal left gaze. f52 → sh050 t010 f0: same seat, gaze and grin; both of his hands are then visible empty on corresponding thighs. Kathy, hidden here, reappears beginning her rise with right hand on armrest and left on thigh, still looking at him; off-camera setup is explicitly intended."
+findings:
+  - severity: major
+    at_s: 2.1667
+    description: "Across the reverse, Kathy goes from reclined in sh030 f85 to already braced, partly raised in sh050 f0. Initial repositioning of both hands isn't shown. This is the spec's intentional off-camera rise, not a newly introduced error in Date 1's reverse; retaining it is a continuity choice."
+limitations:
+  - Frame-based; no video-capable review or final dialogue playback/lip-sync verdict. His hands and lower body are cropped, so the two empty thigh placements are established only on the sh050 side.
+confidence: high
+recommendation: approve
+summary: "Approve with an edit fix: source [5,53) at 24 fps, guide muted; keep the spec's intentional off-camera setup for Kathy's rise."

@@ -1,0 +1,77 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t008-r1
+shot: sc01-sh030
+take: t008
+spec_version: 3
+spec_sha256: 3303aebfb02a005378a727b3ddfb8df310f24e0d4bef240afdbbbfb57f355315
+media:
+  - path: scenes/sc01/shots/sh030/takes/t008/output-1.mp4
+    sha256: 5a80f45e757cf848345df21bf3018bd271324b70c72931c1d861c3b67d4a8178
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:32Z
+methods:
+  - GPT-6.2 Sol image vision; 8 fps contact sheet, FFmpeg 24 fps source PNGs and frame-by-frame crops of separation, hand release and right edge, full-frame background sweep.
+  - Compared current bookends, canonical Kathy arrival and Date 1 v1 and apartment night v2, and actual neighboring cut frames from main.yaml and the new reverse.
+  - Take record and ffprobe; FFmpeg guide-audio silencedetect for timing only (D-0017). Source frame numbers are zero-based at 24 fps.
+evidence:
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t008/contact-sheet.png
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t008/bookends.png
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t008/right-edge.png
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t008/line-end.png
+  - path: scenes/sc01/shots/sh030/reviews/evidence/t008/sh020-t002-f096.png
+  - path: scenes/sc01/shots/sh040/reviews/evidence/t004/native/f005.png
+criteria:
+  - id: AC1
+    criterion: "Kathy's face is centered in a close-up on the couch; the first frame is mid-kiss."
+    result: pass
+    evidence: "f0 and proposed in f14: eyes shut and lips touching, Kathy framed close against the rust throw with her face just left of center."
+  - id: AC2
+    criterion: She moves her head back, breaking off the kiss.
+    result: pass
+    evidence: "f17–21 eyes open and her face withdraws/turns away from lip contact; by f28–32 she is distinctly apart, still against the throw."
+  - id: AC3
+    criterion: Date 1 visibly moves back toward screen right during the shot, and in the last frame his head and shoulder are out of the right corner.
+    result: pass
+    evidence: "f30–46 his head and green shoulder move up/right while the couch back is uncovered; f46 has only a soft trace at the far edge, gone by about f48; f85 and f96 are clean."
+  - id: AC4
+    criterion: "Her mouth moves for one short line and is closed in the last frame; eyelids stay half-lowered and she does not smile."
+    result: pass
+    evidence: "Brief mouth opening at separation (f19–20), then sustained speaking shapes about f37–80, closed f81 onward. Eyes stay heavy-lidded and screen right; no smile. Guide's sustained speech-sized event 1.606–3.285 s."
+  - id: AC5
+    criterion: "Anatomy: Kathy has 1 head, 2 eyes with 1 pupil each (when open), 2 ears at most, 2 shoulders and no more than 2 arms; Date 1, while visible, has 1 head and no more than 2 arms; every visible limb joins its own body."
+    result: pass
+    evidence: "Native f16–46: Kathy 1 head, up to 2 eyes/1 pupil each and 2 ears, 2 shoulders as unveiled, 1 visible red-sleeved arm and hand (4 finger contours, thumb partly hidden); hand slips down from neck and leaves below the crop about f36–37. Date 1 shows 1 head, 1 profile eye and ear, and 1 shoulder/upper-arm contour joining torso; no visible hand. Kathy f48 onward: 1 head, 2 eyes/1 pupil each, 2 ears and 2 shoulders, 0 hands. No extra or detached limb; legs out of frame."
+checks:
+  identity:
+    result: pass
+    note: "Kathy's charcoal waves, hoops and red knit and his swept brown hair and green shirt agree with the canonical character sheets."
+  action:
+    result: pass
+    note: "Kiss breaks, her left hand releases, he physically withdraws right; the line starts as the last of his profile clears rather than waiting on a completely empty frame."
+  visual_consistency:
+    result: pass
+    note: "Warm practical look; swept candle/dresser corner, throw, armrest, curtain, plaster and uncovered couch. No background intruder or large redraw."
+  camera:
+    result: pass
+    note: "Locked close framing; couch stitching and throw fix the screen geography."
+  object_permanence:
+    result: pass
+    note: "No held prop. Couch is revealed behind his exit, not replaced by another prop."
+  timing:
+    result: pass
+    note: "Trim f14–85 inclusive (72 frames/3.000 s). Preserves a short eyes-closed kiss, hand release and exit, full line and closed-mouth tail. Mute guide."
+  continuity:
+    result: pass
+    note: "sh020 t002 f96 → f14: she is reclined left with left hand on neck, his body over her from right, eyes closed, no prop. Her other hand is hidden; his hand on her hip in the wide is below the new crop, other hand hidden. f85 → new sh040 t004 f5: Kathy remains reclined looking up/right, hands below crop; he has withdrawn right and is revealed upright looking left with both upper arms down, hands out of frame, no visible prop. Exact settling of his hands is not visible."
+findings:
+  - severity: minor
+    at_s: 1.54
+    description: "The line starts after the hand drops but overlaps the last ~0.4 s of his edge exit. The written action windows overlap; do not interpret this as a fully separated pause before speech."
+limitations:
+  - Frame-based only; no video-capable playback model used. No final audio or recorded-voice lip sync judged. Hidden hands/legs and the man's final seating contact cannot be counted directly.
+confidence: high
+recommendation: approve
+summary: "Approve with an edit fix: use source [14,86) at 24 fps and mute guide audio."

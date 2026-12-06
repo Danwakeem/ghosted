@@ -1,0 +1,91 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t002-r1
+shot: sc01-sh157
+take: t002
+spec_version: 1
+spec_sha256: 042c66fffa9d4367340051b8c14362364959882d1e26b473a07f8b6d0145c8ff
+media:
+  - path: scenes/sc01/shots/sh157/takes/t002/output-1.mp4
+    sha256: bf62431025e31081dcb1a3e90bd695982421718945f00b74df3675a6d18ca2ea
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:40Z
+methods: [ffprobe, studio-frames-4fps, ffmpeg-native-24fps, visual-hand-and-background-sweep, canonical-and-keyframe-comparison, actual-trimmed-cut-comparison]
+evidence:
+  - path: scenes/sc01/shots/sh157/reviews/evidence/t002/audit-00.png
+    note: Native-rate row-major indices f0–23; this and subsequent audit sheets are whole-frame thumbnails.
+  - path: scenes/sc01/shots/sh157/reviews/evidence/t002/audit-01.png
+    note: f24–47, pull and initial wisps.
+  - path: scenes/sc01/shots/sh157/reviews/evidence/t002/audit-02.png
+    note: f48–71, arrival and settle.
+  - path: scenes/sc01/shots/sh157/reviews/evidence/t002/hand-00.png
+    note: Native-pixel crop of opening reach, f0–15.
+  - path: scenes/sc01/shots/sh157/reviews/evidence/t002/native/f030.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/t002/native/f063.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-155-157.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-157f063-160.png
+  - path: scenes/sc01/shots/sh157/reviews/evidence/cuts/proposal-157-160.png
+    note: Comparison for the straight 2x alternative (f52 out).
+criteria:
+  - id: AC1
+    criterion: The first frame shows the shut louvered door and its knob, filling the frame.
+    result: pass
+    evidence: Both source f0 and the proposed cut's f6 fill frame with shut warm slats and one round knob; fingertips are still below the knob.
+  - id: AC2
+    criterion: A bare left hand reaches the knob, grips it and pulls the door open to screen left within about the first half second, then lets go.
+    result: pass
+    evidence: Pass in specified conform only. Thumb on image right with back of bare left hand toward camera. Reach f7–12, closes around knob f13, first crack f23, leaf swings screen left and release reads f30–32. Conform puts first crack near 0.38 s, clearly open and release around 0.50–0.54 s. Raw take is late.
+  - id: AC3
+    criterion: "Black wisps with a thin cold blue rim sweep in close to the lens from screen left toward screen right across the opening by about 1 s. They are still in frame at the end; Greg does not vanish into the closet."
+    result: pass
+    evidence: Pass in conform only. From about f41 three black tapering ribbons enter from upper screen left and extend right. At f63 (output f23) tips reach about two thirds of the picture, not past the right edge; still visible in raw f96. Straight 2x ending f52 cuts this whip before it reaches that extent.
+  - id: AC4
+    criterion: No face, eyes or whole figure is visible, and nothing in frame shows which side Kathy or Greg is standing on.
+    result: pass
+    evidence: f0–96 show only slats/knob, wrist/hand, closet and wisps. No faces, eyes, bodies or room-side landmarks; the hand entering from below does not establish Kathy's standing side.
+  - id: AC5
+    criterion: "The door is open at the end and does not swing shut again; the closet inside is dim, dark blue with a hint of hanging clothes, as in sc01-sh160."
+    result: pass
+    evidence: After the single leftward swing the opening stays exposed through f96. Shelf and muted light/olive/plum clothing are in the same dim teal palette as the actual sh160 rough f0.
+  - id: AC6
+    criterion: "Warm light on the door and hand; blue only on the wisps and dimly inside the closet."
+    result: pass
+    evidence: Warm amber on wrist, knob and wooden slats. Blue confined to the opening and the cold edge on the black ribbons f41–96.
+  - id: AC7
+    criterion: "Anatomy: exactly 1 hand with 4 or 5 fingers (thumb included) on 1 forearm that enters from the frame edge; no second hand or arm; Greg's wisps never read as fingers or join Kathy's arm."
+    result: pass
+    evidence: Native sequence inspection shows exactly one bare forearm from the bottom edge and one left hand on it. Five digit contours (including thumb) at f0–10 and in the grip; four clearly separable at release/hold, with overlap on the little-finger side. No extra forearm, second hand or joined wisp; at f63 the blue-edged tips are separated from the fingertips.
+checks:
+  identity:
+    result: pass
+    note: Bare warm hand with no jewelry/sleeve is consistent with Kathy's v1 red-slip look; black clay and cyan rim match Greg v1. No face identity is claimed.
+  action:
+    result: pass
+    note: Reach, close, leftward swing and release, then left-to-right wisps; judged at specified edit speed.
+  visual_consistency:
+    result: pass
+    note: Warm wood and clay hand versus cold closet/wisps; first/last keys and sh160 closet confirm design/state.
+  camera:
+    result: pass
+    note: Fixed knob-height ECU; no pullback or revealing reverse angle.
+  object_permanence:
+    result: pass
+    note: Swept both edges, slats, knob, hand, clothing and back wall. One knob is occluded under the closing fingers and reappears on the same opening leaf. No duplicate objects.
+  timing:
+    result: pass
+    note: "97 silent 720p frames at 24 fps. Conform at 24 fps using exactly f6,8,10,12,14,16,18,20,22,24,26,28,30 then f33,36,39,42,45,48,51,54,57,60,63 (24 frames; 1.000 s). Frame drops only, no interpolation. Start at 2x, then 3x to finish the wisp sweep; discard all other source frames."
+  continuity:
+    result: pass
+    note: From proposed sh155 t014 f96 Greg is left of Kathy at the shut closet. The kept sh155 t012 f77 also provides that door state, but wrongly seats Date 1. Insert f6 starts shut, f63 shows an open left leaf/wisps going right before cutting to kept sh160 t004 rough f0, with both leaves open, Kathy left and whole Greg right at threshold. It bridges the swap by hiding bodies, not by literally showing the crossover.
+findings:
+  - severity: minor
+    at_s: 1.708
+    description: At source speed the wisps arrive too late, and at a straight 2x one-second trim ending f52 they remain too short for the strongest handoff. Use the exact 24-frame conform; no retake needed.
+limitations:
+  - Frame-based visual review by GPT-6.2 Sol; no separate video-capable reviewer. Some finger tips overlap around the knob. Second closet leaf and off-screen body paths cannot be verified in the ECU.
+  - Outgoing comparison uses the actual tagged rough of sh160, not a final approved take; both its open right leaf and Kathy's second arm are revealed only on the wider side of the cut.
+confidence: high
+recommendation: approve
+summary: "Approve with edit fix: use the specified 24-frame 2x/3x conform, not the raw 4.04 s clip. Exactly one hand; the insert carries shut-to-open and left-to-right across the proposed cut."

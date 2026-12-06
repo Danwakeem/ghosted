@@ -11,171 +11,272 @@ output:
   pix_fmt: yuv420p
   audio_codec: aac
   audio_rate: 48000
-# SCENE 1 PICTURE CUT (picture only), editor, 2026-12-05. Script order sc01 1.1-1.19; all hard cuts.
-# 1.14 and 1.16 are unapproved lip-sync bases as tagged file clips (see notes): DRAFT only.
-# Frame-exact trims: 24 fps, source frames from 0, out exclusive. in_s sits just under the
-# frame time so the accurate seek keeps that frame; out_s = in_s + the clip length rounded down
-# to the millisecond, because the renderer rounds clip lengths to ms.
-# Shots with an approved take use it via `shot:` (approval-checked at render). The schema has no
-# speed change, so retimed or spliced shots (1.5b, 1.6, 1.15a) are conformed files built by
-# edits/conform/sc01/conform.sh, 1.17b's frame cover by edits/conform/sc01/v4.sh, and the
-# unapproved rough clips (with their corner tag) by edits/conform/sc01/rough.sh; all pinned
-# here by sha256.
+# SCENE 1 ROUGH CUT v5 with a SCRATCH MIX (dialogue only), editor, 2026-12-06. Order from D-0025 and
+# D-0026 (1.10, 1.12 and 1.17b cut; 1.11 is 1.11a + 1.11b; 1.15c new); all hard cuts. DRAFT only:
+# most new takes are unapproved, as file clips (see notes).
+# Frame-exact trims: 24 fps, source frames from 0. in_s sits just under the frame time so the
+# accurate seek keeps that frame; clip lengths are rounded down to the millisecond, because the
+# renderer rounds clip lengths to ms.
+# Shots with an approved take use it via `shot:` (approval-checked at render), except 1.6, a splice
+# built by edits/conform/sc01/conform.sh. Unapproved clips are built by edits/conform/sc01/v5.sh.
+# All file clips are pinned here by sha256.
 video:
   # 1.1 sc01-sh010
   - shot: sc01-sh010
     take: approved   # t004
     in_s: 2.9166
     out_s: 5.8326
-    note: "Owner's cut point (D-0016): source frames 70-140, 70 frames. Hard cut out on the matched mid-fall (D-0010)."
+    note: "Owner's cut point (D-0016): source frames 70-139. Hard cut on the matched mid-fall (D-0010)."
   # 1.2 sc01-sh020
   - shot: sc01-sh020
     take: approved   # t002
     in_s: 0.5832
     out_s: 4.0412
-    note: "Owner's cut point (D-0016): source frames 14-97 (to the end), 83 frames."
+    note: "Owner's cut point (D-0016): source frames 14-96."
   # 1.3 sc01-sh030
-  - shot: sc01-sh030
-    take: approved   # t006
-    in_s: 0.5832
-    out_s: 3.5832
-    note: "Review t006-r1: source frames 14-85 incl., 72 frames (3 s). Guide audio muted (D-0017)."
+  - path: edits/conform/sc01/sh030-t008-v5.mp4
+    sha256: 51931aaff2b979b585d9c559a904292740883d9e09fa2fe9c1142f10f26d63b1
+    in_s: 0
+    out_s: 3
+    note: "NEW, under review: unapproved take t008, frames 14-85. Guide audio stripped."
   # 1.4 sc01-sh040
-  - shot: sc01-sh040
-    take: approved   # t002
-    in_s: 0.3332
-    out_s: 2.3332
-    note: "Review t002-r1: source frames 8-55 incl., 48 frames (2 s). Guide audio muted. Review escalated the cut out to sh050 (couple's positions swap); judge it here."
+  - path: edits/conform/sc01/sh040-t004-v5c.mp4
+    sha256: 1bff694da088c29c10d68c90168c4fc7e8bbac4c94783a93eb30d6d77df2de13
+    in_s: 0
+    out_s: 2
+    note: "NEW, under review: unapproved take t004, frames 5-52 (reviewer's trim): ends on the closed grin. Guide audio stripped."
   # 1.5a sc01-sh050
   - shot: sc01-sh050
     take: approved   # t010
     in_s: 0
-    out_s: 3.0
-    note: "Approved t010, review t010-r1: source frames 0-71 ([0,3) s), keeps one relaxed blink and cuts before the second."
-  # 1.5b sc01-sh055
-  - path: edits/conform/sc01/sh055-t004-retime.mp4
-    sha256: 2139d17bc965cd06999cf2f0d05589f5bda9cbc4fe01d55e0d9d5384f630ba3d
-    in_s: 0
     out_s: 3
-    note: "CONFORMED from approved t004 (review t004-r1): source frames 0-109 at 110/72 (~152.8%) by frame drops, 72 frames (3 s). Built by conform/sc01/conform.sh."
+    note: "Approved t010, review t010-r1: frames 0-71."
+  # 1.5b sc01-sh055
+  - path: edits/conform/sc01/sh055-t006-v5c.mp4
+    sha256: 62985172278d7281cbe80635a458b090d16478259441f306ecdc3e13cf0b758d
+    in_s: 0
+    out_s: 4
+    note: "NEW, under review: unapproved take t006 (reviewer's trim): frames 0-82 in 70 frames, then 83-108 at normal speed. Ends phone up, hand in his hair, for 1.6."
   # 1.6 sc01-sh060
   - path: edits/conform/sc01/sh060-t006-splice.mp4
     sha256: 105444556a85cb6ad883b08d7414b0d7e9970a53488ee47e8a4afe327ca8e5b8
     in_s: 0
-    out_s: 4
-    note: "CONFORMED from approved t006 (review t006-r1 splice): source 0-46 / 52-57 / 81-95 retimed to 60 / 6 / 30 frames by frame repeats, 96 frames (4 s). Built by conform/sc01/conform.sh."
+    out_s: 3.583
+    note: "CONFORMED from approved t006 (conform.sh splice). v5: the warm hold after the flicker is 20 frames, was 30, so 1.6 has one warning flicker and moves on."
   # 1.7 sc01-sh070
   - shot: sc01-sh070
     take: approved   # t002
-    in_s: 0
-    out_s: 1.5
-    note: "Review t002-r1 splice, part 1: source frames 0-35 (36 frames)."
+    in_s: 0.3332
+    out_s: 0.4992
+    note: "Approved t002, v5 recut 1/4: lamp lit, frames 8-11. All three on/off stutters (3-6, 12-17, 24-30) are out, so the only flicker before the failure is the one in 1.6."
+  # 1.7 sc01-sh070
+  - shot: sc01-sh070
+    take: approved   # t002
+    in_s: 0.7499
+    out_s: 0.9999
+    note: "v5 recut 2/4: lit, frames 18-23."
+  # 1.7 sc01-sh070
+  - shot: sc01-sh070
+    take: approved   # t002
+    in_s: 1.3332
+    out_s: 1.4992
+    note: "v5 recut 3/4: lit, frames 32-35."
   # 1.7 sc01-sh070
   - shot: sc01-sh070
     take: approved   # t002
     in_s: 1.6249
-    out_s: 2.1249
-    note: "Review t002-r1 splice, part 2: source frames 39-50 (12 frames); drops the n36-38 fade frames. 48 frames (2 s) in total."
+    out_s: 2.4579
+    note: "v5 recut 4/4: the failure, cold blue, frames 39-58 (36-38, the soft fade, stay out: review t002-r1)."
   # 1.8 sc01-sh080
-  - shot: sc01-sh080
-    take: approved   # t006
+  - path: edits/conform/sc01/sh080-t008-v5.mp4
+    sha256: 96accac08ef4022fdcf569084ac18fdf81aea80b2504d51454f2bf7608ec5032
     in_s: 0
-    out_s: 4.0
-    note: "Approved t006, review t006-r1: source frames 0-95 ([0,4) s)."
+    out_s: 2
+    note: "NEW, under review: unapproved take t008, frames 0-47."
   # 1.9 sc01-sh090
   - shot: sc01-sh090
     take: approved   # t004
     in_s: 0.6249
     out_s: 3.6249
-    note: "Review t004-r1: source frames 15-86 incl., 72 frames (3 s)."
-  # 1.10 sc01-sh100
-  - shot: sc01-sh100
-    take: approved   # t004
-    in_s: 1.9166
-    out_s: 3.9166
-    note: "Review t004-r1: source frames 46-93 incl., 48 frames (2 s)."
-  # 1.11 sc01-sh110
-  - shot: sc01-sh110
-    take: approved   # t002
+    note: "Approved t004, review t004-r1: frames 15-86."
+  # 1.11a sc01-sh110
+  - path: edits/conform/sc01/sh110-t004-creep.mp4
+    sha256: 2114635cdc98db2125de2f267466211320086b9d3dce9fc9616746e7bb52f1cd
     in_s: 0
-    out_s: 5.0
-    note: "Review t002-r1 reference cut: source frames 0-119, 120 frames (5 s). Owner approved as is (D-0020)."
-  # 1.12 sc01-sh120
-  - shot: sc01-sh120
-    take: approved   # t002
-    in_s: 1.0416
-    out_s: 4.0416
-    note: "Review t002-r1 tail trim: source frames 25-96, 72 frames (3 s); the tail matches sh130's doorway."
+    out_s: 2.958
+    note: "NEW, under review: unapproved take t004: frames 0-47 at 1.5x, 48-86 at normal speed. Ends just after the fingers land (84)."
+  # 1.11b sc01-sh115
+  - path: edits/conform/sc01/sh115-t002-leapB.mp4
+    sha256: d1e01c3c685a9bf193151c6b5bf5c03fd921b6871f100ce439df56c6731787c5
+    in_s: 0
+    out_s: 1.166
+    note: "NEW, under review: unapproved take t002, version B: frames 5, 8, 14, 23 (he is gone in 4 frames), then 30-53, Greg alone. The frame shared with 1.11a is dropped. Alternatives in conform/sc01/preview/."
   # 1.13 sc01-sh130
-  - shot: sc01-sh130
-    take: approved   # t010
-    in_s: 0
-    out_s: 3.0
-    note: "Approved t010, review t010-r1: source frames 0-71 ([0,3) s). DOOR PATCH NOT APPLIED: the agreed fix (D-0023) needs rotoscoping through the gaps between Kathy's legs; the automatic test (conform/sc01/sh130-door-patch.sh) left jagged blocks, so this cut shows the take's door drift from f19."
-  # 1.14 sc01-sh140
-  - path: edits/conform/sc01/sh140-t004-rough.mp4
-    sha256: 732564865acb45b4a417c8071b90a6433dd445377115ad5168aed2d8b0adfd33
-    in_s: 0
-    out_s: 2.75
-    note: "ROUGH, NOT FINAL: unapproved take t004 (lip-sync base; review t004-r1: revise). Source [0,2.75) s, frames 0-65: 0.75 s over the script's 2 s. Corner tag. Built by conform/sc01/rough.sh."
-  # 1.15a sc01-sh150
-  - path: edits/conform/sc01/sh150-t002-retime.mp4
-    sha256: 6326ae8ff0dd9d3a452d141cba14a2bf5a74c89a55efc2f32f1a406e19321ea0
-    in_s: 0
-    out_s: 3
-    note: "CONFORMED from approved t002 (review t002-r1): the whole take, 97 frames retimed to 72 (4.042 s to 3 s, ~1.35x) by frame drops. Built by conform/sc01/conform.sh."
-  # 1.15b sc01-sh155
-  - shot: sc01-sh155
-    take: approved   # t012
-    in_s: 0.2499
-    out_s: 3.2499
-    note: "Approved t012, review t012-r1: source frames 6-77 ([0.25,3.25) s), 72 frames."
-  # 1.16 sc01-sh160
-  - path: edits/conform/sc01/sh160-t004-rough.mp4
-    sha256: 9d95d87a36a8ca3d273937d201326ed79e4bec3a8c17a6e27deb8d6777f109eb
-    in_s: 0
-    out_s: 4
-    note: "ROUGH, NOT FINAL: unapproved take t004 (lip-sync base; review t004-r1: revise). Source [0,4) s, frames 0-95. Corner tag. Built by conform/sc01/rough.sh."
-  # 1.17 sc01-sh170
-  - shot: sc01-sh170
-    take: approved   # t002
-    in_s: 0
-    out_s: 3.0
-    note: "Review t002-r1: source 0.00-3.00 s, frames 0-71 (3 s). Guide audio muted."
-  # 1.17b sc01-sh175
-  - path: edits/conform/sc01/sh175-t002-hold36.mp4
-    sha256: a026ca3289e0ef177677a8eaeff127d90744ea7ded3aa74c68218559b2c7f85a
+  - path: edits/conform/sc01/sh130-t012-v5.mp4
+    sha256: 6ca8e983b5aa4ec44e1b775f9d0ef7a52954cf88a4935ea43558798c896d02ca
     in_s: 0
     out_s: 2
-    note: "CONFORMED from approved t002 (conform/sc01/v4.sh): source frames 24-71 ([1,3) s, review t002-r1) with 37-38 (Date 1's face doubles) covered by frame 36 (D-0024). 48 frames."
+    note: "NEW, under review: unapproved take t012, frames 2-49."
+  # 1.14 sc01-sh140
+  - path: edits/conform/sc01/sh140-t004-v5.mp4
+    sha256: ae2761555392096d78d5e0fed4c94e7b35b4f3cc1a37baed9173b0a0e51574f1
+    in_s: 0
+    out_s: 2.75
+    note: "NEW, under review: unapproved take t004, lip-sync base, frames 0-65 as in v4."
+  # 1.15a sc01-sh150
+  - path: edits/conform/sc01/sh150-t004-v5c.mp4
+    sha256: 005ee588ad93574e8e6e43ae7cd6cf07f5231a16c94d4703345ecc0fb3c5462f
+    in_s: 0
+    out_s: 3
+    note: "NEW, under review: unapproved take t004 (reviewer's trim): frames 0-96 in 72 frames, both ends kept."
+  # 1.15b sc01-sh155
+  - path: edits/conform/sc01/sh155-t014-v5c.mp4
+    sha256: 5c2b0151a534d76f9801ef46a5d6e6d2ecda1df030ce487d3051dc8d24a3041b
+    in_s: 0
+    out_s: 3
+    note: "NEW, under review: unapproved take t014 (reviewer's trim): frames 0-96 in 72 frames, both ends kept."
+  # 1.15c sc01-sh157
+  - path: edits/conform/sc01/sh157-t002-v5c.mp4
+    sha256: 5d01c2275b9d4369d10fc42ef1d60deded1a6481662f7dde181ae4eb83cbace3
+    in_s: 0
+    out_s: 1
+    note: "NEW, under review: unapproved take t002 (reviewer's trim): every 2nd frame of 6-30, every 3rd of 33-63 (1 s, D-0026)."
+  # 1.16 sc01-sh160
+  - path: edits/conform/sc01/sh160-t004-v5.mp4
+    sha256: e1121c02eac06ecb7655404b456d3556afe19d0a6448541ed7721eaedbbfe630
+    in_s: 0
+    out_s: 4
+    note: "NEW, under review: unapproved take t004, lip-sync base, frames 0-95 as in v4."
+  # 1.17 sc01-sh170
+  - path: edits/conform/sc01/sh170-t004-v5c.mp4
+    sha256: e1d1f65acfa55af078bdf3d34605225622c49af69d252dc955bb84557cdeba25
+    in_s: 0
+    out_s: 3.5
+    note: "NEW, under review: unapproved take t004, frames 6-89 (reviewer's trim): a beat, the line, cut as her hand reaches his collar. Guide audio stripped."
   # 1.18 sc01-sh180
   - shot: sc01-sh180
     take: approved   # t010
     in_s: 0
-    out_s: 4.0
-    note: "Approved t010, review t010-r1: source frames 0-95 ([0,4) s)."
+    out_s: 4
+    note: "Approved t010, frames 0-95."
   # 1.19 sc01-sh190
   - shot: sc01-sh190
     take: approved   # t002
     in_s: 0
-    out_s: 6.0
-    note: "Review t002-r1: source frames 0-143, 144 frames (6 s). Owner approved as is (D-0020)."
-audio: []
+    out_s: 6
+    note: "Approved t002, frames 0-143."
+audio:
+  # whole scene
+  - path: audio/scratch/silence-62s.wav
+    sha256: d96646becb4bf2f56a4089b84b40123c714261198dc27c4a6dc6c9d4d9740559
+    start_s: 0
+    duration_s: 61.75
+    note: "SCRATCH. Digital silence made with ffmpeg (conform/sc01/v5.sh), so the sound stream runs from the first frame to the last. Without it the stream starts at the first line (7.3 s) and relies on the player honouring a start offset."
+  # 1.3
+  - path: audio/dialogue/recordings/sc01-sh030-kathy-20261206T002200Z.m4a
+    sha256: fa454e3c48001b54fafaff3a3ff9ea0185696fa27444d8d08c2677f88cfce050
+    start_s: 7.2917
+    in_s: 0.6250
+    duration_s: 1.9167
+    gain_db: -0.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. By the way, my apartment's haunted. On the guide's timing, frame for frame."
+  # 1.4
+  - path: audio/dialogue/recordings/sc01-sh040-date1-20261206T002211Z.m4a
+    sha256: f0f81e392b2e77cd7d384216fe63827a70662f787cb53edd7494af0d36b8bba1
+    start_s: 9.6667
+    in_s: 1.0000
+    duration_s: 0.3958
+    gain_db: -4
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. 'Ha.' Split from the next phrase in the pause, to sit on the mouth."
+  # 1.4
+  - path: audio/dialogue/recordings/sc01-sh040-date1-20261206T002211Z.m4a
+    sha256: f0f81e392b2e77cd7d384216fe63827a70662f787cb53edd7494af0d36b8bba1
+    start_s: 10.3542
+    in_s: 1.3958
+    duration_s: 1.0417
+    gain_db: -4
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. 'Sure it is.' 7 frames later than recorded, on the mouth."
+  # 1.5a
+  - path: audio/dialogue/recordings/sc01-sh050-kathy-20261206T002225Z.m4a
+    sha256: 9139682f07d91465c15b36030ceaf9f1a079dd97e4df0a6dd01d3068bd42f451
+    start_s: 11.4583
+    in_s: 0.7917
+    duration_s: 2.8750
+    gain_db: 1.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. Gonna slip into something. Don't get scared of anything. Mouth is closed in this take (lip-sync later); starts as she rises."
+  # 1.14
+  - path: scenes/sc01/shots/sh140/references/audio-v2.wav
+    sha256: 6b9ebcce206f3b10f1ea8696a26565d6f628bba2fdcf49a0270d469d93e68135
+    start_s: 34.5000
+    in_s: 0.0000
+    duration_s: 2.7500
+    gain_db: -1.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. Oh my god. Not now. The lip-sync input at its exact timing: starts on the first frame of 1.14."
+  # 1.16
+  - path: audio/dialogue/recordings/sc01-sh160-kathy-20261206T002418Z.m4a
+    sha256: e67d24a70c78a1efa9aa5829833a1d9426f399af88c3aec57bf6a751762492f7
+    start_s: 44.2917
+    in_s: 0.4583
+    duration_s: 2.6667
+    gain_db: -5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. Just stay in this closet for one evening, Greg! Starts 5 frames before her mouth so that 'Greg!' is done as the door shuts. Recording touches full scale in places."
+  # 1.17
+  - path: audio/dialogue/recordings/sc01-sh170-date1-20261206T002404Z.m4a
+    sha256: c1ef9bf6fc2b906b5a1f8c439cf69373174955855d14cd1369fd8efb9d933524
+    start_s: 48.5000
+    in_s: 0.4167
+    duration_s: 2.0000
+    gain_db: -4.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. I had no idea you were serious. On the guide's timing; runs about 5 frames past the mouth. One peak touches full scale."
+  # 1.18
+  - path: audio/dialogue/recordings/sc01-sh180-kathy-20261206T002347Z.m4a
+    sha256: c046f214adb185389472624d56384b0d207453d6e8eff02bf3ff9ba9a97e69b0
+    start_s: 52.2083
+    in_s: 0.4167
+    duration_s: 0.9792
+    gain_db: 0.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. 'I told you.'"
+  # 1.18
+  - path: audio/dialogue/recordings/sc01-sh180-kathy-20261206T002347Z.m4a
+    sha256: c046f214adb185389472624d56384b0d207453d6e8eff02bf3ff9ba9a97e69b0
+    start_s: 53.3542
+    in_s: 1.3958
+    duration_s: 1.3333
+    gain_db: 0.5
+    fade_in_s: 0.01
+    fade_out_s: 0.02
+    note: "SCRATCH. Owner's own recording. 'Come on, let's just ignore it.' 4 frames later than recorded, on the tug."
 subtitles: null
 notes: |-
-  Scene 1 PICTURE CUT, editor, 2026-12-05 (export main-DRAFT-v4): 1707 frames = 71.125 s
-  (script target 73 s; 1.1-1.2 run 6.375 s at the owner's cut, D-0016, against 9 s in the
-  script; 1.14 runs 2.75 s against 2 s). Picture only: guide audio on 1.3, 1.4 and 1.17 is muted
-  (use_clip_audio off; D-0017, D-0020); no music or effects yet.
-  20 of 22 shots use approved takes. NOT FINAL (lip-sync bases, small corner tag, built by
-  edits/conform/sc01/rough.sh): 1.14 sh140 t004 and 1.16 sh160 t004. As file clips they bypass
-  the render's approval check: not lockable until both are `shot: ... take: approved`.
-  CONFORMED from approved takes (the schema has no speed change or frame repeat): 1.5b sh055
-  t004 (retime), 1.6 sh060 t006 (splice + retime), 1.15a sh150 t002 (retime), all conform.sh;
-  1.17b sh175 t002 (frames 37-38 covered by 36, D-0024), v4.sh. The 1.7 sh070 three-frame
-  cut-out is two clips of the same approved take.
-  OPEN: 1.13 sh130 door patch (D-0023) is not applied; see that clip's note.
-  Earlier placeholders and rough clips stay on disk, unused.
+  Scene 1 ROUGH CUT v5, SCRATCH MIX, editor, 2026-12-06 (export main-DRAFT-v5c): 1482 frames =
+  61.750 s (script target 64 s). Superseded, do not use: main-DRAFT-v5 (its
+  sound stream starts late) and main-DRAFT-v5b (before the reviewers' trims).
+  SOUND: scratch only. The owner's recorded lines, placed to judge rhythm: no effects, music, room
+  tone, noise reduction or limiting. Seedance guide audio is never used. Lines are the owner's own
+  recordings (no license needed), newest take of each, except 1.14 (the lip-sync input).
+  APPROVED: 1.1, 1.2, 1.5a, 1.6, 1.7, 1.9, 1.18, 1.19. UNDER REVIEW: every other shot, as file
+  clips that bypass the render's approval check (render.json lists them as approved; they are
+  not). Not lockable until each is `shot: ... take: approved` or conformed from an approved take.
+  1.6/1.7: one warning flicker in 1.6, then the failure in 1.7; 24 frames (1 s) shorter than v4.
+  OPEN: the 1.11b leap has no recoil in the take; the edit hides the float, it can't add fright.
+  Earlier conform files, placeholders and rough clips stay on disk, unused.
+  For later (D-0026): a couch squeak under 1.4, covering Kathy sitting up off screen.
 
   SOUND PLAN for 1.1-1.2 (from the shots' editor sound notes; nothing sourced yet, every file gets its
   source and license in its audio entry's note):

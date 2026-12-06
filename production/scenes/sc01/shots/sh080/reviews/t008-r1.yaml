@@ -1,0 +1,86 @@
+# Continuity review. Created by `scripts/studio review init`; the reviewer fills in the verdicts.
+schema: animation-studio/review@1
+id: t008-r1
+shot: sc01-sh080
+take: t008
+spec_version: 4
+spec_sha256: 653e8beed23c9b4996f0e324cf4db96b49ccde0e615eac9821e46f7439dd9929
+media:
+  - path: scenes/sc01/shots/sh080/takes/t008/output-1.mp4
+    sha256: 10e4afa2601e8accff1f12f3818e8fda5af3f7b8fc96f21d931bee0679cd86e3
+reviewer:
+  agent: agent
+  model: gpt-6.2-sol
+created_at: 2026-12-06T21:06:36Z
+methods:
+  - GPT-6.2 Sol image vision; FFmpeg 24 fps head/hands crops, native-cadence full-FOV sweep and gamma lift of bookends, 8 fps contact sheet and ffprobe.
+  - Compared current keyframes, canonical Date 1 v1 and apartment scare v2, actual main.yaml cut neighbors, and the last/next views of his hands across inserts. Source frames zero-based.
+evidence:
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/bookends.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/look-01.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/look-02.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/shadow-sweep.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/sh060-conform-f095.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/sh070-t002-f050.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/sh090-t004-f015.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/sh100-t004-f046-f093.png
+  - path: scenes/sc01/shots/sh080/reviews/evidence/t008/sh110-t002-f000.png
+criteria:
+  - id: AC1
+    criterion: The room is dark and cold blue and the lamp is off from the first frame to the last.
+    result: pass
+    evidence: "Cold blue directional light; lamp shade and candle remain dark from f0 to f96. Small amber dots are outside the window, not an interior practical."
+  - id: AC2
+    criterion: Date 1 looks down at his phone, then raises his head and looks screen left toward the dresser.
+    result: pass
+    evidence: "f0–8 down at phone with a small smile; pupils lead screen left f9–20, head comes up and turns f20–40, then a sober closed-mouth left look is established by f47."
+  - id: AC3
+    criterion: The phone is still in his hands in the last frame.
+    result: pass
+    evidence: "Same dark phone low in both hands f0, f47 and f96. No release or transfer inside the take."
+  - id: AC4
+    criterion: "Greg is not in the shot: no creature, red eyes or creature-shaped shadow."
+    result: pass
+    evidence: "Across f0–96 full-FOV thumbnails and lifted f0/47/96: left foliage/dresser/window, throw and couch, low foreground, right wall/lamp shadow and door edge clear of creature, eyes, tendrils or claws. Shadow resolves to lamp and architectural edges."
+  - id: AC5
+    criterion: The furniture does not move and the dresser drawers stay shut.
+    result: pass
+    evidence: "Couch, pillow, throw, dresser face/knobs and lamp silhouette hold with no visible positional drift; drawers remain flush throughout visible portion. Kept sh090 f15 also begins flush."
+  - id: AC6
+    criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs, all joined to his body; there is exactly 1 phone."
+    result: pass
+    evidence: "Native f0–39 head-turn crops and f47/f96: 1 head, 2 eyes each with 1 pupil, 2 ears with far ear partly hidden at angle, 2 arms joined to shoulders, 2 connected hands with about 4 readable digits per grip and thumbs partly hidden, 2 joined trouser legs/shoes, 1 phone. No extra visible digit or limb emerges in the turn."
+checks:
+  identity:
+    result: pass
+    note: "Swept hair, brow and buttoned green shirt/tan trousers match Date 1 under the cold grade."
+  action:
+    result: pass
+    note: "Reads as noticing something left while remaining seated and keeping the phone in both hands."
+  visual_consistency:
+    result: pass
+    note: "Cold blue miniature look holds; whole background swept with lifted dark-region checks. No creature or warm source."
+  camera:
+    result: pass
+    note: "Locked couch frame; pillow, window sill and lamp base maintain placement."
+  object_permanence:
+    result: pass
+    note: "Exactly one phone throughout; pillow stays beside him inside this take."
+  timing:
+    result: pass
+    note: "Use source f0–47 inclusive (48 frames/2.000 s); he looks down, turns left, and settles without a redundant tail."
+  continuity:
+    result: fail
+    note: "sh070 t002 f50 → f0: lamp and cold shadow match, but insert shows no posture, gaze or hands. Last visible state sh060 conform f95: upright, gaze right at phone held up in left hand, right on hair; f0 still seated but gaze down, both hands low on phone (off-screen lowering expressly intended by v4). f47 → sh090 t004 f15: shut dresser and cold light pay off his leftward gaze; character, hands and phone are all out of frame in dresser insert. sh100 t004 f46–93 gives a down-left then left close-up with neither hand shown. sh110 t002 f0 then reveals him tucked behind the lifted pillow, gripping it with both hands, gaze screen right; phone absent from visible grip. This does not match the continuity promised in sh080 v4."
+findings:
+  - severity: major
+    at_s: 0
+    description: "The right hand comes off hair and joins the now-lowered left-hand phone across sh070 without any visible action. This is written into sh080 v4 as an off-screen beat; flagging it as major per cut-review rule, not asking for a new take solely on that basis."
+  - severity: major
+    at_s: 1.9583
+    description: "After the dresser and reaction inserts, the two-handed phone and untouched pillow state becomes both hands clutching the pillow with no visible phone in sh110 f0. The edit shows no hand/prop transition, and the stated sh110 match is contradicted. No trim of sh080 can fix it; director needs to reconcile that contract or bridge the move."
+limitations:
+  - "Frame-based only; no video-capable playback model used. Shadow lift supports a gross shapes check, not subpixel texture changes; dark wrapped fingers and the bottom dresser drawer are partly occluded. Inserts do not establish hidden body/hand positions or where the phone goes."
+confidence: high
+recommendation: escalate
+summary: "Picture candidate [0,48) at 24 fps is clean and creature-free. Escalate the unshown phone/pillow change before calling the sequence continuous."
