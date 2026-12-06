@@ -1,0 +1,92 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0108
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:50:45Z
+reason: "1.8: no Greg. He's on his phone in the dark, then looks up toward the dresser. About $0.64 a try; $1.83 of the cap is already spent."
+amount_usd: 4
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh080 \"Alone in the dark, he looks up from his phone\" (spec v4): up to 2 take(s), at most $4.00"
+subject:
+  shot: sc01-sh080
+  spec_version: 4
+  spec_sha256: 653e8beed23c9b4996f0e324cf4db96b49ccde0e615eac9821e46f7439dd9929
+  max_attempts: 2
+  budget_usd: 4
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: Alone in the dark, he looks up from his phone
+    purpose: "The light has gone out and he only slowly notices: a short, quiet beat that points us at the dresser. Greg does not appear (D-0025). (script shot 1.8)"
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: date-1
+        action: The room is already dark and cold blue. Date 1 sits looking down at his phone.
+        start_s: 0
+        end_s: 0.7
+      - order: 2
+        who: date-1
+        action: "He lifts his head and looks toward the dresser, SCREEN LEFT; his smile fades. The phone stays in his hands."
+        start_s: 0.7
+        end_s: 2
+    camera:
+      framing: "MS, the couch setup (the sc01-sh020 and sc01-sh060 framing: couch, window, lamp, front-door edge)"
+      angle: eye level, straight-on (the couch setup)
+      movement: locked off
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. The floor lamp and the dresser candle are dead. The cold light comes from off-frame; its source, Greg, is not seen, not even as a shadow."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh080/keyframes/first-frame-v2.png
+        sha256: c7a6d3a5881e39f43991c1ee75a63a1b23478cc74b6207d34e784822c982b695
+      - role: last_frame
+        path: scenes/sc01/shots/sh080/keyframes/last-frame-v4-2.png
+        sha256: 034796a5b9cd03a0ac0b515d85a75dcc77a26c53d350909feb218f91f3b08422
+    references: []
+    continuity:
+      - "Out of sc01-sh070: the lamp is already dead and dark in the first frame, and nothing changes in the light during the shot."
+      - "Couch, throw, pillow, window and lamp are where they are in sc01-sh060; Date 1 sits CENTER-RIGHT (D-0018), the phone held low in both hands."
+      - "NO GREG: his first appearance in the film is sc01-sh110. No creature, eyes, tendrils, claw or creature-shaped shadow anywhere."
+      - "The dresser drawers at the left edge are still SHUT; the top one opens in sc01-sh090, the next shot, which is what he is looking at."
+      - "Into sc01-sh110 (after the dresser close-up): the same seat, the head still turned to screen left, the phone still in his hands, the cream pillow untouched beside him."
+      - "ENTRY STATE (first-frame-v2, after the sc01-sh070 lamp insert): room dark, lamp and candle dead; Date 1 center-right, phone low in BOTH hands, head down, mild smile. Between sc01-sh060 (phone raised in the left hand, right hand at his hair) and this frame he lowers both hands; that happens off-screen during the 2 s lamp close-up."
+      - "EXIT STATE (last-frame-v4-2): the same body, hands, phone and seat; head up and turned to screen LEFT, both pupils left, smile gone, mouth closed. Drawers shut, cream pillow at his left elbow, no Greg."
+      - "ANATOMY COUNT. Both frames: Date 1 1 head, 2 eyes with 1 pupil each, 2 ears (the far one a sliver in the last frame), 2 arms, 2 hands with 4 fingers each, 2 legs, 2 shoes; 1 phone. Background swept: the last frame is the first frame's own pixels everywhere outside the silhouettes of his old and new head (difference check 0 at full size and at 1280x720); the sill, wall and couch lines run straight through (keyframe cut review v1)."
+    acceptance:
+      - id: AC1
+        criterion: The room is dark and cold blue and the lamp is off from the first frame to the last.
+      - id: AC2
+        criterion: Date 1 looks down at his phone, then raises his head and looks screen left toward the dresser.
+      - id: AC3
+        criterion: The phone is still in his hands in the last frame.
+      - id: AC4
+        criterion: "Greg is not in the shot: no creature, red eyes or creature-shaped shadow."
+      - id: AC5
+        criterion: The furniture does not move and the dresser drawers stay shut.
+      - id: AC6
+        criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs, all joined to his body; there is exactly 1 phone."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Cinematographer, spec v4 (D-0025): FIRST + LAST FRAME. No Greg. The last frame is the first frame with only his head replaced. Prompt: he lifts his head and turns it to screen left, the smile fades; hands, phone, body, lamp and furniture stay perfectly still; nothing appears on the wall. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh080 --prompt-file production/scenes/sc01/shots/sh080/prompts/t004.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: the two frames differ only in his head, so the set should hold still. The look is asked for within the first second because about 2 s is used and Seedance starts late (D-0016). The prompt does not name a creature, so as not to invite one. FALLBACK: if the look comes late, start the trim about 0.5 s before it; if the turn smears, ask for the eyes first and then the head. COST: $0.64 per take; $1.83 spent before + 2 x $0.64 = $3.11, cap $4."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Room tone with the lamp buzz gone, a very low hum. The wood scrape of sc01-sh090 starts just before he looks up, so the sound gives him a reason to look.
+      COVERAGE (D-0012 item 13): about 2 s on screen, trimmed from the generated take.
+      STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
+    limits:
+      max_attempts: 2
+      budget_usd: 4

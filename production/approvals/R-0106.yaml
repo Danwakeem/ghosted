@@ -1,0 +1,82 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0106
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:50:44Z
+reason: "1.4: 'Ha. Sure it is.' Now he sits upright with his arms down, matching the next shot. About $0.64 a try; $0.61 of the cap is already spent."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh040 \"Date 1 grins: 'Sure it is'\" (spec v2): up to 2 take(s), at most $2.00"
+subject:
+  shot: sc01-sh040
+  spec_version: 2
+  spec_sha256: 9a56b32ccef235a505cb739867941b8b77229bb2c18addcc0a5155f8f84a6679
+  max_attempts: 2
+  budget_usd: 2
+  capability: image-to-video
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "Date 1 grins: 'Sure it is'"
+    purpose: Date 1 takes it as a joke, so the later scare lands. (script shot 1.4)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: date-1
+        action: Sitting upright with both arms down, he grins, amused, and says one short line toward Kathy off-frame left (the owner's recording runs about 1.2 s).
+        start_s: 0
+        end_s: 2
+    camera:
+      framing: "CU, Date 1, chest up: wide enough to see that both arms hang down"
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh040/keyframes/first-frame-v2.png
+        sha256: 7f187143f8b224560be8837b7f1401cefb0c554eecee9db6dea9530996fde55a
+    references: []
+    continuity:
+      - "Out of sc01-sh030: he has just moved back from the kiss to his own end of the couch. Kathy is off-frame LEFT; his eyeline is screen left, the reverse of hers."
+      - "Must match sc01-sh050's first frame (keyframes/first-frame-v3.png), which follows directly (D-0025): upright, CENTER-RIGHT on the couch, facing the camera with his head turned to screen left, both arms DOWN with his hands on his knees or in his lap, the cream pillow behind him at screen right, the window and rust curtain behind his head."
+      - No hand or arm near his head, and he does not lean on the couch back (the earlier frame did).
+      - "ENTRY STATE (first-frame-v2, from sc01-sh030): he has just sat back at his end: upright, center-right, shoulders level, both arms down, hands out of frame, looking screen LEFT, closed-mouth grin."
+      - "EXIT STATE into sc01-sh050's approved take (frame 0): the same seat, shoulder line, head turn and gaze; hands on his thighs; window and rust curtain behind his head, rounded couch end and cream pillow at screen right. Only the mouth differs (an open smile there), so end the line on an open or half-open grin. Kathy has moved from reclined to rising while off-frame, during this shot."
+      - "ANATOMY COUNT. Date 1: 1 head, 2 eyes with 1 pupil each, 2 ears, 2 upper arms joined at the shoulders, 0 hands in frame. Background swept: clean. The lamp shade is just out of frame at the right."
+    acceptance:
+      - id: AC1
+        criterion: Date 1 is in a close-up, upright, grinning, looking screen left.
+      - id: AC2
+        criterion: "Both upper arms hang down at his sides for the whole shot; no hand or forearm comes near his head."
+      - id: AC3
+        criterion: His mouth moves for one short line.
+      - id: AC4
+        criterion: His seat, posture, shirt and background agree with sc01-sh050's first frame.
+      - id: AC5
+        criterion: Warm lamp light, no blue.
+      - id: AC6
+        criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 ears and 2 arms, both joined at the shoulders; his hands are out of frame or exactly 2, resting low, with 4 or 5 fingers each."
+    strategy:
+      capability: image-to-video
+      model: seedance-2.5-flash
+      notes: "Cinematographer, spec v2 (D-0025): FIRST FRAME ONLY, for free lip motion. The frame is redrawn from a crop of sc01-sh050's approved first frame, so seat, shoulders, pillow, curtain and window match that shot. Prompt: both arms stay down and no hand enters the frame. DIALOGUE (D-0017): generate_audio=true, guide track only. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh040 --prompt-file production/scenes/sc01/shots/sh040/prompts/t002.md --resolution 720p --param generate_audio=true. WHY: take t002 spoke this line well the same way; the voice is muted in the edit. New: arms down and hands below the frame, no extra chuckle (t002 had a stray jaw opening between 'Ha' and 'Sure'), and an ending on an open grin, because sc01-sh050's approved take opens on one. FALLBACK: if the grin closes at the end, trim to the last open-grin frame; if a hand comes up, drop the laugh wording and ask for the line with a still head. COST: $0.64 per take; $0.61 spent before + 2 x $0.64 = $1.89, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1 (grinning): "Ha. Sure it is."
+      COVERAGE (D-0012 item 13): about 2 s on screen, trimmed from the generated take. The recorded line runs about 1.2 s.
+      STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
+    limits:
+      max_attempts: 2
+      budget_usd: 2

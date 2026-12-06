@@ -19,7 +19,7 @@ spec:
   actions:
     - order: 1
       who: kathy
-      action: "Kathy's left hand, just short of the round knob, closes on it and yanks the left leaf of the louvered closet open to screen left, then lets go."
+      action: Kathy's left hand, just short of the round knob, closes on it and yanks the left leaf of the louvered closet open to screen left, then lets go.
       start_s: 0
       end_s: 0.5
     - order: 2
@@ -55,7 +55,7 @@ spec:
     - id: AC1
       criterion: The first frame shows the shut louvered door and its knob, filling the frame.
     - id: AC2
-      criterion: "A bare left hand reaches the knob, grips it and pulls the door open to screen left within about the first half second, then lets go."
+      criterion: A bare left hand reaches the knob, grips it and pulls the door open to screen left within about the first half second, then lets go.
     - id: AC3
       criterion: "Black wisps with a thin cold blue rim sweep in close to the lens from screen left toward screen right across the opening by about 1 s. They are still in frame at the end; Greg does not vanish into the closet."
     - id: AC4
@@ -69,15 +69,15 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v1 (D-0026, revised after keyframe-cut-review-v1): FIRST + LAST FRAME. First: the hand short of the knob, so the grab is on screen. Last: the door just open and Greg sweeping in but NOT inside, so sc01-sh160 plays the only shove. Frames: codex-still sc01-c-sh157-first-a and sc01-c-sh157-last-a, edits of the earlier frames with sc01-sh160's first frame as the reference for the closet, graded toward its door. HARDWARE: the knob is on the LEFT leaf, as in sc01-sh160 (which has one on each leaf); the anchor wide shows only one, on the right leaf. Prompt: at once the hand closes on the knob, yanks the door open to screen left and lets go; as the door opens, black blue-rimmed wisps sweep in from screen LEFT toward the RIGHT; all within the first second; no holds; no face. Prompts: keyframes/prompt-first-frame-v2-reach.md and prompt-last-frame-v2-sweep.md. Run: --resolution 720p (duration_s is the take length, 4 s); silent via the registry's fixed generate_audio=false (D-0009)."
+    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v1 (D-0026, revised after keyframe-cut-review-v1): FIRST + LAST FRAME. First: the hand short of the knob, so the grab is on screen. Last: the door just open and Greg sweeping in but NOT inside, so sc01-sh160 plays the only shove. Frames: codex-still sc01-c-sh157-first-a and sc01-c-sh157-last-a, edits of the earlier frames with sc01-sh160's first frame as the reference for the closet, graded toward its door. HARDWARE: the knob is on the LEFT leaf, as in sc01-sh160 (which has one on each leaf); the anchor wide shows only one, on the right leaf. Prompt: at once the hand closes on the knob, yanks the door open to screen left and lets go; as the door opens, black blue-rimmed wisps sweep in from screen LEFT toward the RIGHT; all within the first second; no holds; no face. Prompts: keyframes/prompt-first-frame-v2-reach.md and prompt-last-frame-v2-sweep.md. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh157 --prompt-file production/scenes/sc01/shots/sh157/prompts/t001.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: about 1 s is used, so the grab, the yank and the wisps are all asked for within the first second. The prompt counts the one hand and keeps the wisps as tapering ribbons. FALLBACK: if the action is spread over the 4 s, speed up the yank in the edit; if the wisps grow fingers, ask for a single thick smear of black. COST: $0.64 per take; $0.00 spent before + 2 x $0.64 = $1.28, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): A hard door yank (latch and rattling slats) and a whoosh left to right, running into the shove in 1.16.
     COVERAGE (D-0012 item 13): about 1 s on screen: generate 4 s (Seedance's minimum) and trim to the yank and the whip.
   limits:
-    max_attempts: 3
-    budget_usd: 0
+    max_attempts: 2
+    budget_usd: 2
 state:
-  status: storyboarded
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -88,3 +88,8 @@ state:
       to: storyboarded
       by: agent
       note: Keyframes serve as the board
+    - at: 2026-12-06T20:50:46Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0114

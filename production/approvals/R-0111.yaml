@@ -1,0 +1,97 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0111
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:50:45Z
+reason: "1.13: the bathroom door flies open and Kathy rushes out, then stops and stares at Greg. About $0.64 a try; $3.06 of the cap is already spent."
+amount_usd: 5
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh130 \"Kathy bursts out of the bathroom and sees Greg\" (spec v4): up to 2 take(s), at most $5.00"
+subject:
+  shot: sc01-sh130
+  spec_version: 4
+  spec_sha256: 3f2e6d692852b34519410a83d70fe118897331c7d96c6ffaebde4a0cd6d9e8e1
+  max_attempts: 2
+  budget_usd: 5
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: Kathy bursts out of the bathroom and sees Greg
+    purpose: "Kathy heard the commotion and comes out fast, in the red dress; then her face gives nothing away. Replaces 1.12 as well (D-0025). (script shot 1.13)"
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: The closed bathroom door is flung open into the room and Kathy comes straight out, fast, in the red slip dress.
+        start_s: 0
+        end_s: 0.9
+      - order: 2
+        who: kathy
+        action: "She stops dead one step outside the doorway and looks SCREEN LEFT toward Greg; her face is deadpan throughout."
+        start_s: 0.9
+        end_s: 2
+    camera:
+      framing: MS, Kathy and the bathroom doorway
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg's cold light still fills the room from screen left; warm light spills out of the bathroom when the door opens and rims her from behind."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh130/keyframes/first-frame-v4.png
+        sha256: 0020f13726d5657516d8079eec956f780e7de64588f9f5d3a78c3d67d402d6ef
+      - role: last_frame
+        path: scenes/sc01/shots/sh130/keyframes/last-frame-v4.png
+        sha256: 18ce4658db4c64a61753a208dab130e0065164717f223beeaa047be0331429bb
+    references: []
+    continuity:
+      - "Follows sc01-sh115 directly (1.12 is cut): she is reacting to the yelp and the thump. The door is CLOSED at the start, as sc01-sh055 left it."
+      - "Quick body, still face: the hurry is in the door and her steps, never in her expression."
+      - Eyeline screen left toward Greg and Date 1 at the couch, both off-frame.
+      - The door ends wide open into the room, toward the kitchenette, as in sc01-sh150's wide, and does not swing back.
+      - "Outfit change (D-0012 item 1): she went in wearing kathy-date1-arrival (sc01-sh055) and comes out in kathy-date1-red, which holds for the rest of sc01."
+      - "First appearance of the Date 1 dress: fitted knee-length red slip dress, thin straps, small gold hoops, hair down in loose waves, dark low heels (PG)."
+      - "Into sc01-sh140: hard cut from this cold light to her warm close-up, the same deadpan face."
+      - "ENTRY STATE (first-frame-v4, the same image as sc01-sh120's first keyframe): the room cold and dark, lamps and sink light off; the bathroom door shut except for a hairline of warm light at its knob edge; nobody in frame. Out of sc01-sh115: Greg is behind the empty couch and Date 1 has leapt out of frame; both are off-screen left."
+      - "EXIT STATE (last-frame-v4): the door wide open, its leaf standing to the LEFT of the doorway over the end of the counter, knob at its free left edge, the same position as in sc01-sh150's wide. Kathy stands one step out, both feet planted, both hands open and empty at her sides, head and eyes screen left, deadpan, mouth closed; hair ends and hem still swinging right. Cold light on her front, warm rim from the bathroom."
+      - "INTO sc01-sh140: same face, hands out of frame, hair down; the change from blue to warm light is the intended snap-back."
+      - "Anatomy check, last frame: Kathy 1 head / 2 arms joined at the shoulders / 2 hands, 4 fingers and a thumb each / 2 legs / 2 shoes / 2 eyes, 1 pupil each. First frame: no figures. Background swept: one door leaf, one knob per side, no leftovers."
+    acceptance:
+      - id: AC1
+        criterion: The bathroom door is closed in the first frame and is flung open within about the first half second.
+      - id: AC2
+        criterion: Kathy comes out fast, is clear of the doorway by about 1 s, and stops.
+      - id: AC3
+        criterion: She wears the red slip dress with thin straps and small gold hoops, hair down.
+      - id: AC4
+        criterion: Her face stays deadpan, eyelids half-lowered, with no fear or surprise.
+      - id: AC5
+        criterion: She ends looking screen left, not at the camera.
+      - id: AC6
+        criterion: "The door stays open once it is open; the door frame and kitchenette do not move."
+      - id: AC7
+        criterion: "Anatomy: Kathy has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs with 2 shoes, all joined to her body, including while she moves."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer, spec v4 (D-0025): FIRST + LAST FRAME. The shut door and the planted, deadpan stop are the two states that matter; the speed is the prompt's job. First: sc01-sh120's first keyframe, reused unchanged. Last: codex-still sc01-b-sh130-last-a (door and burst), then sc01-b-sh130-last-b (both feet planted instead of mid-stride), registered on the first frame; the fridge, sink, table, chairs and left floor are first-frame pixels. Prompt: the door is FLUNG open at once, she is out and stopped by about 1 s, then still; the door hits its open position and stays. Prompts: keyframes/prompt-last-frame-v2.md and prompt-last-frame-v2-stop.md. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh130 --prompt-file production/scenes/sc01/shots/sh130/prompts/t005.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: new staging. Earlier takes t004 to t010 kept her deadpan and her look to screen left, but the door's lower free edge bent each time, so the prompt calls it one rigid slab that swings once and stays. Only about 2 s is used, so the door opens in the first quarter second. FALLBACK: if the door opens late, trim the head; if it warps after it has stopped, patch it in the edit from the last frame (D-0023); if the swing itself bends, cut in once the door is open. COST: $0.64 per take; $3.06 spent before + 2 x $0.64 = $4.34, cap $5."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): The door banging open, three quick heel steps, then silence over the hum.
+      COVERAGE: about 2 s on screen, trimmed from the generated take. No longer paired with the cut 1.12.
+      STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
+    limits:
+      max_attempts: 2
+      budget_usd: 5

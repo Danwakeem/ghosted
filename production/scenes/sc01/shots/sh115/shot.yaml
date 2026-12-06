@@ -74,15 +74,15 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5
-    notes: "Split at the touch (director, 2026-12-06): FIRST + LAST FRAME, locked camera, hero model as on sc01-sh110. First: the touch frame, the same file as sc01-sh110's last frame. Last: the empty couch with Greg's hand hovering. Put the jolt and leap in the first second, with no holds (D-0016). Known risk: Seedance may dissolve him instead of launching him, so the prompt must say he leaves through the top edge. Silent: the registry's fixed generate_audio=false (D-0009). Frames attached by the cinematographer; the animator writes the run notes."
+    notes: "Split at the touch (director, 2026-12-06): FIRST + LAST FRAME, locked camera, hero model as on sc01-sh110. First: the touch frame, the same file as sc01-sh110's last frame. Last: the empty couch with Greg's hand hovering. Put the jolt and leap in the first second, with no holds (D-0016). Known risk: Seedance may dissolve him instead of launching him, so the prompt must say he leaves through the top edge. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh115 --prompt-file production/scenes/sc01/shots/sh115/prompts/t001.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: the leap is asked for within the first half second because about 2 s is used, and the prompt names the order in which his body leaves through the top edge, to stop Seedance dissolving him between the two frames. EDIT: if the leap comes late, cut in just before the jolt and check the join with sc01-sh110. FALLBACK: if he dissolves, use the first frame only (image-to-video), so there is no empty couch to blend to. That is a spec change and needs a new approval. COST: $0.96 per take; $0.00 spent before + 2 x $0.96 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): The squelch of the touch carries over the join; a yelp, the couch springs, the phone hitting the rug and, off-screen, his landing (the commotion Kathy hears in 1.13); then only the hum.
     SCREEN TIME: about 2 s (1.11b), straight out of about 2.5 s of 1.11a (sc01-sh110); 4.5 s together. Generated at 4 s and trimmed.
   limits:
-    max_attempts: 3
-    budget_usd: 0
+    max_attempts: 2
+    budget_usd: 2
 state:
-  status: storyboarded
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -93,3 +93,8 @@ state:
       to: storyboarded
       by: agent
       note: Keyframes serve as the board
+    - at: 2026-12-06T20:50:45Z
+      from: storyboarded
+      to: awaiting-approval
+      by: agent
+      note: R-0110

@@ -1,0 +1,97 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0114
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:50:46Z
+reason: "1.15c, the new insert: her hand yanks the closet open and Greg's black wisps whip in. About 1 second on screen. About $0.64 a try."
+amount_usd: 2
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh157 \"Insert: the closet door is yanked open\" (spec v1): up to 2 take(s), at most $2.00"
+subject:
+  shot: sc01-sh157
+  spec_version: 1
+  spec_sha256: 042c66fffa9d4367340051b8c14362364959882d1e26b473a07f8b6d0145c8ff
+  max_attempts: 2
+  budget_usd: 2
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "Insert: the closet door is yanked open"
+    purpose: Cover the closet opening and the side swap between the drag (1.15b) and the shove (1.16) with one fast, very tight beat (D-0026). (script shot 1.15c)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-red
+        version: 1
+      - asset: greg
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: Kathy's left hand, just short of the round knob, closes on it and yanks the left leaf of the louvered closet open to screen left, then lets go.
+        start_s: 0
+        end_s: 0.5
+      - order: 2
+        who: greg
+        action: "As the door opens, Greg's black wisps sweep in from screen LEFT, close to the lens, across the opening toward the RIGHT. He is being swung to the threshold; he has NOT gone in (sc01-sh160 does the shove)."
+        start_s: 0.4
+        end_s: 1
+    camera:
+      framing: "ECU, the closet's louvered slats and one round knob filling the frame; only a hand and forearm, then the dim blue-lit opening and black wisps"
+      angle: knob height, straight-on
+      movement: locked off
+      notes: "Too tight to show where anyone stands: no front door, sticky notes, fridge or floor in frame."
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A) on the door, the hand and the forearm; the closet inside is the dim blue-teal dark of sc01-sh160's first frame, with a hint of hanging clothes. Greg always carries his own cold blue rim light (#7FB8C9); he is never lit warm; the blue is only on his wisps and dimly inside the closet."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh157/keyframes/first-frame-v1-2.png
+        sha256: 41f951c74360fe272d8d23a3dc9184a957f8a5ffd0da6c94e5d086c2e3541234
+      - role: last_frame
+        path: scenes/sc01/shots/sh157/keyframes/last-frame-v1-2.png
+        sha256: e611076f6a29410e078ff86357b85ab3b07a409a4826c13d1409d2f20554e2cd
+    references: []
+    continuity:
+      - "ENTRY (from sc01-sh155's end): the louvered doors are SHUT. In that wide Kathy stands at the closet on the right, holding Greg's ear, with Greg on the left. This shot opens on the shut slats and the knob, with no Greg in frame."
+      - "EXIT (into sc01-sh160's first frame, keyframes/first-frame-v1.png, unchanged): the closet is OPEN, Greg is at the threshold and NOT inside yet. The next frame has him whole in the opening on the right, with Kathy on the left shoving him with both palms, so this shot never shows him disappear."
+      - The left-to-right whip of the wisps is what carries Greg across to the right-hand side for 1.16, so its direction must not flip.
+      - "Doors and knob as in sc01-sh160: louvered doors with round wooden clay knobs, the LEFT leaf folding open to screen left. Inside, as there: dim blue-teal light, a shelf, and cream, olive and plum clothes hanging at the left."
+      - "Kathy is in the red slip dress: bare hand and bare forearm, no sleeve, no bracelet or ring, the same skin tone as in sc01-sh155."
+      - "Greg shows only as matte ink-black smeared clay wisps: no face, eyes, ear, hand or whole body."
+      - "ENTRY STATE (first-frame-v1-2): both leaves shut, no light behind the slats. Kathy's bare LEFT hand has come off her hip (sc01-sh155's end) and is reaching up from the bottom edge, open, just short of the left leaf's knob and not touching it. Her right hand is off-frame, still on Greg's ear."
+      - "EXIT STATE (last-frame-v1-2): the left leaf open to screen left, caught just before the fully folded angle of sc01-sh160's first frame; her left hand open, just off the knob; the dim blue closet with clothes at the left, as in sc01-sh160; Greg's blue-rimmed black wisps coming in thick from the upper LEFT edge, tips about two thirds across, the right third still empty. Both her hands are free to land on him in sc01-sh160."
+      - "Anatomy check, both frames: exactly 1 LEFT hand, back to camera, thumb on the right and 4 fingers (the little finger partly behind its neighbour in the last frame), on 1 bare forearm from the bottom edge. Greg: wisps only (3 tips); no face, eye, ear, hand or claw, and they do not touch her arm. Background: one knob, clothes and shelf only."
+    acceptance:
+      - id: AC1
+        criterion: The first frame shows the shut louvered door and its knob, filling the frame.
+      - id: AC2
+        criterion: A bare left hand reaches the knob, grips it and pulls the door open to screen left within about the first half second, then lets go.
+      - id: AC3
+        criterion: "Black wisps with a thin cold blue rim sweep in close to the lens from screen left toward screen right across the opening by about 1 s. They are still in frame at the end; Greg does not vanish into the closet."
+      - id: AC4
+        criterion: No face, eyes or whole figure is visible, and nothing in frame shows which side Kathy or Greg is standing on.
+      - id: AC5
+        criterion: "The door is open at the end and does not swing shut again; the closet inside is dim, dark blue with a hint of hanging clothes, as in sc01-sh160."
+      - id: AC6
+        criterion: "Warm light on the door and hand; blue only on the wisps and dimly inside the closet."
+      - id: AC7
+        criterion: "Anatomy: exactly 1 hand with 4 or 5 fingers (thumb included) on 1 forearm that enters from the frame edge; no second hand or arm; Greg's wisps never read as fingers or join Kathy's arm."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer, spec v1 (D-0026, revised after keyframe-cut-review-v1): FIRST + LAST FRAME. First: the hand short of the knob, so the grab is on screen. Last: the door just open and Greg sweeping in but NOT inside, so sc01-sh160 plays the only shove. Frames: codex-still sc01-c-sh157-first-a and sc01-c-sh157-last-a, edits of the earlier frames with sc01-sh160's first frame as the reference for the closet, graded toward its door. HARDWARE: the knob is on the LEFT leaf, as in sc01-sh160 (which has one on each leaf); the anchor wide shows only one, on the right leaf. Prompt: at once the hand closes on the knob, yanks the door open to screen left and lets go; as the door opens, black blue-rimmed wisps sweep in from screen LEFT toward the RIGHT; all within the first second; no holds; no face. Prompts: keyframes/prompt-first-frame-v2-reach.md and prompt-last-frame-v2-sweep.md. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh157 --prompt-file production/scenes/sc01/shots/sh157/prompts/t001.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: about 1 s is used, so the grab, the yank and the wisps are all asked for within the first second. The prompt counts the one hand and keeps the wisps as tapering ribbons. FALLBACK: if the action is spread over the 4 s, speed up the yank in the edit; if the wisps grow fingers, ask for a single thick smear of black. COST: $0.64 per take; $0.00 spent before + 2 x $0.64 = $1.28, cap $2."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): A hard door yank (latch and rattling slats) and a whoosh left to right, running into the shove in 1.16.
+      COVERAGE (D-0012 item 13): about 1 s on screen: generate 4 s (Seedance's minimum) and trim to the yank and the whip.
+    limits:
+      max_attempts: 2
+      budget_usd: 2

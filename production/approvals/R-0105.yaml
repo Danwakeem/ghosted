@@ -1,0 +1,96 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0105
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:50:44Z
+reason: "1.3: they're kissing, she pulls away, and he sits back out of frame so the cut to him isn't a jump. Then 'By the way, my apartment's haunted.' About $0.64 a try; $1.83 of the cap is already spent. The video speaks the line so her mouth moves (its last version kept her deadpan); your voice replaces it."
+amount_usd: 4
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh030 \"She pulls back: 'my apartment's haunted'\" (spec v3): up to 2 take(s), at most $4.00"
+subject:
+  shot: sc01-sh030
+  spec_version: 3
+  spec_sha256: 3303aebfb02a005378a727b3ddfb8df310f24e0d4bef240afdbbbfb57f355315
+  max_attempts: 2
+  budget_usd: 4
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.64
+  spec:
+    title: "She pulls back: 'my apartment's haunted'"
+    purpose: Kathy delivers the warning flatly, setting up the rule and her deadpan, while Date 1 moves back to his own end of the couch so the cut to 1.4 is smooth (D-0025). (script shot 1.3)
+    duration_s: 4
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-arrival
+        version: 1
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy, date-1
+        action: "Mid-kiss; Kathy pulls her face back from his."
+        start_s: 0
+        end_s: 0.7
+      - order: 2
+        who: date-1
+        action: "As she pulls back, Date 1 moves back too: his head and shoulder leave the right corner of the frame as he sits up toward his own end of the couch (screen right)."
+        start_s: 0.4
+        end_s: 1.5
+      - order: 3
+        who: kathy
+        action: "Flat, eyelids half-lowered, eyes on him off-frame right, she says one short line (the owner's recording runs about 1.9 s); her face does not change and her mouth is closed at the end."
+        start_s: 1
+        end_s: 3
+    camera:
+      framing: "CU, Kathy, centered; Date 1 in the right corner at the start, gone from it at the end"
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh030/keyframes/first-frame-v3-2.png
+        sha256: 751b30ff8a635ba7ffc5b601ccf08093665858ba04e056dce96f5d6dbaf11dde
+      - role: last_frame
+        path: scenes/sc01/shots/sh030/keyframes/last-frame-v3-2.png
+        sha256: c8d5a2a39241828caa5c8080c1a20fe7e437fae31f7a3216de3c22cbf64a65f0
+    references: []
+    continuity:
+      - "Continues from sc01-sh020: the cut lands while they are STILL KISSING on the couch, Kathy reclined against the rust throw at the left armrest with Date 1 over her; the first frame is mid-kiss, both with eyes closed, his face, cheek and shoulder entering from the right, her left hand on the back of his neck."
+      - "Into sc01-sh040 (D-0025): the last frame must be compatible with his being upright, center-right on the couch, arms down. He has left the right corner: no head, shoulder or hand of his fills it (at most a soft sliver of green sleeve at the very edge), and the couch back shows where he was."
+      - "Her eyeline ends on him, screen right and slightly up (he sits up, she is still reclined); his in sc01-sh040 is the reverse, screen left."
+      - Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1).
+      - "ENTRY STATE (from sc01-sh020's approved take, trimmed frame 96): reclined on the couch, kissing, all eyes closed; Kathy's head at the LEFT end on the rust throw, Date 1 over her from the right; lamp and candle lit. Her left hand is on the back of his neck there, and first-frame-v3-2 carries it over. As they part, the hand slips off his neck and drops out of frame, because the last frame shows no hands."
+      - "EXIT STATE (last-frame-v3-2): Kathy alone in frame, still reclined on the throw, deadpan, mouth closed, eyes to screen right; Date 1 completely out of frame (no hair, shoulder, sleeve or shadow), the couch back running to the right edge. He must be SEEN leaving through the right edge during the shot."
+      - "ANATOMY COUNT. First frame (v3-2): Kathy 1 head, 2 closed eyes, 1 ear visible, 1 arm and 1 hand (4 fingers and a thumb) on the back of his neck, joined to her red sleeve; Date 1 1 head in profile, 1 closed eye visible, 1 ear, 1 shoulder, 0 hands. Last frame: Kathy 1 head, 2 eyes with 1 pupil each, 2 ears with 2 hoops, 2 shoulders, 0 hands in frame; nobody else. Background swept: clean. SHARED BACKGROUND (keyframe cut review v1): the throw, armrest, dresser, candle, curtain, wall and couch back are the same pixels in both frames; a difference check gives 0 everywhere outside the silhouettes of Kathy and Date 1 in either frame (a few pixels of margin at their edges). Only the two of them and the throw right at her hair may move."
+    acceptance:
+      - id: AC1
+        criterion: "Kathy's face is centered in a close-up on the couch; the first frame is mid-kiss."
+      - id: AC2
+        criterion: She moves her head back, breaking off the kiss.
+      - id: AC3
+        criterion: Date 1 visibly moves back toward screen right during the shot, and in the last frame his head and shoulder are out of the right corner.
+      - id: AC4
+        criterion: "Her mouth moves for one short line and is closed in the last frame; eyelids stay half-lowered and she does not smile."
+      - id: AC5
+        criterion: "Anatomy: Kathy has 1 head, 2 eyes with 1 pupil each (when open), 2 ears at most, 2 shoulders and no more than 2 arms; Date 1, while visible, has 1 head and no more than 2 arms; every visible limb joins its own body."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Cinematographer, spec v3 (D-0025): FIRST + LAST FRAME. First (kept): mid-kiss. Last (v3): the approved deadpan frame with Date 1 removed and the couch back continued. Prompt: as she pulls back he sits back and leaves through the RIGHT edge by about 1.5 s; he does not fade, shrink or drop out of frame; the line ends before the last frame (mouth closed). DIALOGUE (D-0017): generate_audio=true, guide track only. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh030 --prompt-file production/scenes/sc01/shots/sh030/prompts/t004.md --resolution 720p --param generate_audio=true. WHY: built on the prompt of take t006, which broke the kiss on screen, spoke the line and kept her deadpan, so this shot keeps the guide audio instead of D-0020's silent rule; the voice is muted in the edit. New: her hand slips off his neck and he leaves completely through the right edge. In t006 the kiss broke at about 0.7 s and the line ran from about 1.3 to 3.5 s, so expect to trim the head. FALLBACK: if he fades or lingers, make his exit the first action and start the line at about 1.2 s; if her face breaks, go silent with a still face and lip-sync (D-0020). COST: $0.64 per take; $1.83 spent before + 2 x $0.64 = $3.11, cap $4."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted." A small couch creak as he sits back.
+      COVERAGE (D-0012 item 13): about 3 s on screen, trimmed from the generated take. The recorded line runs about 1.9 s.
+      STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
+    limits:
+      max_attempts: 2
+      budget_usd: 4

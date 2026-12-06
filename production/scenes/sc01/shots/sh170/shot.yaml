@@ -5,7 +5,7 @@ spec_version: 2
 spec:
   title: Date 1, standing, white as a sheet
   purpose: Date 1 realizes she was serious. (script shot 1.17)
-  duration_s: 4
+  duration_s: 5
   aspect_ratio: "16:9"
   characters:
     - asset: date-1
@@ -70,16 +70,16 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v2 (D-0025, revised after keyframe-cut-review-v1): FIRST + LAST FRAME, so the hand takes the collar on screen and sc01-sh180 opens on a grip we saw arrive. First (first-frame-v2, unchanged): a detail of sc01-sh180's first frame without Kathy, re-rendered sharp (codex-still sc01-b-sh170-first-a). Last (last-frame-v2): codex-still sc01-c-sh170-last-a, with only the hand, forearm and gathered cloth pasted onto the first frame; his face and everything left of x 701 are identical pixels. Prompts: keyframes/prompt-first-frame-v2.md and prompt-last-frame-v2.md. DIALOGUE (D-0017): generate WITH audio (--param generate_audio=true), quoting the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit. Prompt: the line from about 0.4 s, finished by about 2.5 s, mouth closed; only then does the hand come in from the right edge and hook the collar; his face stays frozen. If the hand arrives during the line, the take fails. Run: --resolution 720p (4 s take). The edit must keep the hand's arrival, so this shot needs more than the 2.5 s planned on screen."
+    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v2 (D-0025, revised after keyframe-cut-review-v1): FIRST + LAST FRAME, so the hand takes the collar on screen and sc01-sh180 opens on a grip we saw arrive. First (first-frame-v2, unchanged): a detail of sc01-sh180's first frame without Kathy, re-rendered sharp (codex-still sc01-b-sh170-first-a). Last (last-frame-v2): codex-still sc01-c-sh170-last-a, with only the hand, forearm and gathered cloth pasted onto the first frame; his face and everything left of x 701 are identical pixels. Prompts: keyframes/prompt-first-frame-v2.md and prompt-last-frame-v2.md. DIALOGUE (D-0017): generate WITH audio (--param generate_audio=true), quoting the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit. Prompt: the line from about 0.4 s, finished by about 2.5 s, mouth closed; only then does the hand come in from the right edge and hook the collar; his face stays frozen. If the hand arrives during the line, the take fails. The edit must keep the hand's arrival, so this shot needs more than the 2.5 s planned on screen. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh170 --prompt-file production/scenes/sc01/shots/sh170/prompts/t002.md --resolution 720p --param generate_audio=true. WHY: the line wording comes from approved take t002, where only his mouth moved; the voice is muted in the edit. The take is 5 s, not 4, so that the line (done by 2.5 s) and the hand (from about 3 s) don't overlap. About 3.5 s is needed on screen. FALLBACK: if the hand arrives during the line, the take fails: move the hand to about 3.5 s. If it happens again, generate the line and the hand separately (a spec change). COST: $0.80 per take; $0.61 spent before + 2 x $0.80 = $2.21, cap $3."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1 (small voice): "I had no idea you were serious."
     COVERAGE (D-0012 item 13): about 2.5 s on screen, trimmed from the generated take. The recorded line runs about 1.75 s.
     STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
-    max_attempts: 3
-    budget_usd: 2
+    max_attempts: 2
+    budget_usd: 3
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -125,3 +125,8 @@ state:
       to: revision
       by: agent
       note: D-0025 scene 1 continuity pass
+    - at: 2026-12-06T20:50:46Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0115

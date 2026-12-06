@@ -1,0 +1,99 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0115
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:50:46Z
+reason: "1.17: 'I had no idea you were serious.' Now he's standing with no pillow, and Kathy's hand grabs his collar at the end, leading into 1.18. About $0.80 a try; $0.61 of the cap is already spent."
+amount_usd: 3
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh170 \"Date 1, standing, white as a sheet\" (spec v2): up to 2 take(s), at most $3.00"
+subject:
+  shot: sc01-sh170
+  spec_version: 2
+  spec_sha256: 78837bbb49080f77058a8d3191aa18e191cb041b24821296e76f073c279feafe
+  max_attempts: 2
+  budget_usd: 3
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.8
+  spec:
+    title: Date 1, standing, white as a sheet
+    purpose: Date 1 realizes she was serious. (script shot 1.17)
+    duration_s: 5
+    aspect_ratio: "16:9"
+    characters:
+      - asset: date-1
+        version: 1
+      - asset: kathy-date1-red
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: date-1
+        action: "Standing in front of the couch, pale, hunched and wide-eyed, he says one line toward Kathy, off-frame right (the owner's recording runs about 1.75 s); only his mouth moves."
+        start_s: 0
+        end_s: 2.5
+      - order: 2
+        who: kathy
+        action: "After his line, Kathy's right hand comes in from the screen-right edge and hooks his collar; only her hand and forearm are in frame."
+        start_s: 2.8
+        end_s: 4
+    camera:
+      framing: CU, Date 1 STANDING, head and shoulders
+      angle: eye level for a standing man, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: first_frame
+        path: scenes/sc01/shots/sh170/keyframes/first-frame-v2.png
+        sha256: 85b85e2c06ab0f37c6e805b35a444fe008aad9d38f467d47d72e104fb5aa355c
+      - role: last_frame
+        path: scenes/sc01/shots/sh170/keyframes/last-frame-v2.png
+        sha256: 6e995a9b3247014c3c238749a48e96bb1697ebb223028ed8349763b6c82e1f99
+    references: []
+    continuity:
+      - "Cuts straight into sc01-sh180 (1.17b is cut, D-0025), so it must match that shot's first frame (keyframes/first-frame-v4-2.png): standing in front of the couch's right arm, just left of the lamp, hunched, head turned to screen right, the same pale face and slightly mussed hair."
+      - "Background as it falls behind his head in that frame: the rust curtain's edge and the window at screen left, cream wall, the glowing lampshade at SCREEN RIGHT."
+      - "NO PILLOW; his arms hang down, his hands empty and out of frame. If the couch shows at all, it is below and behind him."
+      - "Kathy is at the closet at the end of sc01-sh160 and walks over, off-frame right, during his line. No part of her is visible until he has finished; then only her right hand and forearm arrive."
+      - The phone is on the rug (sc01-sh115), well below this frame.
+      - "'White as a sheet': the pale, chalky replacement face, as in sc01-sh180."
+      - "ENTRY STATE (first-frame-v2): standing on his 1.18 mark, hunched, head and eyes to screen right, mouth closed, arms hanging out of frame, no pillow or phone; lit lamp at screen right, curtain and window at left. Out of sc01-sh160: the closet is shut and Kathy is beside it, off-screen right, where he is looking. He has taken one step toward the lamp since sc01-sh155, unseen during 1.15c-1.16."
+      - "EXIT STATE (last-frame-v2): his pose, gaze and closed mouth exactly as at entry; Kathy's bare right hand has just hooked his collar at the far shoulder, cloth bunched, below his jaw and not touching his face, the forearm leaving the right edge. The same place and grip as in sc01-sh180's first frame, which opens on it."
+      - "Anatomy check, both frames: Date 1 1 head / 2 eyes, 1 pupil each / 1 ear clearly visible, the far one just showing behind his cheek / 2 shoulders, 2 upper arms leaving the bottom of the frame / no hands of his. First frame: nobody else. Last frame: Kathy exactly 1 right hand, 3 fingers visible over the cloth and a thumb (the little finger hidden behind the grip), on 1 forearm to the right edge; no face, hair or dress. Background clean, no couch back, no pillow."
+    acceptance:
+      - id: AC1
+        criterion: Date 1's face fills a close-up, eyes wide, expression frozen, looking toward screen right.
+      - id: AC2
+        criterion: "He is clearly standing: the window, curtain and lampshade sit behind his head at the height they have in sc01-sh180's first frame, and no couch back is behind his head."
+      - id: AC3
+        criterion: The lit lampshade is at screen right.
+      - id: AC4
+        criterion: "No pillow or phone in frame, and no hand until his line is finished; then exactly one: Kathy's right hand, hooking his collar."
+      - id: AC5
+        criterion: His mouth moves for one line.
+      - id: AC6
+        criterion: His skin is visibly paler than normal and matches sc01-sh180.
+      - id: AC7
+        criterion: "Warm light; no Greg; of Kathy only the hand and forearm at the very end."
+      - id: AC8
+        criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 ears at most, 2 shoulders and no more than 2 arms, both joined at the shoulders and hanging down."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Default model per D-0008 (Flash first). Cinematographer, spec v2 (D-0025, revised after keyframe-cut-review-v1): FIRST + LAST FRAME, so the hand takes the collar on screen and sc01-sh180 opens on a grip we saw arrive. First (first-frame-v2, unchanged): a detail of sc01-sh180's first frame without Kathy, re-rendered sharp (codex-still sc01-b-sh170-first-a). Last (last-frame-v2): codex-still sc01-c-sh170-last-a, with only the hand, forearm and gathered cloth pasted onto the first frame; his face and everything left of x 701 are identical pixels. Prompts: keyframes/prompt-first-frame-v2.md and prompt-last-frame-v2.md. DIALOGUE (D-0017): generate WITH audio (--param generate_audio=true), quoting the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit. Prompt: the line from about 0.4 s, finished by about 2.5 s, mouth closed; only then does the hand come in from the right edge and hook the collar; his face stays frozen. If the hand arrives during the line, the take fails. The edit must keep the hand's arrival, so this shot needs more than the 2.5 s planned on screen. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh170 --prompt-file production/scenes/sc01/shots/sh170/prompts/t002.md --resolution 720p --param generate_audio=true. WHY: the line wording comes from approved take t002, where only his mouth moved; the voice is muted in the edit. The take is 5 s, not 4, so that the line (done by 2.5 s) and the hand (from about 3 s) don't overlap. About 3.5 s is needed on screen. FALLBACK: if the hand arrives during the line, the take fails: move the hand to about 3.5 s. If it happens again, generate the line and the hand separately (a spec change). COST: $0.80 per take; $0.61 spent before + 2 x $0.80 = $2.21, cap $3."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1 (small voice): "I had no idea you were serious."
+      COVERAGE (D-0012 item 13): about 2.5 s on screen, trimmed from the generated take. The recorded line runs about 1.75 s.
+      STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
+    limits:
+      max_attempts: 2
+      budget_usd: 3

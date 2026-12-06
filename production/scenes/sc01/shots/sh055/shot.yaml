@@ -80,17 +80,17 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Cinematographer, spec v3 (D-0025): FIRST + LAST FRAME on the canonical anchor. Prompt order: she walks right in front of the couch and table; once she has passed, he takes the phone from his LEFT trouser pocket (screen right), raises it in his left hand and looks at it, then his right hand goes to his hair; she goes in and the door shuts. The furniture does not move. PREVIOUS SPEC, for the animator to replace: Animator, spec v2 (2026-12-04): prompt prompts/t002.md. D-0018 path: she walks right IN FRONT of the couch and coffee table to the bathroom door at far right, which shuts behind her; walking starts right away because Seedance starts actions late. Run: --resolution 720p --duration 5. Silent via the registry's fixed generate_audio=false (D-0009). Per take 5 s x $0.16 = $0.80; 3 x $0.80 = $2.40, cap $3."
+    notes: "Cinematographer, spec v3 (D-0025): FIRST + LAST FRAME on the canonical anchor. Prompt order: she walks right in front of the couch and table; once she has passed, he takes the phone from his LEFT trouser pocket (screen right), raises it in his left hand and looks at it, then his right hand goes to his hair; she goes in and the door shuts. The furniture does not move. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh055 --prompt-file production/scenes/sc01/shots/sh055/prompts/t004.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: Kathy's walk reuses the wording of approved take t004 (at the door by 3 s, shut by 4 s, warm amber bathroom), where the door shut at about 4.3 s. New: the phone and the hand to his hair. FALLBACK: if the phone pops into his hand or the two actions blur, run 6 s (--duration 6, $0.96) so the phone gets its own time. COST: $0.80 per take; $1.52 spent before + 2 x $0.80 = $3.12, cap $4."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Her footsteps, the rustle of his pocket, the door click (her line from sc01-sh050 may finish over the start).
     COVERAGE: about 4 s on screen (was 3 s): the walk and the phone both have to read.
     RE-PACED (D-0012 item 4): second half of the old 1.5.
     STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
-    max_attempts: 3
-    budget_usd: 3
+    max_attempts: 2
+    budget_usd: 4
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -151,3 +151,8 @@ state:
       to: revision
       by: agent
       note: D-0025 scene 1 continuity pass
+    - at: 2026-12-06T20:50:44Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0107

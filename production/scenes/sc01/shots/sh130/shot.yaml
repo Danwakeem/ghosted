@@ -68,16 +68,16 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v4 (D-0025): FIRST + LAST FRAME. The shut door and the planted, deadpan stop are the two states that matter; the speed is the prompt's job. First: sc01-sh120's first keyframe, reused unchanged. Last: codex-still sc01-b-sh130-last-a (door and burst), then sc01-b-sh130-last-b (both feet planted instead of mid-stride), registered on the first frame; the fridge, sink, table, chairs and left floor are first-frame pixels. Prompt: the door is FLUNG open at once, she is out and stopped by about 1 s, then still; the door hits its open position and stays. Prompts: keyframes/prompt-last-frame-v2.md and prompt-last-frame-v2-stop.md. Run: --resolution 720p (duration_s is the take length, 4 s); silent via the registry's fixed generate_audio=false (D-0009). Earlier versions' notes are in git history; their staging is superseded."
+    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v4 (D-0025): FIRST + LAST FRAME. The shut door and the planted, deadpan stop are the two states that matter; the speed is the prompt's job. First: sc01-sh120's first keyframe, reused unchanged. Last: codex-still sc01-b-sh130-last-a (door and burst), then sc01-b-sh130-last-b (both feet planted instead of mid-stride), registered on the first frame; the fridge, sink, table, chairs and left floor are first-frame pixels. Prompt: the door is FLUNG open at once, she is out and stopped by about 1 s, then still; the door hits its open position and stays. Prompts: keyframes/prompt-last-frame-v2.md and prompt-last-frame-v2-stop.md. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh130 --prompt-file production/scenes/sc01/shots/sh130/prompts/t005.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: new staging. Earlier takes t004 to t010 kept her deadpan and her look to screen left, but the door's lower free edge bent each time, so the prompt calls it one rigid slab that swings once and stays. Only about 2 s is used, so the door opens in the first quarter second. FALLBACK: if the door opens late, trim the head; if it warps after it has stopped, patch it in the edit from the last frame (D-0023); if the swing itself bends, cut in once the door is open. COST: $0.64 per take; $3.06 spent before + 2 x $0.64 = $4.34, cap $5."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): The door banging open, three quick heel steps, then silence over the hum.
     COVERAGE: about 2 s on screen, trimmed from the generated take. No longer paired with the cut 1.12.
     STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
     max_attempts: 2
-    budget_usd: 2
+    budget_usd: 5
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -158,3 +158,8 @@ state:
       to: revision
       by: agent
       note: D-0025 scene 1 continuity pass
+    - at: 2026-12-06T20:50:45Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0111

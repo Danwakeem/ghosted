@@ -75,17 +75,17 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5
-    notes: "Split at the touch (director, 2026-12-06): FIRST + LAST FRAME, locked camera. First: Date 1 alone (first-frame-v2-2). Last: the touch frame, which is also sc01-sh115's first frame. Prompt order: Greg rises behind the couch at screen right, then his hand comes down on the man's left shoulder; the man keeps looking screen left and does not react; couch, pillow and throw stay still. The leap belongs to sc01-sh115. Hero model kept on both halves. Greg is about Date 1's size here. PREVIOUS SPEC, for the animator to replace: Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Hero (D-0008/D-0010): seedance-2.5, kept. 5 s: 2.5 s of trembling, then the eyes, the peek and the fingers by 4 s; the push-in is the one camera move (the last frame is the tighter crop). Run: --resolution 720p (duration_s is the take length, 5 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 5 s x $0.24 = $1.20; 3 x $1.20 = $3.60, cap $4."
+    notes: "Split at the touch (director, 2026-12-06): FIRST + LAST FRAME, locked camera. First: Date 1 alone (first-frame-v2-2). Last: the touch frame, which is also sc01-sh115's first frame. Prompt order: Greg rises behind the couch at screen right, then his hand comes down on the man's left shoulder; the man keeps looking screen left and does not react; couch, pillow and throw stay still. The leap belongs to sc01-sh115. Hero model kept on both halves. Greg is about Date 1's size here. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh110 --prompt-file production/scenes/sc01/shots/sh110/prompts/t002.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: the take must end exactly on the touch frame, where sc01-sh115 starts, so the rise begins right away with no hold (D-0016). In the old take t002 Greg's head showed before his eyes; here the eyes open as his head clears the couch. EDIT: the contact falls at the end of the 4 s take, so 2.5 s on screen means speeding it up, or trimming the head and perhaps losing the empty start. Keep the tail. FALLBACK: if the arm forms wrongly or he reacts, ask for the head to be up by 1 s and give the arm the remaining time. COST: $0.96 per take; $1.17 spent before + 2 x $0.96 = $3.09, cap $4."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence and his breathing; a low hum rising as Greg comes up; a soft clay squelch as the hand lands, on the join.
     SCREEN TIME: about 2.5 s (1.11a), running straight into about 2 s of 1.11b (sc01-sh115); 4.5 s together.
     STAGING (D-0025): supersedes D-0012 item 5 and the style guide's 'Test shot: 1.11' prompts; do not reuse them.
     STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
-    max_attempts: 3
+    max_attempts: 2
     budget_usd: 4
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -131,3 +131,8 @@ state:
       to: revision
       by: agent
       note: D-0025 scene 1 continuity pass
+    - at: 2026-12-06T20:50:45Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0109

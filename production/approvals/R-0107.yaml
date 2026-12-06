@@ -1,0 +1,110 @@
+# Written by scripts/studio (request, approve, deny). Do not edit by hand.
+schema: animation-studio/approval@1
+id: R-0107
+state: pending
+requested_by: agent
+requested_at: 2026-12-06T20:50:44Z
+reason: "1.5b: Kathy walks to the bathroom while he takes his phone out of his pocket, ending exactly as 1.6 begins. About $0.80 a try; $1.52 of the cap is already spent."
+amount_usd: 4
+decided_by: null
+decided_at: null
+via: null
+note: null
+kind: spec
+summary: "Generate sc01-sh055 \"She slips into the bathroom; he takes out his phone\" (spec v3): up to 2 take(s), at most $4.00"
+subject:
+  shot: sc01-sh055
+  spec_version: 3
+  spec_sha256: 33136fa27edf529a42ca044155f9bbe8317845c842a92a39898d20f79d8e8f49
+  max_attempts: 2
+  budget_usd: 4
+  capability: first-last-frame
+  model: seedance-2.5-flash
+  estimate_per_take_usd: 0.8
+  spec:
+    title: "She slips into the bathroom; he takes out his phone"
+    purpose: Kathy leaves the room so Date 1 is alone for the scare, and he takes out the phone he uses in 1.6 (D-0025). (script shot 1.5b)
+    duration_s: 5
+    aspect_ratio: "16:9"
+    characters:
+      - asset: kathy-date1-arrival
+        version: 1
+      - asset: date-1
+        version: 1
+    environment:
+      asset: apartment
+      version: 2
+    props: []
+    actions:
+      - order: 1
+        who: kathy
+        action: Kathy walks from the couch's left end to the bathroom door at far right, passing in front of the couch and coffee table.
+        start_s: 0
+        end_s: 3
+      - order: 2
+        who: date-1
+        action: Once she has passed him, Date 1, still seated, reaches into his trouser pocket and takes out his phone.
+        start_s: 1.2
+        end_s: 2.5
+      - order: 3
+        who: date-1
+        action: He raises the phone to chest height and looks at it.
+        start_s: 2.5
+        end_s: 4
+      - order: 4
+        who: kathy
+        action: She goes into the bathroom and the door shuts behind her.
+        start_s: 3
+        end_s: 4
+    camera:
+      framing: "WS, the anchor wide: the room from the bed to the bathroom door (far right)"
+      angle: eye level, straight-on
+      movement: locked off
+    lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
+    keyframes:
+      - role: last_frame
+        path: scenes/sc01/shots/sh055/keyframes/last-frame-v3.png
+        sha256: ecdd7db9ca9788d30f3787222134006f5b91d8752edfbe7be99669ebbaf8bc76
+      - role: first_frame
+        path: scenes/sc01/shots/sh055/keyframes/first-frame-v3.png
+        sha256: d442fbe7fe4d172cb3c78f7caa4c160e48bcab399ef16998647ae33db5746634
+    references: []
+    continuity:
+      - "Continues sc01-sh050: same outfit and places (Kathy standing at the couch's left end, Date 1 seated center-right, hands on his knees, both hands EMPTY). She moves screen right."
+      - She crosses in front of him early, so his phone business starts only after she has cleared him.
+      - The phone comes from his own LEFT trouser pocket (screen right) and ends in his LEFT hand, because sc01-sh060's approved take opens with it there.
+      - "Readability: the coffee table and its plant hide his lap in this wide, so the phone has to come up to chest height to be seen. It is dark, with a plain back."
+      - "Into sc01-sh060 (approved, unchanged): he is alone at center-right with the phone out; there he holds it up as a mirror."
+      - Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1).
+      - "Ends with the bathroom door closed; it is flung open in sc01-sh130."
+      - "ENTRY STATE (from sc01-sh050's approved take, frame 71): Kathy standing at the couch's left end, right hand on hip, left hand empty, deadpan; Date 1 seated center-right, both hands EMPTY on his thighs, looking at her, smiling."
+      - "EXIT STATE (last-frame-v3), matched to sc01-sh060's first trimmed frame: Kathy gone, bathroom door shut; Date 1 in the same seat, the phone in his LEFT hand (screen right) held up in front of him, his RIGHT hand (screen left) already at his hair, head turned to screen right, eyes on the phone, pleased closed-mouth smile. The hand at the hair is needed because sc01-sh060 opens with it there; the prompt must show it going up after the phone is out."
+      - "ANATOMY COUNT. Last frame: Date 1 1 head, 2 eyes with 1 pupil each, 1 ear visible, 2 arms, 2 hands (4 fingers visible on the phone hand, 3 to 4 at the hair), 2 thighs, 2 shoes below the table; exactly 1 phone. Background swept: pixel-identical to the anchor outside him."
+      - "FIRST FRAME (first-frame-v3): a clean version on the exact anchor with the same poses and seats as before, and Date 1's shoes visible under the table, as in the last frame. ANATOMY COUNT: Kathy 2 arms, 2 hands, 2 legs, 2 shoes; Date 1 2 arms, 2 hands, 2 thighs, 2 shoes; no phone."
+    acceptance:
+      - id: AC1
+        criterion: Kathy walks screen right from the couch to the bathroom door.
+      - id: AC2
+        criterion: She goes through the bathroom door and it is closed in the last frame.
+      - id: AC3
+        criterion: "Date 1 stays seated center-right; his hands are empty at the start."
+      - id: AC4
+        criterion: "He takes a phone out of his trouser pocket; it does not appear out of nowhere."
+      - id: AC5
+        criterion: In the last frame he holds the phone in his left hand (screen right) at chest height and is looking at it.
+      - id: AC6
+        criterion: Warm lamp light only, no blue.
+      - id: AC7
+        criterion: "Anatomy: Kathy has 2 arms, 2 hands, 2 legs and 1 head throughout the walk; Date 1 has 2 arms, 2 hands, 2 legs, 1 head and 2 eyes with 1 pupil each; there is exactly 1 phone; every limb joins its body."
+    strategy:
+      capability: first-last-frame
+      model: seedance-2.5-flash
+      notes: "Cinematographer, spec v3 (D-0025): FIRST + LAST FRAME on the canonical anchor. Prompt order: she walks right in front of the couch and table; once she has passed, he takes the phone from his LEFT trouser pocket (screen right), raises it in his left hand and looks at it, then his right hand goes to his hair; she goes in and the door shuts. The furniture does not move. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh055 --prompt-file production/scenes/sc01/shots/sh055/prompts/t004.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: Kathy's walk reuses the wording of approved take t004 (at the door by 3 s, shut by 4 s, warm amber bathroom), where the door shut at about 4.3 s. New: the phone and the hand to his hair. FALLBACK: if the phone pops into his hand or the two actions blur, run 6 s (--duration 6, $0.96) so the phone gets its own time. COST: $0.80 per take; $1.52 spent before + 2 x $0.80 = $3.12, cap $4."
+    prompt_notes: |-
+      EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Her footsteps, the rustle of his pocket, the door click (her line from sc01-sh050 may finish over the start).
+      COVERAGE: about 4 s on screen (was 3 s): the walk and the phone both have to read.
+      RE-PACED (D-0012 item 4): second half of the old 1.5.
+      STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
+    limits:
+      max_attempts: 2
+      budget_usd: 4

@@ -80,17 +80,17 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v2 (D-0025): FIRST + LAST FRAME, for the ear grab; the last frame is also sc01-sh155's first (the same file). BLOCKING: Date 1 stands left, Greg's head rises up and right of him, the lamp and then Kathy stand further right on the door mat, so she reaches the ear over the lampshade without crossing or hiding him. The set is the exact anchor (sc01-sh010 first frame) with the bathroom door opened and the stray Kathy fragment on the kitchen cabinet gone (rebuilt from anchor pixels, not patched). The couch, lamp, window and table are in their anchor places again; the old frames had them 20-30 px left. The open door's knob now sits at the leaf's free (left) edge; the old frames had it by the hinges. Frames: codex-still sc01-b-sh150-last-a (Greg and Kathy), sc01-b-sh150-ear-a (the pinch moved from a stray lump to the ear's tip), sc01-b-sh150-greg-a (Greg before the grab), sc01-b-sh150-kathy-a (Kathy at the door), composited onto that base; Greg's invented nose, mouth and a ghost of the old ear were retouched out. Prompt: she marches straight across in front of the closet and front door, stops on the mat, reaches up over the lamp and pinches the pointed ear; only then does his head tip and his eyes narrow; Date 1 stays rooted, only his eyes move; furniture still. Prompts: keyframes/prompt-*-v2*.md. Run: --resolution 720p (duration_s is the take length, 4 s); silent via the registry's fixed generate_audio=false (D-0009). Earlier versions' notes are in git history; their staging is superseded. After keyframe-cut-review-v1: frames -v2-2 have the same staging with Greg's blue glow re-made as a falloff from his outline onto the untouched anchor wall (the v2 frames showed a faint rectangular edge), and a contact shadow under Kathy's shoes on the door mat in the ear-grab frame. No new image runs."
+    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v2 (D-0025): FIRST + LAST FRAME, for the ear grab; the last frame is also sc01-sh155's first (the same file). BLOCKING: Date 1 stands left, Greg's head rises up and right of him, the lamp and then Kathy stand further right on the door mat, so she reaches the ear over the lampshade without crossing or hiding him. The set is the exact anchor (sc01-sh010 first frame) with the bathroom door opened and the stray Kathy fragment on the kitchen cabinet gone (rebuilt from anchor pixels, not patched). The couch, lamp, window and table are in their anchor places again; the old frames had them 20-30 px left. The open door's knob now sits at the leaf's free (left) edge; the old frames had it by the hinges. Frames: codex-still sc01-b-sh150-last-a (Greg and Kathy), sc01-b-sh150-ear-a (the pinch moved from a stray lump to the ear's tip), sc01-b-sh150-greg-a (Greg before the grab), sc01-b-sh150-kathy-a (Kathy at the door), composited onto that base; Greg's invented nose, mouth and a ghost of the old ear were retouched out. Prompt: she marches straight across in front of the closet and front door, stops on the mat, reaches up over the lamp and pinches the pointed ear; only then does his head tip and his eyes narrow; Date 1 stays rooted, only his eyes move; furniture still. Prompts: keyframes/prompt-*-v2*.md. Earlier versions' notes are in git history; their staging is superseded. After keyframe-cut-review-v1: frames -v2-2 have the same staging with Greg's blue glow re-made as a falloff from his outline onto the untouched anchor wall (the v2 frames showed a faint rectangular edge), and a contact shadow under Kathy's shoes on the door mat in the ear-grab frame. No new image runs. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh150 --prompt-file production/scenes/sc01/shots/sh150/prompts/t002.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: reuses the march wording of take t002, which crossed well but landed the grip at about 3.0 s. Here she is asked to reach the mat by 2 s. FALLBACK: if the grip lands late again, speed the whole take up to 3 s, as the t002 review advised, and keep the final ear hold for the cut to sc01-sh155. COST: $0.64 per take; $0.61 spent before + 2 x $0.64 = $1.89, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Quick footsteps, a demon growl that turns into a squeak at the pinch.
     COVERAGE (D-0012 item 13): about 3 s on screen, trimmed from the generated take.
     RE-PACED (D-0012 item 4): the old 1.15 is split into 1.15a (this shot) and 1.15b (sc01-sh155, the drag).
     STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
-    max_attempts: 3
+    max_attempts: 2
     budget_usd: 2
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -136,3 +136,8 @@ state:
       to: revision
       by: agent
       note: D-0025 scene 1 continuity pass
+    - at: 2026-12-06T20:50:45Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0112

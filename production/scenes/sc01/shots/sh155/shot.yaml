@@ -83,17 +83,17 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
-    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v5 (D-0025): FIRST + LAST FRAME; the last frame pins his size, the ear grip and the shut closet. The set is the exact anchor (sc01-sh010 first frame) with the bathroom door opened and the stray Kathy fragment on the kitchen cabinet gone (rebuilt from anchor pixels, not patched). The couch, lamp, window and table are in their anchor places again; the old frames had them 20-30 px left. The open door's knob now sits at the leaf's free (left) edge; the old frames had it by the hinges. Last frame: no new image run; the two-armed Kathy and sulking Greg of last-frame-v4 (codex-still sc01-sh155-kathy-v4b) cut out onto the clean base with the standing Date 1. Set drift between the two frames is now nil outside Greg's glow on the wall. Prompt: Kathy leads to screen right, passing in front of the front door; Greg comes over the couch's right end and the lamp side, shrinking steadily, trailing on her screen-left side and never passing over her; the pinch stays on the ear; they stop at the shut doors; Date 1's feet do not move; lamp and furniture still. Watch the lamp: Greg starts behind it and ends in front of the door. Run: --resolution 720p (duration_s is the take length, 4 s); silent via the registry's fixed generate_audio=false (D-0009). Earlier versions' notes are in git history; their staging is superseded. After keyframe-cut-review-v1: frames -v2-2 have the same staging with Greg's blue glow re-made as a falloff from his outline onto the untouched anchor wall (the v2 frames showed a faint rectangular edge), and a contact shadow under Kathy's shoes on the door mat in the ear-grab frame. No new image runs. Last frame -v5-2: only Date 1's two pupils moved, one in each eye. Prompt: his eyes follow them to the closet; his head and body stay still."
+    notes: "Default model per D-0008 (Flash first). Cinematographer, spec v5 (D-0025): FIRST + LAST FRAME; the last frame pins his size, the ear grip and the shut closet. The set is the exact anchor (sc01-sh010 first frame) with the bathroom door opened and the stray Kathy fragment on the kitchen cabinet gone (rebuilt from anchor pixels, not patched). The couch, lamp, window and table are in their anchor places again; the old frames had them 20-30 px left. The open door's knob now sits at the leaf's free (left) edge; the old frames had it by the hinges. Last frame: no new image run; the two-armed Kathy and sulking Greg of last-frame-v4 (codex-still sc01-sh155-kathy-v4b) cut out onto the clean base with the standing Date 1. Set drift between the two frames is now nil outside Greg's glow on the wall. Prompt: Kathy leads to screen right, passing in front of the front door; Greg comes over the couch's right end and the lamp side, shrinking steadily, trailing on her screen-left side and never passing over her; the pinch stays on the ear; they stop at the shut doors; Date 1's feet do not move; lamp and furniture still. Watch the lamp: Greg starts behind it and ends in front of the door. Earlier versions' notes are in git history; their staging is superseded. After keyframe-cut-review-v1: frames -v2-2 have the same staging with Greg's blue glow re-made as a falloff from his outline onto the untouched anchor wall (the v2 frames showed a faint rectangular edge), and a contact shadow under Kathy's shoes on the door mat in the ear-grab frame. No new image runs. Last frame -v5-2: only Date 1's two pupils moved, one in each eye. Prompt: his eyes follow them to the closet; his head and body stay still. ANIMATOR (2026-12-06). RUN: scripts/studio generate sc01-sh155 --prompt-file production/scenes/sc01/shots/sh155/prompts/t007.md --resolution 720p. Silent: the registry's fixed generate_audio=false (D-0009). WHY: prompts/t006.md (take t012: two connected arms, the right hand on the ear, Greg trailing) with only the new staging changed: Date 1 stands and only his eyes move; Greg comes out past the lamp without moving it and does not cross in front of him. In t012 Greg hid Date 1's face for about half a second. The prompt is long on purpose, because its arm wording is what worked. Check every frame for a third arm. FALLBACK: if an arm doubles or the lamp moves, stop after that take and split the shot at a drawn mid-walk pose (a spec change). The cap does not cover a take on seedance-2.5 after a failed Flash take. COST: $0.64 per take; $3.67 spent before + 2 x $0.64 = $4.95, cap $5."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Squeaky demon whine, heels on the floorboards.
     COVERAGE (D-0012 item 13): about 3 s on screen, trimmed from the generated take.
     RE-PACED (D-0012 item 4): second half of the old 1.15.
     STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
-    max_attempts: 3
-    budget_usd: 2
+    max_attempts: 2
+    budget_usd: 5
 state:
-  status: revision
+  status: awaiting-approval
   spec_approval: null
   approved_take: null
   blocked_reason: null
@@ -219,3 +219,8 @@ state:
       to: revision
       by: agent
       note: D-0025 scene 1 continuity pass
+    - at: 2026-12-06T20:50:46Z
+      from: revision
+      to: awaiting-approval
+      by: agent
+      note: R-0113
