@@ -13,12 +13,11 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
 ## In flight
 
 - No generation jobs. The fal upload fix (D-0027) is installed from ai-marketplace `main` (721767c).
-- NOT reviewed yet: sh110 t004, sh115 t002 (from frame 34, plus the four leap stills) and sh130 t012. The
-  reviewer (`ses_db2d2042fffestoajeSAOepkex`) hit the owner's ChatGPT usage limit with every verdict still
-  pending; the review files are empty shells. The limit resets 2026-12-06 at 6:34 PM Central. Resume that
-  session then, on the model in D-0005; another model needs the owner's OK. Don't file take requests for
-  these three before that. `scripts/codex-still` stops at the same limit.
-- Nothing is running. The owner's v5 notes (D-0029) are in `production/edits/main.yaml` (61.83 s, not rendered):
+- The owner reset the ChatGPT usage limit. Running: reviews of sh110 t004, sh115 t002 (from frame 34, plus the
+  leap stills) and sh130 t012 (`ses_db2d2042fffestoajeSAOepkex`, on the D-0005 model), and the AH and N mouths for
+  1.5a (art-director `ses_dbcd7565cffeHSsXMOllXBEN4Q`, into `production/inbox/mouths-sh050/`). Until the review
+  files have verdicts, don't file take requests for those three.
+- The owner's v5 notes (D-0029) are in `production/edits/main.yaml` (61.83 s, not rendered):
   1.2 is 24 frames shorter; 1.14 has the bathroom door, the swapped mouths and the lights coming on at frame 38
   with a scratch click. Earlier changes there: 1.5a's line starts later, 1.3's second phrase is 3 frames earlier.
 - 1.16: two timing tests without mouths in `production/edits/conform/sc01/preview/` (`sc01-1.16-A-current.mp4`,
