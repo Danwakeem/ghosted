@@ -68,9 +68,9 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: in-review
+  status: approved
   spec_approval: R-0098
-  approved_take: null
+  approved_take: t010
   blocked_reason: null
   revision_note: "Owner: two pupils in her left eye; it came from last-frame-v2; fixed frame"
   history:
@@ -174,3 +174,8 @@ state:
       to: in-review
       by: studio
       note: take t010 is ready for review
+    - at: 2026-12-06T00:13:35Z
+      from: in-review
+      to: approved
+      by: Dan Jarvis
+      note: "R-0102: take t010"

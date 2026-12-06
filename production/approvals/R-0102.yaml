@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0102
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-05T23:24:07Z
 reason: Kathy gets up and gives him the look. The double pupil is gone. The editor uses the first 3 seconds, which drops a second blink and a toothy mouth at the end. Her line gets your voice through lip-sync later.
 amount_usd: null
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-06T00:13:35Z
+via: flag
+note: Approved on the review desk
 kind: take
 summary: "Approve sc01-sh050 take t010 (continuity: approve, confidence high)"
 subject:
