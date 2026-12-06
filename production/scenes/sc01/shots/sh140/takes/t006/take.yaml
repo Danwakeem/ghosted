@@ -1,0 +1,48 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t006
+target:
+  kind: shot
+  shot: sc01-sh140
+  dir: scenes/sc01/shots/sh140
+attempt: 1
+status: failed
+created_at: 2026-12-06T20:15:41Z
+updated_at: 2026-12-06T20:16:01Z
+spec_version: 2
+spec_sha256: f67e092bcc276c714fec30f18867e2133806b6a9e0a9e0bd754ee77976609f96
+spec_approval: R-0104
+provider: fal
+model: sync-lipsync
+endpoint: fal-ai/sync-lipsync/v3
+kind: video
+capability: lip-sync
+request:
+  prompt: "Lip-sync only: shape her mouth to the supplied voice, \"Oh my god. Not now.\" Change nothing else in the picture."
+  negative_prompt: null
+  params:
+    duration_s: 2.75
+    aspect_ratio: "16:9"
+  inputs:
+    - role: source_video
+      path: scenes/sc01/shots/sh140/references/source-video-v2.mp4
+      sha256: 961d297f92b17dde6736bd111d87e3e690be50ef87c4226fa8231ce466f1ffcf
+    - role: audio
+      path: scenes/sc01/shots/sh140/references/audio-v2.wav
+      sha256: 6b9ebcce206f3b10f1ea8696a26565d6f628bba2fdcf49a0270d469d93e68135
+idempotency_key: 17b0bad100ba5bd7041858bb43c172616e978839a906a2e4ce712c9d036fca85
+estimate_usd: 0.385
+estimate_source: registry
+job:
+  id: 01a24cff-8b8b-7371-8f65-71f6f2f31d68
+  submitted_at: 2026-12-06T20:15:45Z
+  status_url: https://queue.fal.run/fal-ai/sync-lipsync/requests/01a24cff-8b8b-7371-8f65-71f6f2f31d68/status
+  response_url: https://queue.fal.run/fal-ai/sync-lipsync/requests/01a24cff-8b8b-7371-8f65-71f6f2f31d68
+  cancel_url: https://queue.fal.run/fal-ai/sync-lipsync/requests/01a24cff-8b8b-7371-8f65-71f6f2f31d68/cancel
+  provider_status: failed
+cost:
+  usd: null
+  source: unknown
+outputs: []
+error: "GET https://queue.fal.run/fal-ai/sync-lipsync/requests/01a24cff-8b8b-7371-8f65-71f6f2f31d68: HTTP 422: [{\"loc\":[\"body\",\"video_url\"],\"msg\":\"video_url must be a publicly accessible HTTP(S) URL. Inline data: URIs and other URL schemes are not supported.\",\"type\":\"value_error\",\"url\":\"https://docs.fal.ai/errors#value_error\",\"input\":\"data:video/mp4;base64,AAAAIGZ0eXBpc29tAAACAGlzb21pc28yYXZjMW1wND\"},{\"loc\":"
+decision: null

@@ -1,0 +1,9 @@
+Edit, 16:9 landscape claymation still. GHOSTED shot 1.5b (sc01-sh055), an enlarged crop of the wide: clean rebuild of the two characters on the exact set.
+
+Image 1 is the frame to edit: an enlarged crop of the empty apartment set. Every object in it stays EXACTLY where it is, same size, same shape: the bed's mustard quilt, the dresser, plant and candle jar, the window and curtains, the small mustard two-seat couch with its rust throw over the left side and cream pillow at the right end, the floor lamp, the front door, the wooden coffee table with its two books, small white cup and pitcher and potted succulent, the rug, the floor. Same light. ADD two characters only.
+
+Image 2 shows the two characters, their poses and their size (its furniture is wrong; ignore its furniture):
+- THE WOMAN stands on the floor at the left end of the couch, in front of its left armrest and the foot of the bed, full height, one hand on her hip, the other hand hanging empty at her side, glancing to screen right, deadpan: heavy half-lowered eyelids, flat closed mouth. Long dark wavy hair, gold hoops, dark red ribbed V-neck top, brown belt, plain charcoal wide-leg trousers (even, clean cloth), dark heels.
+- THE MAN sits on the RIGHT half of the couch seat, in front of the cream pillow, hands empty and resting on his thighs, head turned to screen left, smiling at her. Forest green shirt, brown belt, khakis, brown shoes. He sits BEHIND the coffee table: the table and the things on it are in front of his knees and shins; below the table top his two shins and two brown shoes are visible between and beside the table's legs, standing on the floor.
+
+Anatomy: each has one head, two arms, two hands, two legs, two shoes, all attached and natural. Handmade matte claymation, miniature set, warm lamp light only. No new objects, no new text.

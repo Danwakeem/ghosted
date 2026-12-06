@@ -1,0 +1,9 @@
+Edit, 16:9 landscape claymation still. First frame of GHOSTED shot 1.11 (sc01-sh110), spec v2 (D-0025): alone, staring at the drawer.
+
+Image 1 is the frame to edit: the empty couch in the dark. Keep EVERY object exactly where it is, same size and shape: the couch, its tufted back and seat, the cream pillow resting on the seat at the couch's right end, the throw at lower left, window, curtains, wall, lamp pole. Same cold blue light. ADD ONE MAN only.
+
+THE MAN (image 2 shows exactly his pose, seat, clothes, light and expression at this moment from a wider camera; image 3 is his design): he sits on the couch left of the pillow, upright, his body centered at about 43 percent of the frame width, the top of his hair just below the top edge of the frame, his lap near the bottom edge. The pillow stays beside him, untouched, not in his arms. He holds ONE dark phone low in both hands in his lap, at the bottom of the frame, forgotten. His head is turned to SCREEN LEFT, three-quarter view, staring off-frame at screen left: both eyes wide open with both pupils at the left side of the eyes, eyebrows raised and drawn together, mouth closed and tight, frozen and frightened. Neat brown side-parted hair, forest green shirt with collar, buttons and chest pocket, brown belt, khakis.
+
+The space behind him and over his shoulder on SCREEN RIGHT, above the couch back, stays EMPTY: only dark curtain and wall. No creature, no eyes, no hand, no extra shadow.
+
+Cold blue key (#7FB8C9) from low and to the side rims his hair, cheek and shoulders; his front is in cool shadow but his face is readable; no warm light. Anatomy: one head, two eyes with one pupil each, two arms, two hands with four or five fingers each, two thighs, all attached; one phone. Handmade matte claymation, visible thumbprints, macro lens. No text.

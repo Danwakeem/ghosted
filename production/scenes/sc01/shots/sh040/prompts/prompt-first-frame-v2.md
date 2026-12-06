@@ -1,0 +1,9 @@
+First frame of GHOSTED shot 1.4 (sc01-sh040), spec v2 (D-0025), 16:9 landscape claymation still. The next shot (image 1, an enlarged crop of it) follows directly, so this close-up must match it.
+
+Image 1 is the authority for composition, posture and background: redraw it as a crisp, finely detailed close-up with the same framing (his head about 55 percent of the frame height, chest up), the same head angle and the same seat. Image 2 is the man's canonical design.
+
+THE MAN (Date 1) sits UPRIGHT on the mustard couch, facing the camera, his head turned to SCREEN LEFT, eyes looking screen left at someone off-frame. A big amused grin with his MOUTH CLOSED (lips together, no teeth), eyebrows raised. His shoulders are level and BOTH ARMS HANG DOWN at his sides, the upper arms in frame, the forearms going down out of the bottom of the frame toward his knees. No hand and no forearm is in the frame or near his head; he does not lean on anything. Neat smooth brown side-parted hair, forest green button-up shirt with collar, cream buttons and one chest pocket on the screen-right side.
+
+BACKGROUND exactly as in image 1, a little softer in focus: the dark window with warm city lights and its wooden frame behind his head at screen left, the rust-red curtain at screen right of his head, the cream textured wall, the tufted mustard couch back behind his shoulders with its rounded right end, the top of the cream pillow at the lower right. REMOVE the woman at the left edge completely: there is only couch back, wall and window there.
+
+Warm, even lamp light (#FFC77A) from screen right, high soft fill. Anatomy: one head, two eyes with one pupil each, two ears, two arms joined at the shoulders. Handmade matte plasticine, visible thumbprints and tool marks, shallow macro depth of field. No text.

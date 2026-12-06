@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0104
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-06T20:01:50Z
 reason: "First lip-sync test: 1.14, 'Oh my god. Not now.' Approving sends this short clip and your recorded line to fal, which redraws Kathy's mouth to match your voice. About $0.39 a try, up to 2 tries. The $2 cap includes $1.22 already spent on this shot. It uses your second recording, because the newest has a siren-like tone under 'Not now'."
 amount_usd: 2
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-06T20:09:33Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh140 \"Snap-back: 'Oh my god. Not now.'\" (spec v2): up to 2 take(s), at most $2.00"
 subject:
