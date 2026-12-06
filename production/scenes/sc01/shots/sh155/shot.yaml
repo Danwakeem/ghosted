@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh155
 scene: sc01
-spec_version: 4
+spec_version: 5
 spec:
   title: She drags Greg, flailing, to the closet
   purpose: Greg shrinks from monster to pest as she hauls him off. (script shot 1.15b)
@@ -76,11 +76,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: approved
-  spec_approval: R-0101
-  approved_take: t012
+  status: revision
+  spec_approval: null
+  approved_take: null
   blocked_reason: null
-  revision_note: "Redraw the last frame with correct anatomy: exactly two arms, the pinching arm from her shoulder"
+  revision_note: D-0025 scene 1 continuity pass
   history:
     - at: 2026-12-05T02:01:15Z
       from: planned
@@ -197,3 +197,8 @@ state:
       to: approved
       by: Dan Jarvis
       note: "R-0103: take t012"
+    - at: 2026-12-06T19:47:39Z
+      from: approved
+      to: revision
+      by: agent
+      note: D-0025 scene 1 continuity pass

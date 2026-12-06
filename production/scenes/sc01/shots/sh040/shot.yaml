@@ -1,7 +1,7 @@
 schema: animation-studio/shot@1
 id: sc01-sh040
 scene: sc01
-spec_version: 1
+spec_version: 2
 spec:
   title: "Date 1 grins: 'Sure it is'"
   purpose: Date 1 takes it as a joke, so the later scare lands. (script shot 1.4)
@@ -50,11 +50,11 @@ spec:
     max_attempts: 3
     budget_usd: 2
 state:
-  status: approved
-  spec_approval: R-0041
-  approved_take: t002
+  status: revision
+  spec_approval: null
+  approved_take: null
   blocked_reason: null
-  revision_note: null
+  revision_note: D-0025 scene 1 continuity pass
   history:
     - at: 2026-12-05T02:01:13Z
       from: planned
@@ -81,3 +81,8 @@ state:
       to: approved
       by: Dan Jarvis
       note: "R-0055: take t002"
+    - at: 2026-12-06T19:47:37Z
+      from: approved
+      to: revision
+      by: agent
+      note: D-0025 scene 1 continuity pass
