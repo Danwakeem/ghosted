@@ -6,33 +6,39 @@ resumes from it with skill `animation-studio-resume`, after checking it against
 
 ## Current focus
 
-Scene 1's picture is complete: all 22 shots have footage. 20 have owner-approved takes. 1.14
-(sh140 t004) and 1.16 (sh160 t004) are kept as lip-sync bases (D-0020); they're approved after
-lip-sync. The full cut is `production/exports/main/main-DRAFT-v4/main-DRAFT-v4.mp4` (71.1 s,
-picture only), with the timeline in `production/edits/main.yaml`. Decisions D-0001 to D-0024.
+Scene 1 continuity pass (D-0025, D-0026) after the owner's notes on the v4 cut. 1.10, 1.12 and 1.17b are
+cut; 1.11 is split into sh110 and sh115 (joined on one touch frame); 1.15c (sh157) is new. Scene 1 is 21
+shots, about 64 s. All new keyframes are final and passed a cut-by-cut review
+(`sc01/shots/sh010/reviews/keyframe-cut-review-v1.md`; how each finding was settled is in D-0026).
 
 ## In flight
 
-- No generation jobs. The review desk runs on this Mac (port 4790, opentunnel route; URL in
-  `.studio-cache/review-desk/url`; restart with `scripts/review-desk`).
+- No generation jobs. The review desk runs supervised on this Mac (`scripts/review-desk`; URL in
+  `.studio-cache/review-desk/url`). It doesn't survive a reboot; the owner hasn't answered the offer to
+  start it at login.
+- The owner may have a separate session in `~/projects/ai-marketplace` (branch
+  `animation-studio-continuity`) working from `production/proposals/continuity-upgrade-brief.md` and
+  `production/proposals/fal-upload-brief.md`.
 
 ## Pending owner actions
 
-- Add FAL_KEY to `.env` (agents can't read or edit `.env`; verify with `scripts/studio providers`).
-  R-0038 and R-0039 (fal lip-sync model, fal allowed) are approved.
-- Record the scene 1 lines on the desk's "Record dialogue lines" page (`production/audio/dialogue/lines.yaml`).
-- Watch main-DRAFT-v4 and give pacing notes.
+- R-0105 to R-0115: 11 retake specs (about $8 for one take of each, $16 for both attempts).
+- Have the fal upload fix built and merged, then install it here (studio-scaffold `--status`, `--update`).
+- Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 
 ## Next actions, in order
 
-1. Lip-sync pass (D-0017/D-0020) for 1.3, 1.4, 1.5a, 1.14, 1.16, 1.17 and 1.18 once FAL_KEY and the
-   recordings exist: per shot, a spec bump adding inputs `source_video` (the approved or base take,
-   trimmed per the edit) and `audio` (the owner's newest recording), model `sync-lipsync`, a cap of
-   earlier spend plus about $0.14/s × the clip length; the owner approves; generate; review
-   (anatomy + mouth); take requests. Then approve 1.14 and 1.16 as lip-synced takes.
-2. Sound pass (editor): the owner's dialogue, drip, hum, slam, rattles, the 1.16 door shake in the
-   edit, room tone. No music decision yet.
-3. Plan scene 2 (D-0016 lessons, the anatomy check, caps that include earlier spend).
+1. After approval, generate ONE take of each with one animator submitting jobs one at a time; commands
+   are in the strategy notes. Run sh110 before sh115 and check how it lands on the touch frame.
+2. Take reviews (with anatomy counts), then take requests. Then a new cut, and a blind cut-by-cut review
+   of it BEFORE the owner sees it. Then the labeled review copy for the owner.
+3. The edit: drop sh100, sh120 and sh175 from `production/edits/main.yaml`; 1.17 needs about 3.5 s; look at
+   trimming the repeated flicker in 1.6 and 1.7; a couch squeak under 1.4.
+4. Lip-sync (D-0017, D-0020, D-0027): sh140 has one attempt left on R-0104 and its inputs are ready
+   (recording `T002253Z`, because the newest take has a tone under it). If it works: sh050, sh160 and
+   sh180, then sh030, sh040 and sh170 on their new takes. Check each recording for noise and clipping
+   first; the newest 1.16 and 1.17 takes peak at 0 dB.
+5. The sound pass, then plan scene 2 with cut reviews at the board, keyframe and draft-cut stages.
 
 ## Lessons and rules (keep)
 
@@ -59,7 +65,7 @@ picture only), with the timeline in `production/edits/main.yaml`. Decisions D-00
 
 ## Budget
 
-Approved $110; $34.95 charged, $75.05 remaining (see `scripts/studio cost`).
+Approved $110; see `scripts/studio cost` (about $74.66 remaining before the D-0025 retakes).
 
 ## Running unattended
 
