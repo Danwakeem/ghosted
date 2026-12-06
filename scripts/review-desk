@@ -3,23 +3,44 @@
 # The route has a random 16-character name, so the URL can't be guessed; there is no login.
 #   scripts/review-desk          start (or restart) and print the phone URL
 #   scripts/review-desk stop     stop the server and remove the tunnel route
+# The server runs under a small supervisor (`run`, internal) in its own process session, so it
+# outlives the shell that started it and restarts if it exits. Each exit is logged with its code.
 set -euo pipefail
 root=${0:A:h:h}
 port=${REVIEW_DESK_PORT:-4790}
 state=$root/.studio-cache/review-desk
 mkdir -p $state
 
-if [[ -f $state/pid ]] && kill -0 $(<$state/pid) 2>/dev/null; then kill $(<$state/pid); sleep 0.5; fi
+if [[ ${1:-} == run ]]; then
+  cd $root
+  while true; do
+    code=0
+    node scripts/review-desk.mjs --port $port || code=$?
+    print "$(date -u +%FT%TZ) server exited with code $code (over 128 = killed by signal code-128); restarting in 2 s"
+    sleep 2
+  done
+fi
+
+# Stop what is running: the supervisor's whole process group, or a server from an older version.
+if [[ -f $state/pid ]]; then
+  old=$(<$state/pid)
+  if ps -o command= -p $old 2>/dev/null | grep -q review-desk; then
+    kill -- -$old 2>/dev/null || kill $old 2>/dev/null || true
+    sleep 0.5
+  fi
+  rm -f $state/pid
+fi
 if [[ ${1:-} == stop ]]; then
   opentunnel route remove $port >/dev/null 2>&1 || true
-  rm -f $state/pid; print "review desk stopped"; exit 0
+  print "review desk stopped"; exit 0
 fi
 
 cd $root
-nohup node scripts/review-desk.mjs --port $port > $state/server.log 2>&1 &
+nohup perl -MPOSIX -e 'POSIX::setsid(); exec @ARGV or die $!' $root/scripts/review-desk run >> $state/server.log 2>&1 < /dev/null &
 print $! > $state/pid
-sleep 1
-kill -0 $(<$state/pid) 2>/dev/null || { cat $state/server.log; exit 1; }
+up=
+for i in {1..20}; do curl -s -o /dev/null --max-time 2 http://127.0.0.1:$port/ && { up=1; break; }; sleep 0.25; done
+[[ -n $up ]] || { print -u2 "review desk did not start; see $state/server.log"; tail -5 $state/server.log >&2; exit 1; }
 opentunnel route add $port 2>&1 | tee $state/route.txt
 url=$(grep -Eo 'https://[a-z0-9.-]+\.opentunnel\.xyz' $state/route.txt | head -1 || true)
 [[ -z $url ]] && url=https://$(opentunnel status 2>/dev/null | grep -Eo "[a-z0-9]+\.[a-z0-9]+\.opentunnel\.xyz +→ +127\.0\.0\.1:$port" | awk '{print $1}')
