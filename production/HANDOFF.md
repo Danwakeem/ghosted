@@ -59,7 +59,7 @@ picture only), with the timeline in `production/edits/main.yaml`. Decisions D-00
 
 ## Budget
 
-Approved $110; about $41 charged so far (see `scripts/studio cost`).
+Approved $110; $34.95 charged, $75.05 remaining (see `scripts/studio cost`).
 
 ## Running unattended
 
