@@ -111,7 +111,7 @@
       "component": "skills",
       "id": "animation-studio-setup",
       "path": ".opencode/skills/animation-studio-setup/templates/managed/production/schemas/providers.schema.json",
-      "sha256": "fa7b5bd1bf19284b341e9f5f5e12116a0cafac99e81ba30f9ef7008525aedb1e"
+      "sha256": "773ddf3df5a4249974f775161e67887e93f498a5031f7c7abcae458595b035cd"
     },
     {
       "harness": "opencode",
@@ -188,7 +188,7 @@
       "component": "skills",
       "id": "animation-studio-setup",
       "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/cli.mjs",
-      "sha256": "25e401b3209a6b75203cbbf8558df12b65e73e1b78505f94b6e0c956d0fc97b1"
+      "sha256": "fd43f904fdbf8c5fbb003a43162a89f1d7b59586b7ea2413079694cb2daa9025"
     },
     {
       "harness": "opencode",
@@ -202,7 +202,7 @@
       "component": "skills",
       "id": "animation-studio-setup",
       "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/jobs.mjs",
-      "sha256": "641b1e9b279a326cbe9b673a11bc095a4a004e34363cf8887148c58677c16217"
+      "sha256": "8d09aaa97e68303d9119e6de694db486f99ccd69e71d884734e9fb78772eeebf"
     },
     {
       "harness": "opencode",
@@ -230,7 +230,7 @@
       "component": "skills",
       "id": "animation-studio-setup",
       "path": ".opencode/skills/animation-studio-setup/templates/managed/scripts/studio-lib/providers.mjs",
-      "sha256": "991aba2ee022ef24666b335296c7abe30f79db0338397b4d4d0f78f13bf9d5e0"
+      "sha256": "95da00b28c3c365c584aa69a28b4a6d6252ca18c129ae09c4b7515364e2ae2cd"
     },
     {
       "harness": "opencode",
@@ -510,7 +510,7 @@
       "component": "skills",
       "id": "studio-generation",
       "path": ".opencode/skills/studio-generation/SKILL.md",
-      "sha256": "a3384389bd0d4d6d3f3c6a35f64c80a1994408481be408ebd13bb161c80c220d"
+      "sha256": "0eb54bcc9899f5e140f3d56d6b06296388a87d92fd77a9b65b0a61f3104b2c68"
     },
     {
       "harness": "opencode",
@@ -524,14 +524,14 @@
       "component": "skills",
       "id": "studio-providers",
       "path": ".opencode/skills/studio-providers/SKILL.md",
-      "sha256": "1734d1130e8e92eae247517a203d9e4d400451e5510aafa4ee8c7ad2fdf5c4f5"
+      "sha256": "b9bd3ea2c32bf2ade2211922ea22168812e497898879fc8ac2d78416c2f269de"
     },
     {
       "harness": "opencode",
       "component": "skills",
       "id": "studio-providers",
       "path": ".opencode/skills/studio-providers/references/registry-examples.yaml",
-      "sha256": "a88fb6e79e885d9734f8242d9f3ba0c571e9f89cc45d09687d1c48c1c3fa3b49"
+      "sha256": "1267680f075a2fe6cb079f3729c0aebcb83dcba23f15cb59e83ceb8960dcac4c"
     },
     {
       "harness": "opencode",
