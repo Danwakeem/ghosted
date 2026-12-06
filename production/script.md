@@ -84,7 +84,7 @@ She warns him, his fear feeds the demon, and she deals with Greg like a pest. Da
 | 1.15b | WS | She drags him toward the closet. Greg flails and shrinks. Date 1 hasn't moved. | Squeaky demon whine | 3 |
 | 1.15c | ECU, closet door | Her hand grabs the knob and yanks the closet open onto darkness. Greg's black wisps whip past, left to right, into the dark. | Door yank, whoosh | 1 |
 | 1.16 | MS, closet | She shoves him in. "Just stay in this closet for *one* evening, Greg!" She slams the door. It rattles once, then goes still. | Line, slam, rattle | 4 |
-| 1.17 | CU, Date 1 | Still standing, white as a sheet. "I had no idea you were serious." | Line | 2.5 |
+| 1.17 | CU, Date 1 | Still standing, white as a sheet. "I didn't know you were actually serious." (as recorded, D-0030) | Line | 2.5 |
 | 1.18 | MS, two-shot | "I told you. Come on, let's just ignore it." He's standing; she catches him by his collar and tugs him back toward the couch. He glances at the closet and reluctantly goes along. | Line | 4 |
 | 1.19 | WS, locked off (same as 1.1), time-lapse | Night to day in fast motion. Lights out, the closet door rattling in bursts. Kathy sleeps peacefully in bed while Date 1 sits bolt upright on the couch all night. Shadows sweep across the room as the sun comes up. | Sped-up rattles, birdsong at the end | 6 |
 

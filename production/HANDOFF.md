@@ -20,16 +20,14 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
 - The owner's v5 notes (D-0029) are in `production/edits/main.yaml` (61.83 s, not rendered):
   1.2 is 24 frames shorter; 1.14 has the bathroom door, the swapped mouths and the lights coming on at frame 38
   with a scratch click. Earlier changes there: 1.5a's line starts later, 1.3's second phrase is 3 frames earlier.
-- 1.16: two timing tests without mouths in `production/edits/conform/sc01/preview/` (`sc01-1.16-A-current.mp4`,
-  `sc01-1.16-B-split.mp4`). Neither is in the timeline. B needs 3 to 5 drawings; chart in `mouths-plan.md`.
-  In the take the doors don't visibly shake for the rattle (sh160 AC3); try a small shake in the edit.
+- 1.16: the owner picked A, the current timing (D-0030). Art-director: free mouths at several head angles
+  (`production/inbox/mouths-sh160/`). Editor: 1.5a's mouths and a trouser patch, the 1.16 door shake, then the
+  chart for 1.16 A in `mouths-plan.md`. If the fast frames don't hold, propose fal or a new take with a price.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
-- Choose 1.16's timing: A (as now) or B (the line split around the slam, recommended).
-- Choose 1.17's wording (`production/decisions/OPEN.md`) and re-record it if it stays as scripted.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
 
@@ -39,7 +37,7 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
    measuring 1.5a, 1.3 and 1.17 for theirs (`production/edits/conform/sc01/mouths-plan.md`). Then, have the 1.14 result reviewed, then file sh140
    t004 for approval (the mouths are an edit on top of it). Next: 1.5a needs two drawings (AH, N) on
    `production/inbox/mouths-sh050/base-4x.png`, after the ChatGPT reset. 1.3 gets a free sound slip first;
-   1.17 waits for its wording. 1.4 may be fine as it is. 1.16 and 1.18 move too much: looser sync, fal or a calmer
+   1.17 stays as it is (D-0030). 1.4 may be fine as it is. 1.16 and 1.18 move too much: looser sync, fal or a calmer
    take. Both lip-sync attempts on R-0104 are used, so more fal work on 1.14 needs a new approval.
 2. After the owner's notes on v5, file take requests in plain words for the takes they accept. 1.11b uses
    sh115 t002 only from frame 34; the leap before it is four stills in `production/edits/conform/sc01/leap/`.
