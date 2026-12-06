@@ -6,39 +6,36 @@ resumes from it with skill `animation-studio-resume`, after checking it against
 
 ## Current focus
 
-Scene 1 continuity pass (D-0025, D-0026) after the owner's notes on the v4 cut. 1.10, 1.12 and 1.17b are
-cut; 1.11 is split into sh110 and sh115 (joined on one touch frame); 1.15c (sh157) is new. Scene 1 is 21
-shots, about 64 s. All new keyframes are final and passed a cut-by-cut review
-(`sc01/shots/sh010/reviews/keyframe-cut-review-v1.md`; how each finding was settled is in D-0026).
+Scene 1 continuity pass (D-0025, D-0026). All 11 retakes are generated ($7.67) and in a new cut with the
+owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labeled copy
+`production/edits/review/sc01-review-v5.mp4` (62.6 s). The owner has been sent it and hasn't answered yet.
 
 ## In flight
 
-- No generation jobs. The review desk runs supervised on this Mac (`scripts/review-desk`; URL in
-  `.studio-cache/review-desk/url`). It doesn't survive a reboot; the owner hasn't answered the offer to
-  start it at login.
-- The owner may have a separate session in `~/projects/ai-marketplace` (branch
-  `animation-studio-continuity`) working from `production/proposals/continuity-upgrade-brief.md` and
-  `production/proposals/fal-upload-brief.md`.
+- No generation jobs. The fal upload fix (D-0027) is installed from ai-marketplace `main` (721767c).
+- Reviews of sh110 t004, sh115 t002 and sh130 t012 (continuity-supervisor `ses_db2d2042fffestoajeSAOepkex`).
+- Replacement mouths for 1.14 (art-director `ses_dbcd7565cffeHSsXMOllXBEN4Q`): six shapes into
+  `production/inbox/kathy-mouths-cu/`, a free alternative to fal lip-sync.
+- The owner's other session is building the continuity upgrade (ai-marketplace branch
+  `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
-- R-0105 to R-0115: 11 retake specs (about $8 for one take of each, $16 for both attempts).
-- Have the fal upload fix built and merged, then install it here (studio-scaffold `--status`, `--update`).
+- Watch the v5 labeled copy and give notes (pacing of 1.2, 1.6 and 1.9; sound of the 1.16 recording).
+- Judge the fal lip-sync of 1.14 (sh140 t008, `production/inbox/sh140-lipsync-preview.mp4`).
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
+- Unanswered offer: start the review desk at login.
 
 ## Next actions, in order
 
-1. After approval, generate ONE take of each with one animator submitting jobs one at a time; commands
-   are in the strategy notes. Run sh110 before sh115 and check how it lands on the touch frame.
-2. Take reviews (with anatomy counts), then take requests. Then a new cut, and a blind cut-by-cut review
-   of it BEFORE the owner sees it. Then the labeled review copy for the owner.
-3. The edit: drop sh100, sh120 and sh175 from `production/edits/main.yaml`; 1.17 needs about 3.5 s; look at
-   trimming the repeated flicker in 1.6 and 1.7; a couch squeak under 1.4.
-4. Lip-sync (D-0017, D-0020, D-0027): sh140 has one attempt left on R-0104 and its inputs are ready
-   (recording `T002253Z`, because the newest take has a tone under it). If it works: sh050, sh160 and
-   sh180, then sh030, sh040 and sh170 on their new takes. Check each recording for noise and clipping
-   first; the newest 1.16 and 1.17 takes peak at 0 dB.
-5. The sound pass, then plan scene 2 with cut reviews at the board, keyframe and draft-cut stages.
+1. When the mouths arrive, have the editor time them to `sh140/references/audio-v2.wav` over t004 and send
+   the owner both versions side by side. Both lip-sync attempts on R-0104 are used. Hold lip-sync on the
+   other lines until the owner chooses; t008 still needs a formal review if it is chosen.
+2. After the owner's notes on v5, file take requests in plain words for the takes they accept. 1.11b uses
+   sh115 t002 only from frame 34; the leap before it is four stills in `production/edits/conform/sc01/leap/`.
+3. The blind cut review (`sc01/shots/sh010/reviews/sequence-review-v5.md`) was of v5c, before the leap
+   stills. Only 1.11 changed after it. Rerun the review on the next cut.
+4. Then the other dialogue shots, the sound pass (couch squeak under 1.4, the yell in 1.11), and scene 2.
 
 ## Lessons and rules (keep)
 
@@ -54,6 +51,9 @@ shots, about 64 s. All new keyframes are final and passed a cut-by-cut review
 - Plain language in request reasons on the desk: the owner denied a request they couldn't parse.
   A denial makes the take permanently rejected.
 
+- Seedance floats fast physical moves (the 1.11 leap). Build them from a few posed stills, 2 frames each.
+- fal lip-sync kept Kathy deadpan in 1.14 but mumbled, and softened the clay across her whole body.
+
 ## Known tooling gaps
 
 - `take.yaml` doesn't record `--param` values (for example generate_audio).
@@ -65,7 +65,7 @@ shots, about 64 s. All new keyframes are final and passed a cut-by-cut review
 
 ## Budget
 
-Approved $110; see `scripts/studio cost` (about $74.66 remaining before the D-0025 retakes).
+Approved $110; see `scripts/studio cost` ($66.61 remaining on 2026-12-06).
 
 ## Running unattended
 
