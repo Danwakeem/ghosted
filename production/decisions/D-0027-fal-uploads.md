@@ -20,3 +20,10 @@ after 1 hour (recommended), after 1 day, or not at all (no lip-sync)?
 - The expiry must really be set. If it can't be, don't upload; ask the owner.
 - sc01-sh140 t006, the first try, failed before any processing. The ledger holds its $0.385 estimate as
   an unknown cost until the owner checks fal's billing page. One attempt is left on R-0104.
+
+## Addendum (2026-12-06)
+The fix exists: ai-marketplace commit 958ae85 (animation studio 0.1.1), on an unmerged branch. fal doesn't
+confirm a file's expiry. The director offered a live test that uploads a few bytes and watches them being
+deleted. The owner: "let's trust it. Yeah let's install."
+- The update is installed from that exact commit once the D-0025 takes have finished, not during them.
+- The 1-hour expiry is requested on every upload, but it has not been observed to work.
