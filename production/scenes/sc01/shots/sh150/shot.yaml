@@ -3,8 +3,8 @@ id: sc01-sh150
 scene: sc01
 spec_version: 2
 spec:
-  title: She marches over and grabs Greg by the ear
-  purpose: Kathy handles her demon like a pest, deflating the scare. (script shot 1.15a)
+  title: "She marches over and grabs Greg by the ear"
+  purpose: "Kathy handles her demon like a pest, deflating the scare, while Date 1 stands frozen. (script shot 1.15a)"
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
@@ -20,19 +20,24 @@ spec:
   props: []
   actions:
     - order: 1
-      who: kathy
-      action: She marches across the room to Greg, looming over Date 1 at the couch.
+      who: "kathy"
+      action: "She marches across the room from the bathroom door to Greg, who looms up the wall behind the couch."
       start_s: 0
       end_s: 2
     - order: 2
-      who: kathy
-      action: She reaches up and pinches Greg by his one pointed ear, and holds it.
+      who: "kathy"
+      action: "She reaches up and pinches Greg by his one pointed ear, and holds it."
       start_s: 2
       end_s: 3
+    - order: 3
+      who: "date-1"
+      action: "Date 1 stands frozen in front of the couch, hunched, hands empty; only his eyes move."
+      start_s: 0
+      end_s: 3
   camera:
-    framing: WS, room from the bathroom door to the couch
-    angle: eye level, straight-on
-    movement: locked off
+    framing: "WS, the anchor wide: the room from the bed to the bathroom door"
+    angle: "eye level, straight-on"
+    movement: "locked off"
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
   keyframes:
     - role: first_frame
@@ -43,28 +48,39 @@ spec:
       sha256: 3c6b2a93e7fe83ecd68132382b773e7445e69baa98da00a8d9750884834025dc
   references: []
   continuity:
-    - "Hard cut from the snap-back in sc01-sh140: the room is warm again; Greg is still in his scare shape."
-    - "Screen direction: she crosses from the bathroom door (far right) toward the couch (left-center)."
-    - Date 1 stays frozen on the couch.
-    - "Ends on the ear grab; sc01-sh155 starts from the same hold (matched cut)."
+    - "Hard cut from the snap-back in sc01-sh140: the room is warm again and the lamp is lit. Greg is in his scare shape, grown since sc01-sh110."
+    - "Screen direction: she crosses from the open bathroom door (far right) toward the couch (left-center)."
+    - "DATE 1'S MARK: he stands in front of the couch, hunched, knees bent, both hands empty, pale and wide-eyed. He must plausibly be the man who stands in front of the couch's RIGHT arm, just LEFT of the lamp, in sc01-sh180's first frame (keyframes/first-frame-v4-2.png): the same stance, at most a step away, never right of the lamp and never back in the seat. The exact mark is the cinematographer's."
+    - "BLOCKING: Kathy has to reach Greg's one pointed ear without crossing Date 1 or hiding him, and without her arm passing over his face. All three read as separate silhouettes."
+    - "He jumped up in sc01-sh110 and has landed here; he holds no pillow and no phone. The cream pillow sits at the couch's right end."
+    - "PHONE (D-0025): he drops it in sc01-sh110 and it lands on the RUG, on the camera side of the couch beside the right end of the coffee table, and stays there through sc01-sh180. It is never on the couch seat. The couch setup (sc01-sh180's approved take) shows only a strip of rug at the couch's foot, so the phone lies below that frame's bottom edge. In this wide it may show as a small dark shape on the rug, in exactly the same spot in both frames; Kathy does not step on it."
+    - "DRAWER: all the dresser drawers are SHUT here, because sc01-sh180's approved take and sc01-sh190 show them shut. The top drawer is open only in sc01-sh090 and sc01-sh110; it closes unseen during 1.13-1.14."
+    - "KITCHEN CABINET: the previous frames have a leftover piece of Kathy's forehead and hair stuck on the cabinet above the sink, beside the open bathroom door. The new frames must not inherit it."
+    - "Ends on the ear grab; sc01-sh155 starts from the same frame (matched cut)."
   acceptance:
     - id: AC1
-      criterion: Kathy, in the red slip dress, crosses the room toward the couch.
+      criterion: "Kathy, in the red slip dress, crosses the room toward the couch."
     - id: AC2
-      criterion: In the last frame she holds Greg's single pointed ear between her fingers with one hand.
+      criterion: "In the last frame she holds Greg's single pointed ear between her fingers with one hand."
     - id: AC3
-      criterion: Date 1 remains on the couch.
+      criterion: "Date 1 STANDS in front of the couch for the whole shot, hunched, both hands empty, left of the lamp; he is not sitting and has no pillow."
     - id: AC4
-      criterion: "Room lit warm; Greg keeps his own blue light."
+      criterion: "In the last frame Kathy neither hides Date 1 nor reaches across his face."
+    - id: AC5
+      criterion: "If the phone is visible, it lies on the rug beside the right end of the coffee table and does not move; it is not on the couch."
+    - id: AC6
+      criterion: "The room is lit warm, Greg keeps his own blue light, the dresser drawers are shut, and nothing is stuck on the kitchen cabinet."
+    - id: AC7
+      criterion: "Anatomy: Kathy has 2 arms (1 raised to the ear in the last frame), 2 hands, 2 legs and 2 eyes with 1 pupil each. Date 1 has 2 arms, 2 hands, 2 legs and 2 eyes with 1 pupil each. Greg has 2 clawed arms, 2 red eyes and 1 pointed ear, the same count from first frame to last. Every limb joins its own body."
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). A hand gripping a small ear is high risk: make the last frame a keyframe of the grab (it also seeds sc01-sh155). Cinematographer: FIRST + LAST FRAME, for the ear grab. First: the anchor wide, warm, lamp on; Kathy just outside the open bathroom door at far right (red dress, heels, deadpan, facing screen left); Date 1 frozen at the couch's lamp end (D-0018) clutching the cream pillow; Greg in scare form risen up the wall behind the couch, claws spread, bun, one pointed ear on the right of his head, red eyes, his own blue rim light. Last (end instant): Kathy on the rug at the couch's right end beside the lamp, right arm up pinching Greg's ear, left hand on hip, deadpan; Greg's head pulled down and tilted, eyes squeezed; Date 1 and the rest identical. Compositing: the first frame is codex-still sc01-sh150-first-b3v1 laid onto the exact anchor through a difference mask. The right two thirds (door, closet, kitchen, bathroom) are the anchor's pixels, but the couch corner was redrawn: codex moved the couch, lamp and coffee table about 20 to 30 px left and resized them, and a clean-plate fit (sc01-sh150-plate-b3v1) failed because the plate drifted too. Against sc01-sh010 the couch and lamp sit slightly left. The last frame is sc01-sh150-last-b3v1 composited onto the first frame, so within the shot nothing moves but Kathy and Greg's head. Prompts in keyframes/. Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. The march starts right away; the ear grab is pinned by the last frame (hands risk). Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
-    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Quick footsteps.
-    COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
-    RE-PACED (D-0012 item 4): the old 4 s 1.15 (march, grab, drag) is split into 1.15a (this shot) and 1.15b (sc01-sh155, the drag).
-    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh150-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Quick footsteps, a demon growl that turns into a squeak at the pinch.
+    COVERAGE (D-0012 item 13): about 3 s on screen, trimmed from the generated take.
+    RE-PACED (D-0012 item 4): the old 1.15 is split into 1.15a (this shot) and 1.15b (sc01-sh155, the drag).
+    STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
     max_attempts: 3
     budget_usd: 2

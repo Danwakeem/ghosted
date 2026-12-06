@@ -3,8 +3,8 @@ id: sc01-sh155
 scene: sc01
 spec_version: 5
 spec:
-  title: She drags Greg, flailing, to the closet
-  purpose: Greg shrinks from monster to pest as she hauls him off. (script shot 1.15b)
+  title: "She drags Greg, flailing, to the closet"
+  purpose: "Greg shrinks from monster to pest as she hauls him off past a frozen Date 1. (script shot 1.15b)"
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
@@ -20,19 +20,24 @@ spec:
   props: []
   actions:
     - order: 1
-      who: kathy
-      action: Holding Greg by the ear, she drags him from the couch toward the closet beside the front door.
+      who: "kathy"
+      action: "Holding Greg by the ear, she drags him from the couch to the closed closet beside the front door."
       start_s: 0
       end_s: 3
     - order: 2
-      who: greg
-      action: Greg flails his limbs and shrinks to about her height as he is dragged.
+      who: "greg"
+      action: "Greg flails his limbs and shrinks steadily to about her height as he is dragged."
+      start_s: 0
+      end_s: 3
+    - order: 3
+      who: "date-1"
+      action: "Date 1 stays standing in front of the couch, hunched and empty-handed; his eyes follow them."
       start_s: 0
       end_s: 3
   camera:
-    framing: "WS, the anchor wide (the exact first frame, sc01-sh150's last frame): the room from the bed to the bathroom door; the action runs from the couch's lamp end to the closed closet doors"
-    angle: eye level, straight-on
-    movement: locked off
+    framing: "WS, the anchor wide (the first frame is sc01-sh150's last frame): the room from the bed to the bathroom door; the action runs from the couch's lamp end to the closed closet doors"
+    angle: "eye level, straight-on"
+    movement: "locked off"
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
   keyframes:
     - role: first_frame
@@ -43,35 +48,42 @@ spec:
       sha256: 00ed7c498573796475f6d3facc7fafd56bc3bf980468773e754322d343846d31
   references: []
   continuity:
-    - Starts from sc01-sh150's last frame (Kathy holding Greg's ear).
-    - Greg moves from scare shape to sulking state (roughly her height, slouched, eyes dim).
-    - "Screen direction: from the couch (left-center) toward the closet beside the front door (center-right)."
-    - "Staging (spec v3, reviews t004-r1 and t006-r1): Kathy leads, walking screen right; Greg TRAILS behind her on her LEFT (the couch side, screen left), pulled along by the ear. He never passes over or above her and never gets to her right."
-    - The pinch is always on Greg's ONE small POINTED EAR, a distinct clay point on the right side of his head (the side facing her), never on his hair, bun or tendrils. In the first frame (sh150's approved end) her fingers grip the base of the ear, just below its tip.
-    - Date 1 stays frozen on the couch.
-    - "Ends at the closet: Kathy in front of the CLOSED louvered doors, facing right toward them, three-quarter to camera, her left arm reaching back to pinch the ear tip; Greg in his sulk form, about her height, behind her on her left (in front of the front door and sticky notes), leaning toward her. sc01-sh160 picks up there and opens the doors."
-    - "Spec v4 (owner: last-frame-v3 gave Kathy three arms): in the last frame Kathy has exactly TWO arms. Her RIGHT arm (screen left) rises from her right shoulder in front of her hair and pinches the tip of Greg's pointed ear; her LEFT hand rests on her left hip; nothing hangs at her side. She faces the camera three-quarter, turned slightly toward Greg."
-    - "Anatomy check, last frame v4 (inbox/sc01-redraws/sh155-last-v4.png, full-resolution crop inbox/sh155-anatomy.jpg): Kathy 2 arms / 2 hands (both arms attached at the shoulders) / pinch hand: thumb and index on the ear tip, the other fingers curled / hip hand: 4 fingers visible, thumb behind the hip / 2 legs / 2 eyes, 1 pupil each. Greg 2 arms / 2 hands, about 4 fingers each / 2 stumpy legs / 2 eyes / 1 pointed ear. Date 1 (unchanged) 2 arms crossed on the pillow / 2 hands / 2 legs / 2 eyes, 1 pupil each. First frame (unchanged, sh150's approved end): Kathy 2 arms (one up at the ear, one on the hip) / 2 legs / 2 eyes, 1 pupil each; Greg in scare form, many clawed arms by design, 2 eyes, 1 pointed ear; Date 1 as above."
+    - "Starts from sc01-sh150's last frame (Kathy holding Greg's ear, Date 1 standing)."
+    - "DATE 1'S MARK: he stands in front of the couch, hunched, knees bent, both hands empty, pale and wide-eyed. He must plausibly be the man who stands in front of the couch's RIGHT arm, just LEFT of the lamp, in sc01-sh180's first frame (keyframes/first-frame-v4-2.png): the same stance, at most a step away, never right of the lamp and never back in the seat. The exact mark is the cinematographer's."
+    - "PATH: Kathy and Greg leave toward screen right without passing through Date 1 or pushing him; he is hidden for no more than an instant, and his feet do not move."
+    - "Greg moves from scare shape to sulking state (roughly her height, slouched, eyes dim). He shrinks steadily and never grows or puddles."
+    - "Kathy leads, walking screen right; Greg TRAILS behind her on the couch side (screen left), pulled along by the ear. He never passes over or above her and never gets to her right."
+    - "The pinch is always on Greg's ONE small POINTED EAR, a distinct clay point on the side of his head facing her, never on his hair, bun or tendrils."
+    - "Ends at the closet: Kathy in front of the CLOSED louvered doors, three-quarter to camera and turned slightly toward Greg, her right arm (screen left) up from the shoulder pinching the ear tip, her left hand on her left hip; Greg in his sulk form, about her height, beside her in front of the front door and sticky notes. sc01-sh160 picks up there with the doors open."
+    - "He holds no pillow and no phone. The cream pillow sits at the couch's right end."
+    - "PHONE (D-0025): he drops it in sc01-sh110 and it lands on the RUG, on the camera side of the couch beside the right end of the coffee table, and stays there through sc01-sh180. It is never on the couch seat. The couch setup (sc01-sh180's approved take) shows only a strip of rug at the couch's foot, so the phone lies below that frame's bottom edge. In this wide it may show as a small dark shape on the rug, in the same spot as in sc01-sh150; nobody kicks or steps on it."
+    - "DRAWER: all the dresser drawers are SHUT here, because sc01-sh180's approved take and sc01-sh190 show them shut. The top drawer is open only in sc01-sh090 and sc01-sh110; it closes unseen during 1.13-1.14."
+    - "KITCHEN CABINET: the previous frames have a leftover piece of Kathy's forehead and hair stuck on the cabinet above the sink, beside the open bathroom door. The new frames must not inherit it."
+    - "The earlier three-armed Kathy came from this shot's last frame (last-frame-v3): count her arms at full resolution and record the new counts here when the new frames are attached."
   acceptance:
     - id: AC1
-      criterion: Kathy holds Greg by his single pointed ear with one hand throughout.
+      criterion: "Kathy holds Greg by his single pointed ear with one hand throughout."
     - id: AC2
-      criterion: Greg is dragged toward the closet and is about Kathy's height by the end.
+      criterion: "Greg is dragged to the closed closet doors and is about Kathy's height by the end."
     - id: AC3
-      criterion: Greg's limbs flail.
+      criterion: "Greg's limbs flail."
     - id: AC4
-      criterion: "Room lit warm; Greg keeps his own blue light."
+      criterion: "The room is lit warm, Greg keeps his own blue light, the dresser drawers are shut, and nothing is stuck on the kitchen cabinet."
     - id: AC5
-      criterion: Date 1 remains on the couch.
+      criterion: "Date 1 STANDS in front of the couch, left of the lamp, hunched and empty-handed, for the whole shot; he does not sit down, walk or hold a pillow."
+    - id: AC6
+      criterion: "If the phone is visible, it lies on the rug in the same spot as in sc01-sh150; it is not on the couch."
+    - id: AC7
+      criterion: "Anatomy: Kathy has exactly 2 arms (1 at the ear, 1 on her hip at the end), 2 hands, 2 legs and 2 eyes with 1 pupil each. Date 1 has 2 arms, 2 hands, 2 legs and 2 eyes with 1 pupil each. Greg has 2 arms, 2 hands, 2 red eyes and 1 pointed ear, and 2 legs once he is in his sulk form. Every limb joins its own body."
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Cinematographer, spec v3 (2026-12-05): FIRST + LAST FRAME, restaged after reviews t004-r1 and t006-r1 (Greg swept over Kathy's head mid-drag and the pinch ended on a hair tendril; the v2 last frame had the same error). New last frame keyframes/last-frame-v3.png: Kathy at the CLOSED closet doors, facing right toward them, three-quarter to camera, deadpan, right hand on hip, left arm reaching back to screen left, her fingers plainly pinching the TIP of Greg's pointed ear. Greg in his sulk form, about her height (his bun a little above her head), trails on her left in front of the front door and sticky notes, leaning toward her, arms limp, soft blue glow on him only. Date 1 unchanged. Made with codex-still job sc01-sh155-last-v3a (prompt keyframes/prompt-last-frame-v3.md; variant v3b was rejected because its pinch was less clear), composited onto the exact first frame. The kitchen, bathroom, closet, front door and floor are first-frame pixels. The couch corner (the wall, window, lamp, couch and Date 1) comes from the edit, because the first frame has no clean wall behind the big Greg. Drift there: the lamp and the couch's right arm sit about 8 to 15 px right of the first frame, and the window shows dim city shapes rather than the anchor's bright warm dots. The first frame is unchanged (an approved take's end); its pinch is on the base of the ear, just under the tip, not on hair. Prompt for v3: she leads screen right, he trails on her LEFT the whole way and never passes over or in front of her, the pinch stays on the pointed ear, he shrinks steadily without swelling, and they stop at the closed doors; furniture still. Earlier v2 notes follow. Cinematographer, spec v2 (2026-12-05): FIRST + LAST FRAME. Take t002 (first frame only) failed review t002-r1: Greg swelled, then pooled into a puddle, and the pair overshot the closet. The last frame now pins the end instant. Last (keyframes/last-frame-v2.png): the anchor wide, warm. Kathy (red dress, heels, deadpan, left hand on hip) has arrived at the left edge of the closed louvered closet, her right arm out, still pinching Greg's ear. Greg stands upright beside her in front of the closed closet doors in his canonical SULK form (greg v1 sulk.png), about her height (the top of his bun level with the top of her head), slouched, head drooping toward the pinch, dim droopy red eyes, limp wispy edges, a soft blue glow on him only. Date 1 stays seated at the couch's lamp end with the pillow, the wall over the couch is clear, and the closet doors stay closed (1.16 opens them). Made with codex-still job sc01-sh155-last-v2a (prompt keyframes/prompt-last-frame.md), an edit of the first frame composited back onto it. The kitchen, bathroom, front door and floor are the first frame's exact pixels. The couch corner (the wall and window where Greg was, the lamp, couch and Date 1) comes from the edit, because the first frame had no clean wall behind Greg; the lamp and couch's right arm sit about 5 to 10 px from where they are in the first frame. Prompt for v2: Greg shrinks steadily as he is dragged and never grows, stays an upright slouched figure (no puddle), and they stop at the closet doors; furniture still. Earlier note, kept for the record: FIRST FRAME ONLY for now. First: the same file as sc01-sh150's last frame (matched cut: Kathy pinching the huge Greg's ear at the couch's lamp end, Date 1 frozen). The planned last frame (Kathy at the closed closet holding the shrunken, sulking Greg by the ear, her other hand on the closet knob, Date 1 unchanged; prompt keyframes/prompt-last-frame.md) wasn't made: the ChatGPT image quota ran out (codex-still job sc01-sh155-last-b3v1 failed, usage limit until 22:50). The drag ends on a cut to the closet MS (sc01-sh160), so the exact end pose matters less; prompt the walk screen right past the front door to the closet, and Greg shrinking to her height and flailing. If the first takes wander or Greg doesn't shrink, add the last frame from that prompt, composited onto this first frame, and switch to first-last-frame. Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. First frame only until the last frame exists (Codex quota); if takes wander or Greg doesn't shrink, add it and switch to first-last-frame. Run: --resolution 720p (duration_s is the take length, 4 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2. Animator, spec v2 (2026-12-05): prompt prompts/t002.md, from t001 with the t002-r1 fixes: Greg shrinks steadily from the first frame and never grows, stays an upright slouched figure (no puddle), they stop at the closed closet doors (pinned by last-frame-v2), furniture and doors still. Same run: --resolution 720p, 4 s, silent; 3 attempts, cap $2."
   prompt_notes: |-
-    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Squeaky demon whine.
-    COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Squeaky demon whine, heels on the floorboards.
+    COVERAGE (D-0012 item 13): about 3 s on screen, trimmed from the generated take.
     RE-PACED (D-0012 item 4): second half of the old 1.15.
-    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh155-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
     max_attempts: 3
     budget_usd: 2

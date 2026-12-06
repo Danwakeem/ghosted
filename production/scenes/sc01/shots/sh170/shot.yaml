@@ -3,8 +3,8 @@ id: sc01-sh170
 scene: sc01
 spec_version: 2
 spec:
-  title: Date 1, white as a sheet
-  purpose: Date 1 realizes she was serious. (script shot 1.17)
+  title: "Date 1, standing, white as a sheet"
+  purpose: "Date 1 realizes she was serious. (script shot 1.17)"
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
@@ -16,14 +16,14 @@ spec:
   props: []
   actions:
     - order: 1
-      who: date-1
-      action: Pale and frozen, wide-eyed, he says one line.
+      who: "date-1"
+      action: "Standing in front of the couch, pale, hunched and wide-eyed, he says one line toward Kathy, off-frame right (the owner's recording runs about 1.75 s); only his mouth moves."
       start_s: 0
-      end_s: 3
+      end_s: 2.5
   camera:
-    framing: CU, Date 1
-    angle: eye level, straight-on
-    movement: locked off
+    framing: "CU, Date 1 STANDING, head and shoulders"
+    angle: "eye level for a standing man, straight-on"
+    movement: "locked off"
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes:
     - role: first_frame
@@ -31,23 +31,37 @@ spec:
       sha256: 528389eb0bf2962e670cf323ab8b0cbcf07f4081855a2e4fe4695771f4744295
   references: []
   continuity:
-    - Still on the couch.
-    - "'White as a sheet' may need a paler replacement face (art director)."
+    - "Cuts straight into sc01-sh180 (1.17b is cut, D-0025), so it must match that shot's first frame (keyframes/first-frame-v4-2.png): standing in front of the couch's right arm, just left of the lamp, hunched, head turned to screen right, the same pale face and slightly mussed hair."
+    - "Background as it falls behind his head in that frame: the rust curtain's edge and the window at screen left, cream wall, the glowing lampshade at SCREEN RIGHT."
+    - "NO PILLOW; his arms hang down, hands empty and out of frame. If the couch shows at all, it is below and behind him."
+    - "Kathy is at the closet at the end of sc01-sh160 and walks over during this shot; she is off-frame right and no part of her, including her hand on his collar, is visible yet."
+    - "The phone is on the rug (sc01-sh110), well below this frame."
+    - "'White as a sheet': the pale, chalky replacement face, as in sc01-sh180."
   acceptance:
     - id: AC1
-      criterion: Date 1's face fills a close-up, eyes wide, expression frozen.
+      criterion: "Date 1's face fills a close-up, eyes wide, expression frozen, looking toward screen right."
     - id: AC2
-      criterion: His mouth moves for one line.
+      criterion: "He is clearly standing: the window, curtain and lampshade sit behind his head at the height they have in sc01-sh180's first frame, and no couch back is behind his head."
     - id: AC3
-      criterion: Warm light, no Greg in frame.
+      criterion: "The lit lampshade is at screen right."
+    - id: AC4
+      criterion: "No pillow, phone or hand in frame."
+    - id: AC5
+      criterion: "His mouth moves for one line."
+    - id: AC6
+      criterion: "His skin is visibly paler than normal and matches sc01-sh180."
+    - id: AC7
+      criterion: "Warm light; no Greg, no Kathy."
+    - id: AC8
+      criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 ears at most, 2 shoulders and no more than 2 arms, both joined at the shoulders and hanging down."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate with audio as a mouth guide, quoting the exact line. Cinematographer: FIRST FRAME ONLY: a locked-off close-up that starts and ends in the same frozen state; only the mouth moves, so a last frame adds nothing and could stiffen the lips. First: CU straight-on, Date 1 at the couch's lamp end (D-0018), window and rust curtain soft at left, glowing lamp at right, his face a pale chalky replacement-face tone, eyes wide, mouth closed, hands clutching the cream pillow. Frame: codex-still job sc01-sh170-first-b3v1 (prompt keyframes/prompt-first-frame.md). Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Line from 0.5 s, finished by 3 s; only his mouth moves. Run: --resolution 720p --param generate_audio=true (duration_s is the take length, 4 s). Audio ON (D-0017): quotes the exact line from production/audio/dialogue/lines.yaml; guide track only, muted in the edit; same Flash price with or without audio. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
-    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1: "I had no idea you were serious."
-    COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
-    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh170-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1 (small voice): "I had no idea you were serious."
+    COVERAGE (D-0012 item 13): about 2.5 s on screen, trimmed from the generated take. The recorded line runs about 1.75 s.
+    STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
     max_attempts: 3
     budget_usd: 2

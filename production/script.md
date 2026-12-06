@@ -46,44 +46,42 @@ The failed dates speed up from a full scene to a montage to a time-lapse, then t
 
 | Scene | Target (sec) | What it does |
 |---|---|---|
-| 1. The first date | 73 | Sets the rules; she throws Greg in the closet |
+| 1. The first date | 63 | Sets the rules; she throws Greg in the closet |
 | 2. The morning after | 25 | Date 1 dumps her, and she doesn't care |
 | 3. Date #2 tries to stick it out | 55 | Possessed on the toilet, exorcised by Reverend Miles |
 | 4. The revolving door | 25 | Exterior time-lapse: three dates run out screaming |
 | 5. The twist | 59 | She meets a date with his own demon, and the demons lose |
 | 6. Final beat | 27 | They let the demons stay |
-| **Total** | **264 (about 4:24)** | Inside the 3 to 5 minute target |
+| **Total** | **254 (about 4:14)** | Inside the 3 to 5 minute target |
 
 The total was 252 s (4:12) before D-0012. Splitting the crowded shots 1.5, 1.15, 3.13 and 3.14 added
-8 s, and the 5.6 phone insert added 2 s. The new 1.17b, Date 1 jumping up (D-0019), added 2 s. The
-owner judges the pacing in the animatic.
+8 s, and the 5.6 phone insert added 2 s. The scene 1 continuity pass (D-0025) cut 1.10, 1.12 and 1.17b and
+re-timed 1.5b, 1.8, 1.11, 1.13 and 1.17, which took scene 1 from 73 s to 63 s. The other shot numbers are
+unchanged.
 
-## sc01: The first date (73 sec)
+## sc01: The first date (63 sec)
 
-She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Kathy arrives in her arrival outfit (mildly sexy, PG) and comes out of the bathroom in the red slip dress in 1.13.
+She warns him, his fear feeds the demon, and she deals with Greg like a pest. Date 1 doesn't get possessed; he just learns she was serious. Shot 1.1's framing is the anchor that later scenes repeat exactly. Kathy arrives in her arrival outfit (mildly sexy, PG) and comes out of the bathroom in the red slip dress in 1.13. Greg is first seen in 1.11 (D-0025). There is no 1.10, 1.12 or 1.17b any more.
 
 | # | Frame | What we see | Sound / line | Sec |
 |---|---|---|---|---|
 | 1.1 | WS, locked off | Night. The studio apartment: front door, couch with a side lamp, dresser, closet, kitchenette table, bathroom door. The faucet drips. A sticky note on the wall reads "Please stop." The door bursts open and she and Date 1 stumble in, kissing, and topple toward the couch; cut mid-fall (D-0010). | Drip, keys, giggling | 5 |
 | 1.2 | MS, couch | Picks up the fall from 1.1, closer to the couch: they land on it, making out (D-0010). | Couch squeak | 4 |
-| 1.3 | CU, her | She pulls back mid-kiss. Flat: "By the way, my apartment's haunted." | Line | 3 |
-| 1.4 | CU, Date 1 | He grins, sure it's a joke. "Ha. Sure it is." | Line | 2 |
+| 1.3 | CU, her | She pulls back mid-kiss. He moves back too, out of the corner of the frame, toward his end of the couch. Flat: "By the way, my apartment's haunted." | Line | 3 |
+| 1.4 | CU, Date 1 | Sitting up, arms down, he grins, sure it's a joke. "Ha. Sure it is." | Line | 2 |
 | 1.5a | MS, couch | She stands, a little flirty, and looks back at him. "Gonna slip into something. Don't get scared of anything." | Line | 3 |
-| 1.5b | WS | She crosses to the bathroom and goes in, and the door shuts. He stays on the couch. | Door click | 3 |
+| 1.5b | WS | She crosses to the bathroom and goes in, and the door shuts. On the couch, he takes his phone out of his pocket and looks at it. | Footsteps, door click | 4 |
 | 1.6 | MS, Date 1 | Alone and relaxed, he checks his hair in his phone camera. Behind him, the lamp flickers once. | Lamp buzz | 4 |
 | 1.7 | CU, lamp | The lamp stutters, and the warm light swaps to the cold demon light. | Buzz, click | 2 |
-| 1.8 | WS | A shadow rises on the wall behind him that isn't his: all black, too tall, shifting shape, with two red eyes opening. It's her demon, Greg. He hasn't noticed. | Low hum starts | 4 |
+| 1.8 | MS, couch | The room is already dark and cold blue. He's on his phone, then looks up toward the dresser. No Greg yet. | Low hum, a scrape begins | 2 |
 | 1.9 | CU, dresser | A drawer slides open on its own, slowly. | Wood scrape | 3 |
-| 1.10 | CU, Date 1 | He turns, sees the drawer, and swallows. | Gulp | 2 |
-| 1.11 | MCU, close beside him on the couch, slow push-in | We sit right next to Date 1, frozen and clutching a pillow. Two red eyes open behind his left shoulder, Greg peeks over it, and long black fingers curl onto his arm. He freezes and doesn't turn around. | Breathing, gulp, hum rises | 5 |
-| 1.12 | MS, slow push-in on bathroom door | The door creaks open slowly, backlit. For a beat it plays like she's about to be the next victim. | Hum holds, creak | 3 |
-| 1.13 | MS | She steps out in the red slip dress (kept PG), ready for the evening to continue, and sees Greg looming over him. Her face holds still. Suspense. | Silence | 3 |
+| 1.11 | Medium close, couch, locked off | Phone in hand, he stares at the open drawer. Behind him, over his other shoulder, Greg rises: all black, two red eyes. It's her demon, and the first time we see him. A black clay hand comes down on his shoulder. He leaps straight up out of the frame, dropping the phone. The camera stays on the couch, and on Greg. | Hum rises, squelch, yelp, phone thud | 4.5 |
+| 1.13 | MS | She heard the commotion: the bathroom door flies open and she comes out fast in the red slip dress (kept PG), stops, and sees Greg. Her face doesn't move. | Door bang, quick steps, silence | 2 |
 | 1.14 | CU, her | She rolls her eyes. "Oh my god. Not *now*." | Line | 2 |
-| 1.15a | WS | She marches across the room and grabs Greg by the ear (the demon puppet needs a pinchable ear). | Footsteps | 3 |
-| 1.15b | WS | She drags him toward the closet. Greg flails and shrinks. | Squeaky demon whine | 3 |
+| 1.15a | WS | She marches across the room and grabs Greg, now towering over the couch, by the ear (the demon puppet needs a pinchable ear). Date 1 stands frozen in front of the couch, hands empty. | Footsteps | 3 |
+| 1.15b | WS | She drags him toward the closet. Greg flails and shrinks. Date 1 hasn't moved. | Squeaky demon whine | 3 |
 | 1.16 | MS, closet | She shoves him in. "Just stay in this closet for *one* evening, Greg!" She slams the door. It rattles once, then goes still. | Line, slam, rattle | 4 |
-| 1.17 | CU, Date 1 | White as a sheet. "I had no idea you were serious." | Line | 3 |
-| 1.17b | MS, couch | The closet rattles again. He leaps up off the couch in fright, the pillow flying, and lands on his feet beside the lamp. | Rattle, yelp, pillow thump | 2 |
+| 1.17 | CU, Date 1 | Still standing, white as a sheet. "I had no idea you were serious." | Line | 2.5 |
 | 1.18 | MS, two-shot | "I told you. Come on, let's just ignore it." He's standing; she catches him by his collar and tugs him back toward the couch. He glances at the closet and reluctantly goes along. | Line | 4 |
 | 1.19 | WS, locked off (same as 1.1), time-lapse | Night to day in fast motion. Lights out, the closet door rattling in bursts. Kathy sleeps peacefully in bed while Date 1 sits bolt upright on the couch all night. Shadows sweep across the room as the sun comes up. | Sped-up rattles, birdsong at the end | 6 |
 
@@ -180,7 +178,7 @@ The demons make one last try at their most monstrous, and the couple swats them 
 
 - The small touches once marked "(guess)" were locked by the owner in D-0007; the storyboard
   artist's flagged ambiguities were answered in D-0012.
-- Coverage (D-0012): shots under 4 s are generated at 4 s and trimmed in the edit; 1.12+1.13, 4.1+4.2,
+- Coverage (D-0012): shots under 4 s are generated at 4 s and trimmed in the edit; 4.1+4.2,
   6.1+6.3 and 6.2+6.4 are generated as single clips and cut apart; 3.10 and 5.6b are stills; on-screen
   text (sticky notes, phone screens, the title) goes into keyframes or the edit. Each shot's
   prompt_notes records its approach.

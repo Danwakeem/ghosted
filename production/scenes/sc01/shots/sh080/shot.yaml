@@ -3,14 +3,12 @@ id: sc01-sh080
 scene: sc01
 spec_version: 4
 spec:
-  title: Greg rises on the wall behind him
-  purpose: Reveal Greg, the demon, looming while Date 1 is still unaware. (script shot 1.8)
+  title: "Alone in the dark, he looks up from his phone"
+  purpose: "The light has gone out and he only slowly notices: a short, quiet beat that points us at the dresser. Greg does not appear (D-0025). (script shot 1.8)"
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
     - asset: date-1
-      version: 1
-    - asset: greg
       version: 1
   environment:
     asset: apartment
@@ -18,25 +16,20 @@ spec:
   props: []
   actions:
     - order: 1
-      who: greg
-      action: A black shadow rises on the wall behind the couch, too tall and shifting shape.
+      who: "date-1"
+      action: "The room is already dark and cold blue. Date 1 sits looking down at his phone."
       start_s: 0
-      end_s: 3
+      end_s: 0.7
     - order: 2
-      who: greg
-      action: Two red eyes open in it.
-      start_s: 3
-      end_s: 4
-    - order: 3
-      who: date-1
-      action: Date 1, on the couch, does not notice.
-      start_s: 0
-      end_s: 4
+      who: "date-1"
+      action: "He lifts his head and looks toward the dresser, SCREEN LEFT; his smile fades. The phone stays in his hands."
+      start_s: 0.7
+      end_s: 2
   camera:
-    framing: "MS couch setup (the sc01-sh020 framing: couch, window, lamp, front-door edge), so Greg towers past the top of the frame. The scare canonical wide carries later dressing (an open drawer, cereal, the bathroom door open), so it doesn't fit 1.8."
-    angle: eye level, straight-on (the couch setup)
-    movement: locked off
-  lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm."
+    framing: "MS, the couch setup (the sc01-sh020 and sc01-sh060 framing: couch, window, lamp, front-door edge)"
+    angle: "eye level, straight-on (the couch setup)"
+    movement: "locked off"
+  lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. The floor lamp and the dresser candle are dead. The cold light comes from off-frame; its source, Greg, is not seen, not even as a shadow."
   keyframes:
     - role: first_frame
       path: scenes/sc01/shots/sh080/keyframes/first-frame-v2.png
@@ -46,24 +39,32 @@ spec:
       sha256: 5a083fabf74ada76059887f6793d5db09b2931b3185e4cc8407405fa04d1fbfa
   references: []
   continuity:
-    - "Lamp is dead and dark (from sc01-sh070); all cold blue light comes from Greg. Couch, throw, pillow, window and lamp positions are the sc01-sh020/sh060 couch setup; Date 1 sits CENTER-RIGHT as in sc01-sh060 (D-0018)."
-    - Date 1 still on the couch, facing away from the wall.
+    - "Out of sc01-sh070: the lamp is already dead and dark in the first frame, and nothing changes in the light during the shot."
+    - "Couch, throw, pillow, window and lamp are where they are in sc01-sh060; Date 1 sits CENTER-RIGHT (D-0018), the phone held low in both hands."
+    - "NO GREG: his first appearance in the film is sc01-sh110. No creature, eyes, tendrils, claw or creature-shaped shadow anywhere."
+    - "The dresser drawers at the left edge are still SHUT; the top one opens in sc01-sh090, the next shot, which is what he is looking at."
+    - "Into sc01-sh110 (after the dresser close-up): the same seat, the head still turned to screen left, the phone still in his hands, the cream pillow untouched beside him."
   acceptance:
     - id: AC1
-      criterion: Greg is matte ink black with smeared, shifting edges and rises on the wall behind the couch, taller than Date 1.
+      criterion: "The room is dark and cold blue and the lamp is off from the first frame to the last."
     - id: AC2
-      criterion: Two glowing red eyes open by the end.
+      criterion: "Date 1 looks down at his phone, then raises his head and looks screen left toward the dresser."
     - id: AC3
-      criterion: Date 1 stays facing away and does not react.
+      criterion: "The phone is still in his hands in the last frame."
     - id: AC4
-      criterion: "Cold blue light; no warm lamp light."
+      criterion: "Greg is not in the shot: no creature, red eyes or creature-shaped shadow."
+    - id: AC5
+      criterion: "The furniture does not move and the dresser drawers stay shut."
+    - id: AC6
+      criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs, all joined to his body; there is exactly 1 phone."
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). Cinematographer: FIRST + LAST FRAME: Greg's look must be on model at the reveal, and the video model can't invent him from words. First: the couch setup in scare light (lamp dead, cold blue from low behind the couch), (spec v2, D-0018) Date 1 alone at CENTER-RIGHT, just left of the cream pillow, looking down at his phone, the wall behind empty. Last (end instant): the same frame with Greg risen on the wall behind the couch, taller than the frame, clawed arms spread, bun and ear, red eyes open and looking down, mouth closed, his own blue glow; Date 1 unchanged and unaware. Prompt: Greg rises from behind the couch back up the wall, his shape shifting as he goes; the eyes open last. The set frames are codex edits of the scare plate (inbox/sc01-plate-couch-scare); difference-mask compositing failed in the dark, so they are used directly. Spec v3 (review t004-r1: the lamp slid about 100 px because the old last frame was a separate codex edit): the last frame is now the FIRST frame plus Greg only. Greg, with his rim glow, his tendrils and the shadow he casts, was cut from the previous last frame by keying it against a codex clean plate of that same frame (inbox/sc01-sh080-plate-v3), using blur-and-threshold morphology for smooth edges. The mask is limited to Greg's area, and the first frame's lamp (shade, pole, base) and Date 1's silhouette are hard-excluded because they stand in front of him. Difference check against the first frame: 0 everywhere outside Greg's mask, including the lamp, Date 1, couch, floor, dresser and door, at both 1670 px and 1280x720. Greg's right claw now stops at the lamp, which occludes it. Prompt: only Greg rises and his eyes open; the lamp, couch, Date 1 and window stay perfectly still. Animator, spec v2 (2026-12-04): prompt prompts/t002.md. Greg's rise worked in t002 but the eyes opened only in the last 0.3 s; v2 starts the rise right away and has the eyes open by about 2.5 s and stay open. 2 attempts: the action already worked once. Run: --resolution 720p --duration 4. Silent via the registry's fixed generate_audio=false (D-0009). Per take 4 s x $0.16 = $0.64; 2 x $0.64 = $1.28, cap $2."
   prompt_notes: |-
-    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Low hum starts.
-    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh080-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Room tone with the lamp buzz gone, a very low hum. The wood scrape of sc01-sh090 starts just before he looks up, so the sound gives him a reason to look.
+    COVERAGE (D-0012 item 13): about 2 s on screen, trimmed from the generated take.
+    STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
     max_attempts: 2
     budget_usd: 2

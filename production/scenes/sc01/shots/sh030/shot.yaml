@@ -4,11 +4,13 @@ scene: sc01
 spec_version: 3
 spec:
   title: "She pulls back: 'my apartment's haunted'"
-  purpose: Kathy delivers the warning flatly, setting up the rule and her deadpan. (script shot 1.3)
+  purpose: "Kathy delivers the warning flatly, setting up the rule and her deadpan, while Date 1 moves back to his own end of the couch so the cut to 1.4 is smooth (D-0025). (script shot 1.3)"
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
     - asset: kathy-date1-arrival
+      version: 1
+    - asset: date-1
       version: 1
   environment:
     asset: apartment
@@ -16,19 +18,24 @@ spec:
   props: []
   actions:
     - order: 1
-      who: kathy
-      action: She pulls back from the kiss.
+      who: "kathy, date-1"
+      action: "Mid-kiss; Kathy pulls her face back from his."
       start_s: 0
-      end_s: 1
+      end_s: 0.7
     - order: 2
-      who: kathy
-      action: "Flat, half-lowered eyelids, she says one short line; her face does not change."
+      who: "date-1"
+      action: "As she pulls back, Date 1 moves back too: his head and shoulder leave the right corner of the frame as he sits up toward his own end of the couch (screen right)."
+      start_s: 0.4
+      end_s: 1.5
+    - order: 3
+      who: "kathy"
+      action: "Flat, eyelids half-lowered, eyes on him off-frame right, she says one short line (the owner's recording runs about 1.9 s); her face does not change and her mouth is closed at the end."
       start_s: 1
       end_s: 3
   camera:
-    framing: CU, Kathy, centered
-    angle: eye level, straight-on
-    movement: locked off
+    framing: "CU, Kathy, centered; Date 1 in the right corner at the start, gone from it at the end"
+    angle: "eye level, straight-on"
+    movement: "locked off"
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes:
     - role: first_frame
@@ -39,23 +46,29 @@ spec:
       sha256: 649465f404afb3f87d3fb76986ef37fdd1a13ca2fe64a19eb0ee615f843b6609
   references: []
   continuity:
-    - "Continues from sc01-sh020 (spec v2): the cut lands while they are STILL KISSING on the couch, Kathy reclined against the rust throw at the left armrest with Date 1 over her; the first frame is mid-kiss (both eyes closed, his face, cheek and shoulder entering from the right), and in the shot she pulls back to the deadpan last frame, Date 1 just off-frame right."
-    - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1): mildly sexy but PG, distinct from the red slip dress she reveals in sc01-sh130."
+    - "Continues from sc01-sh020: the cut lands while they are STILL KISSING on the couch, Kathy reclined against the rust throw at the left armrest with Date 1 over her; the first frame is mid-kiss, both with eyes closed, his face, cheek and shoulder entering from the right."
+    - "Into sc01-sh040 (D-0025): the last frame must be compatible with his being upright, center-right on the couch, arms down. He has left the right corner: no head, shoulder or hand of his fills it (at most a soft sliver of green sleeve at the very edge), and the couch back shows where he was."
+    - "Her eyeline ends on him, screen right and slightly up (he sits up, she is still reclined); his in sc01-sh040 is the reverse, screen left."
+    - "Kathy wears her arrival look, kathy-date1-arrival (D-0012 item 1)."
   acceptance:
     - id: AC1
-      criterion: Kathy's face is centered in a close-up on the couch.
+      criterion: "Kathy's face is centered in a close-up on the couch; the first frame is mid-kiss."
     - id: AC2
-      criterion: She moves her head back as if breaking off a kiss.
+      criterion: "She moves her head back, breaking off the kiss."
     - id: AC3
-      criterion: "Her mouth moves for one short line; eyelids stay half-lowered and she does not smile."
+      criterion: "Date 1 visibly moves back toward screen right during the shot, and in the last frame his head and shoulder are out of the right corner."
+    - id: AC4
+      criterion: "Her mouth moves for one short line and is closed in the last frame; eyelids stay half-lowered and she does not smile."
+    - id: AC5
+      criterion: "Anatomy: Kathy has 1 head, 2 eyes with 1 pupil each (when open), 2 ears at most, 2 shoulders and no more than 2 arms; Date 1, while visible, has 1 head and no more than 2 arms; every visible limb joins its own body."
   strategy:
     capability: first-last-frame
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line so the mouth forms it; the audio is a guide track only. Cinematographer, spec v2: FIRST + LAST FRAME, because two takes showed Seedance can't sell the pull-back when the first frame already has them apart. First: the same centered CU MID-KISS (Kathy reclined against the rust throw, eyes closed; Date 1's face pressed to hers, eyes closed, his cheek, ear, hair and green shoulder entering from the right). Last: the previous first frame, the end of the pull-back (Kathy deadpan, half-lowered lids, mouth closed, looking up toward screen right at him; a soft sliver of his shoulder and hair at the right edge). She delivers the line between them; the fixed last frame (mouth closed) means the line must finish before the end. Animator, spec v2 (2026-12-04): prompt prompts/t003.md. v1 lessons (t002, t004): a first frame already pulled back never sold the break, and the line started late (1.6 s, then 1.2 s); v2 starts mid-kiss, asks for the pull-back in the first 0.5 s, the line from about 0.7 s and finished by 3 s (the last frame's mouth is closed). Run: --resolution 720p --duration 4 --param generate_audio=true. Audio ON (D-0017): guide track only, muted in the edit; same Flash price with or without audio. Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
-    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted."
-    COVERAGE (agreed, D-0012 item 13): 3 s on screen: generate 4 s (Seedance's minimum) and trim to 3 s in the edit, about $0.16 extra per attempt on seedance-2.5-flash.
-    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh030-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): KATHY (flat): "By the way, my apartment's haunted." A small couch creak as he sits back.
+    COVERAGE (D-0012 item 13): about 3 s on screen, trimmed from the generated take. The recorded line runs about 1.9 s.
+    STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
     max_attempts: 3
     budget_usd: 2

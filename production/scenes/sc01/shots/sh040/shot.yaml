@@ -4,7 +4,7 @@ scene: sc01
 spec_version: 2
 spec:
   title: "Date 1 grins: 'Sure it is'"
-  purpose: Date 1 takes it as a joke, so the later scare lands. (script shot 1.4)
+  purpose: "Date 1 takes it as a joke, so the later scare lands. (script shot 1.4)"
   duration_s: 4
   aspect_ratio: "16:9"
   characters:
@@ -16,36 +16,45 @@ spec:
   props: []
   actions:
     - order: 1
-      who: date-1
-      action: He grins, amused, and says one short line.
+      who: "date-1"
+      action: "Sitting upright with both arms down, he grins, amused, and says one short line toward Kathy off-frame left (the owner's recording runs about 1.2 s)."
       start_s: 0
       end_s: 2
   camera:
-    framing: CU, Date 1
-    angle: eye level, straight-on
-    movement: locked off
+    framing: "CU, Date 1, chest up: wide enough to see that both arms hang down"
+    angle: "eye level, straight-on"
+    movement: "locked off"
   lighting: "DEADPAN (night): warm, even practical lamp light (#FFC77A), high fill, soft short shadows; window shows warm out-of-focus city dots."
   keyframes:
     - role: first_frame
       path: scenes/sc01/shots/sh040/keyframes/first-frame-v1.png
       sha256: 1edec9360203ce10793074d245ec63b57248ab9db64e31c7c61c22dceb3e9bf8
   references: []
-  continuity: ["On the couch; Kathy just off-frame (eyeline opposite to sc01-sh030)."]
+  continuity:
+    - "Out of sc01-sh030: he has just moved back from the kiss to his own end of the couch. Kathy is off-frame LEFT; his eyeline is screen left, the reverse of hers."
+    - "Must match sc01-sh050's first frame (keyframes/first-frame-v3.png), which follows directly (D-0025): upright, CENTER-RIGHT on the couch, facing the camera with his head turned to screen left, both arms DOWN with his hands on his knees or in his lap, the cream pillow behind him at screen right, the window and rust curtain behind his head."
+    - "No hand or arm near his head, and he does not lean on the couch back (the earlier frame did)."
   acceptance:
     - id: AC1
-      criterion: "Date 1's face fills a close-up; he is grinning."
+      criterion: "Date 1 is in a close-up, upright, grinning, looking screen left."
     - id: AC2
-      criterion: His mouth moves for one short line.
+      criterion: "Both upper arms hang down at his sides for the whole shot; no hand or forearm comes near his head."
     - id: AC3
-      criterion: Warm lamp light, no blue.
+      criterion: "His mouth moves for one short line."
+    - id: AC4
+      criterion: "His seat, posture, shirt and background agree with sc01-sh050's first frame."
+    - id: AC5
+      criterion: "Warm lamp light, no blue."
+    - id: AC6
+      criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 ears and 2 arms, both joined at the shoulders; his hands are out of frame or exactly 2, resting low, with 4 or 5 fingers each."
   strategy:
     capability: image-to-video
     model: seedance-2.5-flash
     notes: "Default model per D-0008 (Flash first). DIALOGUE (D-0017): generate WITH audio, --param generate_audio=true, quoting the exact line; the audio is a guide track only. Cinematographer: FIRST FRAME ONLY (image-to-video), for free lip motion. First frame: CU Date 1 on the couch, head resting on his hand on the couch back, face three-quarter, eyes toward screen left (Kathy off-frame left, the reverse of sc01-sh030), confident closed-mouth grin, mouth closed; window, curtain and lamp warm and soft behind him. Animator 2026-12-04: prompt prompts/t001.md, written to the D-0016 lessons (motion only, no hold beats, end frame = end instant, furniture still, light stated). Run: --resolution 720p --duration 4 --param generate_audio=true. Spec duration_s stays the screen time (2 s); the take is 4 s (model minimum 4) and the edit trims. Audio ON (D-0017, dialogue): --param generate_audio=true overrides the registry's fixed false; the voice is a guide track for mouth timing only and is muted in the edit. OpenRouter lists the same Flash price with or without audio (video_tokens = video_tokens_without_audio, checked 2026-12-04). Per take 4 s x $0.16 = $0.64; 3 x $0.64 = $1.92, cap $2."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): DATE 1 (grinning): "Ha. Sure it is."
-    COVERAGE (agreed, D-0012 item 13): 2 s on screen: generate 4 s (Seedance's minimum) and trim to 2 s in the edit, about $0.32 extra per attempt on seedance-2.5-flash.
-    STORYBOARD: references/storyboard-v1.png, codex-still job sc01-sh040-board-v1 cropped to 1280x720 (prompt: references/storyboard-prompt.md). It is a board for staging and the animatic, not a model input.
+    COVERAGE (D-0012 item 13): about 2 s on screen, trimmed from the generated take. The recorded line runs about 1.2 s.
+    STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:
     max_attempts: 3
     budget_usd: 2
