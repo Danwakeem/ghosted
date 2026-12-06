@@ -13,7 +13,11 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
 ## In flight
 
 - No generation jobs. The fal upload fix (D-0027) is installed from ai-marketplace `main` (721767c).
-- Reviews of sh110 t004, sh115 t002 and sh130 t012 (continuity-supervisor `ses_db2d2042fffestoajeSAOepkex`).
+- NOT reviewed yet: sh110 t004, sh115 t002 (from frame 34, plus the four leap stills) and sh130 t012. The
+  reviewer (`ses_db2d2042fffestoajeSAOepkex`) hit the owner's ChatGPT usage limit with every verdict still
+  pending; the review files are empty shells. The limit resets 2026-12-06 at 6:34 PM Central. Resume that
+  session then, on the model in D-0005; another model needs the owner's OK. Don't file take requests for
+  these three before that. `scripts/codex-still` stops at the same limit.
 - Replacement mouths for 1.14 (art-director `ses_dbcd7565cffeHSsXMOllXBEN4Q`): six shapes into
   `production/inbox/kathy-mouths-cu/`, a free alternative to fal lip-sync.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
