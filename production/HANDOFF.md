@@ -18,16 +18,18 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
   pending; the review files are empty shells. The limit resets 2026-12-06 at 6:34 PM Central. Resume that
   session then, on the model in D-0005; another model needs the owner's OK. Don't file take requests for
   these three before that. `scripts/codex-still` stops at the same limit.
-- The owner's notes on v5 are in D-0029. Cinematographer `ses_dbbb3dc4dffeiX84cbANDlW5TT`: dark and warm
-  background plates for 1.14 (`production/inbox/sc01-1-14-lights/`). Editor `ses_dbc190bd6ffeinvWDuflH8Kuy7`: shorter
-  1.2, a matte of Kathy for 1.14, and free timing tests for 1.16.
-- `production/edits/main.yaml` is ahead of the owner's v5 copy: 1.14 has the swapped mouths, 1.5a's line starts
-  later, 1.3's second phrase is 3 frames earlier. Charts: `production/edits/conform/sc01/mouths-plan.md`.
+- Nothing is running. The owner's v5 notes (D-0029) are in `production/edits/main.yaml` (61.83 s, not rendered):
+  1.2 is 24 frames shorter; 1.14 has the bathroom door, the swapped mouths and the lights coming on at frame 38
+  with a scratch click. Earlier changes there: 1.5a's line starts later, 1.3's second phrase is 3 frames earlier.
+- 1.16: two timing tests without mouths in `production/edits/conform/sc01/preview/` (`sc01-1.16-A-current.mp4`,
+  `sc01-1.16-B-split.mp4`). Neither is in the timeline. B needs 3 to 5 drawings; chart in `mouths-plan.md`.
+  In the take the doors don't visibly shake for the rattle (sh160 AC3); try a small shake in the edit.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
+- Choose 1.16's timing: A (as now) or B (the line split around the slam, recommended).
 - Choose 1.17's wording (`production/decisions/OPEN.md`) and re-record it if it stays as scripted.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.

@@ -5,7 +5,7 @@ mask the same way (bicubic, sub-pixel). Made by face-track.sh.
 rms: how well the face areas match after the fit (luma levels). check_dx/dy: the closed mouth line tracked on
 its own, minus this fit, on frames where the take's mouth is shut: the real error. '-' = mouth open, unchecked.
 
-This take's mouth is shut throughout, so mouth_dx/dy ARE the mouth line's own position and check_dx/dy show how far
+The take's mouth is shut on all of these frames, so mouth_dx/dy ARE the mouth line's own position and check_dx/dy show how far
 the rest of the face would have put it: large values = the head is turning and a flat patch will not sit right.
 
 source mouth_dx mouth_dy     rot   scale    rms  check_dx check_dy

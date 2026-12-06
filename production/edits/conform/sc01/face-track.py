@@ -15,6 +15,13 @@ W, H = 1280, 720
 # base: base frame; m: mouth centre on the base; face: rectangles (x0, y0, x1, y1) on the base, used for the
 # fit; mouth: rectangle round the closed mouth line; shut: ranges where the take's mouth is shut; rng: frames.
 SHOTS = {
+    # 1.16 has two windows: a = standing in front of Greg, b = after the doors shut.
+    'sh160a': dict(base=24, m=(570, 223), rng=(10, 47), step=1,
+                   face=[(559, 187, 582, 211), (522, 215, 548, 239), (590, 199, 611, 226), (556, 120, 582, 148)],
+                   mouth=(547, 214, 593, 232), shut=[(18, 28), (46, 47)]),
+    'sh160b': dict(base=84, m=(530, 225), rng=(61, 120), step=1,
+                   face=[(516, 191, 539, 214), (484, 219, 507, 240), (549, 205, 566, 224), (503, 128, 530, 150)],
+                   mouth=(508, 215, 553, 235), shut=[(61, 120)], own_mouth=True),
     'sh050': dict(base=30, m=(291, 179), rng=(11, 77), step=1,
                   face=[(276, 150, 298, 170), (247, 166, 276, 190), (306, 160, 333, 184), (262, 108, 290, 140), (272, 186, 310, 200)],
                   mouth=(273, 170, 310, 188), shut=[(0, 77)], own_mouth=True),
@@ -150,7 +157,7 @@ def main():
                 f"mask the same way (bicubic, sub-pixel). Made by face-track.sh.\n"
                 f"rms: how well the face areas match after the fit (luma levels). check_dx/dy: the closed mouth line tracked on\n"
                 f"its own, minus this fit, on frames where the take's mouth is shut: the real error. '-' = mouth open, unchecked.\n\n"
-                + ("This take's mouth is shut throughout, so mouth_dx/dy ARE the mouth line's own position and check_dx/dy show how far\n"
+                + ("The take's mouth is shut on all of these frames, so mouth_dx/dy ARE the mouth line's own position and check_dx/dy show how far\n"
                    "the rest of the face would have put it: large values = the head is turning and a flat patch will not sit right.\n\n"
                    if s.get('own_mouth') else '') +
                 f"source mouth_dx mouth_dy     rot   scale    rms  check_dx check_dy\n")

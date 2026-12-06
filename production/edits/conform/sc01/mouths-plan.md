@@ -1,4 +1,4 @@
-# Replacement mouths: plan for 1.5a, 1.3 and 1.17
+# Replacement mouths: plan for 1.5a, 1.3, 1.17 and 1.16
 
 Editor, 2026-12-06. Same method as 1.14 (D-0028, `mouths-sh140.sh`). No mouths are drawn yet.
 
@@ -9,8 +9,9 @@ Editor, 2026-12-06. Same method as 1.14 (D-0028, `mouths-sh140.sh`). No mouths a
 | 1.5a sh050 t010 | **Worth doing.** Her mouth is shut for the whole line. | **2** (AH, N) | Nothing: the timing below is final |
 | 1.3 sh030 t008 | **Not yet.** The take's own mouth nearly fits, and the second phrase is now 3 frames earlier. | 0 (3 if the slip isn't good enough) | Watch the slip |
 | 1.17 sh170 t004 | **Wait for the owner's wording.** The take's own mouth fits the scripted words; the recording in the mix has different ones. | 0 with the scripted words; about 3 if the owner keeps the new wording or the line can't be fitted | **The owner's answer on the wording** |
+| 1.16 sh160 t004 | **Worth doing with version B** (the line split round the slam), if the owner picks it. Not with the current timing. | **3** (AH, N, OO on base b; 2 more if they can't be reused on base a) | The owner's choice, A or B |
 
-Recommended total: **2 drawings, one run**. Worst case: 8.
+Recommended total: **5 drawings** (2 for 1.5a, 3 for 1.16). Worst case: 13.
 
 How to read this:
 - Source frames count from 0 in the take. Shot frames count from 0 in the clip as cut in `main.yaml`. 24 fps.
@@ -21,7 +22,7 @@ How to read this:
 
 ## 1.5a, sc01-sh050 t010
 
-Cut, final: source 0-77 (shot = source), 78 frames, 3.25 s, timeline frames 273-350. Recording: `sc01-sh050-kathy-20261206T002225Z.m4a`. No clipping.
+Cut, final: source 0-77 (shot = source), 78 frames, 3.25 s, timeline frames 249-326 since 1.2 got shorter. Recording: `sc01-sh050-kathy-20261206T002225Z.m4a`. No clipping.
 
 **Words:** "Gonna slip into something. Don't get scared of anything." As scripted.
 
@@ -182,6 +183,58 @@ The scripted line, from the older recording at 1.15x with "I" at source 13, besi
 **To cover, if drawn:** 11-50. **Crossing the mouth:** nothing. Kathy's hand comes in after the line and goes to his shoulder and collar, below the mouth. **Patch:** about x 650-760, y 428-520 on the base. This is the hardest of the three: the mouth ends about 20 px from the edge of his face, and the take's jaw and cheek outline move with the open shapes, so the patch would have to stop short of the outline and the jaw would still wobble behind it.
 
 **Verdict: wait.** With the scripted words, use the take's own mouth and draw nothing. With the new wording, three drawings on the hardest of the three faces.
+
+## 1.16, sc01-sh160 t004, version B (NOT in `main.yaml`: the owner chooses)
+
+Previews with the take's own mouth: `preview/sc01-1.16-A-current.mp4`, `preview/sc01-1.16-B-split.mp4`. Built by `sh160-split.sh`. Recording: `sc01-sh160-kathy-20261206T002418Z.m4a` (stays, D-0029).
+
+**Cut of B:** 102 frames, 4.25 s (A is 96, 4 s). Source 0-28, 25-28 again, 33-34, 45-111. Shot frames 0-28 = source; 29-32 = source 25-28; 33-34 = source; from 35, source = shot + 10. The frames left out (29-32, 35-44) are the ones where she stands still but the take's mouth talks, so nothing has to be covered.
+
+**The split:** between "closet" and "for", at 1.688 s in the recording. There is no pause there, only the closure of the t, about 15-25 dB below the vowels around it, so it needs the short fades. First half 27 frames, second half 31.
+
+**Words.** In the recording it sounds like "the closet": there is no s before "closet" in the high band, and the transcriber agrees. Joins are good to about 2 frames.
+
+| Shot frames | Words | Picture |
+|---|---|---|
+| 5-17 | Just stay | the shove, **on the take's own mouth** |
+| 18-32 | in the closet | standing in front of Greg |
+| 49 | SLAM (source 59) | doors shut |
+| 57-60 | for | hand on hip, still |
+| 61-66 | ONE | |
+| 67-76 | evening | |
+| 77-87 | Greg! | |
+| 91-100 | rattle (scratch sound) | hold |
+
+**The open mouth during the shove (source 5-16): use it.** Wide open on 5-6, teeth on 7-12, open on 13-16 is what "Ju-ss-t ay" needs, and the words fall on those frames. Starting later would lose the only shove (D-0026) and cut badly from 1.15c. Covering it with a closed mouth was tried: the jaw is dropped and tilted, and a corner of the open mouth stays visible.
+
+**Chart.** AH, N and OO; every other frame is the take.
+
+| Shot | Source | Base | Shape | Sound |
+|---|---|---|---|---|
+| 0-16 | 0-16 | - | take | shove, "Just stay" |
+| 17-24 | 17-24 | a | N | (st)ay in the c(loset) |
+| 25-28 | 25-28 | a | AH | (cl)o(set) |
+| 29-32 | 25-28 | a | N | (clo)set |
+| 33-56 | 33-34, 45-66 | - | take (closed; slightly parted on 35-36) | turn, SLAM, beat |
+| 57-59 | 67-69 | b | AH | for |
+| 60-61 | 70-71 | b | OO | (w)one |
+| 62-64 | 72-74 | b | AH | ONE |
+| 65-69 | 75-79 | b | N | (o)ne e(vening) |
+| 70-71 | 80-81 | - | closed (take) | (e)v(ening) |
+| 72-77 | 82-87 | b | N | (ev)ening G(reg) |
+| 78-84 | 88-94 | b | AH, held | (Gr)e(g) |
+| 85-87 | 95-97 | b | N | (Gre)g |
+| 88-101 | 98-111 | - | closed (take) | rattle |
+
+**Bases** in `mouths-sh160/`: `base-a.png` (source 24, in front of Greg) and `base-b.png` (source 84, after the slam), each with a `-4x.png` to draw on. The mouth is about 33 px wide, a little bigger than in 1.5a. **Draw on base b first.** The head angle is nearly the same in both windows (about 5 degrees of tilt and 2% in size), so AH and N should also work on base a. Only if they don't, draw those two again on base a.
+
+**Head movement:** `drift-a.txt` and `drift-b.txt`. In both windows she is as good as still: within 1 px on source 17-28 and within 0.1 px on 67-97. Trust both fully there. In `drift-a.txt`, ignore everything after 28: those frames are not used for mouths.
+
+**To cover:** nothing. **Crossing the mouth:** nothing. **Patch:** about x 544-596, y 210-242 on base a; x 504-556, y 212-244 on base b; feathered 2-3 px.
+
+**Not solved by this:** the doors don't visibly shake in the take (review t004-r1), so the rattle is only a sound. A small shake of the doors can be tried in the edit, but her hand is on one of them.
+
+**If the owner doesn't want B:** with the current timing the words run through the turn and the slam, so swapped mouths would need several more angles. The next cheapest option is fal's lip-sync on this shot alone, though on 1.14 it gave a weak mouth; after that, a calmer retake.
 
 ## Other recordings to check by ear
 

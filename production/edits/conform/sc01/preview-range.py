@@ -1,7 +1,8 @@
 """Render part of production/edits/main.yaml with its sound, for previews. Editor, 2026-12-06. Standard library only.
 
-Usage (from the repository root): python3 -I preview-range.py FIRST_ROW LAST_ROW OUT.mp4
-Rows are the script numbers in the "# <row> <shot>" comments (1.4, 1.5a ...). Uses the same trims, sound
+Usage (from the repository root): python3 -I preview-range.py FIRST_ROW LAST_ROW OUT.mp4 [TIMELINE.yaml]
+Rows are the script numbers in the "# <row> <shot>" comments (1.4, 1.5a ...). LAST_ROW can be 1.15a+24: only
+its first 24 frames. TIMELINE defaults to main.yaml. Uses the same trims, sound
 placement, gain and fades as `scripts/studio render`, and checks every file clip and recording against its
 pinned sha256 and every take against take.yaml. Never overwrites.
 """
@@ -12,10 +13,11 @@ import subprocess
 import sys
 
 P = 'production/'
-first, last, dst = sys.argv[1:]
+first, last, dst = sys.argv[1:4]
+last, _, part = last.partition('+')
 if os.path.exists(dst):
     sys.exit(f'exists {dst}')
-text = open(P + 'edits/main.yaml').read()
+text = open(sys.argv[4] if len(sys.argv) > 4 else P + 'edits/main.yaml').read()
 vid, aud = text.split('\nvideo:\n', 1)[1].split('\naudio:\n', 1)
 aud = aud.split('\nsubtitles:', 1)[0]
 sha = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()
@@ -36,6 +38,8 @@ def pinned(path, want):
 pos = 0; clips = []; a = b = None
 for row, e in entries(vid):
     n = round((float(e['out_s']) - float(e['in_s'])) * 24)
+    if row == last and part:
+        n = int(part)
     if row == first and a is None:
         a = pos
     if a is not None and (b is None or row == last):
