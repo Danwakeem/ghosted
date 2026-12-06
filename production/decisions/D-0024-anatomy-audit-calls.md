@@ -24,3 +24,8 @@ in use and all 16 approved takes in scene 1
 - The editor covers sh175 t002 frames 37-38 with frame 36 when conforming 1.17b.
 - No frame redraws or retakes for items 2 and 3.
 - The anatomy check rule in AGENTS.md applies to all frames and reviews from now on.
+
+## Addendum (same day)
+The 1.13 door patch from D-0023 couldn't be made cleanly: an automatic patch left jagged blocks
+between Kathy's moving legs. Asked again, the owner chose "Accept as is". sh130 t010 plays
+unpatched; the experimental patch scripts stay on disk, unused.

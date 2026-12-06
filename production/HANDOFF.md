@@ -6,58 +6,61 @@ resumes from it with skill `animation-studio-resume`, after checking it against
 
 ## Current focus
 
-Scene 1, the second batch: shots 1.3 to 1.10 (sc01-sh030, 040, 050, 055, 060, 070, 080, 090 and
-100), with dialogue in 1.3, 1.4 and 1.5a (D-0017). 1.1 and 1.2 are done: approved takes sh010
-t004 and sh020 t002, cut at the owner's "tightest" points (D-0016), in `production/edits/main.yaml`.
-The owner approved the scene 1 animatic's pacing, but wants to judge it again with motion and dialogue.
+Scene 1's picture is complete: all 22 shots have footage. 20 have owner-approved takes. 1.14
+(sh140 t004) and 1.16 (sh160 t004) are kept as lip-sync bases (D-0020); they're approved after
+lip-sync. The full cut is `production/exports/main/main-DRAFT-v4/main-DRAFT-v4.mp4` (71.1 s,
+picture only), with the timeline in `production/edits/main.yaml`. Decisions D-0001 to D-0024.
 
 ## In flight
 
-- The cinematographer is making keyframes for the batch-2 shots (at most 24 codex-still runs, no
-  cost). It reports a contact sheet at `production/inbox/sc01-batch2-frames.jpg`. Check its report
-  or `git status` for uncommitted keyframes before doing anything else.
-- The review desk server runs on this Mac (127.0.0.1:4790), published through opentunnel. The URL
-  is in `.studio-cache/review-desk/url`. If it's down, restart it with `scripts/review-desk`. Pages:
-  pending requests, candidate designs, Takes, and "Record dialogue lines" (`/lines`, which reads
-  `production/audio/dialogue/lines.yaml`).
+- No generation jobs. The review desk runs on this Mac (port 4790, opentunnel route; URL in
+  `.studio-cache/review-desk/url`; restart with `scripts/review-desk`).
 
-## Pending owner decisions
+## Pending owner actions
 
-- R-0038 (providers.yaml: fal sync-3 lip-sync at $0.14/s) and R-0039 (allow fal), on the desk.
-- The owner adds FAL_KEY to `.env` "tomorrow". Agents can't read or edit `.env`, and never open
-  credential links. Verify it only with `scripts/studio providers`.
-- The owner records the scene 1 lines on the desk's "Record dialogue lines" page; 1.3, 1.4 and 1.5a
-  matter first.
+- Add FAL_KEY to `.env` (agents can't read or edit `.env`; verify with `scripts/studio providers`).
+  R-0038 and R-0039 (fal lip-sync model, fal allowed) are approved.
+- Record the scene 1 lines on the desk's "Record dialogue lines" page (`production/audio/dialogue/lines.yaml`).
+- Watch main-DRAFT-v4 and give pacing notes.
 
 ## Next actions, in order
 
-1. DONE: the batch-2 keyframes are committed (contact sheet `production/inbox/sc01-batch2-frames.jpg`).
-   Prompts are in `prompts/t001.md`. Spec durations are now the take length (4 or 5 s; the edit
-   trims to screen time). Spec requests R-0040 to R-0048 are filed (caps total $20; one take of
-   each is about $6). Waiting for the owner on the desk.
-2. Generate with `--prompt-file production/scenes/sc01/shots/<sh>/prompts/t001.md --resolution 720p`,
-   adding `--param generate_audio=true` for sh030, sh040 and sh050 only. Fallbacks are in each
-   shot's strategy notes (sh050: `--ignore-role last_frame`; sh080 may justify seedance-2.5).
-3. After the owner approves them: generate one take each (at most 2 jobs in parallel); the
-   continuity reviewer (`--model openai/gpt-6.2-sol#medium`, passed explicitly) reviews; then take
-   requests. The editor extends the timeline.
-4. Dialogue: once FAL_KEY is set and R-0038 and R-0039 are approved, run a lip-sync pass on the
-   dialogue takes with the owner's newest recording (spec bump to add `source_video` and `audio`
-   inputs). The editor mixes the owner's voice and mutes Seedance's guide audio.
+1. Lip-sync pass (D-0017/D-0020) for 1.3, 1.4, 1.5a, 1.14, 1.16, 1.17 and 1.18 once FAL_KEY and the
+   recordings exist: per shot, a spec bump adding inputs `source_video` (the approved or base take,
+   trimmed per the edit) and `audio` (the owner's newest recording), model `sync-lipsync`, a cap of
+   earlier spend plus about $0.14/s × the clip length; the owner approves; generate; review
+   (anatomy + mouth); take requests. Then approve 1.14 and 1.16 as lip-synced takes.
+2. Sound pass (editor): the owner's dialogue, drip, hum, slam, rattles, the 1.16 door shake in the
+   edit, room tone. No music decision yet.
+3. Plan scene 2 (D-0016 lessons, the anatomy check, caps that include earlier spend).
 
-## Known issues
+## Lessons and rules (keep)
 
-- The cinematographer's permission to write `shots/*/prompts/` (`.opencode/opencode.jsonc`)
-  doesn't take effect, probably because the generated agent file's rules are applied after it.
-  The director moves prompts from `keyframes/` or `references/` into `prompts/`.
-- Storyboards live in `references/storyboard-v1.png` but aren't in the spec, because the schema
-  has no `storyboard` role. The animatic tool shows stills only and can't play takes.
-- zsh: write `${var}` before a `:` (zsh reads `$var:e` and `$var:l` as modifiers).
+- Seedance copies the end frame: the last keyframe must show exactly the end instant, with
+  correct anatomy (AGENTS.md anatomy check).
+- Kathy speaking in Seedance breaks her deadpan: generate her silent and lip-sync (D-0020). Slow
+  blinks are fine (D-0022).
+- Shot caps (`budget_usd`) count ALL spend across spec versions (D-0022).
+- Prefer free edit fixes before retakes (D-0023), but check that the fix is actually feasible
+  first (the 1.13 door patch wasn't).
+- One animator submits jobs at a time (parallel submits collided on the lock); reviewers can run
+  in parallel. codex-still allows 3 runs at once (each run takes only its own image).
+- Plain language in request reasons on the desk: the owner denied a request they couldn't parse.
+  A denial makes the take permanently rejected.
+
+## Known tooling gaps
+
+- `take.yaml` doesn't record `--param` values (for example generate_audio).
+- File clips in timelines (conformed retimes, splices, holds) bypass the render's approval check,
+  and `render.json` marks them `approved: true` anyway. Review the timeline by hand before locking.
+- The timeline schema has no speed change or frame-hold, so those are conformed with scripts in
+  `production/edits/conform/sc01/`.
+- The cinematographer can't write `shots/*/prompts/`; the director moves prompts there.
 
 ## Budget
 
-Approved $110 (R-0003 $10, R-0036 $100); charged $3.40; $106.60 remaining.
+Approved $110; about $41 charged so far (see `scripts/studio cost`).
 
 ## Running unattended
 
-- The review desk server and the opentunnel route. Stop with `scripts/review-desk stop`.
+- The review desk server and the opentunnel route (`scripts/review-desk stop` to stop).
