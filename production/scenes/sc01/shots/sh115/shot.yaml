@@ -18,37 +18,44 @@ spec:
   props: []
   actions:
     - order: 1
-      who: "date-1"
-      action: "With Greg's hand on his shoulder, Date 1 jolts."
+      who: date-1
+      action: With Greg's hand on his shoulder, Date 1 jolts.
       start_s: 0
       end_s: 0.2
     - order: 2
-      who: "date-1"
-      action: "He leaps straight up and out of the TOP of the frame. The phone leaves his hands and falls out of the BOTTOM of the frame."
+      who: date-1
+      action: He leaps straight up and out of the TOP of the frame. The phone leaves his hands and falls out of the BOTTOM of the frame.
       start_s: 0.2
       end_s: 1
     - order: 3
-      who: "greg"
-      action: "Greg is left alone behind the empty couch, his hand hovering where the shoulder was."
+      who: greg
+      action: Greg is left alone behind the empty couch, his hand hovering where the shoulder was.
       start_s: 1
       end_s: 2
   camera:
-    framing: Medium close on Date 1 on the couch, from his lap to a little above his head, with Greg over his left shoulder (screen right); the same frame as sc01-sh110
+    framing: "Medium close on Date 1 on the couch, from his lap to a little above his head, with Greg over his left shoulder (screen right); the same frame as sc01-sh110"
     angle: low, at about couch-cushion height, in front of the couch
     movement: "locked off, identical to sc01-sh110: the camera stays on the couch and does not follow him up"
-    notes: Replaces the push-in beside him (D-0012 item 5, superseded by D-0025). The couch seat has to be visible so that it reads as empty once he has gone. His face must stay readable (three-quarter at least) while he looks screen left. Set to about 50 mm feel, straight-on, camera at seat-cushion height; couch back top at about 37 percent of frame height, Date 1 centered at about 38 percent of the width, Greg at about 58 percent, pillow at 54 to 82 percent.
+    notes: "Replaces the push-in beside him (D-0012 item 5, superseded by D-0025). The couch seat has to be visible so that it reads as empty once he has gone. His face must stay readable (three-quarter at least) while he looks screen left. Set to about 50 mm feel, straight-on, camera at seat-cushion height; couch back top at about 37 percent of frame height, Date 1 centered at about 38 percent of the width, Greg at about 58 percent, pillow at 54 to 82 percent."
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Shallow depth of field: the room behind him is softly blurred but recognizable."
-  keyframes: []
+  keyframes:
+    - role: first_frame
+      path: scenes/sc01/shots/sh115/keyframes/first-frame-v1.png
+      sha256: 12a7f581f238706201294c2061d3cebab7972dead3a9828bf3915f693d8d1ffe
+    - role: last_frame
+      path: scenes/sc01/shots/sh115/keyframes/last-frame-v1.png
+      sha256: cc04f45438e7663d06fb852f078f0922543dde5cba15ae5f223b3f83d4969ecb
   references: []
   continuity:
-    - "INVISIBLE JOIN: 1.11a (sc01-sh110) and 1.11b (sc01-sh115) are one continuous locked shot on screen, split only for generation. The TOUCH FRAME (made in inbox/sc01-sh110-touch-r2/touch-frame.png) is the last frame of 1.11a and the first frame of 1.11b, the same file. Camera, couch, cream pillow, rust throw, window, curtains, dead lamp and light are identical in both parts and do not move or change; the join shows the touch frame once, not twice."
+    - "INVISIBLE JOIN: 1.11a (sc01-sh110) and 1.11b (sc01-sh115) are one continuous locked shot on screen, split only for generation. The TOUCH FRAME (sh110/keyframes/last-frame-v2-3.png = sh115/keyframes/first-frame-v1.png, same sha256) is the last frame of 1.11a and the first frame of 1.11b, the same file. Camera, couch, cream pillow, rust throw, window, curtains, dead lamp and light are identical in both parts and do not move or change; the join shows the touch frame once, not twice."
     - "ENTRY STATE (the touch frame, sc01-sh110's last frame): Date 1 in his seat, head and eyes to screen LEFT, mouth closed, phone low in both hands; Greg risen behind the couch at screen RIGHT, head and shoulders above the couch back, one arm over it, his hand on Date 1's left shoulder, red eyes open."
-    - "EXIT STATE (the empty-couch frame, sh110/keyframes/last-frame-v2-2.png): the seat empty, no Date 1, no phone; pillow and throw untouched; Greg behind the couch at screen right, in the same place as at the touch, one arm over the couch back, the hand hovering where the shoulder was, red eyes on the empty place."
+    - "EXIT STATE (the empty-couch frame, last-frame-v1.png, a cleaned version of sh110/keyframes/last-frame-v2-2.png): the seat empty, no Date 1, no phone; pillow and throw untouched; Greg behind the couch at screen right, in the same place as at the touch, one arm over the couch back, the hand hovering where the shoulder was, red eyes on the empty place."
     - "He leaves by JUMPING: his whole body, legs and shoes last, goes out through the top. He never fades, dissolves, shrinks or slides out of a side, and he does not turn to look at Greg."
     - "PHONE (D-0025): he drops it here. It falls out of the bottom of the frame; it lands on the RUG, on the camera side of the couch beside the right end of the coffee table, and stays there through sc01-sh180. It is never on the couch seat. The couch setup (sc01-sh180's approved take) shows only a strip of rug at the couch's foot, so the phone lies below that frame's bottom edge."
     - "Next time we see Date 1 (sc01-sh150) he is standing in front of the couch, hands empty; he lands there off-screen during 1.13 and 1.14. His yelp and landing are what Kathy hears in sc01-sh130, the next shot."
     - "Greg is about a head taller than the couch back here and towers up the wall in sc01-sh150: he grows off-screen in between, fed by the fright (the film's rule)."
     - "ANATOMY COUNT. Touch frame: Date 1 1 head, 2 eyes with 1 pupil each, 2 ears (the far one a sliver), 2 arms, 2 hands with 4 fingers each, 2 thighs; 1 phone. Greg 1 head, 2 red eyes, 1 pointed ear, 1 visible arm, 1 hand with 4 fingers on the shoulder, thumb hidden. Last frame: Greg 1 head, 2 red eyes, 1 pointed ear, 1 visible arm, 1 hand with 4 fingers and 1 thumb joined to it; nobody else."
+    - "REGISTRATION (difference check, 0 at full size and at 1280x720): the touch frame equals 1.11a's first frame everywhere outside Greg and his shadow, and equals the empty-couch frame everywhere outside Date 1, Greg and Greg's shadow. Date 1 is the first frame's pixels except where Greg's hand and its shadow fall. Greg's head, bun, ear, eyes, shoulders and arm root are the same pixels in the touch and empty-couch frames; only his forearm, hand and their shadow differ. Background swept: window sill, curtains, couch seam, pillow, throw and lamp match in all three."
   acceptance:
     - id: AC1
       criterion: "The first frame matches the touch frame: Greg's hand on Date 1's left shoulder, Date 1 seated and looking screen left with the phone in his hands."
@@ -57,7 +64,7 @@ spec:
     - id: AC3
       criterion: "The phone leaves his hands and falls out of the bottom of the frame; it never lies on the couch."
     - id: AC4
-      criterion: "In the last frame the couch seat is empty and Greg is still behind the couch, his hand hovering where the shoulder was."
+      criterion: In the last frame the couch seat is empty and Greg is still behind the couch, his hand hovering where the shoulder was.
     - id: AC5
       criterion: "The camera does not follow him; the camera, couch, pillow, throw, window and lamp do not move, and the light does not change."
     - id: AC6
@@ -67,7 +74,7 @@ spec:
   strategy:
     capability: first-last-frame
     model: seedance-2.5
-    notes: "Split at the touch (director, 2026-12-06): FIRST + LAST FRAME, locked camera, hero model as on sc01-sh110. First: the touch frame, the same file as sc01-sh110's last frame. Last: the empty couch with Greg's hand hovering. Put the jolt and leap in the first second, with no holds (D-0016). Known risk: Seedance may dissolve him instead of launching him, so the prompt must say he leaves through the top edge. Silent: the registry's fixed generate_audio=false (D-0009). The director attaches the frames; the animator writes the run notes."
+    notes: "Split at the touch (director, 2026-12-06): FIRST + LAST FRAME, locked camera, hero model as on sc01-sh110. First: the touch frame, the same file as sc01-sh110's last frame. Last: the empty couch with Greg's hand hovering. Put the jolt and leap in the first second, with no holds (D-0016). Known risk: Seedance may dissolve him instead of launching him, so the prompt must say he leaves through the top edge. Silent: the registry's fixed generate_audio=false (D-0009). Frames attached by the cinematographer; the animator writes the run notes."
   prompt_notes: |-
     EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): The squelch of the touch carries over the join; a yelp, the couch springs, the phone hitting the rug and, off-screen, his landing (the commotion Kathy hears in 1.13); then only the hum.
     SCREEN TIME: about 2 s (1.11b), straight out of about 2.5 s of 1.11a (sc01-sh110); 4.5 s together. Generated at 4 s and trimmed.
@@ -75,9 +82,14 @@ spec:
     max_attempts: 3
     budget_usd: 0
 state:
-  status: planned
+  status: storyboarded
   spec_approval: null
   approved_take: null
   blocked_reason: null
   revision_note: null
-  history: []
+  history:
+    - at: 2026-12-06T20:42:57Z
+      from: planned
+      to: storyboarded
+      by: agent
+      note: Keyframes serve as the board

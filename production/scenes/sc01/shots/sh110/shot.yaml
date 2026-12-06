@@ -3,9 +3,9 @@ id: sc01-sh110
 scene: sc01
 spec_version: 2
 spec:
-  title: "Greg's hand on his shoulder: he leaps out of frame"
-  purpose: "Greg's first appearance in the film and the peak of the scare: while Date 1 stares at the drawer, Greg comes up behind him and touches him (D-0025). (script shot 1.11)"
-  duration_s: 5
+  title: Greg rises behind him and touches his shoulder
+  purpose: "Greg is seen for the first time in the film: while Date 1 stares at the drawer, Greg comes up behind him and puts a hand on his shoulder (D-0025). First half of one continuous shot. (script shot 1.11a)"
+  duration_s: 4
   aspect_ratio: "16:9"
   characters:
     - asset: date-1
@@ -19,79 +19,66 @@ spec:
   actions:
     - order: 1
       who: date-1
-      action: Date 1 sits on the couch, phone in hand, staring SCREEN LEFT at the open drawer (off-frame).
+      action: Date 1 sits on the couch, phone in hand, staring SCREEN LEFT at the open drawer (off-frame), and keeps staring at it to the end.
       start_s: 0
       end_s: 2.5
     - order: 2
       who: greg
       action: "Behind him, over his LEFT shoulder (SCREEN RIGHT), Greg rises silently out of the dark: the bun lump, the one pointed ear, two glowing red eyes. Date 1 doesn't notice."
-      start_s: 0.5
-      end_s: 2.3
+      start_s: 0.3
+      end_s: 1.9
     - order: 3
       who: greg
-      action: Greg's black clay hand comes down on Date 1's left shoulder.
-      start_s: 2.3
-      end_s: 2.9
-    - order: 4
-      who: date-1
-      action: At the touch he jolts and leaps straight up out of the TOP of the frame, dropping the phone, which falls out of the bottom of the frame.
-      start_s: 2.9
-      end_s: 3.7
-    - order: 5
-      who: greg
-      action: Greg is left alone behind the empty couch, his hand still in the air where the shoulder was.
-      start_s: 3.7
-      end_s: 4.5
+      action: Greg's black clay hand comes down on Date 1's left shoulder. The shot ends on the contact, before any reaction.
+      start_s: 1.9
+      end_s: 2.5
   camera:
     framing: Medium close on Date 1 on the couch, from his lap to a little above his head, with room over his left shoulder (screen right) for Greg to rise
     angle: low, at about couch-cushion height, in front of the couch
-    movement: "locked off: the camera stays on the couch and does not follow him up"
-    notes: Replaces the push-in beside him (D-0012 item 5, superseded by D-0025). The couch seat has to be visible so that it reads as empty once he has gone. His face must stay readable (three-quarter at least) while he looks screen left. Set to about 50 mm feel, straight-on, camera at seat-cushion height; couch back top at about 37 percent of frame height, Date 1 centered at about 38 percent of the width, Greg at about 58 percent, pillow at 54 to 82 percent.
+    movement: locked off, identical to sc01-sh115
+    notes: "Replaces the push-in beside him (D-0012 item 5, superseded by D-0025). The couch seat has to be visible so that it reads as empty once he has gone (sc01-sh115). His face must stay readable (three-quarter at least) while he looks screen left. Set to about 50 mm feel, straight-on, camera at seat-cushion height; couch back top at about 37 percent of frame height, Date 1 centered at about 38 percent of the width, Greg at about 58 percent, pillow at 54 to 82 percent."
   lighting: "SCARE: warm lamps off or dead; one hard cold blue key (#7FB8C9) from low and to the side; very low fill, long hard shadows up the walls, deep blacks. Greg always carries his own cold blue light (#7FB8C9); he is never lit warm. Shallow depth of field: the room behind him is softly blurred but recognizable."
   keyframes:
     - role: first_frame
       path: scenes/sc01/shots/sh110/keyframes/first-frame-v2-2.png
       sha256: 57397136edf15bd69f6c6c6c7eb62dfc2dd0f1cee8082f726a1804186750731d
     - role: last_frame
-      path: scenes/sc01/shots/sh110/keyframes/last-frame-v2-2.png
-      sha256: 937c6dbefa5bb55e0af614cb50430e62586d47c3ac28fe3717058f2457f0bceb
+      path: scenes/sc01/shots/sh110/keyframes/last-frame-v2-3.png
+      sha256: 12a7f581f238706201294c2061d3cebab7972dead3a9828bf3915f693d8d1ffe
   references: []
   continuity:
-    - "Out of sc01-sh080 and the drawer close-up sc01-sh090: the same seat (center-right), head turned to screen left, the phone held low in his hands. NO PILLOW in his arms: the cream pillow sits untouched at the couch's right end."
+    - "INVISIBLE JOIN: 1.11a (sc01-sh110) and 1.11b (sc01-sh115) are one continuous locked shot on screen, split only for generation. The TOUCH FRAME (sh110/keyframes/last-frame-v2-3.png = sh115/keyframes/first-frame-v1.png, same sha256) is the last frame of 1.11a and the first frame of 1.11b, the same file. Camera, couch, cream pillow, rust throw, window, curtains, dead lamp and light are identical in both parts and do not move or change; the join shows the touch frame once, not twice."
+    - "ENTRY STATE (first-frame-v2-2, from sc01-sh080's last frame across the sc01-sh090 drawer insert): the same seat (center-right), head and eyes to screen LEFT, mouth closed, phone low in both hands, cream pillow on the seat at the couch's right end, nothing in his arms, nobody behind him and no creature shadow. In this closer, lower setup there is a small gap between his elbow and the pillow; in sc01-sh080 they touch."
+    - "EXIT STATE (the touch frame): Date 1 in his seat, head and eyes to screen LEFT, mouth closed, phone low in both hands; Greg risen behind the couch at screen RIGHT, head and shoulders above the couch back, one arm over it, his hand on Date 1's left shoulder, red eyes open. He has NOT reacted yet: no jolt, no leap, the phone still in his hands."
     - If the dresser is in frame, its TOP drawer is open (sc01-sh090).
-    - "GREG'S REVEAL: nobody has seen him before this shot, so he must be on model: matte ink black, smeared wispy edges, messy bun-shaped lump, one small pointed ear (needed for sc01-sh150), glowing red eyes. The first frame has no creature and no creature shadow."
-    - "Directions: Date 1 looks screen LEFT; Greg comes from screen RIGHT, behind the couch, over his left shoulder. Date 1 never sees him in this shot."
-    - "PHONE (D-0025): he drops it in sc01-sh110 and it lands on the RUG, on the camera side of the couch beside the right end of the coffee table, and stays there through sc01-sh180. It is never on the couch seat. The couch setup (sc01-sh180's approved take) shows only a strip of rug at the couch's foot, so the phone lies below that frame's bottom edge. Here it simply falls out of the bottom of the frame."
-    - "Next time we see Date 1 (sc01-sh150) he is standing in front of the couch, hands empty; he lands there off-screen during 1.13 and 1.14."
-    - "Greg is about a head taller than the couch back here and towers up the wall in sc01-sh150: he grows off-screen in between, fed by the fright (the film's rule)."
-    - "ENTRY STATE (first-frame-v2-2, from sc01-sh080's last frame across the sc01-sh090 drawer insert): the same seat, head and eyes to screen LEFT, mouth closed, phone low in both hands, cream pillow on the seat at the couch's right end, nothing in his arms, nobody behind him. In this closer, lower setup there is a small gap between his elbow and the pillow; in sc01-sh080 they touch."
-    - "EXIT STATE (last-frame-v2-2): the seat empty, no Date 1, no phone; pillow and throw untouched; Greg behind the couch at screen right, head and shoulders above the couch back, one arm over it, the hand hovering where the shoulder was, red eyes on the empty place. THE TOUCH AND THE LEAP HAPPEN BETWEEN THE TWO FRAMES."
-    - "TOUCH STILL (reference only; the registry lists no intermediate frames for Seedance): inbox/sc01-sh110-touch-r2/touch-frame.png: Greg's hand on Date 1's left shoulder (screen right), Date 1's eyes still screen left."
-    - "ANATOMY COUNT. First frame: Date 1 1 head, 2 eyes with 1 pupil each, 2 ears (the far one a sliver), 2 arms, 2 hands with 4 fingers each, 2 thighs; 1 phone. Last frame: Greg 1 head, 2 red eyes, 1 pointed ear, 1 visible arm, 1 hand with 4 fingers and 1 thumb joined to it; nobody else. Touch still: Date 1 as in the first frame, Greg 1 arm, 4 fingers on the shoulder, thumb hidden. Background swept: both frames share one plate."
+    - "GREG'S REVEAL: nobody has seen him before this shot, so he must be on model: matte ink black, smeared wispy edges, messy bun-shaped lump, one small pointed ear (needed for sc01-sh150), glowing red eyes."
+    - "Directions: Date 1 looks screen LEFT; Greg comes from screen RIGHT, behind the couch, over his left shoulder. Date 1 never sees him."
+    - "ANATOMY COUNT. First frame: Date 1 1 head, 2 eyes with 1 pupil each, 2 ears (the far one a sliver), 2 arms, 2 hands with 4 fingers each, 2 thighs; 1 phone; nobody else. Touch frame: Date 1 1 head, 2 eyes with 1 pupil each, 2 ears (the far one a sliver), 2 arms, 2 hands with 4 fingers each, 2 thighs; 1 phone. Greg 1 head, 2 red eyes, 1 pointed ear, 1 visible arm, 1 hand with 4 fingers on the shoulder, thumb hidden."
+    - "REGISTRATION (difference check, 0 at full size and at 1280x720): the touch frame equals 1.11a's first frame everywhere outside Greg and his shadow, and equals the empty-couch frame everywhere outside Date 1, Greg and Greg's shadow. Date 1 is the first frame's pixels except where Greg's hand and its shadow fall. Greg's head, bun, ear, eyes, shoulders and arm root are the same pixels in the touch and empty-couch frames; only his forearm, hand and their shadow differ. Background swept: window sill, curtains, couch seam, pillow, throw and lamp match in all three."
   acceptance:
     - id: AC1
-      criterion: Date 1 looks screen left until he is touched and never turns toward Greg.
-    - id: AC2
-      criterion: He holds a phone and no pillow.
-    - id: AC3
       criterion: "The first frame has no Greg; Greg then rises behind Date 1's left shoulder (screen right), matte black with two red eyes, the bun lump and one pointed ear."
+    - id: AC2
+      criterion: Date 1 looks screen left for the whole shot and never turns toward Greg.
+    - id: AC3
+      criterion: He holds a phone and no pillow from first frame to last.
     - id: AC4
-      criterion: Greg's black hand comes down on Date 1's left shoulder, and only then does Date 1 jump.
+      criterion: Greg's black hand comes down on Date 1's left shoulder and is resting on it in the last frame, which matches the touch frame.
     - id: AC5
-      criterion: "He leaps straight up and leaves through the top of the frame; the phone leaves his hand and falls."
+      criterion: "Date 1 stays in his seat: no jolt, jump or dropped phone in this half."
     - id: AC6
-      criterion: The camera does not move. In the last frame the couch seat is empty, the phone is not on it, and Greg is still behind the couch.
+      criterion: The camera, couch, pillow, throw, window and lamp do not move, and the light does not change.
     - id: AC7
       criterion: "Cold blue light; no warm lamp light."
     - id: AC8
-      criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and no more than 2 legs, including during the jump. Greg has 1 head, 2 red eyes, 1 pointed ear and at most 2 arms; the hand on the shoulder has 4 or 5 fingers and joins Greg's arm, not Date 1's body. There is exactly 1 phone."
+      criterion: "Anatomy: Date 1 has 1 head, 2 eyes with 1 pupil each, 2 arms, 2 hands with 4 or 5 fingers each and 2 legs. Greg has 1 head, 2 red eyes, 1 pointed ear and at most 2 arms; the hand on the shoulder has 4 or 5 fingers (the thumb may be hidden) and joins Greg's arm, not Date 1's body. There is exactly 1 phone."
   strategy:
     capability: first-last-frame
     model: seedance-2.5
-    notes: "Cinematographer, spec v2 (D-0025): FIRST + LAST FRAME on one empty-couch plate, locked camera. Nothing between them is in either frame, so the PROMPT must carry all of it in order: Greg rises behind the couch at screen right; his hand lands on the man's left shoulder; only then the man leaps straight up out of the TOP of the frame and the phone drops out of the BOTTOM; Greg's hand is left in the air. The man never turns, fades or dissolves; the pillow and couch stay still. Risk: Seedance may dissolve him instead of launching him; if it does, split the shot at the touch, with the touch still as the last frame of part 1 and the first frame of part 2. Greg is about Date 1's size here. PREVIOUS SPEC, for the animator to replace: Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Hero (D-0008/D-0010): seedance-2.5, kept. 5 s: 2.5 s of trembling, then the eyes, the peek and the fingers by 4 s; the push-in is the one camera move (the last frame is the tighter crop). Run: --resolution 720p (duration_s is the take length, 5 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 5 s x $0.24 = $1.20; 3 x $1.20 = $3.60, cap $4."
+    notes: "Split at the touch (director, 2026-12-06): FIRST + LAST FRAME, locked camera. First: Date 1 alone (first-frame-v2-2). Last: the touch frame, which is also sc01-sh115's first frame. Prompt order: Greg rises behind the couch at screen right, then his hand comes down on the man's left shoulder; the man keeps looking screen left and does not react; couch, pillow and throw stay still. The leap belongs to sc01-sh115. Hero model kept on both halves. Greg is about Date 1's size here. PREVIOUS SPEC, for the animator to replace: Animator (2026-12-05): prompt prompts/t001.md, written to the D-0016 lessons (key action early, no holds, end frame = end instant, furniture still) and the style guide's lighting modes; Kathy deadpan, no smile. Hero (D-0008/D-0010): seedance-2.5, kept. 5 s: 2.5 s of trembling, then the eyes, the peek and the fingers by 4 s; the push-in is the one camera move (the last frame is the tighter crop). Run: --resolution 720p (duration_s is the take length, 5 s). Silent via the registry's fixed generate_audio=false (D-0009). Per take 5 s x $0.24 = $1.20; 3 x $1.20 = $3.60, cap $4."
   prompt_notes: |-
-    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence and his breathing; a low hum rising as Greg comes up; a soft clay squelch as the hand lands; then a yelp, the couch springs, the phone hitting the rug and, off-screen, his landing (the commotion Kathy hears in 1.13).
-    SCREEN TIME: about 4.5 s: roughly 2.5 s of creeping, the touch, under 1 s of jump, and a short beat on Greg alone.
+    EDITOR SOUND NOTES (for the edit only, not prompt text; video is generated silent, D-0009): Near silence and his breathing; a low hum rising as Greg comes up; a soft clay squelch as the hand lands, on the join.
+    SCREEN TIME: about 2.5 s (1.11a), running straight into about 2 s of 1.11b (sc01-sh115); 4.5 s together.
     STAGING (D-0025): supersedes D-0012 item 5 and the style guide's 'Test shot: 1.11' prompts; do not reuse them.
     STORYBOARD: references/storyboard-v1.png is OUT OF DATE (made before D-0025); do not follow its staging.
   limits:

@@ -39,14 +39,14 @@ spec:
       sha256: 18ce4658db4c64a61753a208dab130e0065164717f223beeaa047be0331429bb
   references: []
   continuity:
-    - "Follows sc01-sh110 directly (1.12 is cut): she is reacting to the yelp and the thump. The door is CLOSED at the start, as sc01-sh055 left it."
+    - "Follows sc01-sh115 directly (1.12 is cut): she is reacting to the yelp and the thump. The door is CLOSED at the start, as sc01-sh055 left it."
     - "Quick body, still face: the hurry is in the door and her steps, never in her expression."
     - Eyeline screen left toward Greg and Date 1 at the couch, both off-frame.
     - The door ends wide open into the room, toward the kitchenette, as in sc01-sh150's wide, and does not swing back.
     - "Outfit change (D-0012 item 1): she went in wearing kathy-date1-arrival (sc01-sh055) and comes out in kathy-date1-red, which holds for the rest of sc01."
     - "First appearance of the Date 1 dress: fitted knee-length red slip dress, thin straps, small gold hoops, hair down in loose waves, dark low heels (PG)."
     - "Into sc01-sh140: hard cut from this cold light to her warm close-up, the same deadpan face."
-    - "ENTRY STATE (first-frame-v4, the same image as sc01-sh120's first keyframe): the room cold and dark, lamps and sink light off; the bathroom door shut except for a hairline of warm light at its knob edge; nobody in frame. Out of sc01-sh110: Greg is behind the empty couch and Date 1 has leapt out of frame; both are off-screen left."
+    - "ENTRY STATE (first-frame-v4, the same image as sc01-sh120's first keyframe): the room cold and dark, lamps and sink light off; the bathroom door shut except for a hairline of warm light at its knob edge; nobody in frame. Out of sc01-sh115: Greg is behind the empty couch and Date 1 has leapt out of frame; both are off-screen left."
     - "EXIT STATE (last-frame-v4): the door wide open, its leaf standing to the LEFT of the doorway over the end of the counter, knob at its free left edge, the same position as in sc01-sh150's wide. Kathy stands one step out, both feet planted, both hands open and empty at her sides, head and eyes screen left, deadpan, mouth closed; hair ends and hem still swinging right. Cold light on her front, warm rim from the bathroom."
     - "INTO sc01-sh140: same face, hands out of frame, hair down; the change from blue to warm light is the intended snap-back."
     - "Anatomy check, last frame: Kathy 1 head / 2 arms joined at the shoulders / 2 hands, 4 fingers and a thumb each / 2 legs / 2 shoes / 2 eyes, 1 pupil each. First frame: no figures. Background swept: one door leaf, one knob per side, no leftovers."

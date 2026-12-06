@@ -1,0 +1,9 @@
+Edit, 16:9 landscape claymation still. The touch frame of GHOSTED 1.11 (last frame of sc01-sh110, first frame of sc01-sh115), an enlarged crop: add the missing forearm and hand.
+
+Image 1 is the frame to edit. A black clay creature stands behind the couch; his arm comes over the couch back and is CUT OFF at the elbow, at about 55 percent of the width and 72 percent of the height. Keep EVERYTHING else exactly as it is, pixel for pixel: the man's face, eyes, ear, hair, collar and shirt, the creature's head, hair, ear, red eyes, shoulders and upper arm, the couch, the pillow, the wall, the window sill, the curtains, the brightness and the crop.
+
+ONE ADDITION: continue that same arm from the cut elbow toward SCREEN LEFT: a thin forearm lying in front of the couch back, and a hand that RESTS ON TOP OF THE MAN'S SHOULDER on the right side of his body (the shoulder seam at about 25 percent of the width and 76 percent of the height). The palm sits on the shoulder and exactly FOUR long fingers curl down over the front of the green shirt, clearly separate, side by side, with green shirt visible between the fingertips; the thumb is hidden behind the shoulder. The fingertips end above the chest pocket. The hand stays below his jaw and does not touch his neck or face.
+
+MATERIAL: completely SOLID, OPAQUE matte ink-black plasticine like the rest of him, with faint thumbprints. Nothing shows through it: no couch seam, no quilting, no shirt lines, no buttons. A thin cold blue rim light (#7FB8C9) runs along the top edge of the forearm, the knuckles and each finger, so all four fingers read clearly. A small soft contact shadow under the fingers on the shirt. The forearm is the same thickness as in image 2, which shows the same creature and arm a moment later.
+
+No other change. One arm, one hand, four fingers. Cold blue light only. No text.
