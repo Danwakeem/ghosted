@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0113
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-06T20:50:46Z
 reason: "1.15b: she drags Greg to the closet by the ear while he watches, standing. The stray piece of Kathy's face on the cabinet is gone. This shot has failed the most, so the third-arm check comes first. About $0.64 a try; $3.67 of the cap is already spent."
 amount_usd: 5
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-06T20:52:58Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh155 \"She drags Greg, flailing, to the closet\" (spec v5): up to 2 take(s), at most $5.00"
 subject:

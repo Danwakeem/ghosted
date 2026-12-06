@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0110
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-06T20:50:45Z
 reason: "1.11, second half: he leaps straight up out of frame and drops his phone; the camera stays on Greg. It joins the first half on the same frame. Better model, about $0.96 a try."
 amount_usd: 2
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-06T20:52:40Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh115 \"He leaps out of frame; Greg is left alone\" (spec v1): up to 2 take(s), at most $2.00"
 subject:

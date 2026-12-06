@@ -93,8 +93,8 @@ spec:
     max_attempts: 2
     budget_usd: 5
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0113
   approved_take: null
   blocked_reason: null
   revision_note: D-0025 scene 1 continuity pass
@@ -224,3 +224,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0113
+    - at: 2026-12-06T20:52:58Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0113 approved

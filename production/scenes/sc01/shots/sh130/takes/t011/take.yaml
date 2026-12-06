@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t011
+target:
+  kind: shot
+  shot: sc01-sh130
+  dir: scenes/sc01/shots/sh130
+attempt: 1
+status: dry-run
+created_at: 2026-12-06T20:53:40Z
+updated_at: 2026-12-06T20:53:40Z
+spec_version: 4
+spec_sha256: 3f2e6d692852b34519410a83d70fe118897331c7d96c6ffaebde4a0cd6d9e8e1
+spec_approval: R-0111
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Instantly, within the first quarter second, the bathroom door is flung wide open into the room, swinging once on its hinges toward screen left, and it stays there. The door is one rigid slab of painted wood: its edges, including the bottom edge, stay straight and it never bends. Warm light spills out. The woman in the red slip dress strides out fast, plants both feet one step outside the doorway by 1 second and snaps her head and eyes to screen left, her hair and hem swinging on from the stop, ending exactly as in the final image. Quick body, still face: deadpan, heavy half-lowered eyelids, mouth closed, no surprise. She has exactly two arms, hands empty. The table, chairs and kitchenette stay perfectly still. The room stays cold blue; warm light only from the bathroom. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh130/keyframes/first-frame-v4.png
+      sha256: 0020f13726d5657516d8079eec956f780e7de64588f9f5d3a78c3d67d402d6ef
+    - role: last_frame
+      path: scenes/sc01/shots/sh130/keyframes/last-frame-v4.png
+      sha256: 18ce4658db4c64a61753a208dab130e0065164717f223beeaa047be0331429bb
+idempotency_key: 7805c5996b104f15d0d61b1e78f807445d0c23ee1ee07c6c9e888d3d453d1499
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

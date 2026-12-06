@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0115
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-06T20:50:46Z
 reason: "1.17: 'I had no idea you were serious.' Now he's standing with no pillow, and Kathy's hand grabs his collar at the end, leading into 1.18. About $0.80 a try; $0.61 of the cap is already spent."
 amount_usd: 3
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-06T20:53:06Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh170 \"Date 1, standing, white as a sheet\" (spec v2): up to 2 take(s), at most $3.00"
 subject:

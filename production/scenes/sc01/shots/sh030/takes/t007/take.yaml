@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t007
+target:
+  kind: shot
+  shot: sc01-sh030
+  dir: scenes/sc01/shots/sh030
+attempt: 1
+status: dry-run
+created_at: 2026-12-06T20:53:38Z
+updated_at: 2026-12-06T20:53:38Z
+spec_version: 3
+spec_sha256: 3303aebfb02a005378a727b3ddfb8df310f24e0d4bef240afdbbbfb57f355315
+spec_approval: R-0105
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. Close-up of the woman on the couch, kissing the man, her hand on the back of his neck. Right away, in the first half second, she pulls her head back from his face, eyes opening half-lidded, and her hand slips off his neck and out of frame. He sits back, his head and shoulder leaving completely through the right edge by 1.5 seconds. Straight after the kiss breaks, by about 0.8 seconds, she says flatly, with clear mouth movements: \"By the way, my apartment's haunted.\" Deadpan, no smile, eyes on him off-frame right. She finishes by 3 seconds and her mouth closes, ending exactly as in the final image. The couch and throw stay locked in place. Warm, even lamp light. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints. Sound: only her voice, no music."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh030/keyframes/first-frame-v3-2.png
+      sha256: 751b30ff8a635ba7ffc5b601ccf08093665858ba04e056dce96f5d6dbaf11dde
+    - role: last_frame
+      path: scenes/sc01/shots/sh030/keyframes/last-frame-v3-2.png
+      sha256: c8d5a2a39241828caa5c8080c1a20fe7e437fae31f7a3216de3c22cbf64a65f0
+idempotency_key: 1bf06b0f5f1ff36282d3c5bbd05cc8b73eee40299b030905ebea35882354f5b4
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

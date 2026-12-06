@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0105
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-06T20:50:44Z
 reason: "1.3: they're kissing, she pulls away, and he sits back out of frame so the cut to him isn't a jump. Then 'By the way, my apartment's haunted.' About $0.64 a try; $1.83 of the cap is already spent. The video speaks the line so her mouth moves (its last version kept her deadpan); your voice replaces it."
 amount_usd: 4
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-06T20:51:56Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh030 \"She pulls back: 'my apartment's haunted'\" (spec v3): up to 2 take(s), at most $4.00"
 subject:

@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t001
+target:
+  kind: shot
+  shot: sc01-sh115
+  dir: scenes/sc01/shots/sh115
+attempt: 1
+status: dry-run
+created_at: 2026-12-06T20:53:40Z
+updated_at: 2026-12-06T20:53:40Z
+spec_version: 1
+spec_sha256: 3d8104ee1e8f2aca813b752304a246a4b16c3aa9dc8c495fdb588c6d1c701aa3
+spec_approval: R-0110
+provider: openrouter
+model: seedance-2.5
+endpoint: bytedance/seedance-2.5
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame; the camera never follows him. Instantly, within the first half second, the man jolts and leaps straight up off the couch. His whole solid clay body shoots out through the top edge of the frame: head, chest, two legs, two shoes last, gone by 1 second, and he doesn't come back. He stays solid and full size all the way out, never fading or dissolving. As he jolts, the one phone flies from his two hands and falls out through the bottom edge. The black creature stays behind the couch, red eyes open; its one hand lifts slightly and is left hovering over nothing, ending exactly as in the final image. The couch, pillow, throw, curtains and dead lamp stay perfectly still. The only light is cold blue. Claymation stop-motion, choppy, on twos at 12 frames per second, slight clay boil, matte plasticine with thumbprints."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh115/keyframes/first-frame-v1.png
+      sha256: 12a7f581f238706201294c2061d3cebab7972dead3a9828bf3915f693d8d1ffe
+    - role: last_frame
+      path: scenes/sc01/shots/sh115/keyframes/last-frame-v1.png
+      sha256: cc04f45438e7663d06fb852f078f0922543dde5cba15ae5f223b3f83d4969ecb
+idempotency_key: 5a09aeda3b7cb18faeb9e4ab6b59e8a825f9a8e251a16ac5b7e47750b0570327
+estimate_usd: 0.96
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

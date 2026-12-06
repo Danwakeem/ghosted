@@ -1,0 +1,50 @@
+# Written by scripts/studio. Do not edit by hand: takes are immutable records.
+schema: animation-studio/take@1
+id: t013
+target:
+  kind: shot
+  shot: sc01-sh155
+  dir: scenes/sc01/shots/sh155
+attempt: 1
+status: dry-run
+created_at: 2026-12-06T20:53:40Z
+updated_at: 2026-12-06T20:53:40Z
+spec_version: 5
+spec_sha256: ed81d52ad9396cb43bb12b67ef6ab1154fb8edbd2837a4601f043cb8e524fbc6
+spec_approval: R-0113
+provider: openrouter
+model: seedance-2.5-flash
+endpoint: bytedance/seedance-2.5-flash
+kind: video
+capability: first-last-frame
+request:
+  prompt: "Locked-off camera, static frame. She has exactly TWO arms the whole time: her RIGHT arm, on the screen-left side, reaches back toward the creature, pinching its single pointed ear, and her LEFT hand stays on her hip and never leaves it, exactly as in the final image. No extra limbs; her arms never merge, blend or double. Right away the woman, pinching the black shadow creature by its single pointed ear with her right hand, turns and walks briskly to screen right toward the closed louvered closet, leading the way, her right arm reaching back behind her. The creature comes out from behind the couch, past the lamp without touching or moving it, and TRAILS BEHIND her on the screen-left side the whole way, pulled along by the ear: it stays behind her and never passes over, above or in front of her. She keeps the same right hand on the same pointed ear the whole time, never letting go, never grabbing its hair or a tendril. The creature starts shrinking from the very first frame and shrinks steadily and evenly, never growing, and ends upright and slouched, about her height, leaning toward the pinch, red eyes dim, arms flailing weakly; it never melts or puddles. She stops at the closed closet doors, ending exactly as in the final image. Her face stays deadpan, no smile, at most a slow, deadpan blink. The man STANDS in front of the couch the whole time, hands empty: his feet, body, arms and head don't move, and only his eyes follow the creature. The creature never crosses in front of him. The couch, lamp, coffee table, phone on the rug, kitchen table, chairs, front door, closet doors and sticky notes all stay perfectly still. DEADPAN light: warm, even lamp light; the creature keeps its own cold blue glow. Claymation stop-motion, choppy, on twos at 12 frames per second, with slight clay boil. Everything stays matte plasticine with thumbprints; hands have four or five fingers."
+  negative_prompt: null
+  params:
+    duration_s: 4
+    aspect_ratio: "16:9"
+    resolution: 720p
+  inputs:
+    - role: first_frame
+      path: scenes/sc01/shots/sh155/keyframes/first-frame-v5-2.png
+      sha256: 7cca1e57a3920b8d50b85a9b098e50eaa97afdc8a839188665760b0545934549
+    - role: last_frame
+      path: scenes/sc01/shots/sh155/keyframes/last-frame-v5-2.png
+      sha256: f468537733f8c99f14bbbacb12dc2fbf41de59c25654e19cdb396afc4142ebd2
+idempotency_key: e99dd937118d2e2aa4477e928e687414ab026379ec913368cb419e1eeddd17c6
+estimate_usd: 0.64
+estimate_source: registry
+job:
+  id: null
+  submitted_at: null
+  status_url: null
+  response_url: null
+  cancel_url: null
+  provider_status: null
+cost:
+  usd: null
+  source: none
+outputs: []
+error: null
+decision: null
+notes: "dry run: nothing was sent to the provider"

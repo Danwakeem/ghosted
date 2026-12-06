@@ -1,15 +1,15 @@
 # Written by scripts/studio (request, approve, deny). Do not edit by hand.
 schema: animation-studio/approval@1
 id: R-0108
-state: pending
+state: approved
 requested_by: agent
 requested_at: 2026-12-06T20:50:45Z
 reason: "1.8: no Greg. He's on his phone in the dark, then looks up toward the dresser. About $0.64 a try; $1.83 of the cap is already spent."
 amount_usd: 4
-decided_by: null
-decided_at: null
-via: null
-note: null
+decided_by: Dan Jarvis
+decided_at: 2026-12-06T20:52:19Z
+via: flag
+note: Approved on the review desk
 kind: spec
 summary: "Generate sc01-sh080 \"Alone in the dark, he looks up from his phone\" (spec v4): up to 2 take(s), at most $4.00"
 subject:

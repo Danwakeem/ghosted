@@ -77,8 +77,8 @@ spec:
     max_attempts: 2
     budget_usd: 2
 state:
-  status: awaiting-approval
-  spec_approval: null
+  status: generating
+  spec_approval: R-0114
   approved_take: null
   blocked_reason: null
   revision_note: null
@@ -93,3 +93,8 @@ state:
       to: awaiting-approval
       by: agent
       note: R-0114
+    - at: 2026-12-06T20:53:02Z
+      from: awaiting-approval
+      to: generating
+      by: Dan Jarvis
+      note: R-0114 approved
