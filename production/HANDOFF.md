@@ -18,8 +18,9 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
   pending; the review files are empty shells. The limit resets 2026-12-06 at 6:34 PM Central. Resume that
   session then, on the model in D-0005; another model needs the owner's OK. Don't file take requests for
   these three before that. `scripts/codex-still` stops at the same limit.
-- Replacement mouths for 1.14 (art-director `ses_dbcd7565cffeHSsXMOllXBEN4Q`): six shapes into
-  `production/inbox/kathy-mouths-cu/`, a free alternative to fal lip-sync.
+- Replacement mouths for 1.14: six shapes are drawn (`production/inbox/kathy-mouths-cu/`, offsets in
+  `drift.txt`). The editor (`ses_dbc190bd6ffeinvWDuflH8Kuy7`) is timing them to the voice; results go to
+  `production/edits/conform/sc01/preview/sc01-1.14-*`. AH and OO may need a better sculpt after the reset.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
@@ -32,8 +33,8 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
 
 ## Next actions, in order
 
-1. When the mouths arrive, have the editor time them to `sh140/references/audio-v2.wav` over t004 and send
-   the owner both versions side by side. Both lip-sync attempts on R-0104 are used. Hold lip-sync on the
+1. When the editor's test is ready, send the owner the fal and swapped-mouth versions side by side.
+   Both lip-sync attempts on R-0104 are used. Hold lip-sync on the
    other lines until the owner chooses; t008 still needs a formal review if it is chosen.
 2. After the owner's notes on v5, file take requests in plain words for the takes they accept. 1.11b uses
    sh115 t002 only from frame 34; the leap before it is four stills in `production/edits/conform/sc01/leap/`.
