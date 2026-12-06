@@ -27,13 +27,13 @@ owner's voices as a scratch mix: `production/exports/main/main-DRAFT-v5d/`, labe
 ## Pending owner actions
 
 - Watch the v5 labeled copy and give notes (pacing of 1.2, 1.6 and 1.9; sound of the 1.16 recording).
-- Choose 1.14: A (fal, t008) or B (swapped mouths), from the comparison clip. Record it as a decision.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
 
 ## Next actions, in order
 
-1. If the owner picks the mouths: put them in the next cut, have the 1.14 result reviewed, then file sh140
+1. The owner picked the mouths for 1.14 (D-0028). The editor is putting them in the working timeline and
+   measuring 1.5a, 1.3 and 1.17 for theirs (`production/edits/conform/sc01/mouths-plan.md`). Then, have the 1.14 result reviewed, then file sh140
    t004 for approval (the mouths are an edit on top of it). Next by the same method: 1.5a, 1.3, 1.17; each
    needs its own mouths. 1.4 may be fine as it is. 1.16 and 1.18 move too much: looser sync, fal or a calmer
    take. Both lip-sync attempts on R-0104 are used, so more fal work on 1.14 needs a new approval.
