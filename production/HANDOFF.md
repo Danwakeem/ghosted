@@ -11,19 +11,19 @@ Scene 1 picture. Cut v6 has all the owner's notes (D-0028 to D-0030) and went to
 
 ## In flight
 
-- No generation jobs and no agents running.
+- No generation jobs. The owner's notes on v6 are D-0031; the editor (`ses_dbc190bd6ffeinvWDuflH8Kuy7`) is making them
+  and rendering v7.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
-- Watch v6 and say whether scene 1's picture is done, or give notes.
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
 
 ## Next actions, in order
 
-1. When the owner is happy with v6, file take requests in plain words: sh030 t008, sh040 t004, sh055 t006,
+1. Send the owner v7. When they're happy with it, file take requests in plain words: sh030 t008, sh040 t004, sh055 t006,
    sh080 t008, sh110 t004, sh115 t002, sh130 t012, sh140 t004, sh150 t004, sh155 t014, sh157 t002, sh160 t004 and
    sh170 t004. Check first that each has a finished review; the sh140 and sh160 reviews must cover the version with
    the new mouths. sh115's review says revise for the raw take (its leap is replaced by stills) and sh155's says
