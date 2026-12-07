@@ -19,9 +19,11 @@ The mix so far is a scratch: the owner's lines plus three placeholder effects (s
 ## Pending owner actions
 
 - Answer the three sound questions in `production/decisions/OPEN.md` (not asked yet).
-- Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
+- The owner checked: fal did not charge for the refused job sc01-sh140 t006. The books still hold it at $0.385 until
+  the owner corrects the charge to $0 in a terminal (an owner-only command).
 - Unanswered offer: start the review desk at login.
-- `main` is ahead of `origin/main`; nothing has been pushed. Ask before pushing.
+- Pushed to GitHub on 2026-12-06 at the owner's request. The repository is PUBLIC: no recordings, review site link
+  or credentials in commits. Ask before pushing again. Videos and recordings exist only on this Mac.
 
 ## Next actions, in order
 
