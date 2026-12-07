@@ -6,9 +6,9 @@ resumes from it with skill `animation-studio-resume`, after checking it against
 
 ## Current focus
 
-Scene 1 picture. Cut v7 has all the owner's notes (D-0028 to D-0031) and went to the owner on 2026-12-06:
-`production/edits/review/sc01-review-v7.mp4`, from `production/exports/main/main-DRAFT-v7/` (58.46 s). The editor and
-the director checked the four shots changed since v6 (1.9, 1.13, 1.15a, 1.15b); no independent review of them yet.
+**Scene 1 sound.** The owner is happy with the picture in cut v7 (D-0032): `production/exports/main/main-DRAFT-v7/`
+(58.46 s, 1,403 frames), labeled copy `production/edits/review/sc01-review-v7.mp4`, timeline `production/edits/main.yaml`.
+The mix so far is a scratch: the owner's lines plus three placeholder effects (switch, slam, rattle).
 
 ## In flight
 
@@ -18,25 +18,29 @@ the director checked the four shots changed since v6 (1.9, 1.13, 1.15a, 1.15b); 
 
 ## Pending owner actions
 
-- Watch v7 and say whether scene 1's picture is done, or give notes (is the 1.15a march too fast?).
+- Answer the three sound questions in `production/decisions/OPEN.md` (not asked yet).
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
+- `main` is ahead of `origin/main`; nothing has been pushed. Ask before pushing.
 
 ## Next actions, in order
 
-1. When the owner is happy with v7, have the edited shots reviewed (1.5a, 1.9, 1.13-1.16), then file take requests in plain words: sh030 t008, sh040 t004, sh055 t006,
-   sh080 t008, sh110 t004, sh115 t002, sh130 t012, sh140 t004, sh150 t004, sh155 t014, sh157 t002, sh160 t004 and
-   sh170 t004. Check first that each has a finished review; the sh140 and sh160 reviews must cover the version with
-   the new mouths. sh115's review says revise for the raw take (its leap is replaced by stills) and sh155's says
-   escalate (Greg's far arm; the director looked and it only passes behind his head). sh050 t010 and sh090 t004 are
-   already approved and now have edits on top.
-2. The blind review of v6 (`sc01/shots/sh010/reviews/sequence-review-v6.md`) found no stray limbs or visible patches
-   and no mouth worse than acceptable. Its two blocking findings are the owner's choices: the lights in 1.14
-   (D-0029) and the jump in 1.11 (D-0029). The closet insert was settled in D-0026. Left as minor: she is already
-   walking at the start of 1.15a. Pacing ideas not taken: shorter 1.6, 1.9 and 1.19.
-3. The sound pass: real effects (scream in 1.11, slam, rattle, switch, couch squeak under 1.4, door, steps), room tone
-   and any music. Ask the owner how to source them before anything paid. 1.17's wording and mouth stay (D-0030).
-4. Plan scene 2 with cut reviews at the board, keyframe and draft-cut stages.
+1. Ask the owner the sound questions in one batch, recommendation first.
+2. Have the editor write a cue sheet for v7: every effect with its exact frame, from the script's sound column and the
+   notes in `main.yaml` (they include a couch squeak under 1.4, covering Kathy sitting up off screen). Also room
+   tone, level matching of the lines, and the cold hum that means Greg is near. Then a first mix for the owner.
+3. Alongside it, finish the picture paperwork. Review the edited shots (1.5a, 1.9, 1.13, 1.14, 1.15a, 1.15b, 1.16),
+   continuity-supervisor on the D-0005 model. Then file take requests in plain words: sh030 t008, sh040 t004, sh055
+   t006, sh080 t008, sh110 t004, sh115 t002, sh130 t012, sh140 t004, sh150 t004, sh155 t014, sh157 t002, sh160 t004
+   and sh170 t004.
+   - sh115's review says revise for the raw take, because the stills replace its leap.
+   - sh155's says escalate over Greg's far arm. The director looked: it only passes behind his head.
+   - sh140's current spec is the fal lip-sync pass, which isn't used (D-0028). Check that t004 can be approved under
+     it, or bump the spec.
+   - sh050 t010 and sh090 t004 are already approved and now have edits on top.
+4. The blind review of v6 is `sc01/shots/sh010/reviews/sequence-review-v6.md`. Its blocking findings are the owner's
+   choices (D-0029). v7 changed only 1.9, 1.13, 1.15a and 1.15b after it.
+5. Plan scene 2 with cut reviews at the board, keyframe and draft-cut stages.
 
 ## Lessons and rules (keep)
 
@@ -56,6 +60,11 @@ the director checked the four shots changed since v6 (1.9, 1.13, 1.15a, 1.15b); 
 - Swapped mouths work for free, even in moving shots: reuse the 1.14 shapes, resized and tilted per pose
   (`production/edits/conform/sc01/mouths-plan.md`). Try them before any paid lip-sync.
 - fal lip-sync kept Kathy deadpan in 1.14 but mumbled, and softened the clay across her whole body.
+
+- The owner's Claude and ChatGPT plans both hit usage limits on 2026-12-06. The reviewer and codex-still use ChatGPT,
+  the other agents use Claude. Ask agents to save work as they go, and resume the same session after a reset.
+- To continue a specialist with its context: editor `ses_dbc190bd6ffeinvWDuflH8Kuy7`, art director
+  `ses_dbcd7565cffeHSsXMOllXBEN4Q`. If a session can't be resumed, the records are enough for a fresh one.
 
 ## Known tooling gaps
 

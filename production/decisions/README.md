@@ -37,3 +37,4 @@ and cuts are not decisions files: they are approval requests in production/appro
 | [D-0029](D-0029-v5-notes.md) | Cut v5 notes: shorter 1.2; 1.14 gets the bathroom door and lights coming on mid-line; the jump stays; 1.16 needs lip-sync | 2026-12-06 |
 | [D-0030](D-0030-sc01-timing-and-wording.md) | 1.16 keeps its timing (A); 1.17 keeps the recorded wording for now; the new 1.14 is right | 2026-12-06 |
 | [D-0031](D-0031-v6-notes.md) | Cut v6 notes: drawer contents in 1.9; faster 1.13, 1.15a and 1.15b; no pause between them | 2026-12-06 |
+| [D-0032](D-0032-sc01-picture-done.md) | Scene 1's picture is good in cut v7; sound is next | 2026-12-06 |
