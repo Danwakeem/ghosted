@@ -6,29 +6,30 @@ resumes from it with skill `animation-studio-resume`, after checking it against
 
 ## Current focus
 
-Scene 1 picture. Cut v6 has all the owner's notes (D-0028 to D-0030) and went to the owner on 2026-12-06:
-`production/edits/review/sc01-review-v6.mp4`, from `production/exports/main/main-DRAFT-v6b/` (61.83 s).
+Scene 1 picture. Cut v7 has all the owner's notes (D-0028 to D-0031) and went to the owner on 2026-12-06:
+`production/edits/review/sc01-review-v7.mp4`, from `production/exports/main/main-DRAFT-v7/` (58.46 s). The editor and
+the director checked the four shots changed since v6 (1.9, 1.13, 1.15a, 1.15b); no independent review of them yet.
 
 ## In flight
 
-- No generation jobs. The owner's notes on v6 are D-0031; the editor (`ses_dbc190bd6ffeinvWDuflH8Kuy7`) is making them
-  and rendering v7.
+- No generation jobs and no agents running.
 - The owner's other session is building the continuity upgrade (ai-marketplace branch
   `animation-studio-continuity`). Install it only after it is merged and the owner agrees.
 
 ## Pending owner actions
 
+- Watch v7 and say whether scene 1's picture is done, or give notes (is the 1.15a march too fast?).
 - Check fal's billing page for sc01-sh140 t006 (refused job, held as $0.385, unknown).
 - Unanswered offer: start the review desk at login.
 
 ## Next actions, in order
 
-1. Send the owner v7. When they're happy with it, file take requests in plain words: sh030 t008, sh040 t004, sh055 t006,
+1. When the owner is happy with v7, have the edited shots reviewed (1.5a, 1.9, 1.13-1.16), then file take requests in plain words: sh030 t008, sh040 t004, sh055 t006,
    sh080 t008, sh110 t004, sh115 t002, sh130 t012, sh140 t004, sh150 t004, sh155 t014, sh157 t002, sh160 t004 and
    sh170 t004. Check first that each has a finished review; the sh140 and sh160 reviews must cover the version with
    the new mouths. sh115's review says revise for the raw take (its leap is replaced by stills) and sh155's says
-   escalate (Greg's far arm; the director looked and it only passes behind his head). sh050 t010 is already approved
-   and now has edits on top.
+   escalate (Greg's far arm; the director looked and it only passes behind his head). sh050 t010 and sh090 t004 are
+   already approved and now have edits on top.
 2. The blind review of v6 (`sc01/shots/sh010/reviews/sequence-review-v6.md`) found no stray limbs or visible patches
    and no mouth worse than acceptable. Its two blocking findings are the owner's choices: the lights in 1.14
    (D-0029) and the jump in 1.11 (D-0029). The closet insert was settled in D-0026. Left as minor: she is already
